@@ -99,7 +99,7 @@ export const createStyles = (colors: ThemeColors, isDark: boolean) =>
       opacity: 0.5,
     },
     primaryButtonText: {
-      color: '#FFFFFF',
+      color: colors.white,
       fontSize: Typography.fontSize.md,
       fontWeight: '700',
       textAlign: 'center',

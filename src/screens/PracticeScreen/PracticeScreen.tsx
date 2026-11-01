@@ -18,6 +18,7 @@ import { PracticeNativeAdCard } from '../../components/PracticeNativeAdCard/Prac
 import { ThematicCategoriesSection } from '../../components/ThematicCategoriesSection/ThematicCategoriesSection';
 import { ThematicCategory } from '../../config/categories';
 import { PremiumSubscribeSheet } from '../../components/PremiumSubscribeSheet/PremiumSubscribeSheet';
+import { PromoCountdownCard } from '../../components/PromoCountdownCard/PromoCountdownCard';
 import { UserNameModal } from '../../components/UserNameModal/UserNameModal';
 import { MonthlySummaryModal } from '../../components/MonthlySummaryModal/MonthlySummaryModal';
 import { useMonthlySummary } from '../../hooks/useMonthlySummary';
@@ -190,6 +191,17 @@ export function PracticeScreen(): React.JSX.Element {
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
         >
+          {/* 0. Promotional Countdown Card (Welcome / Black Friday) */}
+          <PromoCountdownCard
+            isPremium={isPremium || !isPremiumFeature}
+            onPress={promoType => {
+              setPremiumSheetSource(
+                promoType === 'black_friday' ? 'promo_black_friday' : 'promo_welcome',
+              );
+              setShowPremiumSheet(true);
+            }}
+          />
+
           {/* 1. Standard Course Path */}
           <FeaturedStartCard onPress={handleStartStandard} />
 

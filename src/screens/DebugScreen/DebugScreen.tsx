@@ -31,6 +31,14 @@ import { resetAllStorages } from '../../services/storageService';
 import { progressService } from '../../services/progressService';
 import { setPremiumEnabled, isPremiumEnabled } from '../../services/premiumAccessService';
 import {
+  activateWelcomePromo,
+  activateWelcomePromoMs,
+  isDebugBlackFridayEnabled,
+  isWelcomePromoActive,
+  resetPromoState,
+  setDebugBlackFriday,
+} from '../../services/promoService';
+import {
   isFeatureEnabled,
   getFeatureOverride,
   setFeatureOverride,
@@ -196,6 +204,7 @@ export function DebugScreen(): React.JSX.Element {
     resetStreakData();
     resetDailyQuizLimits();
     resetFirstOpenPaywall();
+    resetPromoState();
     resetAllFeatureOverrides();
     progressService.clearAllProgress();
     setPremiumEnabled(false);
@@ -478,6 +487,97 @@ export function DebugScreen(): React.JSX.Element {
               </Text>
             </TouchableOpacity>
           </View>
+
+          <View style={styles.divider} />
+
+          <TouchableOpacity
+            style={styles.actionButton}
+            onPress={() => {
+              setPremiumEnabled(false);
+              setDebugBlackFriday(false);
+              activateWelcomePromo(24, true);
+              refreshState();
+              Alert.alert(
+                'Welcome Promo Activated',
+                '24h "Day 1" Welcome Promo (-72% / €16.99) is now active on the Home screen and Paywall Sheet.',
+              );
+            }}
+            activeOpacity={0.7}
+            testID="debug-trigger-welcome-promo-24h"
+          >
+            <FontAwesome5 name="clock" size={14} color={colors.white} style={styles.buttonIcon} />
+            <Text style={styles.actionButtonTextLight}>
+              {isWelcomePromoActive()
+                ? 'Restart Welcome Promo (24h)'
+                : 'Trigger Welcome Promo (24h)'}
+            </Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[styles.actionButton, styles.actionButtonSecondary]}
+            onPress={() => {
+              setPremiumEnabled(false);
+              setDebugBlackFriday(false);
+              activateWelcomePromoMs(15 * 1000);
+              refreshState();
+              Alert.alert(
+                '15s Timer Test Started',
+                'Welcome Promo set to expire in 15 seconds. Go to Practice screen to watch it tick down to 00:00:00 and disappear!',
+              );
+            }}
+            activeOpacity={0.7}
+            testID="debug-trigger-welcome-promo-15s"
+          >
+            <FontAwesome5
+              name="stopwatch"
+              size={14}
+              color={colors.white}
+              style={styles.buttonIcon}
+            />
+            <Text style={styles.actionButtonTextLight}>Trigger Welcome Promo (15s Timer Test)</Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[
+              styles.actionButton,
+              isDebugBlackFridayEnabled() ? styles.actionButtonWarning : undefined,
+            ]}
+            onPress={() => {
+              setPremiumEnabled(false);
+              const next = !isDebugBlackFridayEnabled();
+              setDebugBlackFriday(next, 48);
+              refreshState();
+              Alert.alert(
+                next ? 'Black Friday Activated' : 'Black Friday Disabled',
+                next
+                  ? 'Black Friday Promo (-78% / €12.99) with 48h countdown is now active.'
+                  : 'Black Friday simulation turned off.',
+              );
+            }}
+            activeOpacity={0.7}
+            testID="debug-toggle-black-friday-promo"
+          >
+            <FontAwesome5 name="fire" size={14} color={colors.white} style={styles.buttonIcon} />
+            <Text style={styles.actionButtonTextLight}>
+              {isDebugBlackFridayEnabled()
+                ? 'Disable Black Friday Promo'
+                : 'Simulate Black Friday Promo (-78%)'}
+            </Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            style={[styles.actionButton, styles.actionButtonWarning]}
+            onPress={() => {
+              resetPromoState();
+              refreshState();
+              Alert.alert('Promos Reset', 'All Welcome and Black Friday promo states cleared.');
+            }}
+            activeOpacity={0.7}
+            testID="debug-reset-promo-timers"
+          >
+            <FontAwesome5 name="times" size={14} color={colors.white} style={styles.buttonIcon} />
+            <Text style={styles.actionButtonTextLight}>Reset All Promo Timers</Text>
+          </TouchableOpacity>
         </View>
 
         {/* CLOUD BACKUP & SYNC SECTION */}

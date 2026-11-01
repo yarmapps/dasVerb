@@ -2,6 +2,7 @@ import { Platform, Linking } from 'react-native';
 import Purchases, {
   LOG_LEVEL,
   PurchasesPackage,
+  PurchasesOffering,
   CustomerInfo,
   PurchasesOfferings,
   PACKAGE_TYPE,
@@ -11,6 +12,12 @@ import { setTrialStartDate, getTrialStartDate } from './usageService';
 import { scheduleTrialReminder } from './notificationService';
 import { isFeatureEnabled } from './featuresService';
 import { ensureInitialPremiumBackup, restoreCloudProgress } from './cloudSyncService';
+import {
+  getDebugBlackFridayExpiresAt,
+  getWelcomePromoExpiresAt,
+  isDebugBlackFridayEnabled,
+  isWelcomePromoActive,
+} from './promoService';
 
 /* ── API keys ──────────────────────────────────────────────── */
 const API_KEYS = {
@@ -182,6 +189,19 @@ export async function getOfferings(): Promise<PurchasesOfferings | null> {
   }
 }
 
+export type PromoType = 'welcome' | 'black_friday';
+
+export interface ActivePromoInfo {
+  type: PromoType;
+  priority: number;
+  pkg?: PurchasesPackage;
+  priceString: string;
+  monthlyPriceString: string;
+  originalPriceString: string;
+  discountPercent: number;
+  expiresAt: number | null;
+}
+
 export interface FreeTrialInfo {
   count: number;
   unit: 'day' | 'week' | 'month' | 'year';
@@ -190,7 +210,7 @@ export interface FreeTrialInfo {
 export interface MappedPackage {
   pkg: PurchasesPackage;
   priceString: string;
-  /** Price per month string (only for 3m / 6m) */
+  /** Price per month string (only for 3m / 6m / 12m) */
   monthlyPriceString?: string;
   /** Free trial info */
   freeTrialInfo?: FreeTrialInfo;
@@ -201,7 +221,98 @@ export type MappedPackages = {
   threeMonth: MappedPackage | null;
   sixMonth?: MappedPackage | null;
   yearly: MappedPackage | null;
+  activePromo?: ActivePromoInfo | null;
 };
+
+/**
+ * Evaluate Hybrid Option 1 + Option 2 for the `black_friday` RevenueCat offering metadata:
+ * - If `metadata.enabled === false` -> inactive.
+ * - If `startDate` or `endDate` is provided -> active only when `Date.now()` is within [startDate, endDate].
+ * - Otherwise -> active only when `metadata.enabled === true` (or debug simulation is enabled).
+ */
+function evaluateBlackFridayOffering(offering?: PurchasesOffering): {
+  active: boolean;
+  expiresAt: number | null;
+  priority: number;
+} {
+  const rawPriority = Number(offering?.metadata?.priority);
+  const priority = Number.isFinite(rawPriority) && rawPriority > 0 ? rawPriority : 3;
+
+  if (isDebugBlackFridayEnabled()) {
+    return {
+      active: true,
+      expiresAt: getDebugBlackFridayExpiresAt(),
+      priority,
+    };
+  }
+
+  const metadata = offering?.metadata;
+  if (!metadata) {
+    return { active: false, expiresAt: null, priority };
+  }
+
+  if (metadata.enabled === false) {
+    return { active: false, expiresAt: null, priority };
+  }
+
+  const startMs =
+    typeof metadata.startDate === 'string' ? Date.parse(metadata.startDate) : Number.NaN;
+  const endMs = typeof metadata.endDate === 'string' ? Date.parse(metadata.endDate) : Number.NaN;
+  const hasStart = !Number.isNaN(startMs);
+  const hasEnd = !Number.isNaN(endMs);
+
+  if (hasStart || hasEnd) {
+    const now = Date.now();
+    if (hasStart && now < startMs) {
+      return { active: false, expiresAt: null, priority };
+    }
+    if (hasEnd && now > endMs) {
+      return { active: false, expiresAt: null, priority };
+    }
+    return {
+      active: true,
+      expiresAt: hasEnd ? endMs : null,
+      priority,
+    };
+  }
+
+  if (metadata.enabled === true) {
+    return { active: true, expiresAt: null, priority };
+  }
+
+  return { active: false, expiresAt: null, priority };
+}
+
+/**
+ * Resolve active promo fallback info when local promo state is active (or before RevenueCat finishes loading).
+ */
+export function getActivePromoFallback(): ActivePromoInfo | null {
+  if (isDebugBlackFridayEnabled()) {
+    return {
+      type: 'black_friday',
+      priority: 3,
+      priceString: '€12.99',
+      monthlyPriceString: '€1.08',
+      originalPriceString: '€24.99',
+      discountPercent: 78,
+      expiresAt: getDebugBlackFridayExpiresAt(),
+    };
+  }
+
+  if (isWelcomePromoActive()) {
+    return {
+      type: 'welcome',
+      priority: 2,
+      priceString: '€16.99',
+      monthlyPriceString: '€1.42',
+      originalPriceString: '€24.99',
+      discountPercent: 72,
+      expiresAt: getWelcomePromoExpiresAt(),
+    };
+  }
+
+  return null;
+}
 
 /**
  * Map the current offering into a typed record keyed by plan id.
@@ -288,12 +399,106 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
       yearlyMapped.monthlyPriceString = formatPrice(price / 12, currencyCode || 'USD');
     }
 
+    // Evaluate candidate promos by RevenueCat offering priority
+    const candidates: ActivePromoInfo[] = [];
+    const originalAnnualPriceString = yearlyPackage?.product?.priceString ?? '€24.99';
+    const monthlyPriceNum = monthlyPackage?.product?.price ?? 4.99;
+    const annualIfMonthly = monthlyPriceNum > 0 ? monthlyPriceNum * 12 : 59.88;
+
+    const buildPromoCandidate = (
+      type: PromoType,
+      offering: PurchasesOffering | undefined,
+      priority: number,
+      expiresAt: number | null,
+      fallbackPriceStr: string,
+      fallbackMonthlyStr: string,
+      fallbackDiscount: number,
+    ): ActivePromoInfo => {
+      const promoPkg =
+        offering?.annual ??
+        offering?.availablePackages.find(p => p.packageType === PACKAGE_TYPE.ANNUAL) ??
+        offering?.availablePackages[0];
+
+      if (promoPkg?.product) {
+        const { price, currencyCode, priceString, pricePerMonthString } = promoPkg.product;
+        const monthlyPrice = price / 12;
+        const monthlyPriceString =
+          pricePerMonthString ?? formatPrice(monthlyPrice, currencyCode || 'EUR');
+        const calculatedDiscount =
+          annualIfMonthly > 0 && price > 0
+            ? Math.round((1 - price / annualIfMonthly) * 100)
+            : fallbackDiscount;
+
+        return {
+          type,
+          priority,
+          pkg: promoPkg,
+          priceString: priceString || fallbackPriceStr,
+          monthlyPriceString,
+          originalPriceString: originalAnnualPriceString,
+          discountPercent: calculatedDiscount > 0 ? calculatedDiscount : fallbackDiscount,
+          expiresAt,
+        };
+      }
+
+      return {
+        type,
+        priority,
+        pkg: yearlyPackage,
+        priceString: fallbackPriceStr,
+        monthlyPriceString: fallbackMonthlyStr,
+        originalPriceString: originalAnnualPriceString,
+        discountPercent: fallbackDiscount,
+        expiresAt,
+      };
+    };
+
+    if (isWelcomePromoActive()) {
+      const welcomeOffering = offerings.all?.premium_welcome ?? offerings.all?.welcome;
+      const rawWelcomePriority = Number(welcomeOffering?.metadata?.priority);
+      const welcomePriority =
+        Number.isFinite(rawWelcomePriority) && rawWelcomePriority > 0 ? rawWelcomePriority : 2;
+      candidates.push(
+        buildPromoCandidate(
+          'welcome',
+          welcomeOffering,
+          welcomePriority,
+          getWelcomePromoExpiresAt(),
+          '€16.99',
+          '€1.42',
+          72,
+        ),
+      );
+    }
+
+    const bfOffering = offerings.all?.premium_black_friday ?? offerings.all?.black_friday;
+    const bfEval = evaluateBlackFridayOffering(bfOffering);
+    if (bfEval.active) {
+      candidates.push(
+        buildPromoCandidate(
+          'black_friday',
+          bfOffering,
+          bfEval.priority,
+          bfEval.expiresAt,
+          '€12.99',
+          '€1.08',
+          78,
+        ),
+      );
+    }
+
+    candidates.sort(
+      (firstCandidate, secondCandidate) => secondCandidate.priority - firstCandidate.priority,
+    );
+    const activePromo = candidates.length > 0 ? candidates[0] : null;
+
     if (monthlyPackage || threeMonthPackage || sixMonthPackage || yearlyPackage) {
       return {
         monthly: buildMapped(monthlyPackage),
         threeMonth: threeMonthMapped,
         sixMonth: sixMonthMapped,
         yearly: yearlyMapped,
+        activePromo,
       };
     }
   }
@@ -364,6 +569,7 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
         monthlyPriceString: '€2.08',
         freeTrialInfo: userHadTrial ? undefined : { count: 3, unit: 'day' },
       },
+      activePromo: getActivePromoFallback(),
     };
   }
 

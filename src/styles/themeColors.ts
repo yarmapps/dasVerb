@@ -34,6 +34,12 @@ export interface ThemeColors {
   premiumHighlightText: string;
   premiumSecondarySurface: string;
   premiumGradient: readonly [string, string, ...string[]];
+  promoCardGradient: readonly [string, string, ...string[]];
+  promoCardBorder: string;
+  promoAccent: string;
+  promoAccentText: string;
+  starburstGradient: readonly [string, string];
+  shadow: string;
   featureBadges: {
     blue: string;
     purple: string;
@@ -72,6 +78,12 @@ export const lightColors: ThemeColors = {
   premiumHighlightText: '#241641',
   premiumSecondarySurface: '#F0F0F2',
   premiumGradient: ['#1E1145', '#2D1B69', '#1A0B2E'] as const,
+  promoCardGradient: ['#FFFFFF', '#F4F8FF', '#EAF2FF'] as const,
+  promoCardBorder: 'rgba(37, 99, 235, 0.35)',
+  promoAccent: '#2563EB',
+  promoAccentText: '#FFFFFF',
+  starburstGradient: ['#FF3B30', '#BE123C'] as const,
+  shadow: '#000000',
   featureBadges: {
     blue: '#3B5EF5',
     purple: '#8B5CF6',
@@ -110,6 +122,12 @@ export const darkColors: ThemeColors = {
   premiumHighlightText: '#241641',
   premiumSecondarySurface: '#241641',
   premiumGradient: ['#1E1145', '#2D1B69', '#1A0B2E'] as const,
+  promoCardGradient: ['#1E1145', '#2D1B69', '#1A0B2E'] as const,
+  promoCardBorder: 'rgba(250, 204, 21, 0.45)',
+  promoAccent: '#FACC15',
+  promoAccentText: '#241641',
+  starburstGradient: ['#FF3B30', '#BE123C'] as const,
+  shadow: '#000000',
   featureBadges: {
     blue: '#3B5EF5',
     purple: '#8B5CF6',

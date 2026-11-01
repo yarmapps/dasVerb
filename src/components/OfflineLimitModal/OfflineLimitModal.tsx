@@ -5,6 +5,7 @@ import { useAppTheme } from '../../context/ThemeContext';
 import { trackEvent } from '../../services/analyticsService';
 import { isFeatureEnabled } from '../../services/featuresService';
 import { BaseDialog } from '../BaseDialog/BaseDialog';
+import { PromoStarburstBadge } from '../PromoStarburstBadge/PromoStarburstBadge';
 
 export interface OfflineLimitModalProps {
   visible: boolean;
@@ -59,7 +60,8 @@ export function OfflineLimitModal({
           ? {
               text: intl.formatMessage({ id: 'offlineModal.enableOffline' }),
               onPress: handlePremiumPress,
-              icon: <FontAwesome5 name="gem" size={16} color="#FFFFFF" />,
+              icon: <FontAwesome5 name="gem" size={16} color={colors.white} />,
+              badge: <PromoStarburstBadge />,
               testID: 'offline-modal-premium-button',
             }
           : undefined

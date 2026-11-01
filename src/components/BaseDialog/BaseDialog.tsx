@@ -21,6 +21,7 @@ export interface BaseDialogButtonProps {
   content?: React.ReactNode;
   onPress: () => void;
   icon?: React.ReactNode;
+  badge?: React.ReactNode;
   disabled?: boolean;
   testID?: string;
   buttonStyle?: ViewStyle;
@@ -168,6 +169,7 @@ export function BaseDialog({
                         )}
                       </>
                     )}
+                    {primaryButton.badge}
                   </TouchableOpacity>
                 )}
 

@@ -8,6 +8,7 @@ import { grantExtraQuiz } from '../../services/usageService';
 import { trackEvent } from '../../services/analyticsService';
 import { isFeatureEnabled } from '../../services/featuresService';
 import { BaseDialog } from '../BaseDialog/BaseDialog';
+import { PromoStarburstBadge } from '../PromoStarburstBadge/PromoStarburstBadge';
 import { createStyles } from './DailyQuizLimitModal.styles';
 
 export interface DailyQuizLimitModalProps {
@@ -112,7 +113,8 @@ export function DailyQuizLimitModal({
           ? {
               text: intl.formatMessage({ id: 'dailyQuizLimitModal.premiumButtonNoTrial' }),
               onPress: handlePremiumPress,
-              icon: <FontAwesome5 name="gem" size={16} color="#FFFFFF" />,
+              icon: <FontAwesome5 name="gem" size={16} color={colors.white} />,
+              badge: <PromoStarburstBadge />,
               testID: 'daily-limit-premium-button',
             }
           : undefined

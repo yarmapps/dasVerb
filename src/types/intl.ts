@@ -416,6 +416,11 @@ export interface Translation {
       };
     };
   };
+  promoBanner?: {
+    welcomeTag: string;
+    blackFridayTag: string;
+    saleBadge: string;
+  };
   quizSettingsModal: {
     title: string;
     quizInputMode?: string;

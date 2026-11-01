@@ -189,11 +189,18 @@ export interface PaywallPlanSelectedParams {
 export interface PaywallPurchaseStartedParams {
   plan_id: string;
   source?: string;
+  promo_type?: string;
 }
 
 export interface PaywallPurchaseSuccessParams {
   plan_id: string;
   source?: string;
+  promo_type?: string;
+}
+
+export interface PromoCountdownCardClickedParams {
+  promo_type: 'welcome' | 'black_friday';
+  discount_percent: number;
 }
 
 export interface PaywallPurchaseFailedParams {
@@ -522,6 +529,7 @@ export interface AnalyticsEventMap {
   paywall_restore_success: PaywallRestoreSuccessParams;
   paywall_restore_empty: PaywallRestoreEmptyParams;
   paywall_sheet_dismissed: PaywallSheetDismissedParams;
+  promo_countdown_card_clicked: PromoCountdownCardClickedParams;
   locked_item_clicked: LockedItemClickedParams;
 
   // Cross Promo

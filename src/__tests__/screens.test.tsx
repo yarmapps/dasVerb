@@ -1057,13 +1057,13 @@ describe('Screens Integration Suite', () => {
         })),
       };
 
-      const { getByText, getByTestId } = render(
+      const { getByText, getByTestId, queryByText } = render(
         <ScreenWrapper>
           <QuizResultsScreen />
         </ScreenWrapper>,
       );
 
-      expect(getByText('Результаты умного квиза')).toBeTruthy();
+      expect(queryByText('Результаты умного квиза')).toBeNull();
       expect(getByText('45 из 50')).toBeTruthy();
       expect(getByTestId('try-again-button')).toBeTruthy();
       expect(getByTestId('header-back-button')).toBeTruthy();

@@ -827,9 +827,6 @@ export function QuizResultsScreen(): React.JSX.Element {
   };
 
   const headerTitle = useMemo(() => {
-    if (isSmartQuiz) {
-      return intl.formatMessage({ id: 'quizResultsScreen.smartQuizResultsTitle' });
-    }
     if (isCheckpoint || isPrefixCheckpoint) {
       if (categoryId) {
         return intl.formatMessage({ id: 'verbsPracticeListScreen.finalTestTitle' });
@@ -837,7 +834,7 @@ export function QuizResultsScreen(): React.JSX.Element {
       return intl.formatMessage({ id: 'quizResultsScreen.checkpointResultsTitle' });
     }
     return undefined;
-  }, [isSmartQuiz, isCheckpoint, isPrefixCheckpoint, categoryId, intl]);
+  }, [isCheckpoint, isPrefixCheckpoint, categoryId, intl]);
 
   const handleBack = useCallback(() => {
     if (isSmartQuiz) {

@@ -31,6 +31,7 @@ import {
 } from '../../services/revenueCatService';
 import { trackEvent } from '../../services/analyticsService';
 import { markFirstOpenPaywallSeen } from '../../services/usageService';
+import { activateWelcomePromo } from '../../services/promoService';
 import { isFeatureEnabled } from '../../services/featuresService';
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList, 'FirstOpenPaywall'>;
@@ -113,11 +114,13 @@ export function FirstOpenPaywallScreen(): React.JSX.Element | null {
 
   const handleClose = useCallback(() => {
     trackEvent('first_open_paywall_close_clicked', {});
+    activateWelcomePromo(24);
     goToMainTabs();
   }, [goToMainTabs]);
 
   const handleProceedLimited = useCallback(() => {
     trackEvent('first_open_paywall_limited_clicked', {});
+    activateWelcomePromo(24);
     goToMainTabs();
   }, [goToMainTabs]);
 

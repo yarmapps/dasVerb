@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useRef, useEffect } from 'react';
 import {
   canStartQuiz,
   canWatchAdToday,
@@ -39,6 +39,15 @@ export function useNavigateToQuiz(navigation: NavigationHandler): UseNavigateToQ
     params: VerbQuizParams;
     mode: 'navigate' | 'replace';
   } | null>(null);
+  const openPaywallTimerRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (openPaywallTimerRef.current) {
+        clearTimeout(openPaywallTimerRef.current);
+      }
+    };
+  }, []);
 
   const startActualQuiz = useCallback(
     (params: VerbQuizParams, mode: 'navigate' | 'replace' = 'navigate') => {
@@ -168,16 +177,31 @@ export function useNavigateToQuiz(navigation: NavigationHandler): UseNavigateToQ
   const handlePremiumCTA = useCallback(() => {
     setShowLimitModal(false);
     setPaywallSource('daily_quiz_limit');
-    setShowPaywall(true);
+    if (openPaywallTimerRef.current) {
+      clearTimeout(openPaywallTimerRef.current);
+    }
+    // Delay to let the daily limit modal close animation finish first
+    openPaywallTimerRef.current = setTimeout(() => {
+      setShowPaywall(true);
+    }, 280);
   }, []);
 
   const handleOfflinePremiumCTA = useCallback(() => {
     setShowOfflineModal(false);
     setPaywallSource('offline_limit');
-    setShowPaywall(true);
+    if (openPaywallTimerRef.current) {
+      clearTimeout(openPaywallTimerRef.current);
+    }
+    // Delay to let the offline limit modal close animation finish first
+    openPaywallTimerRef.current = setTimeout(() => {
+      setShowPaywall(true);
+    }, 280);
   }, []);
 
   const handlePaywallClose = useCallback(() => {
+    if (openPaywallTimerRef.current) {
+      clearTimeout(openPaywallTimerRef.current);
+    }
     setShowPaywall(false);
     setPendingParams(null);
   }, []);

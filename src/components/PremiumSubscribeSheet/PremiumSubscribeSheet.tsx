@@ -20,12 +20,14 @@ import { ThemeColors } from '../../styles/themeColors';
 import { CloseIconButton } from '../CloseIconButton/CloseIconButton';
 import { DiamondIcon } from '../DiamondIcon/DiamondIcon';
 import {
+  getActivePromoFallback,
   getMappedPackages,
   MappedPackages,
   purchasePackage,
   restorePurchases,
   FreeTrialInfo,
 } from '../../services/revenueCatService';
+import { formatCountdownHHMMSS } from '../../services/promoService';
 import { trackEvent } from '../../services/analyticsService';
 import { soundService } from '../../services/soundService';
 import { cleanPriceString, formatZeroPrice } from '../../utils/formatZeroPrice';
@@ -138,6 +140,41 @@ export function PremiumSubscribeSheet({
   const [isLoadingPackages, setIsLoadingPackages] = useState(false);
   const [isPurchasing, setIsPurchasing] = useState(false);
   const sheetOpenTimeRef = useRef<number>(0);
+  const wasVisibleRef = useRef(false);
+
+  const activePromo = useMemo(
+    () => packages?.activePromo ?? getActivePromoFallback(),
+    [packages?.activePromo],
+  );
+
+  const [promoRemainingMs, setPromoRemainingMs] = useState<number>(() => {
+    const fallback = getActivePromoFallback();
+    if (!fallback?.expiresAt) {
+      return 0;
+    }
+    return Math.max(0, fallback.expiresAt - Date.now());
+  });
+
+  useEffect(() => {
+    if (!visible || !activePromo?.expiresAt) {
+      setPromoRemainingMs(0);
+      return;
+    }
+
+    const updateTimer = () => {
+      const remaining = Math.max(0, (activePromo.expiresAt ?? 0) - Date.now());
+      setPromoRemainingMs(remaining);
+    };
+
+    updateTimer();
+    const interval = setInterval(updateTimer, 1000);
+    return () => clearInterval(interval);
+  }, [visible, activePromo?.expiresAt]);
+
+  const isPromoActive =
+    activePromo !== null &&
+    activePromo !== undefined &&
+    (activePromo.expiresAt === null || promoRemainingMs > 0);
 
   // Animation for features auto-scroll marquee
   const containerWidth = useRef(0);
@@ -226,7 +263,8 @@ export function PremiumSubscribeSheet({
 
   /* ── Open / close animation ──────────────────────────── */
   useEffect(() => {
-    if (visible) {
+    if (visible && !wasVisibleRef.current) {
+      wasVisibleRef.current = true;
       isClosing.current = false;
       setSelectedPlan('yearly');
       setIsPurchasing(false);
@@ -237,6 +275,9 @@ export function PremiumSubscribeSheet({
         source,
       });
       trackEvent('premium_sheet_shown', {});
+
+      translateY.setValue(sheetHeightRef.current || SCREEN_HEIGHT);
+      overlayOpacity.setValue(0);
 
       Animated.parallel([
         Animated.timing(translateY, {
@@ -250,7 +291,8 @@ export function PremiumSubscribeSheet({
           useNativeDriver: true,
         }),
       ]).start();
-    } else {
+    } else if (!visible && wasVisibleRef.current) {
+      wasVisibleRef.current = false;
       translateY.setValue(sheetHeightRef.current || SCREEN_HEIGHT);
       overlayOpacity.setValue(0);
       isClosing.current = false;
@@ -292,14 +334,20 @@ export function PremiumSubscribeSheet({
   /* ── Get price display for a plan ──────────────────── */
   const getPriceForPlan = useCallback(
     (plan: Plan): string => {
+      if (plan.id === 'yearly' && isPromoActive && activePromo) {
+        return cleanPriceString(activePromo.priceString, intl.locale);
+      }
       const rawPrice =
         (!packages ? plan.fallbackPrice : packages[plan.id]?.priceString) ?? plan.fallbackPrice;
       return cleanPriceString(rawPrice, intl.locale);
     },
-    [packages, intl.locale],
+    [packages, intl.locale, isPromoActive, activePromo],
   );
 
   const getPerMonthPrice = (plan: Plan): string => {
+    if (plan.id === 'yearly' && isPromoActive && activePromo) {
+      return cleanPriceString(activePromo.monthlyPriceString, intl.locale);
+    }
     if (!packages) {
       return cleanPriceString(plan.fallbackPerMonthPrice, intl.locale);
     }
@@ -316,13 +364,16 @@ export function PremiumSubscribeSheet({
       if (plan.id !== 'yearly') {
         return undefined;
       }
+      if (isPromoActive) {
+        return undefined;
+      }
       if (!packages) {
         return plan.fallbackTrialInfo;
       }
       const mapped = packages[plan.id];
       return mapped?.freeTrialInfo ?? plan.fallbackTrialInfo;
     },
-    [packages],
+    [packages, isPromoActive],
   );
 
   const handlePlanSelect = (plan: Plan) => {
@@ -351,6 +402,9 @@ export function PremiumSubscribeSheet({
     if (!plan.hasDiscountBadge) {
       return undefined;
     }
+    if (plan.id === 'yearly' && isPromoActive && activePromo) {
+      return activePromo.discountPercent;
+    }
     const monthlyPackage = packages?.monthly?.pkg;
     const yearlyPackage = packages?.yearly?.pkg;
     if (
@@ -370,7 +424,10 @@ export function PremiumSubscribeSheet({
   /* ── Handle purchase ─────────────────────────────────── */
   const handlePurchase = async () => {
     soundService.playTapSound();
-    const selectedPackage = packages?.[selectedPlan]?.pkg;
+    const selectedPackage =
+      selectedPlan === 'yearly' && isPromoActive && activePromo?.pkg
+        ? activePromo.pkg
+        : packages?.[selectedPlan]?.pkg;
     if (!selectedPackage) {
       Alert.alert(
         intl.formatMessage({ id: 'premiumSheets.errorTitle' }),
@@ -383,6 +440,7 @@ export function PremiumSubscribeSheet({
     trackEvent('paywall_purchase_started', {
       plan_id: selectedPlan,
       source,
+      promo_type: selectedPlan === 'yearly' && isPromoActive ? activePromo?.type : undefined,
     });
 
     try {
@@ -391,6 +449,7 @@ export function PremiumSubscribeSheet({
         trackEvent('paywall_purchase_success', {
           plan_id: selectedPlan,
           source,
+          promo_type: selectedPlan === 'yearly' && isPromoActive ? activePromo?.type : undefined,
         });
         trackEvent('premium_purchase_success', {});
         onPurchaseSuccess?.();
@@ -492,7 +551,7 @@ export function PremiumSubscribeSheet({
       return <ActivityIndicator size="small" color={colors.premiumSecondarySurface} />;
     }
 
-    if (selectedPlan === 'yearly') {
+    if (selectedPlan === 'yearly' && !isPromoActive) {
       const zeroPrice = formatZeroPrice(getPriceForPlan(selectedPlanConfig), intl.locale);
       return (
         <>
@@ -598,6 +657,16 @@ export function PremiumSubscribeSheet({
                   );
 
                   const topBadgeText = (() => {
+                    if (plan.id === 'yearly' && isPromoActive && activePromo) {
+                      const promoTag =
+                        activePromo.type === 'black_friday'
+                          ? intl.formatMessage({ id: 'promoBanner.blackFridayTag' })
+                          : intl.formatMessage({ id: 'promoBanner.welcomeTag' });
+                      if (activePromo.expiresAt && promoRemainingMs > 0) {
+                        return `${promoTag} • ${formatCountdownHHMMSS(promoRemainingMs)}`;
+                      }
+                      return promoTag;
+                    }
                     if (!plan.badgeKey) {
                       return undefined;
                     }
@@ -788,7 +857,7 @@ export function PremiumSubscribeSheet({
               <TouchableOpacity
                 style={[
                   styles.ctaButton,
-                  selectedPlan === 'yearly' && styles.ctaButtonTwoLine,
+                  selectedPlan === 'yearly' && !isPromoActive && styles.ctaButtonTwoLine,
                   isPurchasing ? styles.ctaButtonDisabled : undefined,
                 ]}
                 activeOpacity={0.9}
