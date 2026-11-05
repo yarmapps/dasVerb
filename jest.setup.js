@@ -155,6 +155,7 @@ jest.mock('expo-haptics', () => ({
 }));
 
 jest.mock('react-intl', () => {
+  const React = require('react');
   const { getMessages } = require('./src/services/intlService');
   return {
     IntlProvider: ({ children }) => children,
@@ -162,13 +163,39 @@ jest.mock('react-intl', () => {
       const messages = getMessages('ru');
       return {
         formatMessage: ({ id }, values) => {
-          let message = messages[id] || id;
-          if (values) {
+          const rawMessage = messages[id] || id;
+          if (!values) {
+            return rawMessage;
+          }
+          const hasReactNode = Object.values(values).some(
+            val => React.isValidElement(val) || typeof val === 'function',
+          );
+          if (!hasReactNode) {
+            let message = rawMessage;
             Object.keys(values).forEach(key => {
               message = message.replace(new RegExp(`\\{${key}\\}`, 'g'), String(values[key]));
             });
+            return message;
           }
-          return message;
+          const regex = /\{(\w+)\}/g;
+          const parts = [];
+          let lastIndex = 0;
+          let match;
+          while ((match = regex.exec(rawMessage)) !== null) {
+            if (match.index > lastIndex) {
+              parts.push(rawMessage.substring(lastIndex, match.index));
+            }
+            const key = match[1];
+            if (key in values) {
+              const val = values[key];
+              parts.push(typeof val === 'function' ? val() : val);
+            }
+            lastIndex = regex.lastIndex;
+          }
+          if (lastIndex < rawMessage.length) {
+            parts.push(rawMessage.substring(lastIndex));
+          }
+          return parts;
         },
         locale: 'ru',
       };

@@ -52,10 +52,10 @@ export const createStyles = (colors: ThemeColors) =>
       textAlign: 'center',
     },
     message: {
-      fontSize: Typography.fontSize.md,
+      fontSize: Typography.fontSize.sm,
       color: colors.textSecondary,
       textAlign: 'center',
-      marginBottom: Spacing.xxl,
+      marginBottom: Spacing.xxxl,
       lineHeight: 22,
     },
     button: {

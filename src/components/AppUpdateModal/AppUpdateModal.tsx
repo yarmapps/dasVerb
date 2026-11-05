@@ -1,14 +1,16 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Linking } from 'react-native';
 import { useIntl } from 'react-intl';
 import { Ionicons } from '@expo/vector-icons';
 import { useAppTheme } from '../../context/ThemeContext';
 import { useAppUpdate, UpdateType } from '../../hooks/useAppUpdate';
 import { BaseDialog } from '../BaseDialog/BaseDialog';
+import { createStyles } from './AppUpdateModal.styles';
 
 export function AppUpdateModal(): React.JSX.Element | null {
   const intl = useIntl();
   const { colors } = useAppTheme();
+  const styles = useMemo(() => createStyles(colors), [colors]);
   const { updateType, updateUrl, isLoading } = useAppUpdate();
   const [dismissedType, setDismissedType] = useState<UpdateType | null>(null);
 
@@ -43,6 +45,7 @@ export function AppUpdateModal(): React.JSX.Element | null {
       icon={<Ionicons name="cloud-download" size={32} color={colors.primary} />}
       title={intl.formatMessage({ id: 'appUpdate.title' })}
       message={messageText}
+      messageStyle={styles.message}
       primaryButton={{
         text: intl.formatMessage({ id: 'appUpdate.button' }),
         onPress: handleUpdate,

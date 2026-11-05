@@ -114,7 +114,7 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
               <View style={styles.row}>
                 <View style={styles.rowLeft}>
                   <View style={styles.iconContainer}>
-                    <FontAwesome5 name="user-friends" size={14} color={colors.primary} />
+                    <FontAwesome5 name="venus-mars" size={14} color={colors.primary} />
                   </View>
                   <Text style={styles.rowLabel}>
                     {intl.formatMessage({ id: 'settingsScreen.voiceGender' })}

@@ -2,8 +2,10 @@ import React from 'react';
 import { render, fireEvent } from '@testing-library/react-native';
 import { IntlProvider } from 'react-intl';
 import { QuizSettingsModal } from '../components/QuizSettingsModal/QuizSettingsModal';
+import { QuizSettingsOnboardingOverlay } from '../components/QuizSettingsOnboardingOverlay/QuizSettingsOnboardingOverlay';
 import { ThemeProvider } from '../context/ThemeContext';
 import { getMessages } from '../services/intlService';
+import { getSettings, updateSettings, resetAllSettings } from '../services/settingsService';
 
 const messages = getMessages('ru');
 
@@ -168,5 +170,43 @@ describe('QuizSettingsModal', () => {
     const typeInBtn = getByTestId('quiz-input-mode-type-in-btn');
     fireEvent.press(typeInBtn);
     expect(handleChangeInputMode).toHaveBeenCalledWith('type_in');
+  });
+});
+
+describe('QuizSettingsOnboardingOverlay', () => {
+  beforeEach(() => {
+    resetAllSettings();
+  });
+
+  it('should render onboarding tooltip and trigger onDismiss when dismiss button is pressed', () => {
+    const handleDismiss = jest.fn();
+
+    const { getByTestId, getByText } = render(
+      <TestWrapper>
+        <QuizSettingsOnboardingOverlay
+          visible={true}
+          spotlightRect={{ x: 300, y: 120, width: 34, height: 34 }}
+          onDismiss={handleDismiss}
+        />
+      </TestWrapper>,
+    );
+
+    expect(getByTestId('quiz-settings-onboarding-overlay')).toBeTruthy();
+    expect(getByText(/Используйте настройки квиза/)).toBeTruthy();
+    expect(getByText('keyboard')).toBeTruthy();
+    expect(getByText('venus-mars')).toBeTruthy();
+
+    fireEvent.press(getByTestId('quiz-settings-onboarding-dismiss-btn'));
+    expect(handleDismiss).toHaveBeenCalledTimes(1);
+  });
+
+  it('should persist hasSeenQuizSettingsOnboarding until resetAllSettings is called', () => {
+    expect(getSettings().hasSeenQuizSettingsOnboarding).toBe(false);
+
+    updateSettings({ hasSeenQuizSettingsOnboarding: true });
+    expect(getSettings().hasSeenQuizSettingsOnboarding).toBe(true);
+
+    resetAllSettings();
+    expect(getSettings().hasSeenQuizSettingsOnboarding).toBe(false);
   });
 });

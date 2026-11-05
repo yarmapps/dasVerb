@@ -248,6 +248,10 @@ export interface Translation {
     tryAgain: string;
     tapToContinue: string;
   };
+  quizSettingsOnboarding?: {
+    description: string;
+    gotIt: string;
+  };
   quizResultsScreen?: {
     checkpointResultsTitle?: string;
     smartQuizResultsTitle?: string;

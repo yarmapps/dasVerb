@@ -64,13 +64,14 @@ export const createStyles = (colors: ThemeColors) =>
       marginRight: Spacing.md,
     },
     iconContainer: {
-      width: 34,
-      height: 34,
-      borderRadius: 10,
-      backgroundColor: `${colors.primary}15`,
+      width: 32,
+      height: 32,
+      borderRadius: 16,
+      backgroundColor: `${colors.primary}20`,
       justifyContent: 'center',
       alignItems: 'center',
       marginRight: Spacing.md,
+      overflow: 'hidden',
     },
     rowLabel: {
       fontSize: Typography.fontSize.md,

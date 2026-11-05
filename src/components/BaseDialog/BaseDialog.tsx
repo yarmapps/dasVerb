@@ -70,22 +70,37 @@ export function BaseDialog({
   const styles = useMemo(() => createStyles(colors, isDark), [colors, isDark]);
 
   const handleClose = () => {
+    Keyboard.dismiss();
     soundService.playTapSound();
     onClose?.();
   };
 
   const handlePrimaryPress = () => {
+    Keyboard.dismiss();
     soundService.playTapSound();
     primaryButton?.onPress();
   };
 
   const handleSecondaryPress = () => {
+    Keyboard.dismiss();
     soundService.playTapSound();
     secondaryButton?.onPress();
   };
 
+  if (!visible) {
+    return null;
+  }
+
   return (
-    <Modal visible={visible} animationType="fade" transparent onRequestClose={onClose}>
+    <Modal
+      visible={visible}
+      animationType="fade"
+      transparent
+      onRequestClose={handleClose}
+      onDismiss={() => {
+        Keyboard.dismiss();
+      }}
+    >
       <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
         <View style={styles.overlay}>
           <TouchableOpacity
@@ -133,7 +148,15 @@ export function BaseDialog({
 
                 {message &&
                   (typeof message === 'string' ? (
-                    <Text style={[styles.message, messageStyle]}>{message}</Text>
+                    <Text
+                      style={[
+                        styles.message,
+                        !emphasisText && !children && styles.messageWithoutEmphasis,
+                        messageStyle,
+                      ]}
+                    >
+                      {message}
+                    </Text>
                   ) : (
                     message
                   ))}

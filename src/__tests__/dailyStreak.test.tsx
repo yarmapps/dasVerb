@@ -159,13 +159,13 @@ describe('Daily Streak Feature Suite', () => {
         activeDates: ['2026-03-01', '2026-03-02', '2026-03-03', '2026-03-04'],
       });
 
-      const { getByText } = render(
+      const { getAllByText, getByText } = render(
         <TestWrapper>
           <DailyStreakScreen />
         </TestWrapper>,
       );
 
-      expect(getByText('4')).toBeTruthy();
+      expect(getAllByText('4').length).toBeGreaterThanOrEqual(1);
       expect(getByText('87')).toBeTruthy();
       expect(getByText('Текущая серия')).toBeTruthy();
       expect(getByText('Личный рекорд')).toBeTruthy();

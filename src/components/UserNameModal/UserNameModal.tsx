@@ -1,5 +1,5 @@
-import React, { useState, useMemo } from 'react';
-import { View, Text, TextInput } from 'react-native';
+import React, { useState, useMemo, useRef } from 'react';
+import { View, Text, TextInput, Keyboard } from 'react-native';
 import { useIntl } from 'react-intl';
 import { useAppTheme } from '../../context/ThemeContext';
 import { soundService } from '../../services/soundService';
@@ -24,11 +24,12 @@ export function UserNameModal({
   onSave,
   onClose,
   initialValue = '',
-}: UserNameModalProps): React.JSX.Element {
+}: UserNameModalProps): React.JSX.Element | null {
   const { colors, isDark } = useAppTheme();
   const intl = useIntl();
   const styles = useMemo(() => createStyles(colors, isDark), [colors, isDark]);
 
+  const inputRef = useRef<TextInput>(null);
   const [prevVisible, setPrevVisible] = useState(visible);
   const [name, setName] = useState(() => resolveInitialName(initialValue));
   const [error, setError] = useState(false);
@@ -41,7 +42,18 @@ export function UserNameModal({
     }
   }
 
+  if (!visible) {
+    return null;
+  }
+
   const isSaveDisabled = name.trim().length < 1;
+
+  const handleClose = () => {
+    Keyboard.dismiss();
+    inputRef.current?.blur();
+    soundService.playTapSound();
+    onClose?.();
+  };
 
   const handleSave = () => {
     soundService.playTapSound();
@@ -50,6 +62,8 @@ export function UserNameModal({
       setError(true);
       return;
     }
+    Keyboard.dismiss();
+    inputRef.current?.blur();
     setError(false);
     onSave(trimmed);
   };
@@ -57,7 +71,7 @@ export function UserNameModal({
   return (
     <BaseDialog
       visible={visible}
-      onClose={onClose}
+      onClose={handleClose}
       title={intl.formatMessage({ id: 'leaderboard.modalTitle' })}
       message={intl.formatMessage({ id: 'leaderboard.modalSubtitle' })}
       titleStyle={styles.title}
@@ -74,6 +88,7 @@ export function UserNameModal({
     >
       <View style={styles.inputContainer}>
         <TextInput
+          ref={inputRef}
           style={[styles.input, error && styles.inputError]}
           placeholder={intl.formatMessage({ id: 'leaderboard.modalPlaceholder' })}
           placeholderTextColor={colors.textMuted}

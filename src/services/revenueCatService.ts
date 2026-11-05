@@ -13,6 +13,7 @@ import { scheduleTrialReminder } from './notificationService';
 import { isFeatureEnabled } from './featuresService';
 import { ensureInitialPremiumBackup, restoreCloudProgress } from './cloudSyncService';
 import {
+  activateWelcomePromo,
   getDebugBlackFridayExpiresAt,
   getWelcomePromoExpiresAt,
   isDebugBlackFridayEnabled,
@@ -453,8 +454,17 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
       };
     };
 
+    const welcomeOffering = offerings.all?.premium_welcome ?? offerings.all?.welcome;
+    if (
+      welcomeOffering &&
+      welcomeOffering.availablePackages?.length > 0 &&
+      !isPremiumEnabled() &&
+      getWelcomePromoExpiresAt() === null
+    ) {
+      activateWelcomePromo(24);
+    }
+
     if (isWelcomePromoActive()) {
-      const welcomeOffering = offerings.all?.premium_welcome ?? offerings.all?.welcome;
       const rawWelcomePriority = Number(welcomeOffering?.metadata?.priority);
       const welcomePriority =
         Number.isFinite(rawWelcomePriority) && rawWelcomePriority > 0 ? rawWelcomePriority : 2;

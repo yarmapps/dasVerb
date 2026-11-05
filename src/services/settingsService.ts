@@ -18,6 +18,7 @@ export interface AppSettings {
   completedQuizCount: number;
   lastReviewPromptDate: string | null;
   hasPromptedNameOnLaunch?: boolean;
+  hasSeenQuizSettingsOnboarding?: boolean;
   quizInputMode: QuizInputMode;
 }
 
@@ -31,6 +32,7 @@ const DEFAULT_SETTINGS: AppSettings = {
   completedQuizCount: 0,
   lastReviewPromptDate: null,
   hasPromptedNameOnLaunch: false,
+  hasSeenQuizSettingsOnboarding: false,
   quizInputMode: 'choice',
 };
 

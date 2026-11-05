@@ -455,7 +455,7 @@ export function SettingsScreen(): React.JSX.Element {
               false,
             )}
             {renderRow(
-              'user-friends',
+              'venus-mars',
               intl.formatMessage({ id: 'settingsScreen.voiceGender' }),
               <View style={styles.rowRightContent}>
                 <Text style={styles.rowValue}>

@@ -9,6 +9,7 @@ import {
   Easing,
   Platform,
   ActivityIndicator,
+  InteractionManager,
 } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { useNavigation, useRoute, RouteProp } from '@react-navigation/native';
@@ -33,6 +34,10 @@ import { VerbFormsFillExercise } from '../../components/VerbFormsFillExercise/Ve
 import { VerbFormsGrammarHint } from '../../components/VerbFormsGrammarHint/VerbFormsGrammarHint';
 import { PrepositionGrammarHint } from '../../components/PrepositionGrammarHint/PrepositionGrammarHint';
 import { QuizSettingsModal } from '../../components/QuizSettingsModal/QuizSettingsModal';
+import {
+  QuizSettingsOnboardingOverlay,
+  SpotlightRect,
+} from '../../components/QuizSettingsOnboardingOverlay/QuizSettingsOnboardingOverlay';
 import { verbDataService } from '../../services/verbDataService';
 import { progressService } from '../../services/progressService';
 import { soundService } from '../../services/soundService';
@@ -354,6 +359,78 @@ export function VerbQuizScreen(): React.JSX.Element {
   const [userAnswers, setUserAnswers] = useState<string[]>([]);
   const [status, setStatus] = useState<'idle' | 'correct' | 'incorrect'>('idle');
   const [isSettingsModalVisible, setIsSettingsModalVisible] = useState(false);
+  const [isOnboardingVisible, setIsOnboardingVisible] = useState(false);
+  const [settingsSpotlightRect, setSettingsSpotlightRect] = useState<SpotlightRect>({
+    x: 0,
+    y: 0,
+    width: 0,
+    height: 0,
+  });
+  const settingsButtonWrapperRef = useRef<View>(null);
+  const hasDismissedOnboardingRef = useRef(false);
+
+  const measureSettingsButton = useCallback((onMeasured?: () => void) => {
+    if (typeof settingsButtonWrapperRef.current?.measureInWindow === 'function') {
+      settingsButtonWrapperRef.current.measureInWindow((x, y, width, height) => {
+        if (width > 0 && height > 0) {
+          setSettingsSpotlightRect({ x, y, width, height });
+        }
+        onMeasured?.();
+      });
+    } else {
+      onMeasured?.();
+    }
+  }, []);
+
+  useEffect(() => {
+    if (getSettings().hasSeenQuizSettingsOnboarding) {
+      return;
+    }
+
+    let isCancelled = false;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+
+    const interactionTask = InteractionManager.runAfterInteractions(() => {
+      timer = setTimeout(() => {
+        if (
+          isCancelled ||
+          hasDismissedOnboardingRef.current ||
+          getSettings().hasSeenQuizSettingsOnboarding
+        ) {
+          return;
+        }
+        measureSettingsButton(() => {
+          if (!isCancelled && !hasDismissedOnboardingRef.current) {
+            setIsOnboardingVisible(true);
+          }
+        });
+      }, 550);
+    });
+
+    return () => {
+      isCancelled = true;
+      interactionTask.cancel();
+      if (timer) {
+        clearTimeout(timer);
+      }
+    };
+  }, [measureSettingsButton]);
+
+  const handleDismissOnboarding = useCallback(() => {
+    hasDismissedOnboardingRef.current = true;
+    soundService.playTapSound();
+    setIsOnboardingVisible(false);
+    updateSettings({ hasSeenQuizSettingsOnboarding: true });
+  }, []);
+
+  const handlePressOnboardingSpotlight = useCallback(() => {
+    hasDismissedOnboardingRef.current = true;
+    soundService.playTapSound();
+    setIsOnboardingVisible(false);
+    updateSettings({ hasSeenQuizSettingsOnboarding: true });
+    setIsSettingsModalVisible(true);
+  }, []);
+
   const [speakOnCorrectAnswer, setSpeakOnCorrectAnswer] = useState(
     () => getSettings().speakOnCorrectAnswer,
   );
@@ -1471,11 +1548,23 @@ export function VerbQuizScreen(): React.JSX.Element {
             <View style={styles.sentenceCard} testID="quiz-sentence-card">
               <View style={styles.cardHeader}>
                 <Text style={styles.sentenceCardLabel}>{cardHeaderTitle}</Text>
-                <View style={styles.cardHeaderActions}>
+                <View
+                  ref={settingsButtonWrapperRef}
+                  collapsable={false}
+                  onLayout={() => measureSettingsButton()}
+                  style={styles.cardHeaderActions}
+                >
                   <TouchableOpacity
                     style={styles.cardSettingsButton}
                     onPress={() => {
+                      hasDismissedOnboardingRef.current = true;
                       soundService.playTapSound();
+                      if (isOnboardingVisible) {
+                        setIsOnboardingVisible(false);
+                      }
+                      if (!getSettings().hasSeenQuizSettingsOnboarding) {
+                        updateSettings({ hasSeenQuizSettingsOnboarding: true });
+                      }
                       setIsSettingsModalVisible(true);
                     }}
                     activeOpacity={0.7}
@@ -1525,6 +1614,13 @@ export function VerbQuizScreen(): React.JSX.Element {
           setQuizInputMode(mode);
           updateSettings({ quizInputMode: mode });
         }}
+      />
+
+      <QuizSettingsOnboardingOverlay
+        visible={isOnboardingVisible}
+        spotlightRect={settingsSpotlightRect}
+        onDismiss={handleDismissOnboarding}
+        onPressSpotlight={handlePressOnboardingSpotlight}
       />
     </ScreenBackground>
   );

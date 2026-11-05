@@ -72,6 +72,9 @@ export const createStyles = (colors: ThemeColors, isDark: boolean) =>
       lineHeight: 20,
       marginBottom: Spacing.xs,
     },
+    messageWithoutEmphasis: {
+      marginBottom: Spacing.xl,
+    },
     emphasisText: {
       fontSize: Typography.fontSize.sm,
       fontWeight: '600',

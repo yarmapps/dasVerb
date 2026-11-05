@@ -35,6 +35,7 @@ import { RootStackParamList, PracticeStackParamList } from '../../types/navigati
 import { createStyles } from './PracticeScreen.styles';
 import { useFeatureFlag } from '../../services/featuresService';
 import { trackEvent } from '../../services/analyticsService';
+import { activateWelcomePromo, getWelcomePromoExpiresAt } from '../../services/promoService';
 
 type NavigationProp = NativeStackNavigationProp<PracticeStackParamList & RootStackParamList>;
 
@@ -57,6 +58,12 @@ export function PracticeScreen(): React.JSX.Element {
   } = useMonthlySummary(isLeaderboardActive);
 
   const [showNameModal, setShowNameModal] = useState(false);
+
+  useEffect(() => {
+    if (!isPremium && getWelcomePromoExpiresAt() === null) {
+      activateWelcomePromo(24);
+    }
+  }, [isPremium]);
 
   useEffect(() => {
     if (showPremiumSheet || isMonthlyRecapVisible) return;
