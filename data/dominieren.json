@@ -48,7 +48,8 @@
       "er_sie_es": "dominiert",
       "wir": "dominieren",
       "ihr": "dominiert",
-      "sie_Sie": "dominieren"
+      "sie_Sie": "dominieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "dominierte",
@@ -57,24 +58,18 @@
       "wir": "dominierten",
       "ihr": "dominiertet",
       "sie_Sie": "dominierten"
-    },
-    "perfekt": {
-      "ich": "habe dominiert",
-      "du": "hast dominiert",
-      "er_sie_es": "hat dominiert",
-      "wir": "haben dominiert",
-      "ihr": "habt dominiert",
-      "sie_Sie": "haben dominiert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich dominiere das Spiel von der ersten Minute an.",
       "translation": {
         "ru": "Я доминирую в игре с первой минуты.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "dominiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Dominierst du die Diskussion mit deinen starken Argumenten?",
       "translation": {
         "ru": "Ты доминируешь в дискуссии своими сильными аргументами?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Dominierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Konzern dominiert den globalen Markt für Smartphones.",
       "translation": {
         "ru": "Концерн доминирует на мировом рынке смартфонов.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "dominiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir dominieren das Turnier mit einer starken Teamleistung.",
       "translation": {
         "ru": "Мы доминируем на турнире благодаря сильной командной игре.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "dominieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr dominiert eure Gegner in jeder Hinsicht.",
       "translation": {
         "ru": "Вы доминируете над соперниками во всех отношениях.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "dominiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Heimmannschaft dominierte damals die gesamte erste Halbzeit.",
       "translation": {
         "ru": "Команда хозяев тогда доминировала весь первый тайм.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "dominierte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Thema hat wochenlang die Schlagzeilen dominiert.",
       "translation": {
         "ru": "Эта тема неделями доминировала в заголовках новостей.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "dominiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Dominiere den Wettkampf durch Entschlossenheit!",
       "translation": {
         "ru": "Доминируй в соревновании благодаря решительности!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Dominiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

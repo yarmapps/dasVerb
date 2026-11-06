@@ -29,7 +29,7 @@
   "frequency_rank": 666,
   "auxiliary": "sein",
   "morphology": {
-    "verb_class": "irregular",
+    "verb_class": "mixed",
     "prefix_type": "none",
     "prefix": null,
     "is_reflexive": false,
@@ -48,7 +48,8 @@
       "er_sie_es": "rennt",
       "wir": "rennen",
       "ihr": "rennt",
-      "sie_Sie": "rennen"
+      "sie_Sie": "rennen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "rannte",
@@ -57,14 +58,6 @@
       "wir": "rannten",
       "ihr": "ranntet",
       "sie_Sie": "rannten"
-    },
-    "perfekt": {
-      "ich": "bin gerannt",
-      "du": "bist gerannt",
-      "er_sie_es": "ist gerannt",
-      "wir": "sind gerannt",
-      "ihr": "seid gerannt",
-      "sie_Sie": "sind gerannt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich renne schnell zum Bus, um ihn nicht zu verpassen.",
       "translation": {
         "ru": "Я быстро бегу к автобусу, чтобы не опоздать на него.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "renne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rennst du jeden Morgen eine Runde durch den Park?",
       "translation": {
         "ru": "Ты бегаешь каждое утро круг по парку?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Rennst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Hund rennt begeistert über das weite Feld.",
       "translation": {
         "ru": "Собака с восторгом несется по широкому полю.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "rennt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rennen um die Wette bis zum großen Baum.",
       "translation": {
         "ru": "Мы бежим наперегонки до большого дерева.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "rennen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr rennt so schnell ihr könnt zur Schule.",
       "translation": {
         "ru": "Вы бежите со всех ног в школу.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "rennt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Kinder rannten damals lachend über den Spielplatz.",
       "translation": {
         "ru": "Дети тогда со смехом бегали по детской площадке.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "rannten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich bin heute den ganzen Tag von Termin zu Termin gerannt.",
       "translation": {
         "ru": "Я сегодня весь день бегал со встречи на встречу.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "bin",
         "gerannt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Renn nicht so schnell auf die Straße!",
       "translation": {
         "ru": "Не выбегай так быстро на дорогу!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Renn"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

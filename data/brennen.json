@@ -48,7 +48,8 @@
       "er_sie_es": "brennt",
       "wir": "brennen",
       "ihr": "brennt",
-      "sie_Sie": "brennen"
+      "sie_Sie": "brennen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "brannte",
@@ -57,24 +58,18 @@
       "wir": "brannten",
       "ihr": "branntet",
       "sie_Sie": "brannten"
-    },
-    "perfekt": {
-      "ich": "habe gebrannt",
-      "du": "hast gebrannt",
-      "er_sie_es": "hat gebrannt",
-      "wir": "haben gebrannt",
-      "ihr": "habt gebrannt",
-      "sie_Sie": "haben gebrannt"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich brenne vor Neugier auf das neue Projekt.",
       "translation": {
         "ru": "Я горю от любопытства по поводу нового проекта.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "brenne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du brennst vor Ehrgeiz bei jedem Wettkampf.",
       "translation": {
         "ru": "Ты горишь амбициями на каждом соревновании.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "brennst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Kerze brennt ruhig auf dem Tisch.",
       "translation": {
         "ru": "Свеча спокойно горит на столе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "brennt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir brennen für diese Idee seit vielen Jahren.",
       "translation": {
         "ru": "Мы горим этой идеей уже много лет.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "brennen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr brennt vor Begeisterung für das Konzert.",
       "translation": {
         "ru": "Вы горите восторгом от концерта.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "brennt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie brannten vor Eifer bei der Vorbereitung.",
       "translation": {
         "ru": "Они горели усердием во время подготовки.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "brannten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das alte Holzhaus hat stundenlang lichterloh gebrannt.",
       "translation": {
         "ru": "Старый деревянный дом часами пылал ярким пламенем.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gebrannt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brenne nicht so schnell aus bei der vielen Arbeit!",
       "translation": {
         "ru": "Не выгорай так быстро при таком количестве работы!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Brenne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

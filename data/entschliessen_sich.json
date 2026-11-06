@@ -48,7 +48,8 @@
       "er_sie_es": "entschließt sich",
       "wir": "entschließen uns",
       "ihr": "entschließt euch",
-      "sie_Sie": "entschließen sich"
+      "sie_Sie": "entschließen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "entschloss mich",
@@ -57,14 +58,6 @@
       "wir": "entschlossen uns",
       "ihr": "entschlosst euch",
       "sie_Sie": "entschlossen sich"
-    },
-    "perfekt": {
-      "ich": "habe mich entschlossen",
-      "du": "hast dich entschlossen",
-      "er_sie_es": "hat sich entschlossen",
-      "wir": "haben uns entschlossen",
-      "ihr": "habt euch entschlossen",
-      "sie_Sie": "haben sich entschlossen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entschließe mich nach reiflicher Überlegung zu dem Schritt.",
       "translation": {
         "ru": "После зрелого размышления я решаюсь на этот шаг.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "entschließe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du entschließt dich spontan zu einem Kurzurlaub am Meer.",
       "translation": {
         "ru": "Ты спонтанно решаешься на короткий отпуск на море.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "entschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Absolvent entschließt sich zu einem Masterstudium im Ausland.",
       "translation": {
         "ru": "Выпускник решает пойти в магистратуру за рубежом.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "entschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entschließen uns zum Kauf einer neuen Wohnung.",
       "translation": {
         "ru": "Мы решаемся на покупку новой квартиры.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "entschließen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr entschließt euch mutig zu einer beruflichen Veränderung.",
       "translation": {
         "ru": "Вы смело решаетесь на перемены в карьере.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "entschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie entschlossen sich damals zur Flucht aus dem Land.",
       "translation": {
         "ru": "Они тогда решились на побег из страны.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "entschlossen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Schwester hat sich gestern für ein Medizinstudium entschlossen.",
       "translation": {
         "ru": "Моя сестра вчера выбрала и решилась на учебу в медицинском.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "entschlossen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entschließe dich bitte endlich zu einer klaren Antwort!",
       "translation": {
         "ru": "Решись наконец на четкий ответ, пожалуйста!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Entschließe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

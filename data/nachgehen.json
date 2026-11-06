@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "nach",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht nach",
-    "preterite_third_singular": "ging nach",
-    "past_participle": "nachgegangen"
+    "infinitive": "nachgehen",
+    "present_3sg": "geht nach",
+    "praeteritum_3sg": "ging nach",
+    "partizip_2": "nachgegangen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "geht nach",
       "wir": "gehen nach",
       "ihr": "geht nach",
-      "sie_Sie": "gehen nach"
+      "sie_Sie": "gehen nach",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging nach",
       "du": "gingst nach",
       "er_sie_es": "ging nach",
       "wir": "gingen nach",
       "ihr": "gingt nach",
       "sie_Sie": "gingen nach"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "nachgegangen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Dativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe in meiner Freizeit meinen Hobbys nach.",
       "translation": {
         "ru": "В свободное время я занимаюсь своими хобби.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du diesem interessanten Hinweis genauer nach?",
       "translation": {
         "ru": "Ты расследуешь эту интересную зацепку подробнее?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Meine alte Armbanduhr geht jeden Tag fünf Minuten nach.",
       "translation": {
         "ru": "Мои старые наручные часы отстают на пять минут каждый день.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen der dringenden Frage im Detail nach.",
       "translation": {
         "ru": "Мы детально изучаем этот неотложный вопрос.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht ihr der Spur des verschwundenen Tieres nach?",
       "translation": {
         "ru": "Вы идете по следу пропавшего животного?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Geht",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Detektive gingen dem verdächtigen Fall wochenlang nach.",
       "translation": {
         "ru": "Детективы неделями расследовали подозрительное дело.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "gingen",
         "nach"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei ist allen Zeugenaussagen gründlich nachgegangen.",
       "translation": {
         "ru": "Полиция тщательно проверила все свидетельские показания.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "nachgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh deinen beruflichen Interessen mit Leidenschaft nach!",
       "translation": {
         "ru": "Занимайся своими профессиональными интересами со страстью!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "nach"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

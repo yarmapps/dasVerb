@@ -48,7 +48,8 @@
       "er_sie_es": "beruhigt",
       "wir": "beruhigen",
       "ihr": "beruhigt",
-      "sie_Sie": "beruhigen"
+      "sie_Sie": "beruhigen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beruhigte",
@@ -57,24 +58,18 @@
       "wir": "beruhigten",
       "ihr": "beruhigtet",
       "sie_Sie": "beruhigten"
-    },
-    "perfekt": {
-      "ich": "habe beruhigt",
-      "du": "hast beruhigt",
-      "er_sie_es": "hat beruhigt",
-      "wir": "haben beruhigt",
-      "ihr": "habt beruhigt",
-      "sie_Sie": "haben beruhigt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beruhige mein weinendes Kind mit einer Umarmung.",
       "translation": {
         "ru": "Я успокаиваю своего плачущего ребенка объятием.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "mein weinendes Kind"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du beruhigst den aufgeregten Gast mit sanften Worten.",
       "translation": {
         "ru": "Ты успокаиваешь взволнованного гостя мягкими словами.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "den aufgeregten Gast"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sanfte Musik beruhigt die nervösen Patienten im Wartezimmer.",
       "translation": {
         "ru": "Мягкая музыка успокаивает нервных пациентов в приемной.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die nervösen Patienten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beruhigen die besorgten Eltern über den Zustand.",
       "translation": {
         "ru": "Мы успокаиваем встревоженных родителей по поводу состояния.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die besorgten Eltern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beruhigt das ängstliche Tier durch leises Zureden.",
       "translation": {
         "ru": "Вы успокаиваете испуганное животное тихим ласковым голосом.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "das ängstliche Tier"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie beruhigten damals die aufgebrachte Menge mit Versprechungen.",
       "translation": {
         "ru": "Они тогда успокоили возмущенную толпу обещаниями.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die aufgebrachte Menge"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ärztin hat den verletzten Sportler rasch beruhigt.",
       "translation": {
         "ru": "Врач быстро успокоила травмированного спортсмена.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "den verletzten Sportler"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beruhige bitte deinen ungeduldigen Freund vor dem Termin!",
       "translation": {
         "ru": "Успокой пожалуйста своего нетерпеливого друга перед встречей!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deinen ungeduldigen Freund"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

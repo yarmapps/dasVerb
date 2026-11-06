@@ -48,7 +48,8 @@
       "er_sie_es": "stützt sich",
       "wir": "stützen uns",
       "ihr": "stützt euch",
-      "sie_Sie": "stützen sich"
+      "sie_Sie": "stützen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stützte mich",
@@ -57,24 +58,18 @@
       "wir": "stützten uns",
       "ihr": "stütztet euch",
       "sie_Sie": "stützten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich gestützt",
-      "du": "hast dich gestützt",
-      "er_sie_es": "hat sich gestützt",
-      "wir": "haben uns gestützt",
-      "ihr": "habt euch gestützt",
-      "sie_Sie": "haben sich gestützt"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stütze mich beim Aufstehen auf die Armlehnen des Stuhls.",
       "translation": {
         "ru": "При вставании я опираюсь на подлокотники стула.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "stütze"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du stützt dich mit beiden Händen auf den Küchentisch.",
       "translation": {
         "ru": "Ты опираешься обеими руками на кухонный стол.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "stützt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der alte Herr stützt sich beim Gehen auf einen Spazierstock.",
       "translation": {
         "ru": "Пожилой господин опирается при ходьбе на трость.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "stützt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stützen uns bei unserer Untersuchung auf aktuelle Daten.",
       "translation": {
         "ru": "В своем исследовании мы опираемся на актуальные данные.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "stützen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stützt euch gegenseitig in dieser schwierigen Phase.",
       "translation": {
         "ru": "Вы взаимно поддерживаете друг друга в этот трудный период.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "stützt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie stützten sich damals voll und ganz auf verlässliche Freunde.",
       "translation": {
         "ru": "Они тогда целиком и полностью полагались на надежных друзей.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "stützten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Wissenschaftlerin hat sich auf langjährige Experimente gestützt.",
       "translation": {
         "ru": "Ученая опиралась на многолетние эксперименты.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gestützt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stütze dich vorsichtig an der Wand ab!",
       "translation": {
         "ru": "Осторожно обопрись о стену!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Stütze"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

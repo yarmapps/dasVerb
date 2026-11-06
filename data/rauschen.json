@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "rauscht",
-    "preterite_third_singular": "rauschte",
-    "past_participle": "gerauscht"
+    "infinitive": "rauschen",
+    "present_3sg": "rauscht",
+    "praeteritum_3sg": "rauschte",
+    "partizip_2": "gerauscht"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "rauscht",
       "wir": "rauschen",
       "ihr": "rauscht",
-      "sie_Sie": "rauschen"
+      "sie_Sie": "rauschen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "rauschte",
       "du": "rauschtest",
       "er_sie_es": "rauschte",
       "wir": "rauschten",
       "ihr": "rauschtet",
       "sie_Sie": "rauschten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gerauscht"
     }
   },
   "rektion": {
-    "requires_object": false
+    "requires_object": false,
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lausche, während die hohen Bäume im Wind leise rauschen.",
       "translation": {
         "ru": "Я слушаю, как высокие деревья тихо шумят на ветру.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "rauschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rauschst du mit deinen neuen Skiern rasant die Piste hinunter?",
       "translation": {
         "ru": "Ты стремительно мчишься на новых лыжах вниз по склону со свистом?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Rauschst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Meer rauscht beruhigend am einsamen Sandstrand.",
       "translation": {
         "ru": "Море успокаивающе шумит на безлюдном песчаном пляже.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "rauscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir hören den kleinen Gebirgsbach im Tal rauschen.",
       "translation": {
         "ru": "Мы слышим, как горный ручей шумит в долине.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "rauschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Rauscht euer alter Fernseher beim Umschalten der Kanäle?",
       "translation": {
         "ru": "Шумит ли ваш старый телевизор при переключении каналов?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Rauscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der gewaltige Wasserfall rauschte ohrenbetäubend in die Tiefe.",
       "translation": {
         "ru": "Огромный водопад оглушительно шумел, низвергаясь в бездну.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "rauschte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Wind hat die ganze Nacht in den Baumkronen gerauscht.",
       "translation": {
         "ru": "Ветер всю ночь шумел в кронах деревьев.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gerauscht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rausche wie ein freier Fluss durch das weite Tal!",
       "translation": {
         "ru": "Шуми и мчись как вольная река по широкой долине!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Rausche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

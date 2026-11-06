@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "trägt auf",
-    "preterite_third_singular": "trug auf",
-    "past_participle": "aufgetragen"
+    "infinitive": "auftragen",
+    "present_3sg": "trägt auf",
+    "praeteritum_3sg": "trug auf",
+    "partizip_2": "aufgetragen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "trägt auf",
       "wir": "tragen auf",
       "ihr": "tragt auf",
-      "sie_Sie": "tragen auf"
+      "sie_Sie": "tragen auf",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "trug auf",
       "du": "trugst auf",
       "er_sie_es": "trug auf",
       "wir": "trugen auf",
       "ihr": "trugt auf",
       "sie_Sie": "trugen auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgetragen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trage eine dünne Schicht Sonnencreme auf die Haut auf.",
       "translation": {
         "ru": "Я наношу тонкий слой солнцезащитного крема на кожу.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "trage",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Trägst du die frische Farbe gleichmäßig auf das Holz auf?",
       "translation": {
         "ru": "Ты наносишь свежую краску равномерно на дерево?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Trägst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kellner trägt das festliche Abendessen auf.",
       "translation": {
         "ru": "Официант подает праздничный ужин.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "trägt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tragen eine pflegende Maske auf das Gesicht auf.",
       "translation": {
         "ru": "Мы наносим уходовую маску на лицо.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "tragen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Tragt ihr den Klebstoff auf beide Flächen auf?",
       "translation": {
         "ru": "Вы наносите клей на обе поверхности?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Tragt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Maler trug die Grundierung sorgfältig auf die Wand auf.",
       "translation": {
         "ru": "Маляр тщательно нанес грунтовку на стену.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "trug",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat die Heilsalbe zweimal täglich aufgetragen.",
       "translation": {
         "ru": "Она наносила целебную мазь дважды в день.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgetragen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Trag den Lack bitte nur in dünnen Schichten auf!",
       "translation": {
         "ru": "Наноси лак, пожалуйста, только тонкими слоями!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Trag",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

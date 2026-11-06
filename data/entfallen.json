@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ent",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "entfällt",
-    "preterite_third_singular": "entfiel",
-    "past_participle": "entfallen"
+    "infinitive": "entfallen",
+    "present_3sg": "entfällt",
+    "praeteritum_3sg": "entfiel",
+    "partizip_2": "entfallen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "entfällt",
       "wir": "entfallen",
       "ihr": "entfallt",
-      "sie_Sie": "entfallen"
+      "sie_Sie": "entfallen",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "entfiel",
       "du": "entfielst",
       "er_sie_es": "entfiel",
       "wir": "entfielen",
       "ihr": "entfielt",
       "sie_Sie": "entfielen"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "entfallen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Sein Name entfällt mir leider im Moment.",
       "translation": {
         "ru": "Его имя, к сожалению, сейчас вылетело у меня из головы.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "entfällt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Entfällt dir auch manchmal eine wichtige Information?",
       "translation": {
         "ru": "У тебя тоже иногда вылетает из головы важная информация?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Entfällt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die heutige Vorlesung an der Universität entfällt ersatzlos.",
       "translation": {
         "ru": "Сегодняшняя лекция в университете отменяется без замены.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "entfällt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Ein großer Teil der Kosten entfällt auf das Marketing.",
       "translation": {
         "ru": "Большая часть расходов приходится на маркетинг.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "entfällt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Entfallen bei euch heute auch die letzten beiden Stunden?",
       "translation": {
         "ru": "У вас сегодня тоже отменяются последние два урока?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Entfallen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das wichtige Detail entfiel dem Zeugen während der Befragung.",
       "translation": {
         "ru": "Важная деталь вылетела из памяти свидетеля во время опроса.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "entfiel"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wegen der Krankheit des Lehrers sind viele Stunden entfallen.",
       "translation": {
         "ru": "Из-за болезни учителя многие уроки отменились.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "sind",
         "entfallen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sei aufmerksam, damit dir keine wichtigen Termine entfallen!",
       "translation": {
         "ru": "Будь внимателен, чтобы не забыть важные встречи!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "entfallen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

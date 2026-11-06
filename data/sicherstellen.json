@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "sicher",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stellt sicher",
-    "preterite_third_singular": "stellte sicher",
-    "past_participle": "sichergestellt"
+    "infinitive": "sicherstellen",
+    "present_3sg": "stellt sicher",
+    "praeteritum_3sg": "stellte sicher",
+    "partizip_2": "sichergestellt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "stellt sicher",
       "wir": "stellen sicher",
       "ihr": "stellt sicher",
-      "sie_Sie": "stellen sicher"
+      "sie_Sie": "stellen sicher",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stellte sicher",
       "du": "stelltest sicher",
       "er_sie_es": "stellte sicher",
       "wir": "stellten sicher",
       "ihr": "stelltet sicher",
       "sie_Sie": "stellten sicher"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "sichergestellt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stelle die Einhaltung aller Sicherheitsregeln im Labor sicher.",
       "translation": {
         "ru": "Я обеспечиваю соблюдение всех правил безопасности в лаборатории.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "stelle",
         "sicher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stellst du vor der Abreise die pünktliche Bezahlung aller Rechnungen sicher?",
       "translation": {
         "ru": "Ты гарантируешь своевременную оплату всех счетов перед отъездом?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Stellst",
         "sicher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Update stellt die Stabilität des Systems dauerhaft sicher.",
       "translation": {
         "ru": "Новое обновление надежно обеспечивает стабильность системы.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "stellt",
         "sicher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen die lückenlose Versorgung der Bevölkerung mit Strom sicher.",
       "translation": {
         "ru": "Мы обеспечиваем бесперебойное снабжение населения электроэнергией.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "stellen",
         "sicher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stellt ihr die ordnungsgemäße Lagerung der Chemikalien sicher?",
       "translation": {
         "ru": "Вы гарантируете надлежащее хранение химикатов?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Stellt",
         "sicher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei stellte am Tatort wichtige Beweismittel sicher.",
       "translation": {
         "ru": "Полиция изъяла важные вещественные доказательства на месте преступления.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "stellte",
         "sicher"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Team hat die rechtzeitige Fertigstellung des Projekts sichergestellt.",
       "translation": {
         "ru": "Команда обеспечила своевременное завершение проекта.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "sichergestellt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stelle bitte sofort die Speicherung aller Daten sicher!",
       "translation": {
         "ru": "Обеспечь, пожалуйста, немедленное сохранение всех данных!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Stelle",
         "sicher"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

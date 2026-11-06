@@ -48,7 +48,8 @@
       "er_sie_es": "erfordert",
       "wir": "erfordern",
       "ihr": "erfordert",
-      "sie_Sie": "erfordern"
+      "sie_Sie": "erfordern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erforderte",
@@ -57,24 +58,18 @@
       "wir": "erforderten",
       "ihr": "erfordertet",
       "sie_Sie": "erforderten"
-    },
-    "perfekt": {
-      "ich": "habe erfordert",
-      "du": "hast erfordert",
-      "er_sie_es": "hat erfordert",
-      "wir": "haben erfordert",
-      "ihr": "habt erfordert",
-      "sie_Sie": "haben erfordert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erfordere als Teamleiter volle Konzentration von allen.",
       "translation": {
         "ru": "Как руководитель команды, я требую от всех полной концентрации.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "volle Konzentration"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erforderst keine Hilfe für diese einfache Aufgabe.",
       "translation": {
         "ru": "Тебе не требуется помощь для этого простого задания.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "keine Hilfe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dieser komplizierte Fall erfordert viel Geduld von den Experten.",
       "translation": {
         "ru": "Этот сложный случай требует много терпения от экспертов.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "viel Geduld"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erfordern klare Antworten von der Firmenleitung.",
       "translation": {
         "ru": "Мы требуем четких ответов от руководства компании.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "klare Antworten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erfordert zu viele Zugeständnisse von den Partnern.",
       "translation": {
         "ru": "Вы требуете слишком много уступок от партнеров.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "zu viele Zugeständnisse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erforderten damals eine sofortige Entscheidung des Chefs.",
       "translation": {
         "ru": "Они требовали тогда немедленного решения шефа.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "eine sofortige Entscheidung"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das neue Projekt hat enorme finanzielle Mittel erfordert.",
       "translation": {
         "ru": "Новый проект потребовал огромных финансовых средств.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "enorme finanzielle Mittel"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erfordere nicht das Unmögliche von deinen Mitarbeitern!",
       "translation": {
         "ru": "Не требуй невозможного от своих сотрудников!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "das Unmögliche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

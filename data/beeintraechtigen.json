@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beeinträchtigt",
-    "preterite_third_singular": "beeinträchtigte",
-    "past_participle": "beeinträchtigt"
+    "infinitive": "beeinträchtigen",
+    "present_3sg": "beeinträchtigt",
+    "praeteritum_3sg": "beeinträchtigte",
+    "partizip_2": "beeinträchtigt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "beeinträchtigt",
       "wir": "beeinträchtigen",
       "ihr": "beeinträchtigt",
-      "sie_Sie": "beeinträchtigen"
+      "sie_Sie": "beeinträchtigen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beeinträchtigte",
       "du": "beeinträchtigtest",
       "er_sie_es": "beeinträchtigte",
       "wir": "beeinträchtigten",
       "ihr": "beeinträchtigtet",
       "sie_Sie": "beeinträchtigten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beeinträchtigt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Der laute Straßenlärm beeinträchtigt meine tägliche Konzentration erheblich.",
       "translation": {
         "ru": "Громкий уличный шум существенно нарушает мою ежедневную концентрацию.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "beeinträchtigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beeinträchtigst du durch dein spätes Kommen den gesamten Ablauf?",
       "translation": {
         "ru": "Ты нарушаешь своим опозданием весь рабочий процесс?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Beeinträchtigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Schlechte Beleuchtung beeinträchtigt das Sehvermögen der Mitarbeiter.",
       "translation": {
         "ru": "Плохое освещение ухудшает зрение сотрудников.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "beeinträchtigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beeinträchtigen die Umwelt durch unsere Arbeit keinesfalls.",
       "translation": {
         "ru": "Мы ни в коем случае не наносим вред окружающей среде своей работой.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "beeinträchtigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beeinträchtigt der dichte Nebel euren Flugverkehr am Flughafen?",
       "translation": {
         "ru": "Густой туман нарушает авиасообщение в вашем аэропорту?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Beeinträchtigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die schwere Krankheit beeinträchtigte sein Leben über viele Jahre.",
       "translation": {
         "ru": "Тяжелая болезнь омрачала его жизнь на протяжении многих лет.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "beeinträchtigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Unfall hat den gesamten Bahnverkehr für Stunden beeinträchtigt.",
       "translation": {
         "ru": "Авария нарушила все железнодорожное сообщение на несколько часов.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beeinträchtigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Achte darauf, dass deine Handlungen niemanden beeinträchtigen!",
       "translation": {
         "ru": "Следи за тем, чтобы твои действия никому не мешали!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "beeinträchtigen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

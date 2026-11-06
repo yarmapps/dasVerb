@@ -29,7 +29,7 @@
   "frequency_rank": 646,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
+    "verb_class": "mixed",
     "prefix_type": "inseparable",
     "prefix": "ver",
     "is_reflexive": false,
@@ -58,24 +58,18 @@
       "wir": "vermochten",
       "ihr": "vermochtet",
       "sie_Sie": "vermochten"
-    },
-    "perfekt": {
-      "ich": "habe vermocht",
-      "du": "hast vermocht",
-      "er_sie_es": "hat vermocht",
-      "wir": "haben vermocht",
-      "ihr": "habt vermocht",
-      "sie_Sie": "haben vermocht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vermag das Rätsel alleine nicht zu lösen.",
       "translation": {
         "ru": "Я не в силах разгадать эту загадку в одиночку.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "vermag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vermagst du den Schmerz in Worte zu fassen?",
       "translation": {
         "ru": "В силах ли ты выразить боль словами?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Vermagst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Niemand vermag die genaue Zukunft vorherzusagen.",
       "translation": {
         "ru": "Никто не в состоянии предсказать точное будущее.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "vermag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vermögen viel mehr, als wir oft glauben.",
       "translation": {
         "ru": "Мы можем гораздо больше, чем часто думаем.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "vermögen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr vermögt diese schwere Aufgabe gemeinsam zu meistern.",
       "translation": {
         "ru": "Вы в силах сообща справиться с этой трудной задачей.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "vermögt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Arzt vermochte damals nichts mehr für den Patienten zu tun.",
       "translation": {
         "ru": "Врач тогда больше ничего не мог сделать для пациента.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "vermochte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Entwicklung leider nicht aufzuhalten vermocht.",
       "translation": {
         "ru": "Они, к сожалению, не смогли остановить это развитие событий.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "vermocht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vermag Großes und glaube an deine eigene Kraft!",
       "translation": {
         "ru": "Будь способен на великое и верь в свои силы!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Vermag"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

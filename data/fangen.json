@@ -58,24 +58,18 @@
       "wir": "fingen",
       "ihr": "fingt",
       "sie_Sie": "fingen"
-    },
-    "perfekt": {
-      "ich": "habe gefangen",
-      "du": "hast gefangen",
-      "er_sie_es": "hat gefangen",
-      "wir": "haben gefangen",
-      "ihr": "habt gefangen",
-      "sie_Sie": "haben gefangen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fange den zugeworfenen Ball sicher mit beiden Händen.",
       "translation": {
         "ru": "Я надежно ловлю брошенный мяч обеими руками.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "fange"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Fängst du gerne Fische am ruhigen See?",
       "translation": {
         "ru": "Ты любишь ловить рыбу на тихом озере?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Fängst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Katze fängt flinke Mäuse im Garten.",
       "translation": {
         "ru": "Кошка ловит шустрых мышей в саду.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "fängt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fangen Schmetterlinge nur, um sie kurz anzuschauen.",
       "translation": {
         "ru": "Мы ловим бабочек только затем, чтобы недолго на них посмотреть.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "fangen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fangt den herabfallenden Apfel direkt aus der Luft.",
       "translation": {
         "ru": "Вы ловите падающее яблоко прямо в воздухе.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "fangt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Torwart fing damals jeden schwierigen Schuss.",
       "translation": {
         "ru": "Вратарь тогда ловил каждый трудный удар.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "fing"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Fischer haben heute viele große Fische gefangen.",
       "translation": {
         "ru": "Рыбаки сегодня поймали много крупной рыбы.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gefangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fang den Ball schnell, bevor er ins Wasser rollt!",
       "translation": {
         "ru": "Поймай мяч скорее, пока он не укатился в воду!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Fang"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

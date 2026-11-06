@@ -48,7 +48,8 @@
       "er_sie_es": "deutet",
       "wir": "deuten",
       "ihr": "deutet",
-      "sie_Sie": "deuten"
+      "sie_Sie": "deuten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "deutete",
@@ -57,24 +58,18 @@
       "wir": "deuteten",
       "ihr": "deutetet",
       "sie_Sie": "deuteten"
-    },
-    "perfekt": {
-      "ich": "habe gedeutet",
-      "du": "hast gedeutet",
-      "er_sie_es": "hat gedeutet",
-      "wir": "haben gedeutet",
-      "ihr": "habt gedeutet",
-      "sie_Sie": "haben gedeutet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich deute sein langes Schweigen als heimliche Zustimmung.",
       "translation": {
         "ru": "Я истолковываю его долгое молчание как тайное согласие.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "sein langes Schweigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du deutest mit dem Zeigefinger auf das entfernte Schiff.",
       "translation": {
         "ru": "Ты указываешь указательным пальцем на далекий корабль.",
@@ -136,10 +132,11 @@
       },
       "bracket_parts": [
         "deutest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Alle Anzeichen deuten auf eine baldige Besserung des Wetters.",
       "translation": {
         "ru": "Все признаки указывают на скорое улучшение погоды.",
@@ -167,10 +164,11 @@
       },
       "bracket_parts": [
         "deuten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir deuten die alten Gedichte im Literaturseminar gemeinsam.",
       "translation": {
         "ru": "Мы вместе анализируем и толкуем старинные стихи на литературном семинаре.",
@@ -201,10 +199,11 @@
       ],
       "akkusativ_parts": [
         "die alten Gedichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr deutet seine Worte völlig falsch.",
       "translation": {
         "ru": "Вы совершенно превратно истолковываете его слова.",
@@ -235,10 +234,11 @@
       ],
       "akkusativ_parts": [
         "seine Worte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie deuteten damals den Fund als Beweis für die Theorie.",
       "translation": {
         "ru": "Они тогда истолковали находку как доказательство теории.",
@@ -269,10 +269,11 @@
       ],
       "akkusativ_parts": [
         "den Fund"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Experte hat das Verhalten der Tiere richtig gedeutet.",
       "translation": {
         "ru": "Эксперт правильно истолковал поведение животных.",
@@ -304,10 +305,11 @@
       ],
       "akkusativ_parts": [
         "das Verhalten der Tiere"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Deute die Lage nicht zu pessimistisch!",
       "translation": {
         "ru": "Не истолковывай положение слишком пессимистично!",
@@ -338,8 +340,7 @@
       ],
       "akkusativ_parts": [
         "die Lage"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

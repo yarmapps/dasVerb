@@ -58,24 +58,18 @@
       "wir": "hielten zurück",
       "ihr": "hieltet zurück",
       "sie_Sie": "hielten zurück"
-    },
-    "perfekt": {
-      "ich": "habe zurückgehalten",
-      "du": "hast zurückgehalten",
-      "er_sie_es": "hat zurückgehalten",
-      "wir": "haben zurückgehalten",
-      "ihr": "habt zurückgehalten",
-      "sie_Sie": "haben zurückgehalten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "von",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich halte mich bei diesem hitzigen Streit bewusst zurück.",
       "translation": {
         "ru": "Я сознательно сдерживаюсь в этом жарком споре.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "halte",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Hältst du den wütenden Hund an der festen Leine zurück?",
       "translation": {
         "ru": "Ты удерживаешь разъяренную собаку на крепком поводке?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Hältst",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Sicherheitskraft hält die unruhige Menschenmenge zurück.",
       "translation": {
         "ru": "Охранник сдерживает беспокойную толпу людей.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "hält",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir halten wichtige Informationen niemals absichtlich zurück.",
       "translation": {
         "ru": "Мы никогда намеренно не утаиваем важную информацию.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "halten",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr haltet euch mit voreiliger Kritik vorbildlich zurück.",
       "translation": {
         "ru": "Вы образцово воздерживаетесь от поспешной критики.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "haltet",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Freund hielt ihn damals vor einer Dummheit zurück.",
       "translation": {
         "ru": "Друг тогда удержал его от глупости.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "hielt",
         "zurück"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ihre Tränen der Rührung nicht mehr zurückgehalten.",
       "translation": {
         "ru": "Она больше не сдерживала слез умиления.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zurückgehalten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Halte dich bitte in der Besprechung vorerst zurück!",
       "translation": {
         "ru": "Воздержись, пожалуйста, пока от высказываний на совещании!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Halte",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

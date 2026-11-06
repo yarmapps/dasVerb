@@ -48,7 +48,8 @@
       "er_sie_es": "garantiert",
       "wir": "garantieren",
       "ihr": "garantiert",
-      "sie_Sie": "garantieren"
+      "sie_Sie": "garantieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "garantierte",
@@ -57,14 +58,6 @@
       "wir": "garantierten",
       "ihr": "garantiertet",
       "sie_Sie": "garantierten"
-    },
-    "perfekt": {
-      "ich": "habe garantiert",
-      "du": "hast garantiert",
-      "er_sie_es": "hat garantiert",
-      "wir": "haben garantiert",
-      "ihr": "habt garantiert",
-      "sie_Sie": "haben garantiert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich garantiere dir absolute Diskretion in dieser Angelegenheit.",
       "translation": {
         "ru": "Я гарантирую тебе полную конфиденциальность в этом деле.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "absolute Diskretion"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du garantierst für die hohe Qualität deiner Arbeit.",
       "translation": {
         "ru": "Ты ручаешься за высокое качество своей работы.",
@@ -139,10 +135,11 @@
       },
       "bracket_parts": [
         "garantierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Hersteller garantiert eine zweijährige Haltbarkeit des Produkts.",
       "translation": {
         "ru": "Производитель гарантирует двухлетний срок службы изделия.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "eine zweijährige Haltbarkeit des Produkts"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir garantieren eine pünktliche Lieferung der bestellten Ware.",
       "translation": {
         "ru": "Мы гарантируем своевременную доставку заказанного товара.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "eine pünktliche Lieferung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr garantiert die Sicherheit aller Teilnehmer der Veranstaltung.",
       "translation": {
         "ru": "Вы гарантируете безопасность всех участников мероприятия.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Sicherheit aller Teilnehmer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie garantierten damals den Schutz der Minderheiten im Land.",
       "translation": {
         "ru": "Они тогда гарантировали защиту меньшинств в стране.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "den Schutz der Minderheiten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Händler hat mir die Echtheit des Gemäldes garantiert.",
       "translation": {
         "ru": "Продавец гарантировал мне подлинность картины.",
@@ -313,10 +314,11 @@
       ],
       "akkusativ_parts": [
         "die Echtheit des Gemäldes"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Garantiere nichts, was du später nicht halten kannst!",
       "translation": {
         "ru": "Не гарантируй того, что не сможешь потом сдержать!",
@@ -347,8 +349,7 @@
       ],
       "akkusativ_parts": [
         "nichts"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

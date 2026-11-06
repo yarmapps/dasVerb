@@ -48,7 +48,8 @@
       "er_sie_es": "trägt ein",
       "wir": "tragen ein",
       "ihr": "tragt ein",
-      "sie_Sie": "tragen ein"
+      "sie_Sie": "tragen ein",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "trug ein",
@@ -57,24 +58,18 @@
       "wir": "trugen ein",
       "ihr": "trugt ein",
       "sie_Sie": "trugen ein"
-    },
-    "perfekt": {
-      "ich": "habe eingetragen",
-      "du": "hast eingetragen",
-      "er_sie_es": "hat eingetragen",
-      "wir": "haben eingetragen",
-      "ihr": "habt eingetragen",
-      "sie_Sie": "haben eingetragen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trage den wichtigen Arzttermin in meinen Kalender ein.",
       "translation": {
         "ru": "Я вношу важную запись к врачу в свой календарь.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "den wichtigen Arzttermin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du trägst deine Adresse sorgfältig in das Formular ein.",
       "translation": {
         "ru": "Ты тщательно вносишь свой адрес в формуляр.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "deine Adresse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Notar trägt den neuen Eigentümer ins Grundbuch ein.",
       "translation": {
         "ru": "Нотариус вносит нового собственника в поземельную книгу.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "den neuen Eigentümer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tragen alle Ausgaben in eine gemeinsame Tabelle ein.",
       "translation": {
         "ru": "Мы вносим все расходы в общую таблицу.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "alle Ausgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr tragt eure Namen in die Anwesenheitsliste ein.",
       "translation": {
         "ru": "Вы вписываете свои имена в список присутствующих.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "eure Namen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie trugen damals alle Daten per Hand in das Buch ein.",
       "translation": {
         "ru": "Они тогда вносили все данные вручную в книгу.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "alle Daten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Beamtin hat meine Personalien fehlerfrei eingetragen.",
       "translation": {
         "ru": "Служащая безошибочно внесла мои персональные данные.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "meine Personalien"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Trage deinen Namen bitte deutlich in die Teilnehmerliste ein!",
       "translation": {
         "ru": "Впиши свое имя разборчиво в список участников, пожалуйста!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deinen Namen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

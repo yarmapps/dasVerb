@@ -48,7 +48,8 @@
       "er_sie_es": "regiert",
       "wir": "regieren",
       "ihr": "regiert",
-      "sie_Sie": "regieren"
+      "sie_Sie": "regieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "regierte",
@@ -57,24 +58,18 @@
       "wir": "regierten",
       "ihr": "regiertet",
       "sie_Sie": "regierten"
-    },
-    "perfekt": {
-      "ich": "habe regiert",
-      "du": "hast regiert",
-      "er_sie_es": "hat regiert",
-      "wir": "haben regiert",
-      "ihr": "habt regiert",
-      "sie_Sie": "haben regiert"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich regiere die Stadt mit Gerechtigkeit.",
       "translation": {
         "ru": "Я управляю городом со справедливостью.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "regiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Regierst du dein Unternehmen mit fester Hand?",
       "translation": {
         "ru": "Ты руководишь своим предприятием твердой рукой?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Regierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Kanzlerin regiert das Land seit vielen Jahren.",
       "translation": {
         "ru": "Канцлер правит страной много лет.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "regiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir regieren die Koalition gemeinsam im Parlament.",
       "translation": {
         "ru": "Мы руководим коалицией вместе в парламенте.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "regieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr regiert das Volk mit Weisheit.",
       "translation": {
         "ru": "Вы правите народом с мудростью.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "regiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der König regierte damals über ein riesiges Reich.",
       "translation": {
         "ru": "Король тогда правил огромной империей.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "regierte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Partei hat das Bundesland lange Zeit erfolgreich regiert.",
       "translation": {
         "ru": "Партия долгое время успешно правила этой федеральной землей.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "regiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Regiere dein Volk stets mit Vernunft!",
       "translation": {
         "ru": "Прави своим народом всегда с разумом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Regiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "zieht auf",
-    "preterite_third_singular": "zog auf",
-    "past_participle": "aufgezogen"
+    "infinitive": "aufziehen",
+    "present_3sg": "zieht auf",
+    "praeteritum_3sg": "zog auf",
+    "partizip_2": "aufgezogen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "zieht auf",
       "wir": "ziehen auf",
       "ihr": "zieht auf",
-      "sie_Sie": "ziehen auf"
+      "sie_Sie": "ziehen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "zog auf",
       "du": "zogst auf",
       "er_sie_es": "zog auf",
       "wir": "zogen auf",
       "ihr": "zogt auf",
       "sie_Sie": "zogen auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgezogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ziehe die alte mechanische Wanduhr jeden Sonntag sorgfältig auf.",
       "translation": {
         "ru": "Каждое воскресенье я аккуратно завожу старинные механические настенные часы.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "ziehe",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ziehst du deinen jüngeren Bruder wegen seiner Frisur gerne auf?",
       "translation": {
         "ru": "Ты любишь поддразнивать младшего брата из-за его прически?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Ziehst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dunkle Gewitterwolken ziehen am fernen Horizont bedrohlich auf.",
       "translation": {
         "ru": "Темные грозовые тучи зловеще надвигаются на дальнем горизонте.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "ziehen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ziehen unsere Kinder mit viel Liebe und Geduld auf.",
       "translation": {
         "ru": "Мы растим наших детей с огромной любовью и терпением.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "ziehen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Zieht ihr die neuen Saiten auf eure Gitarren auf?",
       "translation": {
         "ru": "Натягиваете ли вы новые струны на свои гитары?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Zieht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Großeltern zogen das Waisenkind auf dem Bauernhof auf.",
       "translation": {
         "ru": "Бабушка и дедушка вырастили сироту на ферме.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "zogen",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Freunde haben ihn wegen seines Versprechers herzlich aufgezogen.",
       "translation": {
         "ru": "Друзья по-доброму подшутили над ним из-за его оговорки.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "aufgezogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zieh die Spieluhr vorsichtig und nicht zu fest auf!",
       "translation": {
         "ru": "Заводи музыкальную шкатулку осторожно и не слишком туго!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Zieh",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

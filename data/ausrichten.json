@@ -48,7 +48,8 @@
       "er_sie_es": "richtet aus",
       "wir": "richten aus",
       "ihr": "richtet aus",
-      "sie_Sie": "richten aus"
+      "sie_Sie": "richten aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "richtete aus",
@@ -57,24 +58,18 @@
       "wir": "richteten aus",
       "ihr": "richtetet aus",
       "sie_Sie": "richteten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgerichtet",
-      "du": "hast ausgerichtet",
-      "er_sie_es": "hat ausgerichtet",
-      "wir": "haben ausgerichtet",
-      "ihr": "habt ausgerichtet",
-      "sie_Sie": "haben ausgerichtet"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich richte meiner Mutter herzliche Grüße von dir aus.",
       "translation": {
         "ru": "Я передаю маме сердечный привет от тебя.",
@@ -109,10 +104,11 @@
       ],
       "akkusativ_parts": [
         "herzliche Grüße"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du richtest deinem Chef die wichtige Nachricht aus.",
       "translation": {
         "ru": "Ты передаешь своему шефу важную новость.",
@@ -147,10 +143,11 @@
       ],
       "akkusativ_parts": [
         "die wichtige Nachricht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadt richtet das große Sportfest in diesem Sommer aus.",
       "translation": {
         "ru": "Город организует большой спортивный праздник этим летом.",
@@ -182,10 +179,11 @@
       ],
       "akkusativ_parts": [
         "das große Sportfest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir richten den Kollegen die freundliche Einladung aus.",
       "translation": {
         "ru": "Мы передаем коллегам дружеское приглашение.",
@@ -220,10 +218,11 @@
       ],
       "akkusativ_parts": [
         "die freundliche Einladung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr richtet eure Aufmerksamkeit auf die wichtigen Details aus.",
       "translation": {
         "ru": "Вы направляете свое внимание на важные детали.",
@@ -255,10 +254,11 @@
       ],
       "akkusativ_parts": [
         "eure Aufmerksamkeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie richteten damals ein unvergessliches Festival aus.",
       "translation": {
         "ru": "Они тогда организовали незабываемый фестиваль.",
@@ -290,10 +290,11 @@
       ],
       "akkusativ_parts": [
         "ein unvergessliches Festival"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Schwester hat mir die Neuigkeit sofort ausgerichtet.",
       "translation": {
         "ru": "Сестра сразу же передала мне эту новость.",
@@ -328,10 +329,11 @@
       ],
       "akkusativ_parts": [
         "die Neuigkeit"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Richte deinem Bruder bitte einen schönen Gruß aus!",
       "translation": {
         "ru": "Передай пожалуйста брату большой привет!",
@@ -366,8 +368,7 @@
       ],
       "akkusativ_parts": [
         "einen schönen Gruß"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

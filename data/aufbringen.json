@@ -29,7 +29,7 @@
   "frequency_rank": 649,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
+    "verb_class": "mixed",
     "prefix_type": "separable",
     "prefix": "auf",
     "is_reflexive": false,
@@ -48,7 +48,8 @@
       "er_sie_es": "bringt auf",
       "wir": "bringen auf",
       "ihr": "bringt auf",
-      "sie_Sie": "bringen auf"
+      "sie_Sie": "bringen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "brachte auf",
@@ -57,24 +58,18 @@
       "wir": "brachten auf",
       "ihr": "brachtet auf",
       "sie_Sie": "brachten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgebracht",
-      "du": "hast aufgebracht",
-      "er_sie_es": "hat aufgebracht",
-      "wir": "haben aufgebracht",
-      "ihr": "habt aufgebracht",
-      "sie_Sie": "haben aufgebracht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bringe viel Geduld für meine Schüler auf.",
       "translation": {
         "ru": "Я проявляю много терпения к своим ученикам.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "bringe",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bringst du den Mut für diese schwierige Prüfung auf?",
       "translation": {
         "ru": "Найдешь ли ты смелость для этого сложного экзамена?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Bringst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Familie bringt das Geld für den Hauskauf auf.",
       "translation": {
         "ru": "Семья собирает деньги на покупку дома.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "bringt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bringen das nötige Verständnis für die Situation auf.",
       "translation": {
         "ru": "Мы проявляем необходимое понимание ситуации.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "bringen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bringt die finanziellen Mittel für das Fest auf.",
       "translation": {
         "ru": "Вы находите финансовые средства для праздника.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "bringt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Gemeinde brachte damals die Kosten für den Bau auf.",
       "translation": {
         "ru": "Община тогда изыскала средства на строительство.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "brachte",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat viel Energie für dieses Projekt aufgebracht.",
       "translation": {
         "ru": "Он потратил и вложил много энергии в этот проект.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgebracht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bring bitte etwas mehr Geduld im Alltag auf!",
       "translation": {
         "ru": "Прояви, пожалуйста, немного больше терпения в быту!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Bring",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

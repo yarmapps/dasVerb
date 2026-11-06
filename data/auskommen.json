@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "kommt aus",
-    "preterite_third_singular": "kam aus",
-    "past_participle": "ausgekommen"
+    "infinitive": "auskommen",
+    "present_3sg": "kommt aus",
+    "praeteritum_3sg": "kam aus",
+    "partizip_2": "ausgekommen"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "kommt aus",
       "wir": "kommen aus",
       "ihr": "kommt aus",
-      "sie_Sie": "kommen aus"
+      "sie_Sie": "kommen aus",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "kam aus",
       "du": "kamst aus",
       "er_sie_es": "kam aus",
       "wir": "kamen aus",
       "ihr": "kamt aus",
       "sie_Sie": "kamen aus"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "ausgekommen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "ohne",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich komme mit meinem monatlichen Gehalt gut aus.",
       "translation": {
         "ru": "Я хорошо обхожусь своей ежемесячной зарплатой.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "komme",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Kommst du mit deinen neuen Arbeitskollegen gut aus?",
       "translation": {
         "ru": "Ты хорошо ладишь с новыми коллегами по работе?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Kommst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das sparsame Auto kommt mit wenig Benzin aus.",
       "translation": {
         "ru": "Экономичная машина обходится малым количеством бензина.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "kommt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir kommen hervorragend mit unseren Nachbarn aus.",
       "translation": {
         "ru": "Мы превосходно ладим с нашими соседями.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "kommen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Kommt ihr auch ohne fremde Hilfe im Urlaub aus?",
       "translation": {
         "ru": "Вы обходитесь в отпуске и без посторонней помощи?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Kommt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er kam früher mit sehr wenig Geld im Monat aus.",
       "translation": {
         "ru": "Раньше он обходился очень небольшими деньгами в месяц.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "kam",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie sind immer friedlich miteinander ausgekommen.",
       "translation": {
         "ru": "Они всегда мирно ладили друг с другом.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "ausgekommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Komm bitte mit dem aus, was du hast!",
       "translation": {
         "ru": "Обходись, пожалуйста, тем, что у тебя есть!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Komm",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erforscht",
-    "preterite_third_singular": "erforschte",
-    "past_participle": "erforscht"
+    "infinitive": "erforschen",
+    "present_3sg": "erforscht",
+    "praeteritum_3sg": "erforschte",
+    "partizip_2": "erforscht"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "erforscht",
       "wir": "erforschen",
       "ihr": "erforscht",
-      "sie_Sie": "erforschen"
+      "sie_Sie": "erforschen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erforschte",
       "du": "erforschtest",
       "er_sie_es": "erforschte",
       "wir": "erforschten",
       "ihr": "erforschtet",
       "sie_Sie": "erforschten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erforscht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erforsche die Ursachen des Klimawandels an den Polen.",
       "translation": {
         "ru": "Я исследую причины изменения климата на полюсах.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "erforsche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erforschst du die Geschichte deiner Vorfahren im Kirchenarchiv?",
       "translation": {
         "ru": "Ты изучаешь историю своих предков в церковном архиве?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Erforschst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Institut erforscht neue Behandlungsmethoden gegen Krebs.",
       "translation": {
         "ru": "Институт исследует новые методы лечения рака.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "erforscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erforschen die faszinierende Unterwasserwelt der Ozeane.",
       "translation": {
         "ru": "Мы исследуем увлекательный подводный мир океанов.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "erforschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erforscht ihr die Tierwelt im tropischen Regenwald?",
       "translation": {
         "ru": "Вы изучаете животный мир в тропическом дождевом лесу?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Erforscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Entdecker erforschte unbekannte Regionen im Dschungel.",
       "translation": {
         "ru": "Первооткрыватель исследовал неизвестные регионы в джунглях.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "erforschte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wissenschaftler haben das menschliche Genom weitgehend erforscht.",
       "translation": {
         "ru": "Ученые в значительной степени расшифровали и исследовали геном человека.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "erforscht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erforsche die Welt mit neugierigen Augen und wachem Verstand!",
       "translation": {
         "ru": "Исследуй мир любопытными глазами и острым умом!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Erforsche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "zieht vor",
       "wir": "ziehen vor",
       "ihr": "zieht vor",
-      "sie_Sie": "ziehen vor"
+      "sie_Sie": "ziehen vor",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zog vor",
@@ -57,24 +58,18 @@
       "wir": "zogen vor",
       "ihr": "zogt vor",
       "sie_Sie": "zogen vor"
-    },
-    "perfekt": {
-      "ich": "habe vorgezogen",
-      "du": "hast vorgezogen",
-      "er_sie_es": "hat vorgezogen",
-      "wir": "haben vorgezogen",
-      "ihr": "habt vorgezogen",
-      "sie_Sie": "haben vorgezogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "Dativ",
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ziehe Tee dem Kaffee am Nachmittag vor.",
       "translation": {
         "ru": "Я предпочитаю чай кофе во второй половине дня.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "ziehe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ziehst du ein gutes Buch einem Film vor?",
       "translation": {
         "ru": "Ты предпочитаешь хорошую книгу фильму?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Ziehst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er zieht den ruhigen Urlaub in den Bergen dem Strand vor.",
       "translation": {
         "ru": "Он предпочитает спокойный отдых в горах пляжу.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "zieht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ziehen den Termin wegen der Reise um eine Woche vor.",
       "translation": {
         "ru": "Мы переносим встречу из-за поездки на неделю раньше.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "ziehen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zieht gesunde Ernährung dem Fastfood vor.",
       "translation": {
         "ru": "Вы предпочитаете здоровое питание фастфуду.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "zieht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zog damals ein Leben auf dem Land der Großstadt vor.",
       "translation": {
         "ru": "Она тогда предпочла жизнь в деревне мегаполису.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "zog",
         "vor"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Chef hat die Besprechung auf den Vormittag vorgezogen.",
       "translation": {
         "ru": "Начальник перенес совещание на первую половину дня.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgezogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zieh bitte die Vorhänge vor, wenn die Sonne zu stark scheint!",
       "translation": {
         "ru": "Задерни, пожалуйста, шторы, если солнце светит слишком ярко!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Zieh",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

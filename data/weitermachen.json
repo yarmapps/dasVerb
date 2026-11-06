@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "weiter",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "macht weiter",
-    "preterite_third_singular": "machte weiter",
-    "past_participle": "weitergemacht"
+    "infinitive": "weitermachen",
+    "present_3sg": "macht weiter",
+    "praeteritum_3sg": "machte weiter",
+    "partizip_2": "weitergemacht"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "macht weiter",
       "wir": "machen weiter",
       "ihr": "macht weiter",
-      "sie_Sie": "machen weiter"
+      "sie_Sie": "machen weiter",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "machte weiter",
       "du": "machtest weiter",
       "er_sie_es": "machte weiter",
       "wir": "machten weiter",
       "ihr": "machtet weiter",
       "sie_Sie": "machten weiter"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "weitergemacht"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich mache nach einer kurzen Kaffeepause sofort weiter.",
       "translation": {
         "ru": "Я сразу продолжаю после короткого перерыва на кофе.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "mache",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Machst du trotz der großen Müdigkeit immer noch weiter?",
       "translation": {
         "ru": "Ты все еще продолжаешь, несмотря на сильную усталость?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Machst",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Sportler macht trotz der Verletzung tapfer weiter.",
       "translation": {
         "ru": "Спортсмен мужественно продолжает, несмотря на травму.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "macht",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir machen morgen früh mit dem nächsten Kapitel weiter.",
       "translation": {
         "ru": "Мы продолжим завтра утром со следующей главы.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "machen",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Macht ihr nach dem Mittagessen mit der Gartenarbeit weiter?",
       "translation": {
         "ru": "Вы продолжаете работу в саду после обеда?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Macht",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er machte ohne zu zögern mit seiner Rede weiter.",
       "translation": {
         "ru": "Он без колебаний продолжил свою речь.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "machte",
         "weiter"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben trotz aller Rückschläge unermüdlich weitergemacht.",
       "translation": {
         "ru": "Они неутомимо продолжали, несмотря на все неудачи.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "weitergemacht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib niemals auf und mach einfach immer weiter!",
       "translation": {
         "ru": "Никогда не сдавайся и просто продолжай идти дальше!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "mach",
         "weiter"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

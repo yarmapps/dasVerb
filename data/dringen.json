@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "dringt",
-    "preterite_third_singular": "drang",
-    "past_participle": "gedrungen"
+    "infinitive": "dringen",
+    "present_3sg": "dringt",
+    "praeteritum_3sg": "drang",
+    "partizip_2": "gedrungen"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "dringt",
       "wir": "dringen",
       "ihr": "dringt",
-      "sie_Sie": "dringen"
+      "sie_Sie": "dringen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "drang",
       "du": "drangst",
       "er_sie_es": "drang",
       "wir": "drangen",
       "ihr": "drangt",
       "sie_Sie": "drangen"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "gedrungen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      },
-      {
-        "preposition": "durch",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich dringe auf eine schnelle Entscheidung des Vorstands.",
       "translation": {
         "ru": "Я настаиваю на быстром решении руководства.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "dringe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Dringst du weiterhin auf die Einhaltung der Frist?",
       "translation": {
         "ru": "Ты по-прежнему настаиваешь на соблюдении срока?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Dringst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Helles Sonnenlicht dringt durch die dichten Vorhänge.",
       "translation": {
         "ru": "Яркий солнечный свет проникает сквозь плотные шторы.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "dringt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir dringen auf eine sofortige Aufklärung des Falls.",
       "translation": {
         "ru": "Мы настаиваем на немедленном расследовании дела.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "dringen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Dringt ihr auf eine baldige Vertragsunterzeichnung?",
       "translation": {
         "ru": "Вы настаиваете на скорейшем подписании договора?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Dringt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Leise Klaviermusik drang aus dem offenen Fenster.",
       "translation": {
         "ru": "Тихая музыка фортепиано доносилась из открытого окна.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "drang"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wasser ist in den Keller des alten Hauses gedrungen.",
       "translation": {
         "ru": "Вода проникла в подвал старого дома.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "gedrungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Dringe bei Unklarheiten sofort auf genaue Erklärungen!",
       "translation": {
         "ru": "При неясностях сразу же требуй точных объяснений!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Dringe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

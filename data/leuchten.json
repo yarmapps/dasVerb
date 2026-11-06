@@ -48,7 +48,8 @@
       "er_sie_es": "leuchtet",
       "wir": "leuchten",
       "ihr": "leuchtet",
-      "sie_Sie": "leuchten"
+      "sie_Sie": "leuchten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "leuchtete",
@@ -57,24 +58,18 @@
       "wir": "leuchteten",
       "ihr": "leuchtetet",
       "sie_Sie": "leuchteten"
-    },
-    "perfekt": {
-      "ich": "habe geleuchtet",
-      "du": "hast geleuchtet",
-      "er_sie_es": "hat geleuchtet",
-      "wir": "haben geleuchtet",
-      "ihr": "habt geleuchtet",
-      "sie_Sie": "haben geleuchtet"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich leuchte dir den dunklen Weg mit der Taschenlampe.",
       "translation": {
         "ru": "Я освещаю тебе темный путь фонариком.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "leuchte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du leuchtest vor Freude über das tolle Geschenk.",
       "translation": {
         "ru": "Ты сияешь от радости из-за замечательного подарка.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "leuchtest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der helle Mond leuchtet am klaren Nachthimmel.",
       "translation": {
         "ru": "Яркая луна сияет на чистом ночном небе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "leuchtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir leuchten in den dunklen Keller hinab.",
       "translation": {
         "ru": "Мы светим вниз в темный подвал.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "leuchten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr leuchtet den Gästen den Weg zum Ausgang.",
       "translation": {
         "ru": "Вы освещаете гостям путь к выходу.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "leuchtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie leuchteten damals mit Fackeln durch die Nacht.",
       "translation": {
         "ru": "Они тогда освещали факелами свой путь сквозь ночь.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "leuchteten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Leuchtturm hat den Schiffen die ganze Nacht geleuchtet.",
       "translation": {
         "ru": "Маяк светил кораблям всю ночь.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geleuchtet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Leuchte mir bitte kurz auf das Schlüsselloch!",
       "translation": {
         "ru": "Посвети мне пожалуйста на замочную скважину!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Leuchte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

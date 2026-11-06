@@ -48,7 +48,8 @@
       "er_sie_es": "bewirkt",
       "wir": "bewirken",
       "ihr": "bewirkt",
-      "sie_Sie": "bewirken"
+      "sie_Sie": "bewirken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bewirkte",
@@ -57,14 +58,6 @@
       "wir": "bewirkten",
       "ihr": "bewirktet",
       "sie_Sie": "bewirkten"
-    },
-    "perfekt": {
-      "ich": "habe bewirkt",
-      "du": "hast bewirkt",
-      "er_sie_es": "hat bewirkt",
-      "wir": "haben bewirkt",
-      "ihr": "habt bewirkt",
-      "sie_Sie": "haben bewirkt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bewirke durch mein Engagement eine spürbare Verbesserung.",
       "translation": {
         "ru": "Своей активностью я добиваюсь ощутимого улучшения.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "eine spürbare Verbesserung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bewirkst mit deinen aufmunternden Worten wahre Wunder.",
       "translation": {
         "ru": "Своими ободряющими словами ты творишь настоящие чудеса.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "wahre Wunder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Gesetz bewirkt eine deutliche Senkung der Abgaben.",
       "translation": {
         "ru": "Новый закон приводит к значительному снижению сборов.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "eine deutliche Senkung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bewirken gemeinsam positive Veränderungen in der Nachbarschaft.",
       "translation": {
         "ru": "Вместе мы добиваемся позитивных изменений в районе.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "positive Veränderungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bewirkt viel Gutes mit eurer Spendenaktion.",
       "translation": {
         "ru": "Своей благотворительной акцией вы делаете много добра.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "viel Gutes"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Reform bewirkte damals einen enormen wirtschaftlichen Aufschwung.",
       "translation": {
         "ru": "Реформа вызвала тогда колоссальный экономический подъем.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "einen enormen wirtschaftlichen Aufschwung"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Medikament hat eine schnelle Linderung der Schmerzen bewirkt.",
       "translation": {
         "ru": "Лекарство привело к быстрому облегчению боли.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "eine schnelle Linderung"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bewirke etwas Positives im Leben anderer Menschen!",
       "translation": {
         "ru": "Привнеси что-то позитивное в жизнь других людей!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "etwas Positives"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

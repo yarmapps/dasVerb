@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schreibt vor",
-    "preterite_third_singular": "schrieb vor",
-    "past_participle": "vorgeschrieben"
+    "infinitive": "vorschreiben",
+    "present_3sg": "schreibt vor",
+    "praeteritum_3sg": "schrieb vor",
+    "partizip_2": "vorgeschrieben"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "schreibt vor",
       "wir": "schreiben vor",
       "ihr": "schreibt vor",
-      "sie_Sie": "schreiben vor"
+      "sie_Sie": "schreiben vor",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schrieb vor",
       "du": "schriebst vor",
       "er_sie_es": "schrieb vor",
       "wir": "schrieben vor",
       "ihr": "schriebt vor",
       "sie_Sie": "schrieben vor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vorgeschrieben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schreibe meinen Mitarbeitern keine festen Arbeitszeiten vor.",
       "translation": {
         "ru": "Я не предписываю своим сотрудникам фиксированные рабочие часы.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "schreibe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du schreibst mir ständig neue Regeln vor.",
       "translation": {
         "ru": "Ты постоянно предписываешь мне новые правила.",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "schreibst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gesetz schreibt strenge Sicherheitsmaßnahmen vor.",
       "translation": {
         "ru": "Закон предписывает строгие меры безопасности.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "schreibt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schreiben den Schülern die passende Kleidung vor.",
       "translation": {
         "ru": "Мы предписываем ученикам подходящую одежду.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "schreiben",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schreibt ihr den Teilnehmern den genauen Ablauf vor?",
       "translation": {
         "ru": "Вы предписываете участникам точный порядок действий?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Schreibt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die alte Verordnung schrieb diesen Ablauf genau vor.",
       "translation": {
         "ru": "Старое постановление точно предписывало этот порядок действий.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "schrieb",
         "vor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat ihm absolute Ruhe vorgeschrieben.",
       "translation": {
         "ru": "Врач предписал ему абсолютный покой.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgeschrieben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schreibe anderen Menschen nicht immer alles vor!",
       "translation": {
         "ru": "Не предписывай другим людям всегда всё!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Schreibe",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

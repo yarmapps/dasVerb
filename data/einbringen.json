@@ -48,7 +48,8 @@
       "er_sie_es": "bringt ein",
       "wir": "bringen ein",
       "ihr": "bringt ein",
-      "sie_Sie": "bringen ein"
+      "sie_Sie": "bringen ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "brachte ein",
@@ -57,14 +58,6 @@
       "wir": "brachten ein",
       "ihr": "brachtet ein",
       "sie_Sie": "brachten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingebracht",
-      "du": "hast eingebracht",
-      "er_sie_es": "hat eingebracht",
-      "wir": "haben eingebracht",
-      "ihr": "habt eingebracht",
-      "sie_Sie": "haben eingebracht"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bringe meine langjährige Erfahrung voll in das Team ein.",
       "translation": {
         "ru": "Я в полной мере вношу свой многолетний опыт в работу команды.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meine langjährige Erfahrung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bringst viele kreative Ideen in das Projekt ein.",
       "translation": {
         "ru": "Ты привносишь в проект множество творческих идей.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "viele kreative Ideen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die rentable Geldanlage bringt einen hohen Zinsertrag ein.",
       "translation": {
         "ru": "Выгодное вложение приносит высокий процентный доход.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "einen hohen Zinsertrag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bringen einen neuen Gesetzesentwurf ins Parlament ein.",
       "translation": {
         "ru": "Мы вносим новый законопроект в парламент.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "einen neuen Gesetzesentwurf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bringt euer Fachwissen gewinnbringend in die Diskussion ein.",
       "translation": {
         "ru": "Вы с пользой привносите свои экспертные знания в дискуссию.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "euer Fachwissen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Verkauf des Grundstücks brachte damals eine große Summe ein.",
       "translation": {
         "ru": "Продажа участка принесла тогда крупную сумму денег.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "eine große Summe"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ernte hat dieses Jahr einen hervorragenden Ertrag eingebracht.",
       "translation": {
         "ru": "Урожай в этом году принес великолепную отдачу.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "einen hervorragenden Ertrag"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bring deine wertvollen Vorschläge mutig in die Runde ein!",
       "translation": {
         "ru": "Смело вноси свои ценные предложения на обсуждение!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deine wertvollen Vorschläge"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bewahrt auf",
-    "preterite_third_singular": "bewahrte auf",
-    "past_participle": "aufbewahrt"
+    "infinitive": "aufbewahren",
+    "present_3sg": "bewahrt auf",
+    "praeteritum_3sg": "bewahrte auf",
+    "partizip_2": "aufbewahrt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "bewahrt auf",
       "wir": "bewahren auf",
       "ihr": "bewahrt auf",
-      "sie_Sie": "bewahren auf"
+      "sie_Sie": "bewahren auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "bewahrte auf",
       "du": "bewahrtest auf",
       "er_sie_es": "bewahrte auf",
       "wir": "bewahrten auf",
       "ihr": "bewahrtet auf",
       "sie_Sie": "bewahrten auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufbewahrt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bewahre alle wichtigen Quittungen in einem Ordner auf.",
       "translation": {
         "ru": "Я храню все важные чеки в папке.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "bewahre",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bewahrst du die Medikamente kühl und unerreichbar für Kinder auf?",
       "translation": {
         "ru": "Ты хранишь лекарства в прохладном и недоступном для детей месте?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Bewahrst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Museum bewahrt wertvolle Kunstschätze aus dem Mittelalter auf.",
       "translation": {
         "ru": "Музей хранит ценные сокровища искусства эпохи Средневековья.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "bewahrt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bewahren die übrig gebliebenen Speisen im Kühlschrank auf.",
       "translation": {
         "ru": "Мы храним оставшуюся еду в холодильнике.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "bewahren",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bewahrt ihr eure Wertsachen während der Reise im Hotelsafe auf?",
       "translation": {
         "ru": "Вы храните ценные вещи во время поездки в сейфе отеля?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Bewahrt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Meine Großmutter bewahrte alte Liebesbriefe in einer Holzkiste auf.",
       "translation": {
         "ru": "Моя бабушка хранила старые любовные письма в деревянной шкатулке.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "bewahrte",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat das Erbstück seiner Eltern sorgfältig aufbewahrt.",
       "translation": {
         "ru": "Он бережно сохранил фамильную реликвию своих родителей.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufbewahrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bewahre bitte diese vertraulichen Unterlagen an einem sicheren Ort auf!",
       "translation": {
         "ru": "Храни, пожалуйста, эти конфиденциальные документы в надежном месте!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Bewahre",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

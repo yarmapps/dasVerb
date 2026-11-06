@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verkehrt",
-    "preterite_third_singular": "verkehrte",
-    "past_participle": "verkehrt"
+    "infinitive": "verkehren",
+    "present_3sg": "verkehrt",
+    "praeteritum_3sg": "verkehrte",
+    "partizip_2": "verkehrt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "verkehrt",
       "wir": "verkehren",
       "ihr": "verkehrt",
-      "sie_Sie": "verkehren"
+      "sie_Sie": "verkehren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verkehrte",
       "du": "verkehrtest",
       "er_sie_es": "verkehrte",
       "wir": "verkehrten",
       "ihr": "verkehrtet",
       "sie_Sie": "verkehrten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verkehrt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "zwischen",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verkehre beruflich in gehobenen diplomatischen Kreisen.",
       "translation": {
         "ru": "Я по работе вращаюсь в высших дипломатических кругах.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verkehre"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verkehrst du oft mit internationalen Wissenschaftlern?",
       "translation": {
         "ru": "Ты часто общаешься с международными учеными?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Verkehrst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schnellzug verkehrt stündlich zwischen Hamburg und Berlin.",
       "translation": {
         "ru": "Скоростной поезд курсирует каждый час между Гамбургом и Берлином.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verkehrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verkehren seit Jahren freundschaftlich mit dieser Familie.",
       "translation": {
         "ru": "Мы годами поддерживаем дружеские отношения с этой семьей.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verkehren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verkehrt die Fähre auch im kalten Winter regelmäßig?",
       "translation": {
         "ru": "Паром курсирует регулярно и холодной зимой?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Verkehrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Straßenbahn verkehrte damals nur tagsüber im Zentrum.",
       "translation": {
         "ru": "Трамвай курсировал тогда только днем в центре.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verkehrte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wegen Bauarbeiten haben die Busse auf einer anderen Route verkehrt.",
       "translation": {
         "ru": "Из-за стройки автобусы курсировали по другому маршруту.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verkehrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verkehre stets mit Menschen, von denen du lernen kannst!",
       "translation": {
         "ru": "Всегда общайся с людьми, у которых можешь чему-то научиться!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verkehre"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

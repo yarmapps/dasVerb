@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "richtet an",
-    "preterite_third_singular": "richtete an",
-    "past_participle": "angerichtet"
+    "infinitive": "anrichten",
+    "present_3sg": "richtet an",
+    "praeteritum_3sg": "richtete an",
+    "partizip_2": "angerichtet"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "richtet an",
       "wir": "richten an",
       "ihr": "richtet an",
-      "sie_Sie": "richten an"
+      "sie_Sie": "richten an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "richtete an",
       "du": "richtetest an",
       "er_sie_es": "richtete an",
       "wir": "richteten an",
       "ihr": "richtetet an",
       "sie_Sie": "richteten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angerichtet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich richte den Salat mit frischem Olivenöl appetitlich an.",
       "translation": {
         "ru": "Я аппетитно оформляю салат со свежим оливковым маслом.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "richte",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Weißt du eigentlich, was für ein Chaos du anrichtest?",
       "translation": {
         "ru": "Ты вообще знаешь, какой хаос ты причиняешь?",
@@ -125,10 +130,11 @@
       },
       "bracket_parts": [
         "anrichtest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch richtet das Hauptgericht kunstvoll auf dem Teller an.",
       "translation": {
         "ru": "Повар искусно сервирует главное блюдо на тарелке.",
@@ -157,10 +163,11 @@
       "bracket_parts": [
         "richtet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir richten ein köstliches Festmahl für unsere Gäste an.",
       "translation": {
         "ru": "Мы готовим восхитительный праздничный обед для гостей.",
@@ -189,10 +196,11 @@
       "bracket_parts": [
         "richten",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Richtet ihr die Speisen für das Buffet dekorativ an?",
       "translation": {
         "ru": "Вы декоративно оформляете блюда для шведского стола?",
@@ -221,10 +229,11 @@
       "bracket_parts": [
         "Richtet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der schwere Sturm richtete enorme Verwüstungen in der Stadt an.",
       "translation": {
         "ru": "Сильный шторм причинил огромные разрушения в городе.",
@@ -253,10 +262,11 @@
       "bracket_parts": [
         "richtete",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Hochwasser hat großen Schaden an den Häusern angerichtet.",
       "translation": {
         "ru": "Наводнение причинило большой ущерб домам.",
@@ -285,10 +295,11 @@
       "bracket_parts": [
         "hat",
         "angerichtet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Richte die Speisen vor dem Servieren schön an!",
       "translation": {
         "ru": "Красиво оформи блюда перед подачей на стол!",
@@ -317,8 +328,7 @@
       "bracket_parts": [
         "Richte",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zu",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "sieht zu",
-    "preterite_third_singular": "sah zu",
-    "past_participle": "zugesehen"
+    "infinitive": "zusehen",
+    "present_3sg": "sieht zu",
+    "praeteritum_3sg": "sah zu",
+    "partizip_2": "zugesehen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "sieht zu",
       "wir": "sehen zu",
       "ihr": "seht zu",
-      "sie_Sie": "sehen zu"
+      "sie_Sie": "sehen zu",
+      "root_vowel_change": "e -> ie"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "sah zu",
       "du": "sahst zu",
       "er_sie_es": "sah zu",
       "wir": "sahen zu",
       "ihr": "saht zu",
       "sie_Sie": "sahen zu"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zugesehen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich sehe dem spannenden Fußballspiel begeistert zu.",
       "translation": {
         "ru": "Я с восторгом наблюдаю за захватывающим футбольным матчем.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "sehe",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Siehst du den spielenden Kindern im Park gerne zu?",
       "translation": {
         "ru": "Тебе нравится наблюдать за играющими детьми в парке?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Siehst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Meister sieht dem Lehrling bei der Arbeit aufmerksam zu.",
       "translation": {
         "ru": "Мастер внимательно наблюдает за учеником во время работы.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "sieht",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir sehen nicht tatenlos zu, wenn Unrecht geschieht.",
       "translation": {
         "ru": "Мы не смотрим сложа руки, когда творится несправедливость.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "sehen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Seht ihr dem Straßenkünstler bei seiner Show zu?",
       "translation": {
         "ru": "Вы смотрите шоу уличного артиста?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Seht",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Publikum sah dem Theaterstück fasziniert zu.",
       "translation": {
         "ru": "Публика завороженно смотрела спектакль.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "sah",
         "zu"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Tausende Zuschauer haben dem großen Feuerwerk zugesehen.",
       "translation": {
         "ru": "Тысячи зрителей наблюдали за грандиозным фейерверком.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zugesehen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sieh genau zu, wie man diese Aufgabe richtig löst!",
       "translation": {
         "ru": "Смотри внимательно, как правильно решать эту задачу!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Sieh",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

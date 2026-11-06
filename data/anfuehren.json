@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "führt an",
-    "preterite_third_singular": "führte an",
-    "past_participle": "angeführt"
+    "infinitive": "anführen",
+    "present_3sg": "führt an",
+    "praeteritum_3sg": "führte an",
+    "partizip_2": "angeführt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "führt an",
       "wir": "führen an",
       "ihr": "führt an",
-      "sie_Sie": "führen an"
+      "sie_Sie": "führen an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "führte an",
       "du": "führtest an",
       "er_sie_es": "führte an",
       "wir": "führten an",
       "ihr": "führtet an",
       "sie_Sie": "führten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angeführt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "als",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich führe die Gruppe sicher durch das schwierige Gelände an.",
       "translation": {
         "ru": "Я уверенно веду группу через сложную местность.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "führe",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Welche Gründe führst du für deine Entscheidung an?",
       "translation": {
         "ru": "Какие причины ты приводишь в пользу своего решения?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "führst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der erfahrene Kapitän führt das Team auf das Spielfeld an.",
       "translation": {
         "ru": "Опытный капитан ведет команду на игровое поле.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "führt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir führen viele überzeugende Beweise in unserem Bericht an.",
       "translation": {
         "ru": "Мы приводим множество убедительных доказательств в нашем отчете.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "führen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Führt ihr diese Studie als wichtigstes Gegenargument an?",
       "translation": {
         "ru": "Вы приводите это исследование как главный контраргумент?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Führt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Generalin führte die Truppen im Manöver an.",
       "translation": {
         "ru": "Генерал возглавляла войска на маневрах.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "führte",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Redner hat zahlreiche treffende Beispiele angeführt.",
       "translation": {
         "ru": "Оратор привел многочисленные меткие примеры.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angeführt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Führe bitte nur stichhaltige Tatsachen an!",
       "translation": {
         "ru": "Приводи, пожалуйста, только веские факты!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Führe",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

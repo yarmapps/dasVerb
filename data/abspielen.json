@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "spielt ab",
-    "preterite_third_singular": "spielte ab",
-    "past_participle": "abgespielt"
+    "infinitive": "abspielen",
+    "present_3sg": "spielt ab",
+    "praeteritum_3sg": "spielte ab",
+    "partizip_2": "abgespielt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "spielt ab",
       "wir": "spielen ab",
       "ihr": "spielt ab",
-      "sie_Sie": "spielen ab"
+      "sie_Sie": "spielen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "spielte ab",
       "du": "spieltest ab",
       "er_sie_es": "spielte ab",
       "wir": "spielten ab",
       "ihr": "spieltet ab",
       "sie_Sie": "spielten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgespielt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich spiele ein neues Musikvideo auf meinem Tablet ab.",
       "translation": {
         "ru": "Я проигрываю новый музыкальный клип на своем планшете.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "spiele",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Spielst du die Sprachnachricht über die Lautsprecher ab?",
       "translation": {
         "ru": "Ты проигрываешь голосовое сообщение через динамики?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Spielst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Fußballer spielt den Ball zum freien Mitspieler ab.",
       "translation": {
         "ru": "Футболист отдает передачу открытому партнеру по команде.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "spielt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir spielen die Präsentation während der Konferenz ab.",
       "translation": {
         "ru": "Мы воспроизводим презентацию во время конференции.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "spielen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Spielt ihr die Audiodatei noch einmal für alle ab?",
       "translation": {
         "ru": "Вы воспроизводите аудиофайл еще раз для всех?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Spielt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Szene spielte sich mitten auf dem Marktplatz ab.",
       "translation": {
         "ru": "Сцена разыгралась прямо посреди рыночной площади.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "spielte",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der DJ hat das Lieblingslied des Brautpaars abgespielt.",
       "translation": {
         "ru": "Диджей поставил любимую песню молодоженов.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgespielt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Spiel den Song bitte noch einmal von vorne ab!",
       "translation": {
         "ru": "Включи, пожалуйста, эту песню еще раз с начала!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Spiel",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "sucht auf",
-    "preterite_third_singular": "suchte auf",
-    "past_participle": "aufgesucht"
+    "infinitive": "aufsuchen",
+    "present_3sg": "sucht auf",
+    "praeteritum_3sg": "suchte auf",
+    "partizip_2": "aufgesucht"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "sucht auf",
       "wir": "suchen auf",
       "ihr": "sucht auf",
-      "sie_Sie": "suchen auf"
+      "sie_Sie": "suchen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "suchte auf",
       "du": "suchtest auf",
       "er_sie_es": "suchte auf",
       "wir": "suchten auf",
       "ihr": "suchtet auf",
       "sie_Sie": "suchten auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgesucht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich suche bei starken Schmerzen sofort einen Facharzt auf.",
       "translation": {
         "ru": "При сильных болях я сразу иду к профильному врачу.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "suche",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Suchst du den alten Freund in seiner Heimatstadt auf?",
       "translation": {
         "ru": "Ты навещаешь старого друга в его родном городе?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Suchst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Tourist sucht die berühmte Sehenswürdigkeit früh am Morgen auf.",
       "translation": {
         "ru": "Турист посещает знаменитую достопримечательность рано утром.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "sucht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir suchen eine ruhige Zuflucht in den Bergen auf.",
       "translation": {
         "ru": "Мы находим тихое убежище в горах.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "suchen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Sucht ihr die Rechtsberatung vor dem Hauskauf auf?",
       "translation": {
         "ru": "Вы обращаетесь за юридической консультацией перед покупкой дома?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Sucht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Delegation suchte den Bürgermeister im Rathaus auf.",
       "translation": {
         "ru": "Делегация посетила мэра в ратуше.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "suchte",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat wegen der Beschwerden mehrere Spezialisten aufgesucht.",
       "translation": {
         "ru": "Он посетил нескольких специалистов из-за жалоб.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgesucht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Suche bei anhaltenden Symptomen unbedingt einen Arzt auf!",
       "translation": {
         "ru": "Обязательно обратись к врачу при сохраняющихся симптомах!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Suche",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "zeigt an",
       "wir": "zeigen an",
       "ihr": "zeigt an",
-      "sie_Sie": "zeigen an"
+      "sie_Sie": "zeigen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zeigte an",
@@ -57,24 +58,18 @@
       "wir": "zeigten an",
       "ihr": "zeigtet an",
       "sie_Sie": "zeigten an"
-    },
-    "perfekt": {
-      "ich": "habe angezeigt",
-      "du": "hast angezeigt",
-      "er_sie_es": "hat angezeigt",
-      "wir": "haben angezeigt",
-      "ihr": "habt angezeigt",
-      "sie_Sie": "haben angezeigt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zeige den Diebstahl sofort bei der Polizei an.",
       "translation": {
         "ru": "Я немедленно заявляю о краже в полицию.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "den Diebstahl"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du zeigst jede kleine Änderung im Dokument verlässlich an.",
       "translation": {
         "ru": "Ты надежно отображаешь каждое мелкое изменение в документе.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "jede kleine Änderung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Thermometer zeigt eine angenehme Temperatur von zwanzig Grad an.",
       "translation": {
         "ru": "Термометр показывает комфортную температуру двадцать градусов.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "eine angenehme Temperatur"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zeigen den Umzug rechtzeitig beim Einwohnermeldeamt an.",
       "translation": {
         "ru": "Мы вовремя сообщаем о переезде в паспортный стол.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "den Umzug"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zeigt die Testergebnisse auf der großen Leinwand an.",
       "translation": {
         "ru": "Вы выводите результаты теста на большой экран.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "die Testergebnisse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zeigten damals den Vorfall bei der zuständigen Behörde an.",
       "translation": {
         "ru": "Они тогда заявили об инциденте в компетентный орган.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "den Vorfall"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Navigationsgerät hat den schnellsten Weg zuverlässig angezeigt.",
       "translation": {
         "ru": "Навигатор надежно показал самый быстрый маршрут.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "den schnellsten Weg"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zeige den Betrug unverzüglich bei den Beamten an!",
       "translation": {
         "ru": "Немедленно заяви о мошенничестве сотрудникам органов!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "den Betrug"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

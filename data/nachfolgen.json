@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "nach",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "folgt nach",
-    "preterite_third_singular": "folgte nach",
-    "past_participle": "nachgefolgt"
+    "infinitive": "nachfolgen",
+    "present_3sg": "folgt nach",
+    "praeteritum_3sg": "folgte nach",
+    "partizip_2": "nachgefolgt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "folgt nach",
       "wir": "folgen nach",
       "ihr": "folgt nach",
-      "sie_Sie": "folgen nach"
+      "sie_Sie": "folgen nach",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "folgte nach",
       "du": "folgtest nach",
       "er_sie_es": "folgte nach",
       "wir": "folgten nach",
       "ihr": "folgtet nach",
       "sie_Sie": "folgten nach"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "nachgefolgt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich folge meinem geschätzten Vorgänger auf dieser Position nach.",
       "translation": {
         "ru": "Я сменяю своего уважаемого предшественника на этой должности.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "folge",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Folgst du dem berühmten Professor als Lehrstuhlinhaber nach?",
       "translation": {
         "ru": "Ты сменяешь знаменитого профессора во главе кафедры?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Folgst",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der junge Prinz folgt der Königin auf den Thron nach.",
       "translation": {
         "ru": "Молодой принц наследует трон вслед за королевой.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "folgt",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir folgen der ersten Gruppe im Abstand von zehn Minuten nach.",
       "translation": {
         "ru": "Мы следуем за первой группой с интервалом в десять минут.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "folgen",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Folgt ihr der Führungskraft im neuen Unternehmensbereich nach?",
       "translation": {
         "ru": "Вы переходите вслед за руководителем в новое подразделение?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Folgt",
         "nach"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die neue Direktorin folgte dem langjährigen Leiter im Amt nach.",
       "translation": {
         "ru": "Новый директор сменила многолетнего руководителя в должности.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "folgte",
         "nach"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er ist seinem Vater an der Spitze des Familienunternehmens nachgefolgt.",
       "translation": {
         "ru": "Он сменил отца во главе семейного предприятия.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "nachgefolgt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Folge den besten Vorbildern mit Engagement nach!",
       "translation": {
         "ru": "Следуй за лучшими примерами для подражания с полной отдачей!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Folge",
         "nach"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

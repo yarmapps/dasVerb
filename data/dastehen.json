@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "da",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "steht da",
-    "preterite_third_singular": "stand da",
-    "past_participle": "dagestanden"
+    "infinitive": "dastehen",
+    "present_3sg": "steht da",
+    "praeteritum_3sg": "stand da",
+    "partizip_2": "dagestanden"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "steht da",
       "wir": "stehen da",
       "ihr": "steht da",
-      "sie_Sie": "stehen da"
+      "sie_Sie": "stehen da",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stand da",
       "du": "standest da",
       "er_sie_es": "stand da",
       "wir": "standen da",
       "ihr": "standet da",
       "sie_Sie": "standen da"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "dagestanden"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": []
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stehe ratlos vor der verschlossenen Tür da.",
       "translation": {
         "ru": "Я растерянно стою перед запертой дверью.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "stehe",
         "da"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Warum stehst du einfach so stumm da?",
       "translation": {
         "ru": "Почему ты просто так стоишь там молча?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "stehst",
         "da"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das alte Schloss steht einsam auf dem Hügel da.",
       "translation": {
         "ru": "Старый замок одиноко высится на холме.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "steht",
         "da"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stehen nach dem Misserfolg ohne Geld da.",
       "translation": {
         "ru": "Мы после неудачи остаемся совсем без денег.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "stehen",
         "da"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Steht ihr bei diesem Chaos völlig hilflos da?",
       "translation": {
         "ru": "Вы стоите совершенно беспомощно при этом хаосе?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Steht",
         "da"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Junge stand überrascht und sprachlos da.",
       "translation": {
         "ru": "Мальчик стоял удивленный и безмолвный.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "stand",
         "da"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben lange Zeit im strömenden Regen dagestanden.",
       "translation": {
         "ru": "Они долгое время простояли под проливным дождем.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "dagestanden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Steh nicht faul da und hilf uns bei der Arbeit!",
       "translation": {
         "ru": "Не стой лениво и помоги нам с работой!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Steh",
         "da"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

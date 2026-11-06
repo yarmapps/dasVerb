@@ -48,7 +48,8 @@
       "er_sie_es": "wäscht",
       "wir": "waschen",
       "ihr": "wascht",
-      "sie_Sie": "waschen"
+      "sie_Sie": "waschen",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "wusch",
@@ -57,24 +58,18 @@
       "wir": "wuschen",
       "ihr": "wuscht",
       "sie_Sie": "wuschen"
-    },
-    "perfekt": {
-      "ich": "habe gewaschen",
-      "du": "hast gewaschen",
-      "er_sie_es": "hat gewaschen",
-      "wir": "haben gewaschen",
-      "ihr": "habt gewaschen",
-      "sie_Sie": "haben gewaschen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wasche mein staubiges Auto jeden Samstagnachmittag.",
       "translation": {
         "ru": "Каждую субботу после обеда я мою свою пыльную машину.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "mein staubiges Auto"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du wäschst deine weiße Wäsche bei sechzig Grad.",
       "translation": {
         "ru": "Ты стираешь белое белье при шестидесяти градусах.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine weiße Wäsche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch wäscht das frische Gemüse vor der Zubereitung.",
       "translation": {
         "ru": "Повар моет свежие овощи перед приготовлением.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "das frische Gemüse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir waschen das benutzte Geschirr mit heißem Wasser.",
       "translation": {
         "ru": "Мы моем использованную посуду горячей водой.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "das benutzte Geschirr"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wascht eure Trikots nach jedem anstrengenden Spiel.",
       "translation": {
         "ru": "Вы стираете свои футболки после каждого напряженного матча.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Trikots"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie wuschen damals alle Kleidungsstücke mühsam von Hand.",
       "translation": {
         "ru": "Они тогда стирали все предметы одежды вручную с большим трудом.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Kleidungsstücke"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Mutter hat die wollenen Decken sehr schonend gewaschen.",
       "translation": {
         "ru": "Моя мама очень бережно постирала шерстяные одеяла.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die wollenen Decken"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wasch deine schmutzigen Hände vor dem Abendessen!",
       "translation": {
         "ru": "Помой свои грязные руки перед ужином!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine schmutzigen Hände"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

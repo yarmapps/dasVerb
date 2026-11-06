@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lässt ein",
-    "preterite_third_singular": "ließ ein",
-    "past_participle": "eingelassen"
+    "infinitive": "einlassen",
+    "present_3sg": "lässt ein",
+    "praeteritum_3sg": "ließ ein",
+    "partizip_2": "eingelassen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "lässt ein",
       "wir": "lassen ein",
       "ihr": "lasst ein",
-      "sie_Sie": "lassen ein"
+      "sie_Sie": "lassen ein",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ließ ein",
       "du": "ließest ein",
       "er_sie_es": "ließ ein",
       "wir": "ließen ein",
       "ihr": "ließt ein",
       "sie_Sie": "ließen ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingelassen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lasse mir ein warmes Bad mit duftendem Schaum ein.",
       "translation": {
         "ru": "Я наливаю себе теплую ванну с ароматной пеной.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "lasse",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lässt du dich wirklich auf diesen riskanten Handel ein?",
       "translation": {
         "ru": "Ты действительно ввязываешься в эту рискованную сделку?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Lässt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Pförtner lässt die Besucher pünktlich um neun Uhr ein.",
       "translation": {
         "ru": "Швейцар впускает посетителей ровно в девять часов.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "lässt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lassen uns gerne auf neue kulturelle Erfahrungen ein.",
       "translation": {
         "ru": "Мы с удовольствием открываемся для нового культурного опыта.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "lassen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lasst ihr Fremde ohne Ausweiskontrolle ins Gebäude ein?",
       "translation": {
         "ru": "Вы впускаете посторонних в здание без проверки документов?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Lasst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Wachmann ließ die Gäste nach kurzer Kontrolle ein.",
       "translation": {
         "ru": "Охранник впустил гостей после короткой проверки.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "ließ",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat sich glücklicherweise nicht auf den Streit eingelassen.",
       "translation": {
         "ru": "Она, к счастью, не ввязалась в спор.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "eingelassen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lass dich nicht auf faule Kompromisse ein!",
       "translation": {
         "ru": "Не соглашайся на гнилые компромиссы!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Lass",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

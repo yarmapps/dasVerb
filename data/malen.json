@@ -48,7 +48,8 @@
       "er_sie_es": "malt",
       "wir": "malen",
       "ihr": "malt",
-      "sie_Sie": "malen"
+      "sie_Sie": "malen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "malte",
@@ -57,24 +58,18 @@
       "wir": "malten",
       "ihr": "maltet",
       "sie_Sie": "malten"
-    },
-    "perfekt": {
-      "ich": "habe gemalt",
-      "du": "hast gemalt",
-      "er_sie_es": "hat gemalt",
-      "wir": "haben gemalt",
-      "ihr": "habt gemalt",
-      "sie_Sie": "haben gemalt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich male ein farbenfrohes Ölbild für das Wohnzimmer.",
       "translation": {
         "ru": "Я пишу красочную масляную картину для гостиной.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "ein farbenfrohes Ölbild"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du malst bunte Blumen mit deinen Wasserfarben.",
       "translation": {
         "ru": "Ты рисуешь яркие цветы своими акварельными красками.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "bunte Blumen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Mädchen malt ein schönes Schloss auf Papier.",
       "translation": {
         "ru": "Маленькая девочка рисует красивый замок на бумаге.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "ein schönes Schloss"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir malen die Wände im Kinderzimmer hellblau an.",
       "translation": {
         "ru": "Мы красим стены в детской комнате в светло-голубой цвет.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Wände im Kinderzimmer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr malt gern fantasievolle Porträts in der Kunststunde.",
       "translation": {
         "ru": "Вы с удовольствием пишете выразительные портреты на уроке рисования.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "fantasievolle Porträts"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie malten damals berühmte historische Szenen auf Leinwand.",
       "translation": {
         "ru": "Они тогда писали знаменитые исторические сцены на холсте.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "berühmte historische Szenen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Künstler hat ein beeindruckendes Meisterwerk gemalt.",
       "translation": {
         "ru": "Художник написал впечатляющий шедевр.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "ein beeindruckendes Meisterwerk"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Male mir bitte ein kleines Herz auf die Karte!",
       "translation": {
         "ru": "Нарисуй мне пожалуйста маленькое сердечко на открытке!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "ein kleines Herz"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

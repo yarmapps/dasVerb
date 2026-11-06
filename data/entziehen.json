@@ -48,7 +48,8 @@
       "er_sie_es": "entzieht",
       "wir": "entziehen",
       "ihr": "entzieht",
-      "sie_Sie": "entziehen"
+      "sie_Sie": "entziehen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "entzog",
@@ -57,24 +58,18 @@
       "wir": "entzogen",
       "ihr": "entzogt",
       "sie_Sie": "entzogen"
-    },
-    "perfekt": {
-      "ich": "habe entzogen",
-      "du": "hast entzogen",
-      "er_sie_es": "hat entzogen",
-      "wir": "haben entzogen",
-      "ihr": "habt entzogen",
-      "sie_Sie": "haben entzogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "Dativ",
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entziehe ihm mein volles Vertrauen.",
       "translation": {
         "ru": "Я лишаю его своего полного доверия.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "entziehe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Entziehst du dich etwa deinen Pflichten?",
       "translation": {
         "ru": "Ты уклоняешься от своих обязанностей?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Entziehst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei entzieht dem Raser sofort den Führerschein.",
       "translation": {
         "ru": "Полиция немедленно лишает лихача водительских прав.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "entzieht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entziehen der Pflanze nicht das nötige Sonnenlicht.",
       "translation": {
         "ru": "Мы не лишаем растение необходимого солнечного света.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "entziehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr entzieht euch der gemeinsamen Verantwortung.",
       "translation": {
         "ru": "Вы уклоняетесь от общей ответственности.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "entzieht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Gericht entzog dem Angeklagten damals die Fahrerlaubnis.",
       "translation": {
         "ru": "Суд тогда лишил обвиняемого водительских прав.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "entzog"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Behörde hat der Firma die Lizenz entzogen.",
       "translation": {
         "ru": "Ведомство отозвало лицензию у компании.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "entzogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entziehe dich nicht der fairen Diskussion!",
       "translation": {
         "ru": "Не уклоняйся от честной дискуссии!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Entziehe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

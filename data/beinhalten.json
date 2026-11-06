@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beinhaltet",
-    "preterite_third_singular": "beinhaltete",
-    "past_participle": "beinhaltet"
+    "infinitive": "beinhalten",
+    "present_3sg": "beinhaltet",
+    "praeteritum_3sg": "beinhaltete",
+    "partizip_2": "beinhaltet"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "beinhaltet",
       "wir": "beinhalten",
       "ihr": "beinhaltet",
-      "sie_Sie": "beinhalten"
+      "sie_Sie": "beinhalten",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beinhaltete",
       "du": "beinhaltetest",
       "er_sie_es": "beinhaltete",
       "wir": "beinhalteten",
       "ihr": "beinhaltetet",
       "sie_Sie": "beinhalteten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beinhaltet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Mein neues Angebot beinhaltet eine kostenlose Beratung.",
       "translation": {
         "ru": "Мое новое предложение включает в себя бесплатную консультацию.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "beinhaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Welche Leistungen beinhaltet dein gebuchtes Hotelpaket?",
       "translation": {
         "ru": "Какие услуги включает твой забронированный отельный пакет?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "beinhaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Vertrag beinhaltet strenge Klauseln zum Datenschutz.",
       "translation": {
         "ru": "Договор содержит строгие пункты о защите данных.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "beinhaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erstellen einen Kurs, der alle Grundlagen beinhaltet.",
       "translation": {
         "ru": "Мы создаем курс, который включает в себя все основы.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "beinhaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beinhalten eure Preise bereits die gesetzliche Mehrwertsteuer?",
       "translation": {
         "ru": "Ваши цены уже включают установленный законом НДС?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Beinhalten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Entwurf beinhaltete viele innovative Vorschläge.",
       "translation": {
         "ru": "Проект содержал много инновационных предложений.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "beinhaltete"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Vereinbarung hat alle wichtigen Bedingungen beinhaltet.",
       "translation": {
         "ru": "Соглашение содержало все важные условия.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beinhaltet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Achte darauf, was die Vereinbarung alles beinhaltet!",
       "translation": {
         "ru": "Обращай внимание на то, что включает в себя соглашение!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "beinhaltet"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

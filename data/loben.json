@@ -48,7 +48,8 @@
       "er_sie_es": "lobt",
       "wir": "loben",
       "ihr": "lobt",
-      "sie_Sie": "loben"
+      "sie_Sie": "loben",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "lobte",
@@ -57,24 +58,18 @@
       "wir": "lobten",
       "ihr": "lobtet",
       "sie_Sie": "lobten"
-    },
-    "perfekt": {
-      "ich": "habe gelobt",
-      "du": "hast gelobt",
-      "er_sie_es": "hat gelobt",
-      "wir": "haben gelobt",
-      "ihr": "habt gelobt",
-      "sie_Sie": "haben gelobt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "für",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lobe meine Mitarbeiter für ihren großartigen Einsatz.",
       "translation": {
         "ru": "Я хвалю своих сотрудников за их великолепную самоотдачу.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "lobe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lobst du dein Kind oft bei guten Leistungen?",
       "translation": {
         "ru": "Ты часто хвалишь своего ребенка при хороших результатах?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Lobst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lehrerin lobt die fleißige Schülerin vor der ganzen Klasse.",
       "translation": {
         "ru": "Учительница хвалит прилежную ученицу перед всем классом.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "lobt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir loben das hervorragende Essen in diesem Restaurant.",
       "translation": {
         "ru": "Мы хвалим превосходную еду в этом ресторане.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "loben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr lobt eure Teamkollegen nach dem gewonnenen Spiel.",
       "translation": {
         "ru": "Вы хвалите своих товарищей по команде после выигранной игры.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "lobt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Chef lobte damals die schnelle Fertigstellung des Projekts.",
       "translation": {
         "ru": "Начальник тогда похвалил быстрое завершение проекта.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "lobte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Kritiker haben das neue Theaterstück hoch gelobt.",
       "translation": {
         "ru": "Критики высоко оценили и похвалили новую пьесу.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gelobt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lobe ehrliche Arbeit und Fleiß!",
       "translation": {
         "ru": "Хвали честный труд и старание!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Lobe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

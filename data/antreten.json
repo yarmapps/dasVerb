@@ -48,7 +48,8 @@
       "er_sie_es": "tritt an",
       "wir": "treten an",
       "ihr": "tretet an",
-      "sie_Sie": "treten an"
+      "sie_Sie": "treten an",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "trat an",
@@ -57,14 +58,6 @@
       "wir": "traten an",
       "ihr": "tratet an",
       "sie_Sie": "traten an"
-    },
-    "perfekt": {
-      "ich": "bin angetreten",
-      "du": "bist angetreten",
-      "er_sie_es": "ist angetreten",
-      "wir": "sind angetreten",
-      "ihr": "seid angetreten",
-      "sie_Sie": "sind angetreten"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trete meine neue Arbeitsstelle am ersten Oktober an.",
       "translation": {
         "ru": "Я приступаю к новой работе первого октября.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meine neue Arbeitsstelle"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du trittst beim heutigen Wettkampf gegen starke Gegner an.",
       "translation": {
         "ru": "В сегодняшних соревнованиях ты выступаешь против сильных соперников.",
@@ -138,10 +134,11 @@
       "bracket_parts": [
         "trittst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Fußballmannschaft tritt hochmotiviert zum Endspiel an.",
       "translation": {
         "ru": "Футбольная команда выходит на финальный матч с высокой мотивацией.",
@@ -170,10 +167,11 @@
       "bracket_parts": [
         "tritt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir treten unsere lange Urlaubsreise morgen früh an.",
       "translation": {
         "ru": "Мы отправляемся в наше долгое путешествие в отпуск завтра утром.",
@@ -205,10 +203,11 @@
       ],
       "akkusativ_parts": [
         "unsere lange Urlaubsreise"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr tretet zur entscheidenden Prüfung pünktlich an.",
       "translation": {
         "ru": "Вы являетесь на решающий экзамен вовремя.",
@@ -237,10 +236,11 @@
       "bracket_parts": [
         "tretet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Soldaten traten damals pünktlich zum Appell an.",
       "translation": {
         "ru": "Солдаты тогда выстроились вовремя на построение.",
@@ -269,10 +269,11 @@
       "bracket_parts": [
         "traten",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Politiker ist sein neues Amt mit großem Elan angetreten.",
       "translation": {
         "ru": "Политик вступил в свою новую должность с большим воодушевлением.",
@@ -304,10 +305,11 @@
       ],
       "akkusativ_parts": [
         "sein neues Amt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Tritt deine Reise gut vorbereitet an!",
       "translation": {
         "ru": "Отправляйся в путешествие хорошо подготовленным!",
@@ -339,8 +341,7 @@
       ],
       "akkusativ_parts": [
         "deine Reise"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

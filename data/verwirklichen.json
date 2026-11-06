@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verwirklicht",
-    "preterite_third_singular": "verwirklichte",
-    "past_participle": "verwirklicht"
+    "infinitive": "verwirklichen",
+    "present_3sg": "verwirklicht",
+    "praeteritum_3sg": "verwirklichte",
+    "partizip_2": "verwirklicht"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "verwirklicht",
       "wir": "verwirklichen",
       "ihr": "verwirklicht",
-      "sie_Sie": "verwirklichen"
+      "sie_Sie": "verwirklichen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verwirklichte",
       "du": "verwirklichtest",
       "er_sie_es": "verwirklichte",
       "wir": "verwirklichten",
       "ihr": "verwirklichtet",
       "sie_Sie": "verwirklichten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verwirklicht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verwirkliche meinen lang gehegten Lebenstraum vom eigenen Café.",
       "translation": {
         "ru": "Я воплощаю в жизнь свою давнюю мечту о собственном кафе.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "verwirkliche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verwirklichst du deine beruflichen Pläne Schritt für Schritt?",
       "translation": {
         "ru": "Ты воплощаешь свои профессиональные планы шаг за шагом?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Verwirklichst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die junge Künstlerin verwirklicht ihre kreativen Ideen.",
       "translation": {
         "ru": "Молодая художница воплощает свои творческие идеи.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "verwirklicht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verwirklichen das große Bauprojekt im nächsten Jahr.",
       "translation": {
         "ru": "Мы реализуем крупный строительный проект в следующем году.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "verwirklichen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verwirklicht ihr eure Ziele mit Ausdauer und Fleiß?",
       "translation": {
         "ru": "Вы реализуете свои цели с упорством и усердием?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Verwirklicht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er verwirklichte seine Vision trotz vieler Widerstände.",
       "translation": {
         "ru": "Он осуществил свое видение, несмотря на многочисленные препятствия.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "verwirklichte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben alle ihre Vorhaben erfolgreich verwirklicht.",
       "translation": {
         "ru": "Они успешно воплотили в жизнь все свои намерения.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verwirklicht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verwirkliche deine Träume und glaube an dich!",
       "translation": {
         "ru": "Воплощай свои мечты в жизнь и верь в себя!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Verwirkliche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

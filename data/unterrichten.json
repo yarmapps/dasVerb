@@ -48,7 +48,8 @@
       "er_sie_es": "unterrichtet",
       "wir": "unterrichten",
       "ihr": "unterrichtet",
-      "sie_Sie": "unterrichten"
+      "sie_Sie": "unterrichten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "unterrichtete",
@@ -57,24 +58,18 @@
       "wir": "unterrichteten",
       "ihr": "unterrichtetet",
       "sie_Sie": "unterrichteten"
-    },
-    "perfekt": {
-      "ich": "habe unterrichtet",
-      "du": "hast unterrichtet",
-      "er_sie_es": "hat unterrichtet",
-      "wir": "haben unterrichtet",
-      "ihr": "habt unterrichtet",
-      "sie_Sie": "haben unterrichtet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich unterrichte seit vielen Jahren Deutsch an einer Sprachschule.",
       "translation": {
         "ru": "Я преподаю немецкий в языковой школе уже много лет.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "Deutsch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du unterrichtest die Kinder mit sehr viel Geduld.",
       "translation": {
         "ru": "Ты учишь детей с очень большим терпением.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die Kinder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Professor unterrichtet moderne Geschichte an der Universität.",
       "translation": {
         "ru": "Профессор преподает новейшую историю в университете.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "moderne Geschichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir unterrichten die neue Gruppe jeden Dienstag.",
       "translation": {
         "ru": "Мы ведем уроки у новой группы каждый вторник.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die neue Gruppe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr unterrichtet Mathematik an einem großen Gymnasium.",
       "translation": {
         "ru": "Вы преподаете математику в большой гимназии.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "Mathematik"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie unterrichteten damals an einer kleinen Landschule.",
       "translation": {
         "ru": "Они преподавали тогда в маленькой сельской школе.",
@@ -272,10 +272,11 @@
       },
       "bracket_parts": [
         "unterrichteten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Tante hat viele Generationen von Schülern unterrichtet.",
       "translation": {
         "ru": "Моя тетя обучила множество поколений учеников.",
@@ -307,10 +308,11 @@
       ],
       "akkusativ_parts": [
         "viele Generationen von Schülern"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Unterrichte die Klasse nach dem neuen Lehrplan!",
       "translation": {
         "ru": "Веди класс по новому учебному плану!",
@@ -341,8 +343,7 @@
       ],
       "akkusativ_parts": [
         "die Klasse"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

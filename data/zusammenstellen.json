@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zusammen",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stellt zusammen",
-    "preterite_third_singular": "stellte zusammen",
-    "past_participle": "zusammengestellt"
+    "infinitive": "zusammenstellen",
+    "present_3sg": "stellt zusammen",
+    "praeteritum_3sg": "stellte zusammen",
+    "partizip_2": "zusammengestellt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "stellt zusammen",
       "wir": "stellen zusammen",
       "ihr": "stellt zusammen",
-      "sie_Sie": "stellen zusammen"
+      "sie_Sie": "stellen zusammen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stellte zusammen",
       "du": "stelltest zusammen",
       "er_sie_es": "stellte zusammen",
       "wir": "stellten zusammen",
       "ihr": "stelltet zusammen",
       "sie_Sie": "stellten zusammen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zusammengestellt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stelle eine Liste der wichtigsten Vokabeln für die Prüfung zusammen.",
       "translation": {
         "ru": "Я составляю список важнейших слов для экзамена.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "stelle",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stellst du das Team für das anstehende Softwareprojekt zusammen?",
       "translation": {
         "ru": "Ты собираешь команду для предстоящего программного проекта?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Stellst",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch stellt ein erlesenes Vier-Gänge-Menü für die Gäste zusammen.",
       "translation": {
         "ru": "Шеф-повар составляет изысканное меню из четырех блюд для гостей.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "stellt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen ein individuelles Reisepaket für unseren Urlaub zusammen.",
       "translation": {
         "ru": "Мы формируем индивидуальный туристический пакет для нашего отпуска.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "stellen",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stellt ihr alle erforderlichen Dokumente für den Antrag zusammen?",
       "translation": {
         "ru": "Вы собираете все необходимые документы для подачи заявки?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Stellt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Verband stellte ein umfangreiches Informationspaket zusammen.",
       "translation": {
         "ru": "Ассоциация подготовила обширный информационный пакет.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "stellte",
         "zusammen"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ein wundervolles Fotoalbum zur Erinnerung zusammengestellt.",
       "translation": {
         "ru": "Она составила замечательный фотоальбом на память.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zusammengestellt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stelle bitte die Unterlagen in der richtigen Reihenfolge zusammen!",
       "translation": {
         "ru": "Собери, пожалуйста, документы в правильном порядке!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Stelle",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

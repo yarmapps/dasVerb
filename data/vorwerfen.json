@@ -58,24 +58,18 @@
       "wir": "warfen vor",
       "ihr": "warft vor",
       "sie_Sie": "warfen vor"
-    },
-    "perfekt": {
-      "ich": "habe vorgeworfen",
-      "du": "hast vorgeworfen",
-      "er_sie_es": "hat vorgeworfen",
-      "wir": "haben vorgeworfen",
-      "ihr": "habt vorgeworfen",
-      "sie_Sie": "haben vorgeworfen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "Dativ",
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich werfe dir deine kleine Unpünktlichkeit gar nicht vor.",
       "translation": {
         "ru": "Я вовсе не упрекаю тебя за небольшую непунктуальность.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "werfe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wirfst du deinen Eltern ihre strenge Erziehung vor?",
       "translation": {
         "ru": "Ты винишь родителей в их строгом воспитании?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Wirfst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Staatsanwaltschaft wirft dem Angeklagten schweren Betrug vor.",
       "translation": {
         "ru": "Прокуратура вменяет обвиняемому тяжкое мошенничество.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "wirft",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir werfen uns im Streit keine bösen Beleidigungen vor.",
       "translation": {
         "ru": "Мы не бросаем друг другу злых оскорблений в споре.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "werfen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr werft dem Team mangelnden Einsatz vor.",
       "translation": {
         "ru": "Вы упрекаете команду в недостаточной самоотдаче.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "werft",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Trainer warf den Spielern damals grobe Fehler vor.",
       "translation": {
         "ru": "Тренер тогда поставил игрокам в упрек грубые ошибки.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "warf",
         "vor"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat ihm seine ehrliche Meinung jemals vorgeworfen.",
       "translation": {
         "ru": "Никто никогда не ставил ему в вину его честное мнение.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgeworfen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wirf anderen nicht deine eigenen Fehler vor!",
       "translation": {
         "ru": "Не упрекай других в своих собственных ошибках!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Wirf",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

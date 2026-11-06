@@ -48,7 +48,8 @@
       "er_sie_es": "trägt sich ein",
       "wir": "tragen uns ein",
       "ihr": "tragt euch ein",
-      "sie_Sie": "tragen sich ein"
+      "sie_Sie": "tragen sich ein",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "trug mich ein",
@@ -57,24 +58,18 @@
       "wir": "trugen uns ein",
       "ihr": "trugt euch ein",
       "sie_Sie": "trugen sich ein"
-    },
-    "perfekt": {
-      "ich": "habe mich eingetragen",
-      "du": "hast dich eingetragen",
-      "er_sie_es": "hat sich eingetragen",
-      "wir": "haben uns eingetragen",
-      "ihr": "habt euch eingetragen",
-      "sie_Sie": "haben sich eingetragen"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trage mich gleich in die Liste für den Sprachkurs ein.",
       "translation": {
         "ru": "Я сейчас же записываюсь в список на языковой курс.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "trage",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du trägst dich freiwillig für den Wochenenddienst ein.",
       "translation": {
         "ru": "Ты добровольно записываешься на дежурство в выходные.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "trägst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der neue Schüler trägt sich in den Sportverein ein.",
       "translation": {
         "ru": "Новый ученик записывается в спортивный клуб.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "trägt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tragen uns für den beliebten Ausflug am Samstag ein.",
       "translation": {
         "ru": "Мы записываемся на популярную экскурсию в субботу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "tragen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr tragt euch pünktlich im digitalen Gästebuch ein.",
       "translation": {
         "ru": "Вы вовремя отмечаетесь в цифровой гостевой книге.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "tragt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie trugen sich damals alle in die Spenderliste ein.",
       "translation": {
         "ru": "Они тогда все записались в список доноров.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "trugen",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Kollege hat sich schon für das Seminar eingetragen.",
       "translation": {
         "ru": "Мой коллега уже записался на этот семинар.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "eingetragen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Trage dich bitte vor Ablauf der Frist online ein!",
       "translation": {
         "ru": "Запишись онлайн до истечения срока, пожалуйста!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Trage",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

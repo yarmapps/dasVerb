@@ -48,7 +48,8 @@
       "er_sie_es": "erledigt",
       "wir": "erledigen",
       "ihr": "erledigt",
-      "sie_Sie": "erledigen"
+      "sie_Sie": "erledigen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erledigte",
@@ -57,14 +58,6 @@
       "wir": "erledigten",
       "ihr": "erledigtet",
       "sie_Sie": "erledigten"
-    },
-    "perfekt": {
-      "ich": "habe erledigt",
-      "du": "hast erledigt",
-      "er_sie_es": "hat erledigt",
-      "wir": "haben erledigt",
-      "ihr": "habt erledigt",
-      "sie_Sie": "haben erledigt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erledige alle Einkäufe für die Woche am Samstag.",
       "translation": {
         "ru": "Я делаю все покупки на неделю в субботу.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "alle Einkäufe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erledigst deine Hausaufgaben immer sehr zügig.",
       "translation": {
         "ru": "Ты всегда очень быстро делаешь домашние задания.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine Hausaufgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Sachbearbeiter erledigt den Antrag noch heute.",
       "translation": {
         "ru": "Сотрудник обработает заявление еще сегодня.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den Antrag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erledigen die anfallenden Formalitäten im Rathaus.",
       "translation": {
         "ru": "Мы улаживаем необходимые формальности в ратуше.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die anfallenden Formalitäten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erledigt eure täglichen Aufgaben mit großer Sorgfalt.",
       "translation": {
         "ru": "Вы выполняете свои ежедневные задачи с большой тщательностью.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure täglichen Aufgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erledigten damals die schwere Arbeit ohne fremde Hilfe.",
       "translation": {
         "ru": "Они тогда выполнили тяжелую работу без посторонней помощи.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die schwere Arbeit"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe die dringende Überweisung bereits online erledigt.",
       "translation": {
         "ru": "Я уже сделал срочный перевод онлайн.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die dringende Überweisung"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erledige diese dringende Sache bitte so schnell wie möglich!",
       "translation": {
         "ru": "Уладь это срочное дело как можно скорее, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "diese dringende Sache"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "findet heraus",
       "wir": "finden heraus",
       "ihr": "findet heraus",
-      "sie_Sie": "finden heraus"
+      "sie_Sie": "finden heraus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "fand heraus",
@@ -57,24 +58,18 @@
       "wir": "fanden heraus",
       "ihr": "fandet heraus",
       "sie_Sie": "fanden heraus"
-    },
-    "perfekt": {
-      "ich": "habe herausgefunden",
-      "du": "hast herausgefunden",
-      "er_sie_es": "hat herausgefunden",
-      "wir": "haben herausgefunden",
-      "ihr": "habt herausgefunden",
-      "sie_Sie": "haben herausgefunden"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich finde die genaue Adresse im Internet heraus.",
       "translation": {
         "ru": "Я выясняю точный адрес в интернете.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "finde",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Findest du die wahre Ursache für das Problem heraus?",
       "translation": {
         "ru": "Ты выяснишь истинную причину проблемы?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Findest",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Detektiv findet wichtige Hinweise heraus.",
       "translation": {
         "ru": "Детектив обнаруживает важные улики.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "findet",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir finden bald die beste Lösung für die Aufgabe heraus.",
       "translation": {
         "ru": "Мы скоро выясним лучшее решение для задачи.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "finden",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr findet die Antwort auf die schwere Frage heraus.",
       "translation": {
         "ru": "Вы находите ответ на сложный вопрос.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "findet",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Forscher fanden damals die geheime Botschaft heraus.",
       "translation": {
         "ru": "Исследователи тогда расшифровали и узнали тайное послание.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "fanden",
         "heraus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe die Wahrheit über den Vorfall herausgefunden.",
       "translation": {
         "ru": "Я выяснил правду об этом происшествии.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "habe",
         "herausgefunden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Finde bitte die Abfahrtszeit des Zuges heraus!",
       "translation": {
         "ru": "Выясни, пожалуйста, время отправления поезда!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Finde",
         "heraus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

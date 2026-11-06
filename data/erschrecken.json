@@ -48,7 +48,8 @@
       "er_sie_es": "erschrickt",
       "wir": "erschrecken",
       "ihr": "erschreckt",
-      "sie_Sie": "erschrecken"
+      "sie_Sie": "erschrecken",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "erschrak",
@@ -57,24 +58,18 @@
       "wir": "erschraken",
       "ihr": "erschrakt",
       "sie_Sie": "erschraken"
-    },
-    "perfekt": {
-      "ich": "bin erschrocken",
-      "du": "bist erschrocken",
-      "er_sie_es": "ist erschrocken",
-      "wir": "sind erschrocken",
-      "ihr": "seid erschrocken",
-      "sie_Sie": "sind erschrocken"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erschrecke immer bei plötzlichem Lärm.",
       "translation": {
         "ru": "Я всегда пугаюсь внезапного шума.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erschrecke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erschrickst jedes Mal vor der kleinen Maus.",
       "translation": {
         "ru": "Ты каждый раз пугаешься маленькой мышки.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "erschrickst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind erschrickt vor dem großen Hund.",
       "translation": {
         "ru": "Маленький ребенок пугается большой собаки.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erschrickt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erschrecken bei jedem lauten Donnerschlag.",
       "translation": {
         "ru": "Мы пугаемся каждого громкого удара грома.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erschrecken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erschreckt über jede unerwartete Nachricht.",
       "translation": {
         "ru": "Вы пугаетесь любой неожиданной новости.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erschreckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erschraken über das dumpfe Geräusch im Keller.",
       "translation": {
         "ru": "Они испугались глухого звука в подвале.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erschraken"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Wanderer ist vor der Schlange im Wald tief erschrocken.",
       "translation": {
         "ru": "Путник сильно испугался змеи в лесу.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "erschrocken"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erschrick nicht so heftig vor diesem kleinen Schatten!",
       "translation": {
         "ru": "Не пугайся так сильно этой маленькой тени!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erschrick"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

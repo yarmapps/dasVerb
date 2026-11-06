@@ -48,7 +48,8 @@
       "er_sie_es": "lehnt",
       "wir": "lehnen",
       "ihr": "lehnt",
-      "sie_Sie": "lehnen"
+      "sie_Sie": "lehnen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "lehnte",
@@ -57,24 +58,18 @@
       "wir": "lehnten",
       "ihr": "lehntet",
       "sie_Sie": "lehnten"
-    },
-    "perfekt": {
-      "ich": "habe gelehnt",
-      "du": "hast gelehnt",
-      "er_sie_es": "hat gelehnt",
-      "wir": "haben gelehnt",
-      "ihr": "habt gelehnt",
-      "sie_Sie": "haben gelehnt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "an",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lehne mein Fahrrad an die Hauswand.",
       "translation": {
         "ru": "Я прислоняю велосипед к стене дома.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "lehne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lehnst du die Leiter vorsichtig an den Baum?",
       "translation": {
         "ru": "Ты осторожно прислоняешь лестницу к дереву?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Lehnst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er lehnt sich entspannt an das Geländer.",
       "translation": {
         "ru": "Он расслабленно опирается на перила.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "lehnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lehnen die Holzbretter an die Garagenwand.",
       "translation": {
         "ru": "Мы прислоняем деревянные доски к стене гаража.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "lehnen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr lehnt euch weit aus dem Fenster.",
       "translation": {
         "ru": "Вы сильно высовываетесь из окна.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "lehnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Wanderer lehnte damals seinen Stock an die Bank.",
       "translation": {
         "ru": "Путник тогда прислонил свою палку к скамейке.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "lehnte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat die Gitarre sicher in die Ecke gelehnt.",
       "translation": {
         "ru": "Она надежно прислонила гитару в углу.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gelehnt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lehne dich bitte nicht an die nasse Wand!",
       "translation": {
         "ru": "Не прислоняйся, пожалуйста, к мокрой стене!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Lehne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

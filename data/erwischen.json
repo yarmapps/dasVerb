@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erwischt",
-    "preterite_third_singular": "erwischte",
-    "past_participle": "erwischt"
+    "infinitive": "erwischen",
+    "present_3sg": "erwischt",
+    "praeteritum_3sg": "erwischte",
+    "partizip_2": "erwischt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "erwischt",
       "wir": "erwischen",
       "ihr": "erwischt",
-      "sie_Sie": "erwischen"
+      "sie_Sie": "erwischen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erwischte",
       "du": "erwischtest",
       "er_sie_es": "erwischte",
       "wir": "erwischten",
       "ihr": "erwischtet",
       "sie_Sie": "erwischten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erwischt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erwische heute hoffentlich noch den letzten Bus.",
       "translation": {
         "ru": "Я надеюсь успеть сегодня еще на последний автобус.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "erwische"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erwischst du den Zug nach München noch rechtzeitig?",
       "translation": {
         "ru": "Ты успеваешь на поезд в Мюнхен вовремя?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Erwischst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei erwischt den Dieb auf frischer Tat.",
       "translation": {
         "ru": "Полиция ловит вора с поличным.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "erwischt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erwischen den Dieb beim Verlassen des Ladens.",
       "translation": {
         "ru": "Мы ловим вора при выходе из магазина.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "erwischen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erwischt ihr den fliegenden Ball mit einer Hand?",
       "translation": {
         "ru": "Вы ловите летящий мяч одной рукой?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Erwischt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Lehrer erwischte den Schüler beim Spicken.",
       "translation": {
         "ru": "Учитель поймал ученика со шпаргалкой.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "erwischte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Eine schwere Grippe hat mich letzte Woche erwischt.",
       "translation": {
         "ru": "Тяжелый грипп подкосил меня на прошлой неделе.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erwischt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lauf schnell, damit du die U-Bahn noch erwischst!",
       "translation": {
         "ru": "Беги скорее, чтобы успеть на метро!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "erwischst"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

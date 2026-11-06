@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "konfrontiert",
-    "preterite_third_singular": "konfrontierte",
-    "past_participle": "konfrontiert"
+    "infinitive": "konfrontieren",
+    "present_3sg": "konfrontiert",
+    "praeteritum_3sg": "konfrontierte",
+    "partizip_2": "konfrontiert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "konfrontiert",
       "wir": "konfrontieren",
       "ihr": "konfrontiert",
-      "sie_Sie": "konfrontieren"
+      "sie_Sie": "konfrontieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "konfrontierte",
       "du": "konfrontiertest",
       "er_sie_es": "konfrontierte",
       "wir": "konfrontierten",
       "ihr": "konfrontiertet",
       "sie_Sie": "konfrontierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "konfrontiert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich konfrontiere den Kollegen sachlich mit den Tatsachen.",
       "translation": {
         "ru": "Я объективно ставлю коллегу перед фактами.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "konfrontiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Konfrontierst du dich mutig mit deinen eigenen Ängsten?",
       "translation": {
         "ru": "Ты смело встречаешь лицом к лицу свои страхи?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Konfrontierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Staatsanwalt konfrontiert den Zeugen mit widersprüchlichen Aussagen.",
       "translation": {
         "ru": "Прокурор сталкивает свидетеля с противоречивыми показаниями.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "konfrontiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir konfrontieren das Unternehmen mit unserer Kritik.",
       "translation": {
         "ru": "Мы предъявляем предприятию нашу критику.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "konfrontieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Konfrontiert ihr die Geschäftsführung mit den Problemen?",
       "translation": {
         "ru": "Вы ставите руководство перед проблемами?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Konfrontiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Journalistin konfrontierte den Politiker mit heiklen Fragen.",
       "translation": {
         "ru": "Журналистка столкнула политика с щекотливыми вопросами.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "konfrontierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben den Verdächtigen direkt mit den Beweisen konfrontiert.",
       "translation": {
         "ru": "Они напрямую столкнули подозреваемого с доказательствами.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "konfrontiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Konfrontiere Probleme offen und weiche ihnen nicht aus!",
       "translation": {
         "ru": "Встречай проблемы открыто и не уклоняйся от них!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Konfrontiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

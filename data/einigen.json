@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "einigt",
-    "preterite_third_singular": "einigte",
-    "past_participle": "geeinigt"
+    "infinitive": "einigen",
+    "present_3sg": "einigt",
+    "praeteritum_3sg": "einigte",
+    "partizip_2": "geeinigt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "einigt",
       "wir": "einigen",
       "ihr": "einigt",
-      "sie_Sie": "einigen"
+      "sie_Sie": "einigen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "einigte",
       "du": "einigtest",
       "er_sie_es": "einigte",
       "wir": "einigten",
       "ihr": "einigtet",
       "sie_Sie": "einigten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "geeinigt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich einige die beiden zerstrittenen Gruppen im Verein.",
       "translation": {
         "ru": "Я примиряю две поссорившиеся группы в клубе.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "einige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du einigst die zerstrittenen Nachbarn mit viel Geduld.",
       "translation": {
         "ru": "Ты миришь поссорившихся соседей с большим терпением.",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "einigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der neue Leiter einigt das Team nach der Krise.",
       "translation": {
         "ru": "Новый руководитель сплачивает команду после кризиса.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "einigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir einigen die verschiedenen Meinungen zu einem Kompromiss.",
       "translation": {
         "ru": "Мы объединяем разные мнения в компромисс.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "einigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr einigt das Volk in schwierigen Zeiten.",
       "translation": {
         "ru": "Вы сплачиваете народ в трудные времена.",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "einigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Präsidentin einigte die gegnerischen Parteien am runden Tisch.",
       "translation": {
         "ru": "Президент сплотила враждующие партии за круглым столом.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "einigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das gemeinsame Ziel hat die Mitglieder fest geeinigt.",
       "translation": {
         "ru": "Общая цель крепко сплотила участников.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geeinigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Einige die Gemeinschaft durch faire Entscheidungen!",
       "translation": {
         "ru": "Сплоти сообщество справедливыми решениями!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Einige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

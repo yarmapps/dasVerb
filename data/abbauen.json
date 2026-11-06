@@ -48,7 +48,8 @@
       "er_sie_es": "baut ab",
       "wir": "bauen ab",
       "ihr": "baut ab",
-      "sie_Sie": "bauen ab"
+      "sie_Sie": "bauen ab",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "baute ab",
@@ -57,24 +58,18 @@
       "wir": "bauten ab",
       "ihr": "bautet ab",
       "sie_Sie": "bauten ab"
-    },
-    "perfekt": {
-      "ich": "habe abgebaut",
-      "du": "hast abgebaut",
-      "er_sie_es": "hat abgebaut",
-      "wir": "haben abgebaut",
-      "ihr": "habt abgebaut",
-      "sie_Sie": "haben abgebaut"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich baue meinen Stress durch Sport am Abend ab.",
       "translation": {
         "ru": "Я снимаю стресс вечерними занятиями спортом.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "baue",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Baust du das Zelt nach dem Urlaub sofort ab?",
       "translation": {
         "ru": "Ты сразу разберешь палатку после отпуска?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Baust",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Betrieb baut wegen der Krise Stellen ab.",
       "translation": {
         "ru": "Предприятие из-за кризиса сокращает рабочие места.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "baut",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bauen die Bühne nach dem Konzert gemeinsam ab.",
       "translation": {
         "ru": "Мы разбираем сцену после концерта вместе.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "bauen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr baut Überstunden vor dem Urlaub ab.",
       "translation": {
         "ru": "Вы отрабатываете сверхурочные перед отпуском.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "baut",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Bergleute bauten damals viel Kohle in der Mine ab.",
       "translation": {
         "ru": "Шахтеры тогда добывали много угля в шахте.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "bauten",
         "ab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die alten Möbel schnell abgebaut.",
       "translation": {
         "ru": "Они быстро разобрали старую мебель.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgebaut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bau das Gerüst vorsichtig ab!",
       "translation": {
         "ru": "Разбирай строительные леса осторожно!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Bau",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

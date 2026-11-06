@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "fest",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "nimmt fest",
-    "preterite_third_singular": "nahm fest",
-    "past_participle": "festgenommen"
+    "infinitive": "festnehmen",
+    "present_3sg": "nimmt fest",
+    "praeteritum_3sg": "nahm fest",
+    "partizip_2": "festgenommen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "nimmt fest",
       "wir": "nehmen fest",
       "ihr": "nehmt fest",
-      "sie_Sie": "nehmen fest"
+      "sie_Sie": "nehmen fest",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "nahm fest",
       "du": "nahmst fest",
       "er_sie_es": "nahm fest",
       "wir": "nahmen fest",
       "ihr": "nahmt fest",
       "sie_Sie": "nahmen fest"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "festgenommen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich nehme als Polizist den flüchtigen Tatverdächtigen vorläufig fest.",
       "translation": {
         "ru": "Я как полицейский предварительно задерживаю скрывающегося подозреваемого.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "nehme",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Nimmst du den Einbrecher auf frischer Tat fest?",
       "translation": {
         "ru": "Ты задерживаешь грабителя на месте преступления?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Nimmst",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Spezialeinheit nimmt den gesuchten Kriminellen am Flughafen fest.",
       "translation": {
         "ru": "Спецназ задерживает разыскиваемого преступника в аэропорту.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "nimmt",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir nehmen verdächtige Personen zur Überprüfung ihrer Identität fest.",
       "translation": {
         "ru": "Мы задерживаем подозрительных лиц для проверки их личности.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "nehmen",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Nehmt ihr den mutmaßlichen Täter noch am Tatort fest?",
       "translation": {
         "ru": "Вы задерживаете предполагаемого преступника прямо на месте преступления?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Nehmt",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei nahm die Verdächtigen nach intensiver Fahndung fest.",
       "translation": {
         "ru": "Полиция задержала подозреваемых после интенсивного розыска.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "nahm",
         "fest"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Beamten haben den gesuchten Drogendealer gestern Abend festgenommen.",
       "translation": {
         "ru": "Сотрудники вчера вечером задержали разыскиваемого наркодилера.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "festgenommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Nimm den Verdächtigen unverzüglich und vorsichtig fest!",
       "translation": {
         "ru": "Задержи подозреваемого немедленно и осторожно!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Nimm",
         "fest"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

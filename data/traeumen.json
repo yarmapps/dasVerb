@@ -48,7 +48,8 @@
       "er_sie_es": "träumt",
       "wir": "träumen",
       "ihr": "träumt",
-      "sie_Sie": "träumen"
+      "sie_Sie": "träumen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "träumte",
@@ -57,14 +58,6 @@
       "wir": "träumten",
       "ihr": "träumtet",
       "sie_Sie": "träumten"
-    },
-    "perfekt": {
-      "ich": "habe geträumt",
-      "du": "hast geträumt",
-      "er_sie_es": "hat geträumt",
-      "wir": "haben geträumt",
-      "ihr": "habt geträumt",
-      "sie_Sie": "haben geträumt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich träume oft von einer langen Reise um die Welt.",
       "translation": {
         "ru": "Я часто мечтаю о долгом кругосветном путешествии.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "träume"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du träumst am hellichten Tag mit offenen Augen.",
       "translation": {
         "ru": "Ты мечтаешь среди бела дня с открытыми глазами.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "träumst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind träumt friedlich in seinem Bettchen.",
       "translation": {
         "ru": "Маленький ребенок мирно видит сны в своей кроватке.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "träumt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir träumen von einem gemütlichen Haus im Grünen.",
       "translation": {
         "ru": "Мы мечтаем об уютном доме на природе.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "träumen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr träumt schon seit Wochen vom nächsten Sommerurlaub.",
       "translation": {
         "ru": "Вы уже несколько недель мечтаете о следующем летнем отпуске.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "träumt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie träumten damals von einer besseren und gerechteren Welt.",
       "translation": {
         "ru": "Они мечтали тогда о лучшем и более справедливом мире.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "träumten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe heute Nacht etwas sehr Seltsames geträumt.",
       "translation": {
         "ru": "Мне сегодня ночью приснилось нечто очень странное.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "habe",
         "geträumt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Träume nicht nur, sondern verwirkliche deine Ziele!",
       "translation": {
         "ru": "Не просто мечтай, а воплощай свои цели!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Träume"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

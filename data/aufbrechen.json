@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bricht auf",
-    "preterite_third_singular": "brach auf",
-    "past_participle": "aufgebrochen"
+    "infinitive": "aufbrechen",
+    "present_3sg": "bricht auf",
+    "praeteritum_3sg": "brach auf",
+    "partizip_2": "aufgebrochen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "bricht auf",
       "wir": "brechen auf",
       "ihr": "brecht auf",
-      "sie_Sie": "brechen auf"
+      "sie_Sie": "brechen auf",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brach auf",
       "du": "brachst auf",
       "er_sie_es": "brach auf",
       "wir": "brachen auf",
       "ihr": "bracht auf",
       "sie_Sie": "brachen auf"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "aufgebrochen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich breche früh am Morgen zur langen Wanderung auf.",
       "translation": {
         "ru": "Я отправляюсь рано утром в долгий поход.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "breche",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Brichst du heute noch nach Berlin auf?",
       "translation": {
         "ru": "Ты отправляешься сегодня в Берлин?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Brichst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Reisegruppe bricht pünктlich um sechs Uhr auf.",
       "translation": {
         "ru": "Туристическая группа отправляется ровно в шесть часов.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "bricht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir brechen gleich zu unserem nächsten Ziel auf.",
       "translation": {
         "ru": "Мы сейчас отправляемся к нашей следующей цели.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "brechen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Wann brecht ihr zur Expedition auf?",
       "translation": {
         "ru": "Когда вы отправляетесь в экспедицию?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "brecht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wanderer brachen noch vor Sonnenaufgang auf.",
       "translation": {
         "ru": "Путники отправились еще до восхода солнца.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "brachen",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie sind vor zwei Stunden in den Urlaub aufgebrochen.",
       "translation": {
         "ru": "Они отправились в отпуск два часа назад.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "aufgebrochen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brich rechtzeitig auf, damit du den Zug nicht verpasst!",
       "translation": {
         "ru": "Отправляйся вовремя, чтобы не опоздать на поезд!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Brich",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

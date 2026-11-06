@@ -48,7 +48,8 @@
       "er_sie_es": "führt aus",
       "wir": "führen aus",
       "ihr": "führt aus",
-      "sie_Sie": "führen aus"
+      "sie_Sie": "führen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "führte aus",
@@ -57,24 +58,18 @@
       "wir": "führten aus",
       "ihr": "führtet aus",
       "sie_Sie": "führten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgeführt",
-      "du": "hast ausgeführt",
-      "er_sie_es": "hat ausgeführt",
-      "wir": "haben ausgeführt",
-      "ihr": "habt ausgeführt",
-      "sie_Sie": "haben ausgeführt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich führe jeden Auftrag meines Kunden gewissenhaft aus.",
       "translation": {
         "ru": "Я добросовестно выполняю каждый заказ своего клиента.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "jeden Auftrag meines Kunden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du führst den kleinen Hund am Abend im Park aus.",
       "translation": {
         "ru": "Ты выгуливаешь маленькую собаку вечером в парке.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "den kleinen Hund"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Computer führt das anspruchsvolle Programm fehlerfrei aus.",
       "translation": {
         "ru": "Компьютер безошибочно выполняет сложную программу.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "das anspruchsvolle Programm"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir führen hochwertige Maschinen in viele Länder aus.",
       "translation": {
         "ru": "Мы экспортируем высококачественные станки во многие страны.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "hochwertige Maschinen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr führt alle Anweisungen des Trainers präzise aus.",
       "translation": {
         "ru": "Вы точно выполняете все указания тренера.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "alle Anweisungen des Trainers"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie führten damals den schwierigen Bauplan termingerecht aus.",
       "translation": {
         "ru": "Они тогда выполнили трудный план строительства в срок.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "den schwierigen Bauplan"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Handwerker hat die anfallende Reparatur fachgerecht ausgeführt.",
       "translation": {
         "ru": "Мастер профессионально выполнил необходимый ремонт.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die anfallende Reparatur"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Führe den Befehl sofort ohne Verzögerung aus!",
       "translation": {
         "ru": "Выполни команду немедленно без задержки!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "den Befehl"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

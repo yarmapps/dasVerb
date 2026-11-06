@@ -48,7 +48,8 @@
       "er_sie_es": "rückt",
       "wir": "rücken",
       "ihr": "rückt",
-      "sie_Sie": "rücken"
+      "sie_Sie": "rücken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "rückte",
@@ -57,24 +58,18 @@
       "wir": "rückten",
       "ihr": "rücktet",
       "sie_Sie": "rückten"
-    },
-    "perfekt": {
-      "ich": "habe gerückt",
-      "du": "hast gerückt",
-      "er_sie_es": "hat gerückt",
-      "wir": "haben gerückt",
-      "ihr": "habt gerückt",
-      "sie_Sie": "haben gerückt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rücke den bequemen Sessel näher ans Fenster.",
       "translation": {
         "ru": "Я придвигаю удобное кресло ближе к окну.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "den bequemen Sessel"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du rückst deinen Stuhl an den großen Tisch heran.",
       "translation": {
         "ru": "Ты придвигаешь свой стул к большому столу.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen Stuhl"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Redner rückt das Thema in den Mittelpunkt.",
       "translation": {
         "ru": "Оратор ставит тему в центр внимания.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "das Thema"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rücken die schweren Schränke an die Wand.",
       "translation": {
         "ru": "Мы придвигаем тяжелые шкафы к стене.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die schweren Schränke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr rückt eure Gläser zum Anstoßen zusammen.",
       "translation": {
         "ru": "Вы сдвигаете свои бокалы, чтобы чокнуться.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Gläser"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie rückten damals die Möbel im Wohnzimmer um.",
       "translation": {
         "ru": "Они тогда переставляли мебель в гостиной.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Möbel"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Handwerker hat das Sofa vorsichtig zur Seite gerückt.",
       "translation": {
         "ru": "Мастер осторожно сдвинул диван в сторону.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das Sofa"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rücke den Teller bitte etwas weiter nach rechts!",
       "translation": {
         "ru": "Подвинь тарелку пожалуйста чуть правее!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den Teller"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

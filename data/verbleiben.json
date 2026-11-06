@@ -48,7 +48,8 @@
       "er_sie_es": "verbleibt",
       "wir": "verbleiben",
       "ihr": "verbleibt",
-      "sie_Sie": "verbleiben"
+      "sie_Sie": "verbleiben",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verblieb",
@@ -57,14 +58,6 @@
       "wir": "verblieben",
       "ihr": "verbliebt",
       "sie_Sie": "verblieben"
-    },
-    "perfekt": {
-      "ich": "bin verblieben",
-      "du": "bist verblieben",
-      "er_sie_es": "ist verblieben",
-      "wir": "sind verblieben",
-      "ihr": "seid verblieben",
-      "sie_Sie": "sind verblieben"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verbleibe mit freundlichen Grüßen bis zu unserem nächsten Treffen.",
       "translation": {
         "ru": "Я остаюсь с наилучшими пожеланиями до нашей следующей встречи.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verbleibe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verbleibst du bei deiner ursprünglichen Meinung?",
       "translation": {
         "ru": "Ты остаешься при своем первоначальном мнении?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Verbleibst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Nur noch wenig Zeit verbleibt für die Vorbereitung.",
       "translation": {
         "ru": "Остается лишь мало времени на подготовку.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verbleibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verbleiben so, wie wir es besprochen haben.",
       "translation": {
         "ru": "Мы договариваемся так, как обсудили.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verbleiben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verbleibt bis Ende des Jahres im Amt.",
       "translation": {
         "ru": "Вы остаетесь на должности до конца года.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verbleibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Restbetrag verblieb damals auf dem Sparkonto.",
       "translation": {
         "ru": "Остаток суммы тогда остался на сберегательном счете.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verblieb"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wie seid ihr bei der gestrigen Besprechung verblieben?",
       "translation": {
         "ru": "О чем вы в итоге договорились на вчерашнем совещании?",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "seid",
         "verblieben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verbleibe bitte standhaft bei deinen Grundsätzen!",
       "translation": {
         "ru": "Оставайся, пожалуйста, стойким в своих принципах!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verbleibe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

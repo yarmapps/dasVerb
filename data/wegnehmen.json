@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "weg",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "nimmt weg",
-    "preterite_third_singular": "nahm weg",
-    "past_participle": "weggenommen"
+    "infinitive": "wegnehmen",
+    "present_3sg": "nimmt weg",
+    "praeteritum_3sg": "nahm weg",
+    "partizip_2": "weggenommen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "nimmt weg",
       "wir": "nehmen weg",
       "ihr": "nehmt weg",
-      "sie_Sie": "nehmen weg"
+      "sie_Sie": "nehmen weg",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "nahm weg",
       "du": "nahmst weg",
       "er_sie_es": "nahm weg",
       "wir": "nahmen weg",
       "ihr": "nahmt weg",
       "sie_Sie": "nahmen weg"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "weggenommen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich nehme dem kleinen Kind das spitze Messer zur Sicherheit sofort weg.",
       "translation": {
         "ru": "В целях безопасности я немедленно забираю у маленького ребенка острый нож.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "nehme",
         "weg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Nimmst du deinem Bruder beim Spielen schon wieder das Spielzeug weg?",
       "translation": {
         "ru": "Ты опять отбираешь у брата игрушку во время игры?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Nimmst",
         "weg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das große Sofa nimmt im kleinen Wohnzimmer leider zu viel Platz weg.",
       "translation": {
         "ru": "Большой диван в маленькой гостиной, к сожалению, отнимает слишком много места.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "nimmt",
         "weg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir nehmen niemandem unberechtigt seine Rechte oder sein Eigentum weg.",
       "translation": {
         "ru": "Мы ни у кого не отбираем незаконно права или собственность.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "nehmen",
         "weg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Nehmt ihr den Schülern bei der Prüfung die unerlaubten Spickzettel weg?",
       "translation": {
         "ru": "Забираете ли вы у учеников на экзамене недозволенные шпаргалки?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Nehmt",
         "weg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Dieb nahm der alten Dame auf der Straße die Handtasche weg.",
       "translation": {
         "ru": "Вор отобрал на улице сумочку у пожилой дамы.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "nahm",
         "weg"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Jemand hat mir mein Fahrrad vor dem Supermarkt einfach weggenommen.",
       "translation": {
         "ru": "Кто-то просто забрал (украл) мой велосипед перед супермаркетом.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "weggenommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Nimm den Kindern nicht ihre Unbeschwertheit und Spielfreude weg!",
       "translation": {
         "ru": "Не отнимай у детей их беззаботность и радость игры!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Nimm",
         "weg"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "geht über",
       "wir": "gehen über",
       "ihr": "geht über",
-      "sie_Sie": "gehen über"
+      "sie_Sie": "gehen über",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging über",
@@ -57,14 +58,6 @@
       "wir": "gingen über",
       "ihr": "gingt über",
       "sie_Sie": "gingen über"
-    },
-    "perfekt": {
-      "ich": "bin übergegangen",
-      "du": "bist übergegangen",
-      "er_sie_es": "ist übergegangen",
-      "wir": "sind übergegangen",
-      "ihr": "seid übergegangen",
-      "sie_Sie": "sind übergegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe nun zum nächsten Punkt der Tagesordnung über.",
       "translation": {
         "ru": "Я теперь перехожу к следующему пункту повестки дня.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "über"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du nach der Einleitung direkt zu den Beispielen über?",
       "translation": {
         "ru": "Ты после введения перейдешь прямо к примерам?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "über"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Eigentum geht nach der Zahlung auf den Käufer über.",
       "translation": {
         "ru": "Собственность переходит к покупателю после оплаты.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "über"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen zur praktischen Übung über.",
       "translation": {
         "ru": "Мы переходим к практическому упражнению.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "über"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht nahtlos in die nächste Phase des Projekts über.",
       "translation": {
         "ru": "Вы плавно переходите в следующую фазу проекта.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "über"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Regen ging damals plötzlich in Schnee über.",
       "translation": {
         "ru": "Дождь тогда внезапно перешел в снег.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "über"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Unternehmen ist in den Besitz der Familie übergegangen.",
       "translation": {
         "ru": "Предприятие перешло во владение семьи.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "übergegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh bitte ohne lange Pause zum nächsten Thema über!",
       "translation": {
         "ru": "Переходи, пожалуйста, без долгой паузы к следующей теме!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "über"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "hält an",
       "wir": "halten an",
       "ihr": "haltet an",
-      "sie_Sie": "halten an"
+      "sie_Sie": "halten an",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "hielt an",
@@ -57,24 +58,18 @@
       "wir": "hielten an",
       "ihr": "hieltet an",
       "sie_Sie": "hielten an"
-    },
-    "perfekt": {
-      "ich": "habe angehalten",
-      "du": "hast angehalten",
-      "er_sie_es": "hat angehalten",
-      "wir": "haben angehalten",
-      "ihr": "habt angehalten",
-      "sie_Sie": "haben angehalten"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich halte den vollen Bus an der Haltestelle an.",
       "translation": {
         "ru": "Я останавливаю полный автобус на остановке.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "den vollen Bus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du hältst den rollenden Ball mit dem Fuß an.",
       "translation": {
         "ru": "Ты останавливаешь катящийся мяч ногой.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "den rollenden Ball"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Autofahrer hält seinen Wagen vor der roten Ampel an.",
       "translation": {
         "ru": "Водитель останавливает машину перед красным светофором.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "seinen Wagen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir halten den Taxifahrer für eine kurze Pause an.",
       "translation": {
         "ru": "Мы останавливаем таксиста для короткой паузы.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "den Taxifahrer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr haltet die lauten Maschinen rechtzeitig vor Feierabend an.",
       "translation": {
         "ru": "Вы вовремя останавливаете шумные станки перед концом смены.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "die lauten Maschinen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie hielten damals an jeder Raststätte für einen Kaffee an.",
       "translation": {
         "ru": "Они тогда останавливались у каждой зоны отдыха ради кофе.",
@@ -278,10 +278,11 @@
       "bracket_parts": [
         "hielten",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei hat gestern viele verdächtige Fahrzeuge angehalten.",
       "translation": {
         "ru": "Полиция вчера остановила много подозрительных автомобилей.",
@@ -313,10 +314,11 @@
       ],
       "akkusativ_parts": [
         "viele verdächtige Fahrzeuge"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Halte das Auto sofort am rechten Straßenrand an!",
       "translation": {
         "ru": "Останови автомобиль немедленно у правого края дороги!",
@@ -348,8 +350,7 @@
       ],
       "akkusativ_parts": [
         "das Auto"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

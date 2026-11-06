@@ -48,7 +48,8 @@
       "er_sie_es": "bedroht",
       "wir": "bedrohen",
       "ihr": "bedroht",
-      "sie_Sie": "bedrohen"
+      "sie_Sie": "bedrohen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bedrohte",
@@ -57,24 +58,18 @@
       "wir": "bedrohten",
       "ihr": "bedrohtet",
       "sie_Sie": "bedrohten"
-    },
-    "perfekt": {
-      "ich": "habe bedroht",
-      "du": "hast bedroht",
-      "er_sie_es": "hat bedroht",
-      "wir": "haben bedroht",
-      "ihr": "habt bedroht",
-      "sie_Sie": "haben bedroht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "mit",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bedrohe niemanden mit Worten oder Taten.",
       "translation": {
         "ru": "Я никому не угрожаю ни словами, ни поступками.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "bedrohe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bedrohst du den Zeugen etwa mit einer Anzeige?",
       "translation": {
         "ru": "Ты что, угрожаешь свидетелю заявлением в полицию?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Bedrohst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Klimawandel bedroht viele Tierarten weltweit.",
       "translation": {
         "ru": "Изменение климата угрожает многим видам животных по всему миру.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "bedroht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lassen uns von niemandem bedrohen.",
       "translation": {
         "ru": "Мы никому не позволим себе угрожать.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "bedrohen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bedroht die Sicherheit im Gebäude.",
       "translation": {
         "ru": "Вы ставите под угрозу безопасность в здании.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "bedroht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Täter bedrohte die Kassiererin damals mit einer Waffe.",
       "translation": {
         "ru": "Преступник тогда угрожал кассирше оружием.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "bedrohte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Hochwasser hat die ganze Ortschaft bedroht.",
       "translation": {
         "ru": "Паводок угрожал всей деревне.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bedroht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bedrohe niemals andere Menschen!",
       "translation": {
         "ru": "Никогда не угрожай другим людям!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Bedrohe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

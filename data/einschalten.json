@@ -48,7 +48,8 @@
       "er_sie_es": "schaltet ein",
       "wir": "schalten ein",
       "ihr": "schaltet ein",
-      "sie_Sie": "schalten ein"
+      "sie_Sie": "schalten ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "schaltete ein",
@@ -57,24 +58,18 @@
       "wir": "schalteten ein",
       "ihr": "schaltetet ein",
       "sie_Sie": "schalteten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingeschaltet",
-      "du": "hast eingeschaltet",
-      "er_sie_es": "hat eingeschaltet",
-      "wir": "haben eingeschaltet",
-      "ihr": "habt eingeschaltet",
-      "sie_Sie": "haben eingeschaltet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schalte die Kaffeemaschine morgens als Erstes ein.",
       "translation": {
         "ru": "Я включаю кофемашину утром первым делом.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "schalte",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schaltest du bitte das Licht im Flur ein?",
       "translation": {
         "ru": "Включишь, пожалуйста, свет в коридоре?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Schaltest",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Nachbar schaltet bei Lärm sofort die Polizei ein.",
       "translation": {
         "ru": "Сосед при шуме сразу привлекает полицию.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "schaltet",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schalten den Computer für die Arbeit ein.",
       "translation": {
         "ru": "Мы включаем компьютер для работы.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "schalten",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr schaltet das Radio für die Nachrichten ein.",
       "translation": {
         "ru": "Вы включаете радио ради новостей.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "schaltet",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er schaltete damals bei dem Streit einen Anwalt ein.",
       "translation": {
         "ru": "Он тогда привлек адвоката в этом споре.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "schaltete",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Hast du den Fernseher schon für die Sendung eingeschaltet?",
       "translation": {
         "ru": "Ты уже включил телевизор для передачи?",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "Hast",
         "eingeschaltet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schalte bitte die Heizung im Wohnzimmer ein!",
       "translation": {
         "ru": "Включи, пожалуйста, отопление в гостиной!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Schalte",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

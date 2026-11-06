@@ -29,14 +29,17 @@
   "frequency_rank": 1036,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": true,
-    "is_reflexive": false
+    "verb_class": "strong",
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "tut an",
-    "preterite_third_singular": "tat an",
-    "past_participle": "angetan"
+    "infinitive": "antun",
+    "present_3sg": "tut an",
+    "praeteritum_3sg": "tat an",
+    "partizip_2": "angetan"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "tut an",
       "wir": "tun an",
       "ihr": "tut an",
-      "sie_Sie": "tun an"
+      "sie_Sie": "tun an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "tat an",
       "du": "tatest an",
       "er_sie_es": "tat an",
       "wir": "taten an",
       "ihr": "tatet an",
       "sie_Sie": "taten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angetan"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich tue meinen Mitmenschen niemals absichtlich etwas Böses an.",
       "translation": {
         "ru": "Я никогда намеренно не причиняю зла своим ближним.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "tue",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Tust du dir den weiten Weg für diesen kurzen Besuch wirklich an?",
       "translation": {
         "ru": "Ты действительно подвергаешь себя такой дальней дороге ради короткого визита?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Tust",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die malerische Stadt hat es den Touristen sofort angetan.",
       "translation": {
         "ru": "Живописный город сразу очаровал туристов.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "hat",
         "angetan"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tun uns den unnötigen Stress vor den Feiertagen nicht mehr an.",
       "translation": {
         "ru": "Мы больше не подвергаем себя ненужному стрессу перед праздниками.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "tun",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Tut ihr euch die lange Wartezeit in der Schlange wirklich an?",
       "translation": {
         "ru": "Вы действительно согласны на такое долгое ожидание в очереди?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Tut",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er tat seinem besten Freund mit dem Verrat großes Unrecht an.",
       "translation": {
         "ru": "Своим предательством он причинил лучшему другу большую несправедливость.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "tat",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat dem verletzten Tier etwas Schlimmes angetan.",
       "translation": {
         "ru": "Никто не причинил раненому животному ничего дурного.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angetan"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Tu niemandem etwas an, was du selbst nicht erleiden möchtest!",
       "translation": {
         "ru": "Не делай никому того, чего сам не желаешь испытать!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Tu",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

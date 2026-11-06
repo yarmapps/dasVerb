@@ -31,36 +31,23 @@ describe('German Verb JSON Cards Data Integrity', () => {
       it('should have valid morphology block', () => {
         expect(verb.morphology).toBeDefined();
         const verbClass = verb.morphology.verb_class;
-        expect(['weak', 'strong', 'mixed', 'modal', 'auxiliary', 'irregular']).toContain(verbClass);
-        const morphologyRecord = verb.morphology as unknown as Record<string, unknown>;
-        let prefixType = morphologyRecord.prefix_type;
-        if (!prefixType) {
-          if (morphologyRecord.is_separable === true) {
-            prefixType = 'separable';
-          } else if (morphologyRecord.is_separable === false) {
-            prefixType = 'inseparable';
-          } else {
-            prefixType = 'none';
-          }
-        }
-        expect(['none', 'separable', 'inseparable', 'dual']).toContain(prefixType);
+        expect(['weak', 'strong', 'mixed', 'modal', 'auxiliary']).toContain(verbClass);
+        expect(['none', 'separable', 'inseparable', 'dual']).toContain(verb.morphology.prefix_type);
         expect(typeof verb.morphology.is_reflexive).toBe('boolean');
       });
 
       it('should have 3 principal parts (Stammformen)', () => {
-        const pp = verb.principal_parts as unknown as Record<string, unknown> | undefined;
-        expect(pp).toBeDefined();
-        const infinitive = (pp?.infinitive as string) || verb.infinitive;
-        const pres3sg = pp?.present_3sg || pp?.present_third_singular;
-        const praet3sg = pp?.praeteritum_3sg || pp?.preterite_third_singular;
-        const p2 = pp?.partizip_2 || pp?.past_participle;
-        expect(infinitive).toBe(verb.infinitive);
-        expect(pres3sg).toBeDefined();
-        expect(praet3sg).toBeDefined();
-        expect(p2).toBeDefined();
+        expect(verb.principal_parts).toBeDefined();
+        expect(verb.principal_parts.infinitive).toBe(verb.infinitive);
+        expect(typeof verb.principal_parts.present_3sg).toBe('string');
+        expect(verb.principal_parts.present_3sg.trim().length).toBeGreaterThan(0);
+        expect(typeof verb.principal_parts.praeteritum_3sg).toBe('string');
+        expect(verb.principal_parts.praeteritum_3sg.trim().length).toBeGreaterThan(0);
+        expect(typeof verb.principal_parts.partizip_2).toBe('string');
+        expect(verb.principal_parts.partizip_2.trim().length).toBeGreaterThan(0);
       });
 
-      it('should have present conjugation', () => {
+      it('should have present and praeteritum conjugation', () => {
         expect(verb.conjugation).toBeDefined();
         expect(verb.conjugation.present).toBeDefined();
         expect(verb.conjugation.present.ich).toBeDefined();
@@ -69,6 +56,9 @@ describe('German Verb JSON Cards Data Integrity', () => {
         expect(verb.conjugation.present.wir).toBeDefined();
         expect(verb.conjugation.present.ihr).toBeDefined();
         expect(verb.conjugation.present.sie_Sie).toBeDefined();
+        expect(verb.conjugation.praeteritum).toBeDefined();
+        expect(verb.conjugation.praeteritum?.ich).toBeDefined();
+        expect(verb.conjugation.praeteritum?.er_sie_es).toBeDefined();
       });
 
       it('should have imperative conjugation', () => {
@@ -104,6 +94,8 @@ describe('German Verb JSON Cards Data Integrity', () => {
         expect(Array.isArray(verb.sentences)).toBe(true);
         expect(verb.sentences.length).toBe(8);
         verb.sentences.forEach((sentence: VerbSentence) => {
+          expect(sentence.id).toBeDefined();
+          expect(['Präsens', 'Präteritum', 'Perfekt', 'Imperativ']).toContain(sentence.tense);
           expect(sentence.german).toBeDefined();
           expect(sentence.translation.ru).toBeDefined();
           expect(sentence.translation.en).toBeDefined();
@@ -112,6 +104,7 @@ describe('German Verb JSON Cards Data Integrity', () => {
 
       it('should have valid bracket_parts and literal substrings matching German grammar rules', () => {
         const isSeparable = verb.morphology.prefix_type === 'separable';
+        const prefix = (verb.morphology.prefix || '').toLowerCase();
 
         verb.sentences.forEach((sentence: VerbSentence) => {
           const {
@@ -132,7 +125,11 @@ describe('German Verb JSON Cards Data Integrity', () => {
             expect(bracketParts.length).toBe(2);
           } else if (tense === 'Präsens' || tense === 'Präteritum' || tense === 'Imperativ') {
             if (isSeparable) {
-              expect(bracketParts.length).toBe(2);
+              const isUnseparatedSubordinateOrInfinitive =
+                bracketParts.length === 1 &&
+                ((prefix && bracketParts[0].toLowerCase().startsWith(prefix)) ||
+                  (prefix === 'her' && german.toLowerCase().includes('hierher')));
+              expect(bracketParts.length === 2 || isUnseparatedSubordinateOrInfinitive).toBe(true);
             } else {
               expect(bracketParts.length).toBe(1);
             }

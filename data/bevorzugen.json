@@ -48,7 +48,8 @@
       "er_sie_es": "bevorzugt",
       "wir": "bevorzugen",
       "ihr": "bevorzugt",
-      "sie_Sie": "bevorzugen"
+      "sie_Sie": "bevorzugen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bevorzugte",
@@ -57,14 +58,6 @@
       "wir": "bevorzugten",
       "ihr": "bevorzugtet",
       "sie_Sie": "bevorzugten"
-    },
-    "perfekt": {
-      "ich": "habe bevorzugt",
-      "du": "hast bevorzugt",
-      "er_sie_es": "hat bevorzugt",
-      "wir": "haben bevorzugt",
-      "ihr": "habt bevorzugt",
-      "sie_Sie": "haben bevorzugt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bevorzuge gesunde vegetarische Gerichte im Alltag.",
       "translation": {
         "ru": "В повседневной жизни я предпочитаю здоровые вегетарианские блюда.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "gesunde vegetarische Gerichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bevorzugst ruhige Urlaube in den Bergen gegenüber dem Strand.",
       "translation": {
         "ru": "Ты предпочитаешь спокойный отдых в горах пляжу.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "ruhige Urlaube in den Bergen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Chef bevorzugt klare und knappe Berichte.",
       "translation": {
         "ru": "Шеф предпочитает четкие и лаконичные отчеты.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "klare und knappe Berichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bevorzugen das Reisen mit der umweltfreundlichen Bahn.",
       "translation": {
         "ru": "Мы предпочитаем путешествия на экологичном поезде.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "das Reisen mit der umweltfreundlichen Bahn"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bevorzugt digitale Bücher aus praktischen Gründen.",
       "translation": {
         "ru": "Вы предпочитаете электронные книги из практических соображений.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "digitale Bücher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie bevorzugten damals traditionelle handwerkliche Methoden.",
       "translation": {
         "ru": "Они тогда отдавали предпочтение традиционным ремесленным методам.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "traditionelle handwerkliche Methoden"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Kunde hat das günstigere Angebot sofort bevorzugt.",
       "translation": {
         "ru": "Клиент сразу отдал предпочтение более выгодному предложению.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das günstigere Angebot"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bevorzuge Qualität vor Quantität bei deinen Einkäufen!",
       "translation": {
         "ru": "Предпочитай качество количеству при своих покупках!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "Qualität"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

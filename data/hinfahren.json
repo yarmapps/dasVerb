@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "hin",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "fährt hin",
-    "preterite_third_singular": "fuhr hin",
-    "past_participle": "hingefahren"
+    "infinitive": "hinfahren",
+    "present_3sg": "fährt hin",
+    "praeteritum_3sg": "fuhr hin",
+    "partizip_2": "hingefahren"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "fährt hin",
       "wir": "fahren hin",
       "ihr": "fahrt hin",
-      "sie_Sie": "fahren hin"
+      "sie_Sie": "fahren hin",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "fuhr hin",
       "du": "fuhrst hin",
       "er_sie_es": "fuhr hin",
       "wir": "fuhren hin",
       "ihr": "fuhrt hin",
       "sie_Sie": "fuhren hin"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "hingefahren"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fahre morgen früh mit dem Auto hin.",
       "translation": {
         "ru": "Я завтра рано утром поеду туда на машине.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "fahre",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Fährst du am Wochenende auch zur Messe hin?",
       "translation": {
         "ru": "Ты на выходных тоже поедешь туда на выставку?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Fährst",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Bus fährt direkt zum Bahnhof hin.",
       "translation": {
         "ru": "Автобус едет прямо туда, к вокзалу.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "fährt",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fahren gerne gemeinsam zum Konzert hin.",
       "translation": {
         "ru": "Мы с удовольствием поедем туда на концерт вместе.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "fahren",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Fahrt ihr mit dem Zug oder mit dem Fahrrad hin?",
       "translation": {
         "ru": "Вы поедете туда на поезде или на велосипеде?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Fahrt",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er fuhr sofort nach dem Anruf hin.",
       "translation": {
         "ru": "Он сразу после звонка поехал туда.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "fuhr",
         "hin"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir sind gestern trotz des Regens hingefahren.",
       "translation": {
         "ru": "Мы вчера, несмотря на дождь, поехали туда.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "hingefahren"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fahr vorsichtig hin und melde dich bei der Ankunft!",
       "translation": {
         "ru": "Езжай туда осторожно и дай знать по прибытии!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Fahr",
         "hin"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

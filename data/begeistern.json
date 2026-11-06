@@ -48,7 +48,8 @@
       "er_sie_es": "begeistert",
       "wir": "begeistern",
       "ihr": "begeistert",
-      "sie_Sie": "begeistern"
+      "sie_Sie": "begeistern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "begeisterte",
@@ -57,24 +58,18 @@
       "wir": "begeisterten",
       "ihr": "begeistertet",
       "sie_Sie": "begeisterten"
-    },
-    "perfekt": {
-      "ich": "habe begeistert",
-      "du": "hast begeistert",
-      "er_sie_es": "hat begeistert",
-      "wir": "haben begeistert",
-      "ihr": "habt begeistert",
-      "sie_Sie": "haben begeistert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich begeistere mein Publikum mit einer mitreißenden Rede.",
       "translation": {
         "ru": "Я восхищаю свою публику захватывающей речью.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "mein Publikum"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du begeisterst die Kinder für die Naturwissenschaften.",
       "translation": {
         "ru": "Ты увлекаешь детей естественными науками.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die Kinder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Theaterstück begeistert die anspruchsvollen Kritiker.",
       "translation": {
         "ru": "Новая театральная пьеса приводит в восторг взыскательных критиков.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die anspruchsvollen Kritiker"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir begeistern junge Talente für moderne Technologien.",
       "translation": {
         "ru": "Мы вдохновляем молодые таланты на современные технологии.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "junge Talente"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr begeistert eure Gäste mit köstlichen Gerichten.",
       "translation": {
         "ru": "Вы восхищаете своих гостей изысканными блюдами.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie begeisterten damals Tausende von Fans im Stadion.",
       "translation": {
         "ru": "Они тогда привели в восторг тысячи фанатов на стадионе.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "Tausende von Fans"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der virtuose Pianist hat die Zuhörer restlos begeistert.",
       "translation": {
         "ru": "Пианист-виртуоз совершенно покорил слушателей.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Zuhörer"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Begeistere die Klasse für dieses spannende Thema!",
       "translation": {
         "ru": "Увлеки класс этой захватывающей темой!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Klasse"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

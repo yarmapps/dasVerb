@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "indiziert",
-    "preterite_third_singular": "indizierte",
-    "past_participle": "indiziert"
+    "infinitive": "indizieren",
+    "present_3sg": "indiziert",
+    "praeteritum_3sg": "indizierte",
+    "partizip_2": "indiziert"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "indiziert",
       "wir": "indizieren",
       "ihr": "indiziert",
-      "sie_Sie": "indizieren"
+      "sie_Sie": "indizieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "indizierte",
       "du": "indiziertest",
       "er_sie_es": "indizierte",
       "wir": "indizierten",
       "ihr": "indiziertet",
       "sie_Sie": "indizierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "indiziert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich indiziere alle Fachartikel für das Online-Archiv.",
       "translation": {
         "ru": "Я индексирую все научные статьи для онлайн-архива.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "indiziere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Indizierst du die Datensätze nach bestimmten Schlüsselwörtern?",
       "translation": {
         "ru": "Ты индексируешь наборы данных по определенным ключевым словам?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Indizierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Prüfstelle indiziert jugendgefährdende Medien streng.",
       "translation": {
         "ru": "Контрольный орган строго вносит в черный список опасные для молодежи медиа.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "indiziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir indizieren die Dokumente zur schnellen Volltextsuche.",
       "translation": {
         "ru": "Мы индексируем документы для быстрого полнотекстового поиска.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "indizieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Indiziert ihr die Datenbanktabellen regelmäßig?",
       "translation": {
         "ru": "Вы регулярно индексируете таблицы базы данных?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Indiziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Behörde indizierte das brutale Computerspiel vor einigen Jahren.",
       "translation": {
         "ru": "Ведомство внесло эту жестокую компьютерную игру в черный список несколько лет назад.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "indizierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Suchmaschine hat Millionen neuer Webseiten indiziert.",
       "translation": {
         "ru": "Поисковая система проиндексировала миллионы новых веб-страниц.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "indiziert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Indiziere alle Dateien gründlich für den Katalog!",
       "translation": {
         "ru": "Тщательно проиндексируй все файлы для каталога!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Indiziere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

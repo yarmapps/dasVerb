@@ -48,7 +48,8 @@
       "er_sie_es": "genießt",
       "wir": "genießen",
       "ihr": "genießt",
-      "sie_Sie": "genießen"
+      "sie_Sie": "genießen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "genoss",
@@ -57,24 +58,18 @@
       "wir": "genossen",
       "ihr": "genosst",
       "sie_Sie": "genossen"
-    },
-    "perfekt": {
-      "ich": "habe genossen",
-      "du": "hast genossen",
-      "er_sie_es": "hat genossen",
-      "wir": "haben genossen",
-      "ihr": "habt genossen",
-      "sie_Sie": "haben genossen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich genieße jeden Morgen eine Tasse frischen Kaffee.",
       "translation": {
         "ru": "Каждое утро я наслаждаюсь чашкой свежего кофе.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "eine Tasse frischen Kaffee"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du genießt den warmen Sonnenschein im Garten.",
       "translation": {
         "ru": "Ты наслаждаешься теплым солнечным светом в саду.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "den warmen Sonnenschein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er genießt seinen wohlverdienten Feierabend auf dem Sofa.",
       "translation": {
         "ru": "Он наслаждается своим заслуженным отдыхом на диване.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "seinen wohlverdienten Feierabend"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir genießen die herrliche Aussicht auf den See.",
       "translation": {
         "ru": "Мы наслаждаемся великолепным видом на озеро.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die herrliche Aussicht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr genießt das leckere Essen in vollen Zügen.",
       "translation": {
         "ru": "Вы наслаждаетесь вкусной едой в полной мере.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "das leckere Essen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie genossen damals ihren langen Sommerurlaub in den Bergen.",
       "translation": {
         "ru": "Они наслаждались тогда своим длинным летним отпуском в горах.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "ihren langen Sommerurlaub"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe das fantastische Konzert gestern sehr genossen.",
       "translation": {
         "ru": "Я вчера получил огромное удовольствие от фантастического концерта.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das fantastische Konzert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Genieße jeden Augenblick auf dieser Reise!",
       "translation": {
         "ru": "Наслаждайся каждым мгновением в этой поездке!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "jeden Augenblick"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

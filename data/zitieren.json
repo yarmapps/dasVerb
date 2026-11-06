@@ -48,7 +48,8 @@
       "er_sie_es": "zitiert",
       "wir": "zitieren",
       "ihr": "zitiert",
-      "sie_Sie": "zitieren"
+      "sie_Sie": "zitieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zitierte",
@@ -57,14 +58,6 @@
       "wir": "zitierten",
       "ihr": "zitiertet",
       "sie_Sie": "zitierten"
-    },
-    "perfekt": {
-      "ich": "habe zitiert",
-      "du": "hast zitiert",
-      "er_sie_es": "hat zitiert",
-      "wir": "haben zitiert",
-      "ihr": "habt zitiert",
-      "sie_Sie": "haben zitiert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zitiere eine berühmte Zeile von Goethe in meinem Aufsatz.",
       "translation": {
         "ru": "Я цитирую знаменитую строку Гёте в своем сочинении.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "eine berühmte Zeile von Goethe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du zitierst die genauen Worte des Zeugen im Protokoll.",
       "translation": {
         "ru": "Ты приводишь точные слова свидетеля в протоколе.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die genauen Worte des Zeugen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Professor zitiert aktuelle wissenschaftliche Studien im Vortrag.",
       "translation": {
         "ru": "Профессор цитирует актуальные научные исследования в докладе.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "aktuelle wissenschaftliche Studien"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zitieren die gesetzlichen Bestimmungen in unserem Antrag.",
       "translation": {
         "ru": "Мы цитируем положения закона в нашем заявлении.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die gesetzlichen Bestimmungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zitiert bekannte Sprichwörter in eurer Präsentation.",
       "translation": {
         "ru": "Вы цитируете известные пословицы в своей презентации.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "bekannte Sprichwörter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zitierten damals alte historische Dokumente aus dem Archiv.",
       "translation": {
         "ru": "Они тогда цитировали старинные исторические документы из архива.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alte historische Dokumente"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Journalistin hat den Politiker in ihrem Bericht wörtlich zitiert.",
       "translation": {
         "ru": "Журналистка дословно процитировала политика в своем репортаже.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "den Politiker"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zitiere bitte immer die genaue Quelle bei deinen Angaben!",
       "translation": {
         "ru": "Всегда цитируй точный источник в своих данных, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die genaue Quelle"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

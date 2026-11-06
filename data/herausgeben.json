@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "heraus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "gibt heraus",
-    "preterite_third_singular": "gab heraus",
-    "past_participle": "herausgegeben"
+    "infinitive": "herausgeben",
+    "present_3sg": "gibt heraus",
+    "praeteritum_3sg": "gab heraus",
+    "partizip_2": "herausgegeben"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "gibt heraus",
       "wir": "geben heraus",
       "ihr": "gebt heraus",
-      "sie_Sie": "geben heraus"
+      "sie_Sie": "geben heraus",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "gab heraus",
       "du": "gabst heraus",
       "er_sie_es": "gab heraus",
       "wir": "gaben heraus",
       "ihr": "gabt heraus",
       "sie_Sie": "gaben heraus"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "herausgegeben"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe als Autor jedes Jahr einen neuen Gedichtband heraus.",
       "translation": {
         "ru": "Как автор я каждый год издаю новый сборник стихов.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "gebe",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gibst du dem Kunden an der Kasse das passende Wechselgeld heraus?",
       "translation": {
         "ru": "Ты даешь покупателю на кассе правильную сдачу?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Gibst",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Verlag gibt eine neue wissenschaftliche Fachzeitschrift heraus.",
       "translation": {
         "ru": "Издательство выпускает новый научный специализированный журнал.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "gibt",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben die beschlagnahmten Gegenstände an die rechtmäßigen Besitzer heraus.",
       "translation": {
         "ru": "Мы возвращаем (выдаем) изъятые предметы законным владельцам.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "geben",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Gebt ihr die geheimen Unterlagen freiwillig an die Behörden heraus?",
       "translation": {
         "ru": "Выдаете ли вы секретные документы властям добровольно?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Gebt",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Verkäuferin gab mir versehentlich zu viel Wechselgeld heraus.",
       "translation": {
         "ru": "Продавщица по ошибке дала мне слишком много сдачи.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "gab",
         "heraus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Institut hat eine bahnbrechende Studie zum Umweltschutz herausgegeben.",
       "translation": {
         "ru": "Институт опубликовал новаторское исследование по защите окружающей среды.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "herausgegeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib bitte mein geliehenes Buch umgehend heraus!",
       "translation": {
         "ru": "Верни (отдай), пожалуйста, мою взятую книгу немедленно!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Gib",
         "heraus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

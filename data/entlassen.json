@@ -58,24 +58,18 @@
       "wir": "entließen",
       "ihr": "entließt",
       "sie_Sie": "entließen"
-    },
-    "perfekt": {
-      "ich": "habe entlassen",
-      "du": "hast entlassen",
-      "er_sie_es": "hat entlassen",
-      "wir": "haben entlassen",
-      "ihr": "habt entlassen",
-      "sie_Sie": "haben entlassen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "aus",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entlasse den Mitarbeiter nur sehr ungern.",
       "translation": {
         "ru": "Я увольняю сотрудника только очень неохотно.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "entlasse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Entlässt du die Schüler heute etwas früher?",
       "translation": {
         "ru": "Ты отпустишь учеников сегодня немного раньше?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Entlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Krankenhaus entlässt den gesunden Patienten heute.",
       "translation": {
         "ru": "Больница выписывает здорового пациента сегодня.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "entlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entlassen in der Krise keinen einzigen Mitarbeiter.",
       "translation": {
         "ru": "Мы в кризис не увольняем ни единого сотрудника.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "entlassen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr entlasst die Arbeiter vor dem kommenden Winter.",
       "translation": {
         "ru": "Вы увольняете рабочих перед грядущей зимой.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "entlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Betrieb entließ damals viele Fachkräfte.",
       "translation": {
         "ru": "Предприятие тогда уволило много специалистов.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "entließ"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ärzte haben den Verletzten aus der Klinik entlassen.",
       "translation": {
         "ru": "Врачи выписали пострадавшего из клиники.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "entlassen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entlass die Schicht pünktlich in den Feierabend!",
       "translation": {
         "ru": "Отпусти смену вовремя на отдых!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Entlass"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

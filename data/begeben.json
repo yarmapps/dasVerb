@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": true
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": true,
+    "reflexive_case": "Akkusativ"
   },
   "principal_parts": {
-    "present_third_singular": "begibt sich",
-    "preterite_third_singular": "begab sich",
-    "past_participle": "begeben"
+    "infinitive": "begeben",
+    "present_3sg": "begibt sich",
+    "praeteritum_3sg": "begab sich",
+    "partizip_2": "begeben"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "begibt sich",
       "wir": "begeben uns",
       "ihr": "begebt euch",
-      "sie_Sie": "begeben sich"
+      "sie_Sie": "begeben sich",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "begab mich",
       "du": "begabst dich",
       "er_sie_es": "begab sich",
       "wir": "begaben uns",
       "ihr": "begabt euch",
       "sie_Sie": "begaben uns"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "begeben"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "nach",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich begebe mich nach dem langen Arbeitstag sofort nach Hause.",
       "translation": {
         "ru": "Я после долгого рабочего дня сразу направляюсь домой.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "begebe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Begibst du dich heute noch in ärztliche Behandlung?",
       "translation": {
         "ru": "Ты обратишься еще сегодня за медицинской помощью?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Begibst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Botschafter begibt sich zur dringenden Krisensitzung.",
       "translation": {
         "ru": "Посол направляется на экстренное кризисное совещание.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "begibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir begeben uns auf eine abenteuerliche Entdeckungsreise.",
       "translation": {
         "ru": "Мы отправляемся в полное приключений исследовательское путешествие.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "begeben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Begebt ihr euch bei Feueralarm sofort ins Freie?",
       "translation": {
         "ru": "Вы при пожарной тревоге сразу выходите на улицу?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Begebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Wanderer begab sich trotz der Dunkelheit auf den Rückweg.",
       "translation": {
         "ru": "Путник, несмотря на темноту, отправился в обратный путь.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "begab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Touristen haben sich gestern in sichere Gebiete begeben.",
       "translation": {
         "ru": "Туристы вчера направились в безопасные районы.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "begeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Begib dich bitte unverzüglich zum Ausgang!",
       "translation": {
         "ru": "Пройди, пожалуйста, немедленно к выходу!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Begib"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

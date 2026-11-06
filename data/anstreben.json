@@ -48,7 +48,8 @@
       "er_sie_es": "strebt an",
       "wir": "streben an",
       "ihr": "strebt an",
-      "sie_Sie": "streben an"
+      "sie_Sie": "streben an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "strebte an",
@@ -57,24 +58,18 @@
       "wir": "strebten an",
       "ihr": "strebtet an",
       "sie_Sie": "strebten an"
-    },
-    "perfekt": {
-      "ich": "habe angestrebt",
-      "du": "hast angestrebt",
-      "er_sie_es": "hat angestrebt",
-      "wir": "haben angestrebt",
-      "ihr": "habt angestrebt",
-      "sie_Sie": "haben angestrebt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich strebe einen schnellen Abschluss meines Studiums an.",
       "translation": {
         "ru": "Я стремлюсь к быстрому завершению учебы.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "einen schnellen Abschluss"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du strebst eine Beförderung in deiner Abteilung an.",
       "translation": {
         "ru": "Ты стремишься к повышению в своем отделе.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "eine Beförderung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen strebt eine deutliche Gewinnsteigerung an.",
       "translation": {
         "ru": "Компания стремится к значительному росту прибыли.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "eine deutliche Gewinnsteigerung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir streben eine friedliche Lösung des Konflikts an.",
       "translation": {
         "ru": "Мы стремимся к мирному решению конфликта.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "eine friedliche Lösung des Konflikts"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr strebt immer hervorragende Noten bei Prüfungen an.",
       "translation": {
         "ru": "Вы всегда стремитесь к отличным оценкам на экзаменах.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "hervorragende Noten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie strebten damals eine enge Zusammenarbeit mit Nachbarn an.",
       "translation": {
         "ru": "Они тогда стремились к тесному сотрудничеству с соседями.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "eine enge Zusammenarbeit"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Forscher haben eine internationale Kooperation angestrebt.",
       "translation": {
         "ru": "Исследователи стремились к международному сотрудничеству.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "eine internationale Kooperation"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Strebe stets ein klares Ziel vor Augen an!",
       "translation": {
         "ru": "Всегда стремись к четкой цели перед глазами!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "ein klares Ziel"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

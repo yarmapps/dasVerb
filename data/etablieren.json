@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "etabliert",
-    "preterite_third_singular": "etablierte",
-    "past_participle": "etabliert"
+    "infinitive": "etablieren",
+    "present_3sg": "etabliert",
+    "praeteritum_3sg": "etablierte",
+    "partizip_2": "etabliert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "etabliert",
       "wir": "etablieren",
       "ihr": "etabliert",
-      "sie_Sie": "etablieren"
+      "sie_Sie": "etablieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "etablierte",
       "du": "etabliertest",
       "er_sie_es": "etablierte",
       "wir": "etablierten",
       "ihr": "etabliertet",
       "sie_Sie": "etablierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "etabliert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich etabliere neue Standards für unser Softwareprojekt.",
       "translation": {
         "ru": "Я внедряю новые стандарты для нашего программного проекта.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "etabliere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du etablierst dein Unternehmen erfolgreich auf dem Markt.",
       "translation": {
         "ru": "Ты успешно укрепляешь свое предприятие на рынке.",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "etablierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Marke etabliert sich weltweit bei jungen Kunden.",
       "translation": {
         "ru": "Бренд утверждается по всему миру среди молодых покупателей.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "etabliert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir etablieren eine neue Kultur der offenen Zusammenarbeit.",
       "translation": {
         "ru": "Мы внедряем новую культуру открытого сотрудничества.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "etablieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Etabliert ihr diesen Service auch in anderen Ländern?",
       "translation": {
         "ru": "Вы внедряете эту услугу и в других странах?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Etabliert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Künstler etablierte seinen unverwechselbaren Stil schnell.",
       "translation": {
         "ru": "Художник быстро утвердил свой неповторимый стиль.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "etablierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Startup hat sich fest in der Branche etabliert.",
       "translation": {
         "ru": "Стартап прочно закрепился в отрасли.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "etabliert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Etabliere feste Gewohnheiten für dein tägliches Lernen!",
       "translation": {
         "ru": "Сформируй твердые привычки для ежедневной учебы!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Etabliere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

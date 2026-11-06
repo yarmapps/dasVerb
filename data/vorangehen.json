@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "voran",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht voran",
-    "preterite_third_singular": "ging voran",
-    "past_participle": "vorangegangen"
+    "infinitive": "vorangehen",
+    "present_3sg": "geht voran",
+    "praeteritum_3sg": "ging voran",
+    "partizip_2": "vorangegangen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "geht voran",
       "wir": "gehen voran",
       "ihr": "geht voran",
-      "sie_Sie": "gehen voran"
+      "sie_Sie": "gehen voran",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging voran",
       "du": "gingst voran",
       "er_sie_es": "ging voran",
       "wir": "gingen voran",
       "ihr": "gingt voran",
       "sie_Sie": "gingen voran"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "vorangegangen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe der Gruppe auf dem unwegsamen Bergpfad voran.",
       "translation": {
         "ru": "Я иду впереди группы по труднопроходимой горной тропе.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "voran"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du mit gutem Beispiel für die jüngeren Schüler voran?",
       "translation": {
         "ru": "Ты показываешь хороший личный пример для младших школьников?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "voran"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Arbeit am Neubau geht zügig und planmäßig voran.",
       "translation": {
         "ru": "Работа над новым зданием продвигается быстро и по плану.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "voran"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen bei der Digitalisierung mutig und entschlossen voran.",
       "translation": {
         "ru": "Мы смело и решительно идем впереди в вопросах цифровизации.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "voran"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht das Projekt bei euch im Team gut voran?",
       "translation": {
         "ru": "Проект продвигается в вашей команде хорошо?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Geht",
         "voran"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der erfahrene Bergführer ging durch den tiefen Schnee voran.",
       "translation": {
         "ru": "Опытный горный гид шел впереди по глубокому снегу.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "voran"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Renovierung unseres Hauses ist erfreulich schnell vorangegangen.",
       "translation": {
         "ru": "Ремонт нашего дома продвигался отрадно быстро.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "vorangegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh mit gutem Beispiel voran und zeige Initiative!",
       "translation": {
         "ru": "Подавай хороший пример и проявляй инициативу!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "voran"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "räumt ein",
       "wir": "räumen ein",
       "ihr": "räumt ein",
-      "sie_Sie": "räumen ein"
+      "sie_Sie": "räumen ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "räumte ein",
@@ -57,24 +58,18 @@
       "wir": "räumten ein",
       "ihr": "räumtet ein",
       "sie_Sie": "räumten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingeräumt",
-      "du": "hast eingeräumt",
-      "er_sie_es": "hat eingeräumt",
-      "wir": "haben eingeräumt",
-      "ihr": "habt eingeräumt",
-      "sie_Sie": "haben eingeräumt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "in",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich räume das saubere Geschirr in den Schrank ein.",
       "translation": {
         "ru": "Я убираю чистую посуду в шкаф.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "räume",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Räumst du deine Kleidung ordentlich in die Kommode ein?",
       "translation": {
         "ru": "Ты аккуратно складываешь одежду в комод?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Räumst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Politiker räumt einen großen Fehler offen ein.",
       "translation": {
         "ru": "Политик открыто признает большую ошибку.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "räumt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir räumen die neuen Bücher in das Regal ein.",
       "translation": {
         "ru": "Мы расставляем новые книги на полку.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "räumen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr räumt die frischen Lebensmittel in den Kühlschrank ein.",
       "translation": {
         "ru": "Вы убираете свежие продукты в холодильник.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "räumt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Angeklagte räumte seine Schuld vor Gericht ein.",
       "translation": {
         "ru": "Обвиняемый признал свою вину в суде.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "räumte",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Spülmaschine schnell nach dem Essen eingeräumt.",
       "translation": {
         "ru": "Они быстро загрузили посудомойку после еды.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingeräumt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Räum bitte sofort die Einkäufe in den Schrank ein!",
       "translation": {
         "ru": "Убери, пожалуйста, сразу покупки в шкаф!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Räum",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

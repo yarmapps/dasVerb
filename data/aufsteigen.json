@@ -48,7 +48,8 @@
       "er_sie_es": "steigt auf",
       "wir": "steigen auf",
       "ihr": "steigt auf",
-      "sie_Sie": "steigen auf"
+      "sie_Sie": "steigen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stieg auf",
@@ -57,14 +58,6 @@
       "wir": "stiegen auf",
       "ihr": "stiegt auf",
       "sie_Sie": "stiegen auf"
-    },
-    "perfekt": {
-      "ich": "bin aufgestiegen",
-      "du": "bist aufgestiegen",
-      "er_sie_es": "ist aufgestiegen",
-      "wir": "sind aufgestiegen",
-      "ihr": "seid aufgestiegen",
-      "sie_Sie": "sind aufgestiegen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich steige auf den höchsten Berggipfel auf.",
       "translation": {
         "ru": "Я поднимаюсь на самую высокую вершину горы.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "steige",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du steigst schnell im Unternehmen auf.",
       "translation": {
         "ru": "Ты быстро продвигаешься по службе в компании.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "steigst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dichter Rauch steigt aus dem Schornstein auf.",
       "translation": {
         "ru": "Густой дым поднимается из трубы.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "steigt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir steigen am Saisonende in die erste Liga auf.",
       "translation": {
         "ru": "Мы в конце сезона выходим в первую лигу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "steigen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr steigt auf eure neuen Fahrräder auf.",
       "translation": {
         "ru": "Вы садитесь на свои новые велосипеды.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "steigt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Heißluftballon stieg lautlos in den Himmel auf.",
       "translation": {
         "ru": "Воздушный шар бесшумно поднялся в небо.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "stieg",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Fußballmannschaft ist dieses Jahr aufgestiegen.",
       "translation": {
         "ru": "Футбольная команда в этом году поднялась в классе.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "aufgestiegen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Steig vorsichtig auf die Leiter auf!",
       "translation": {
         "ru": "Поднимайся осторожно по лестнице!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Steig",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

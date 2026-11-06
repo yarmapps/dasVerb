@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zurück",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "greift zurück",
-    "preterite_third_singular": "griff zurück",
-    "past_participle": "zurückgegriffen"
+    "infinitive": "zurückgreifen",
+    "present_3sg": "greift zurück",
+    "praeteritum_3sg": "griff zurück",
+    "partizip_2": "zurückgegriffen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "greift zurück",
       "wir": "greifen zurück",
       "ihr": "greift zurück",
-      "sie_Sie": "greifen zurück"
+      "sie_Sie": "greifen zurück",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "griff zurück",
       "du": "griffst zurück",
       "er_sie_es": "griff zurück",
       "wir": "griffen zurück",
       "ihr": "grifft zurück",
       "sie_Sie": "griffen zurück"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zurückgegriffen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich greife im Notfall gerne auf die wertvolle Hilfe meiner Familie zurück.",
       "translation": {
         "ru": "В экстренной ситуации я охотно прибегаю к ценной помощи своей семьи.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "greife",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Greifst du bei schwierigen Übersetzungen auf ein digitales Wörterbuch zurück?",
       "translation": {
         "ru": "Прибегаешь ли ты к электронному словарю при сложных переводах?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Greifst",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen greift bei personellen Engpässen auf externe Berater zurück.",
       "translation": {
         "ru": "Компания прибегает к услугам внешних консультантов при кадровом дефиците.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "greift",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir greifen auf bewährte Methoden aus früheren Projekten zurück.",
       "translation": {
         "ru": "Мы обращаемся к проверенным методам из прошлых проектов.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "greifen",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Greift ihr bei der Recherche auf wissenschaftliche Primärquellen zurück?",
       "translation": {
         "ru": "Опираетесь ли вы на научные первоисточники при исследовании?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Greift",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Autor griff in seinem Roman auf historische Tatsachen zurück.",
       "translation": {
         "ru": "Автор в своем романе опирался на исторические факты.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "griff",
         "zurück"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben während der Krise auf unsere finanziellen Reserven zurückgegriffen.",
       "translation": {
         "ru": "Во время кризиса мы прибегли к нашим финансовым резервам.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zurückgegriffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Greife bei Zweifeln stets auf den Rat erfahrener Kollegen zurück!",
       "translation": {
         "ru": "При сомнениях всегда прибегай к совету опытных коллег!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Greife",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

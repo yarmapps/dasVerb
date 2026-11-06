@@ -48,7 +48,8 @@
       "er_sie_es": "eignet sich",
       "wir": "eignen uns",
       "ihr": "eignet euch",
-      "sie_Sie": "eignen sich"
+      "sie_Sie": "eignen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "eignete mich",
@@ -57,14 +58,6 @@
       "wir": "eigneten uns",
       "ihr": "eignetet euch",
       "sie_Sie": "eigneten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich geeignet",
-      "du": "hast dich geeignet",
-      "er_sie_es": "hat sich geeignet",
-      "wir": "haben uns geeignet",
-      "ihr": "habt euch geeignet",
-      "sie_Sie": "haben sich geeignet"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich eigne mich gut für diese Position.",
       "translation": {
         "ru": "Я хорошо подхожу на эту должность.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "eigne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du eignest dich hervorragend als Teamleiter.",
       "translation": {
         "ru": "Ты великолепно годишься в качестве тимлида.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "eignest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dieses Lehrbuch eignet sich besonders für Anfänger.",
       "translation": {
         "ru": "Этот учебник особенно подходит для начинающих.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "eignet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir eignen uns perfekt für diese Aufgabe.",
       "translation": {
         "ru": "Мы идеально подходим для этой задачи.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "eignen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr eignet euch sehr für dieses Theaterstück.",
       "translation": {
         "ru": "Вы отлично подходите для этой пьесы.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "eignet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der alte Saal eignete sich gut für Konzerte.",
       "translation": {
         "ru": "Старый зал хорошо подходил для концертов.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "eignete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Material hat sich bestens für den Bau geeignet.",
       "translation": {
         "ru": "Материал отлично подошел для строительства.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geeignet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Eigne dich durch fleißiges Lernen für den Beruf!",
       "translation": {
         "ru": "Готовься к профессии упорной учебой!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Eigne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

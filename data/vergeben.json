@@ -58,24 +58,18 @@
       "wir": "vergaben",
       "ihr": "vergabt",
       "sie_Sie": "vergaben"
-    },
-    "perfekt": {
-      "ich": "habe vergeben",
-      "du": "hast vergeben",
-      "er_sie_es": "hat vergeben",
-      "wir": "haben vergeben",
-      "ihr": "habt vergeben",
-      "sie_Sie": "haben vergeben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vergebe dir deinen Fehler von ganzem Herzen.",
       "translation": {
         "ru": "Я от всего сердца прощаю тебе твою ошибку.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "vergebe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vergibst du ihm seine unbedachten Worte?",
       "translation": {
         "ru": "Ты простишь ему его необдуманные слова?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Vergibst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Jury vergibt den ersten Preis an die talentierte Künstlerin.",
       "translation": {
         "ru": "Жюри присуждает первый приз талантливой художнице.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "vergibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vergeben den Bauauftrag an ein lokales Unternehmen.",
       "translation": {
         "ru": "Мы отдаем строительный заказ местной фирме.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "vergeben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr vergebt eine riesige Chance im Spiel.",
       "translation": {
         "ru": "Вы упускаете огромный шанс в игре.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "vergebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Universität vergab damals viele Stipendien an Studenten.",
       "translation": {
         "ru": "Университет тогда выделил много стипендий студентам.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "vergab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ihm den Betrug nach langer Zeit vergeben.",
       "translation": {
         "ru": "Она спустя долгое время простила ему обман.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "vergeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vergib deinen Freunden und schaue nach vorne!",
       "translation": {
         "ru": "Прости своих друзей и смотри вперед!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Vergib"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

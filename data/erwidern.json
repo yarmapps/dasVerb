@@ -48,7 +48,8 @@
       "er_sie_es": "erwidert",
       "wir": "erwidern",
       "ihr": "erwidert",
-      "sie_Sie": "erwidern"
+      "sie_Sie": "erwidern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erwiderte",
@@ -57,24 +58,18 @@
       "wir": "erwiderten",
       "ihr": "erwidertet",
       "sie_Sie": "erwiderten"
-    },
-    "perfekt": {
-      "ich": "habe erwidert",
-      "du": "hast erwidert",
-      "er_sie_es": "hat erwidert",
-      "wir": "haben erwidert",
-      "ihr": "habt erwidert",
-      "sie_Sie": "haben erwidert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "auf",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erwidere die freundlichen Grüße mit einem Lächeln.",
       "translation": {
         "ru": "Я отвечаю взаимностью на дружеский привет с улыбкой.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erwidere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Was erwiderst du auf diese unverschämte Anschuldigung?",
       "translation": {
         "ru": "Что ты возразишь на это наглое обвинение?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "erwiderst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Redner erwidert schlagfertig auf die Kritik des Gegners.",
       "translation": {
         "ru": "Оратор находчиво отвечает на критику оппонента.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erwidert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erwidern das Vertrauen unserer Kunden mit bestem Service.",
       "translation": {
         "ru": "Мы отвечаем на доверие наших клиентов лучшим сервисом.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erwidern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erwidert sofort auf jede wichtige Frage im Meeting.",
       "translation": {
         "ru": "Вы сразу отвечаете на каждый важный вопрос на собрании.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erwidert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er erwiderte damals kurz und sachlich auf den Vorwurf.",
       "translation": {
         "ru": "Он тогда кратко и по делу ответил на упрек.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erwiderte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat seine tiefen Gefühle von Herzen erwidert.",
       "translation": {
         "ru": "Она от всего сердца ответила взаимностью на его глубокие чувства.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erwidert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erwidere bitte stets höflich und respektvoll!",
       "translation": {
         "ru": "Отвечай, пожалуйста, всегда вежливо и уважительно!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erwidere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

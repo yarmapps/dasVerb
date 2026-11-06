@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": true
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": true,
+    "reflexive_case": "Akkusativ"
   },
   "principal_parts": {
-    "present_third_singular": "erkundigt sich",
-    "preterite_third_singular": "erkundigte sich",
-    "past_participle": "erkundigt"
+    "infinitive": "erkundigen",
+    "present_3sg": "erkundigt sich",
+    "praeteritum_3sg": "erkundigte sich",
+    "partizip_2": "erkundigt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "erkundigt sich",
       "wir": "erkundigen uns",
       "ihr": "erkundigt euch",
-      "sie_Sie": "erkundigen sich"
+      "sie_Sie": "erkundigen sich",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erkundigte mich",
       "du": "erkundigtest dich",
       "er_sie_es": "erkundigte sich",
       "wir": "erkundigten uns",
       "ihr": "erkundigtet euch",
       "sie_Sie": "erkundigten sich"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erkundigt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "nach",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "über",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erkundige mich am Informationsschalter nach den genauen Abfahrtszeiten.",
       "translation": {
         "ru": "Я осведомляюсь в справочном бюро о точном расписании отправления.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erkundige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erkundigst du dich beim Vermieter nach den monatlichen Nebenkosten?",
       "translation": {
         "ru": "Осведомляешься ли ты у арендодателя о ежемесячных коммунальных услугах?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erkundigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Tourist erkundigt sich im Hotel nach den schönsten Sehenswürdigkeiten.",
       "translation": {
         "ru": "Турист расспрашивает в отеле о самых красивых достопримечательностях.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erkundigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erkundigen uns telefonisch nach dem Gesundheitszustand unseres Kollegen.",
       "translation": {
         "ru": "Мы осведомляемся по телефону о состоянии здоровья нашего коллеги.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erkundigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erkundigt ihr euch vor der Abreise über die aktuellen Einreisebestimmungen?",
       "translation": {
         "ru": "Узнаете ли вы перед отъездом актуальные правила въезда?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Erkundigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erkundigte sich höflich nach dem Weg zum historischen Marktplatz.",
       "translation": {
         "ru": "Она вежливо спросила дорогу к исторической рыночной площади.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erkundigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe mich bereits ausführlich über die Studiengebühren erkundigt.",
       "translation": {
         "ru": "Я уже подробно разузнал о стоимости обучения.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "habe",
         "erkundigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erkundige dich rechtzeitig nach den genauen Prüfungsmodalitäten!",
       "translation": {
         "ru": "Осведомись вовремя о точных правилах проведения экзамена!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erkundige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

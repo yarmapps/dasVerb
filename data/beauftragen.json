@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beauftragt",
-    "preterite_third_singular": "beauftragte",
-    "past_participle": "beauftragt"
+    "infinitive": "beauftragen",
+    "present_3sg": "beauftragt",
+    "praeteritum_3sg": "beauftragte",
+    "partizip_2": "beauftragt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "beauftragt",
       "wir": "beauftragen",
       "ihr": "beauftragt",
-      "sie_Sie": "beauftragen"
+      "sie_Sie": "beauftragen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beauftragte",
       "du": "beauftragtest",
       "er_sie_es": "beauftragte",
       "wir": "beauftragten",
       "ihr": "beauftragtet",
       "sie_Sie": "beauftragten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beauftragt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beauftrage eine erfahrene Firma mit der Renovierung.",
       "translation": {
         "ru": "Я поручаю ремонт опытной фирме.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "beauftrage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beauftragst du einen Anwalt für den Rechtsstreit?",
       "translation": {
         "ru": "Ты нанимаешь юриста для судебного разбирательства?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Beauftragst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Chef beauftragt seine Mitarbeiterin mit der Leitung des Projekts.",
       "translation": {
         "ru": "Шеф поручает сотруднице руководство проектом.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "beauftragt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beauftragen eine Spedition mit dem Umzug.",
       "translation": {
         "ru": "Мы поручаем перевозку транспортной компании.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "beauftragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beauftragt ihr den Gutachter mit der Prüfung?",
       "translation": {
         "ru": "Вы поручаете оценщику проведение экспертизы?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Beauftragt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Vorstand beauftragte ein externes Institut mit der Studie.",
       "translation": {
         "ru": "Совет директоров поручил исследование стороннему институту.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "beauftragte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben einen Experten mit der Kontrolle beauftragt.",
       "translation": {
         "ru": "Они поручили контроль эксперту.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "beauftragt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beauftrage nur vertrauenswürdige Fachleute mit dieser Aufgabe!",
       "translation": {
         "ru": "Поручай эту задачу только заслуживающим доверия специалистам!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Beauftrage"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

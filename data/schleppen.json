@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schleppt",
-    "preterite_third_singular": "schleppte",
-    "past_participle": "geschleppt"
+    "infinitive": "schleppen",
+    "present_3sg": "schleppt",
+    "praeteritum_3sg": "schleppte",
+    "partizip_2": "geschleppt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "schleppt",
       "wir": "schleppen",
       "ihr": "schleppt",
-      "sie_Sie": "schleppen"
+      "sie_Sie": "schleppen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schleppte",
       "du": "schlepptest",
       "er_sie_es": "schleppte",
       "wir": "schleppten",
       "ihr": "schlepptet",
       "sie_Sie": "schleppten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "geschleppt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schleppe die schweren Einkaufstaschen in den vierten Stock.",
       "translation": {
         "ru": "Я тащу тяжелые сумки с покупками на четвертый этаж.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "schleppe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schleppst du den Koffer ganz alleine die Treppe hoch?",
       "translation": {
         "ru": "Ты тащишь чемодан вверх по лестнице совсем один?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Schleppst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Abschleppwagen schleppt das defekte Auto ab.",
       "translation": {
         "ru": "Эвакуатор буксирует неисправную машину.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "schleppt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schleppen die Kisten gemeinsam in den Keller.",
       "translation": {
         "ru": "Мы вместе тащим ящики в подвал.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "schleppen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schleppt ihr die Möbel bei diesem heißen Wetter?",
       "translation": {
         "ru": "Вы таскаете мебель в такую жаркую погоду?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Schleppt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der müde Wanderer schleppte sich mühsam vorwärts.",
       "translation": {
         "ru": "Уставший путник с трудом волочился вперед.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "schleppte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben viele schwere Pakete zur Post geschleppt.",
       "translation": {
         "ru": "Они притащили много тяжелых посылок на почту.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "geschleppt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schlepp dich nicht mit so viel Gepäck ab!",
       "translation": {
         "ru": "Не надрывайся с таким количеством багажа!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Schlepp"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

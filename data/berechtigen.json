@@ -48,7 +48,8 @@
       "er_sie_es": "berechtigt",
       "wir": "berechtigen",
       "ihr": "berechtigt",
-      "sie_Sie": "berechtigen"
+      "sie_Sie": "berechtigen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "berechtigte",
@@ -57,14 +58,6 @@
       "wir": "berechtigten",
       "ihr": "berechtigtet",
       "sie_Sie": "berechtigten"
-    },
-    "perfekt": {
-      "ich": "habe berechtigt",
-      "du": "hast berechtigt",
-      "er_sie_es": "hat berechtigt",
-      "wir": "haben berechtigt",
-      "ihr": "habt berechtigt",
-      "sie_Sie": "haben berechtigt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich berechtige meinen Anwalt zur Einsicht in die Akten.",
       "translation": {
         "ru": "Я уполномочиваю своего адвоката на ознакомление с материалами дела.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meinen Anwalt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du berechtigst deinen Kollegen zur Unterschrift im Krankheitsfall.",
       "translation": {
         "ru": "Ты наделяешь коллегу правом подписи на случай болезни.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen Kollegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Diese Eintrittskarte berechtigt den Inhaber zum freien Eintritt.",
       "translation": {
         "ru": "Этот входной билет дает владельцу право на бесплатный вход.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den Inhaber"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir berechtigen nur ausgewählte Mitarbeiter zum Zugriff auf die Datenbank.",
       "translation": {
         "ru": "Мы разрешаем доступ к базе данных только избранным сотрудникам.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "nur ausgewählte Mitarbeiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr berechtigt eure Stellvertreter zu wichtigen Entscheidungen.",
       "translation": {
         "ru": "Вы наделяете своих заместителей полномочиями принимать важные решения.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Stellvertreter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der alte Vertrag berechtigte damals die Bürger zur Mitbestimmung.",
       "translation": {
         "ru": "Старый договор давал тогда гражданам право на участие в принятии решений.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Bürger"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das bestandene Examen hat die Absolventin zur Promotion berechtigt.",
       "translation": {
         "ru": "Успешно сданный экзамен дал выпускнице право на защиту докторской.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Absolventin"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Berechtige den Assistenten zur Annahme wichtiger Pakete!",
       "translation": {
         "ru": "Уполномочь ассистента на прием важных посылок!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den Assistenten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

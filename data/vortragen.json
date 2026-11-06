@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "trägt vor",
-    "preterite_third_singular": "trug vor",
-    "past_participle": "vorgetragen"
+    "infinitive": "vortragen",
+    "present_3sg": "trägt vor",
+    "praeteritum_3sg": "trug vor",
+    "partizip_2": "vorgetragen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "trägt vor",
       "wir": "tragen vor",
       "ihr": "tragt vor",
-      "sie_Sie": "tragen vor"
+      "sie_Sie": "tragen vor",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "trug vor",
       "du": "trugst vor",
       "er_sie_es": "trug vor",
       "wir": "trugen vor",
       "ihr": "trugt vor",
       "sie_Sie": "trugen vor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vorgetragen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trage den Bericht über die Finanzen auf der Jahreshauptversammlung vor.",
       "translation": {
         "ru": "Я излагаю финансовый отчет на ежегодном общем собрании.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "trage",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Trägst du das berühmte Gedicht von Schiller auswendig vor?",
       "translation": {
         "ru": "Ты декламируешь знаменитое стихотворение Шиллера наизусть?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Trägst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Musikerin trägt ein anspruchsvolles Violinkonzert auf der Bühne vor.",
       "translation": {
         "ru": "Музыкант исполняет сложное скрипичное произведение на сцене.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "trägt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tragen unsere Argumente dem Vorstand sachlich und überzeugend vor.",
       "translation": {
         "ru": "Мы излагаем наши аргументы правлению объективно и убедительно.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "tragen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Tragt ihr eure Präsentation morgen gemeinsam im Seminar vor?",
       "translation": {
         "ru": "Выступите ли вы с презентацией завтра вместе на семинаре?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Tragt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schüler trug sein Referat mit großer Begeisterung vor.",
       "translation": {
         "ru": "Ученик выступил со своим докладом с огромным воодушевлением.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "trug",
         "vor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Schauspielerin hat den Monolog meisterhaft und gefühlvoll vorgetragen.",
       "translation": {
         "ru": "Актриса виртуозно и проникновенно исполнила монолог.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgetragen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Trage deine Bitte ruhig und mit überzeugenden Worten vor!",
       "translation": {
         "ru": "Изложи свою просьбу спокойно и убедительными словами!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Trage",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

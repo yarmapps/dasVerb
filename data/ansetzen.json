@@ -48,7 +48,8 @@
       "er_sie_es": "setzt an",
       "wir": "setzen an",
       "ihr": "setzt an",
-      "sie_Sie": "setzen an"
+      "sie_Sie": "setzen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "setzte an",
@@ -57,14 +58,6 @@
       "wir": "setzten an",
       "ihr": "setztet an",
       "sie_Sie": "setzten an"
-    },
-    "perfekt": {
-      "ich": "habe angesetzt",
-      "du": "hast angesetzt",
-      "er_sie_es": "hat angesetzt",
-      "wir": "haben angesetzt",
-      "ihr": "habt angesetzt",
-      "sie_Sie": "haben angesetzt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze den Besprechungstermin für Montagmorgen an.",
       "translation": {
         "ru": "Я назначаю совещание на утро понедельника.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "den Besprechungstermin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du setzt den Hobel sehr präzise am Holz an.",
       "translation": {
         "ru": "Ты очень точно приставляешь рубанок к дереву.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "den Hobel"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Schulleitung setzt eine wichtige Konferenz an.",
       "translation": {
         "ru": "Руководство школы назначает важную конференцию.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "eine wichtige Konferenz"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen den Preis für das Produkt fair an.",
       "translation": {
         "ru": "Мы устанавливаем справедливую цену на продукт.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "den Preis"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt das Training für heute Nachmittag an.",
       "translation": {
         "ru": "Вы назначаете тренировку на вторую половину дня.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "das Training"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie setzten damals den Prüfungstermin sehr früh an.",
       "translation": {
         "ru": "Они тогда назначили дату экзамена очень рано.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "den Prüfungstermin"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Schiedsrichter hat das Nachholspiel für Mittwoch angesetzt.",
       "translation": {
         "ru": "Судья назначил перенесенный матч на среду.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "das Nachholspiel"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setze das Treffen für nächste Woche an!",
       "translation": {
         "ru": "Назначь встречу на следующую неделю!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "das Treffen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

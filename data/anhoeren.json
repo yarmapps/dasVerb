@@ -48,7 +48,8 @@
       "er_sie_es": "hört an",
       "wir": "hören an",
       "ihr": "hört an",
-      "sie_Sie": "hören an"
+      "sie_Sie": "hören an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "hörte an",
@@ -57,14 +58,6 @@
       "wir": "hörten an",
       "ihr": "hörtet an",
       "sie_Sie": "hörten an"
-    },
-    "perfekt": {
-      "ich": "habe angehört",
-      "du": "hast angehört",
-      "er_sie_es": "hat angehört",
-      "wir": "haben angehört",
-      "ihr": "habt angehört",
-      "sie_Sie": "haben angehört"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich höre mir jeden Morgen einen interessanten Podcast an.",
       "translation": {
         "ru": "Каждое утро я слушаю интересный подкаст.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "einen interessanten Podcast"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du hörst dir die Sorgen deiner besten Freundin geduldig an.",
       "translation": {
         "ru": "Ты терпеливо выслушиваешь переживания лучшей подруги.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die Sorgen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Richter hört die Aussagen beider Zeugen an.",
       "translation": {
         "ru": "Судья выслушивает показания обоих свидетелей.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "die Aussagen beider Zeugen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir hören uns das neue Musikalbum gemeinsam an.",
       "translation": {
         "ru": "Мы вместе слушаем новый музыкальный альбом.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "das neue Musikalbum"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr hört die Argumente der Gegenseite aufmerksam an.",
       "translation": {
         "ru": "Вы внимательно выслушиваете аргументы противоположной стороны.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "die Argumente der Gegenseite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie hörten damals die Ratschläge der erfahrenen Eltern an.",
       "translation": {
         "ru": "Они тогда прислушивались к советам опытных родителей.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die Ratschläge"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Chef hat meine neuen Vorschläge wohlwollend angehört.",
       "translation": {
         "ru": "Шеф благосклонно выслушал мои новые предложения.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "meine neuen Vorschläge"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Hör dir diesen fantastischen Song unbedingt an!",
       "translation": {
         "ru": "Обязательно послушай эту фантастическую песню!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "diesen fantastischen Song"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

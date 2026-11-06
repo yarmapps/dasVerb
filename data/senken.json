@@ -48,7 +48,8 @@
       "er_sie_es": "senkt",
       "wir": "senken",
       "ihr": "senkt",
-      "sie_Sie": "senken"
+      "sie_Sie": "senken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "senkte",
@@ -57,24 +58,18 @@
       "wir": "senkten",
       "ihr": "senktet",
       "sie_Sie": "senkten"
-    },
-    "perfekt": {
-      "ich": "habe gesenkt",
-      "du": "hast gesenkt",
-      "er_sie_es": "hat gesenkt",
-      "wir": "haben gesenkt",
-      "ihr": "habt gesenkt",
-      "sie_Sie": "haben gesenkt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich senke die Preise für treue Stammkunden.",
       "translation": {
         "ru": "Я снижаю цены для постоянных клиентов.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die Preise"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du senkst beschämt den Blick zu Boden.",
       "translation": {
         "ru": "Ты смущенно опускаешь взгляд в пол.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "den Blick"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Zentralbank senkt heute den Leitzins.",
       "translation": {
         "ru": "Центральный банк снижает сегодня ключевую ставку.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den Leitzins"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir senken den Energieverbrauch im gesamten Betrieb.",
       "translation": {
         "ru": "Мы снижаем энергопотребление на всем предприятии.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "den Energieverbrauch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr senkt die Lautstärke der Musik im Zimmer.",
       "translation": {
         "ru": "Вы убавляете громкость музыки в комнате.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Lautstärke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie senkten damals die Steuern für kleine Betriebe.",
       "translation": {
         "ru": "Они снизили тогда налоги для малых предприятий.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Steuern"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Unternehmen hat die Produktionskosten deutlich gesenkt.",
       "translation": {
         "ru": "Предприятие значительно снизило производственные затраты.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Produktionskosten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Senke bitte deine Stimme während der Besprechung!",
       "translation": {
         "ru": "Понизь пожалуйста голос во время совещания!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine Stimme"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

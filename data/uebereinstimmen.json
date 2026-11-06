@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "überein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stimmt überein",
-    "preterite_third_singular": "stimmte überein",
-    "past_participle": "übereingestimmt"
+    "infinitive": "übereinstimmen",
+    "present_3sg": "stimmt überein",
+    "praeteritum_3sg": "stimmte überein",
+    "partizip_2": "übereingestimmt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "stimmt überein",
       "wir": "stimmen überein",
       "ihr": "stimmt überein",
-      "sie_Sie": "stimmen überein"
+      "sie_Sie": "stimmen überein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stimmte überein",
       "du": "stimmtest überein",
       "er_sie_es": "stimmte überein",
       "wir": "stimmten überein",
       "ihr": "stimmtet überein",
       "sie_Sie": "stimmten überein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "übereingestimmt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stimme in diesem Punkt vollkommen mit dir überein.",
       "translation": {
         "ru": "Я в этом пункте полностью согласен с тобой.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "stimme",
         "überein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stimmst du mit meinen Vorschlägen überein?",
       "translation": {
         "ru": "Ты согласен с моими предложениями?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Stimmst",
         "überein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Seine Aussage stimmt nicht mit den Fakten überein.",
       "translation": {
         "ru": "Его показания не совпадают с фактами.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "stimmt",
         "überein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stimmen in den grundlegenden Werten überein.",
       "translation": {
         "ru": "Мы едины в базовых ценностях.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "stimmen",
         "überein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stimmt ihr mit der Entscheidung des Vorstands überein?",
       "translation": {
         "ru": "Вы согласны с решением руководства?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Stimmt",
         "überein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Kopie stimmte exakt mit dem Original überein.",
       "translation": {
         "ru": "Копия в точности соответствовала оригиналу.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "stimmte",
         "überein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die beiden Zeugenaussagen haben perfekt übereingestimmt.",
       "translation": {
         "ru": "Показания обоих свидетелей идеально совпали.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "übereingestimmt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stimme bitte mit den Kollegen den Zeitplan ab und stimme mit ihnen überein!",
       "translation": {
         "ru": "Согласуй, пожалуйста, график с коллегами и приди с ними к согласию!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "stimme",
         "überein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

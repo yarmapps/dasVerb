@@ -48,7 +48,8 @@
       "er_sie_es": "zittert",
       "wir": "zittern",
       "ihr": "zittert",
-      "sie_Sie": "zittern"
+      "sie_Sie": "zittern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zitterte",
@@ -57,14 +58,6 @@
       "wir": "zitterten",
       "ihr": "zittertet",
       "sie_Sie": "zitterten"
-    },
-    "perfekt": {
-      "ich": "habe gezittert",
-      "du": "hast gezittert",
-      "er_sie_es": "hat gezittert",
-      "wir": "haben gezittert",
-      "ihr": "habt gezittert",
-      "sie_Sie": "haben gezittert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zittere am ganzen Körper vor eisiger Kälte.",
       "translation": {
         "ru": "Я дрожу всем телом от ледяного холода.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "zittere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Zitterst du vor Aufregung vor deinem großen Auftritt?",
       "translation": {
         "ru": "Ты дрожишь от волнения перед своим большим выступлением?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Zitterst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stimme der Rednerin zittert leicht vor Rührung.",
       "translation": {
         "ru": "Голос выступающей слегка дрожит от волнения.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "zittert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zittern gemeinsam um den knappen Sieg unserer Mannschaft.",
       "translation": {
         "ru": "Мы вместе переживаем и трепещем за победу нашей команды.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "zittern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zittert vor Angst im dunklen Keller.",
       "translation": {
         "ru": "Вы дрожите от страха в темном подвале.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "zittert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Blätter an den Bäumen zitterten damals im kalten Herbstwind.",
       "translation": {
         "ru": "Листья на деревьях тогда дрожали на холодном осеннем ветру.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "zitterten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Seine Hände haben bei der Unterschrift nervös gezittert.",
       "translation": {
         "ru": "Его руки нервно дрожали при подписи.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gezittert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zittere nicht und zieh dir eine warme Jacke an!",
       "translation": {
         "ru": "Не дрожи и надень теплую куртку!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Zittere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "hängt zusammen",
       "wir": "hängen zusammen",
       "ihr": "hängt zusammen",
-      "sie_Sie": "hängen zusammen"
+      "sie_Sie": "hängen zusammen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "hing zusammen",
@@ -57,14 +58,6 @@
       "wir": "hingen zusammen",
       "ihr": "hingt zusammen",
       "sie_Sie": "hingen zusammen"
-    },
-    "perfekt": {
-      "ich": "habe zusammengehangen",
-      "du": "hast zusammengehangen",
-      "er_sie_es": "hat zusammengehangen",
-      "wir": "haben zusammengehangen",
-      "ihr": "habt zusammengehangen",
-      "sie_Sie": "haben zusammengehangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich sehe genau, wie diese beiden Ereignisse zusammenhängen.",
       "translation": {
         "ru": "Я четко вижу, как эти два события связаны между собой.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "zusammenhängen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erkennst schnell, wie Ursache und Wirkung zusammenhängen.",
       "translation": {
         "ru": "Ты быстро понимаешь, как связаны причина и следствие.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "zusammenhängen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der wirtschaftliche Erfolg hängt eng mit guter Planung zusammen.",
       "translation": {
         "ru": "Экономический успех тесно связан с хорошим планированием.",
@@ -165,10 +162,11 @@
       "bracket_parts": [
         "hängt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir prüfen, wie die verschiedenen Faktoren miteinander zusammenhängen.",
       "translation": {
         "ru": "Мы проверяем, как различные факторы взаимосвязаны между собой.",
@@ -196,10 +194,11 @@
       },
       "bracket_parts": [
         "zusammenhängen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr versteht gut, wie Gesundheit und Ernährung zusammenhängen.",
       "translation": {
         "ru": "Вы хорошо понимаете, как связаны здоровье и питание.",
@@ -227,10 +226,11 @@
       },
       "bracket_parts": [
         "zusammenhängen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Beide Fälle hingen damals unmittelbar miteinander zusammen.",
       "translation": {
         "ru": "Оба случая тогда были напрямую связаны друг с другом.",
@@ -259,10 +259,11 @@
       "bracket_parts": [
         "hingen",
         "zusammen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Probleme haben eng mit dem Mangel an Ressourcen zusammengehangen.",
       "translation": {
         "ru": "Проблемы были тесно связаны с нехваткой ресурсов.",
@@ -291,10 +292,11 @@
       "bracket_parts": [
         "haben",
         "zusammengehangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Hänge die Tatsachen logisch und verständlich zusammen!",
       "translation": {
         "ru": "Свяжи эти факты логично и понятно воедино!",
@@ -323,8 +325,7 @@
       "bracket_parts": [
         "Hänge",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

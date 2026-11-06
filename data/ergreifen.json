@@ -48,7 +48,8 @@
       "er_sie_es": "ergreift",
       "wir": "ergreifen",
       "ihr": "ergreift",
-      "sie_Sie": "ergreifen"
+      "sie_Sie": "ergreifen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ergriff",
@@ -57,24 +58,18 @@
       "wir": "ergriffen",
       "ihr": "ergrifft",
       "sie_Sie": "ergriffen"
-    },
-    "perfekt": {
-      "ich": "habe ergriffen",
-      "du": "hast ergriffen",
-      "er_sie_es": "hat ergriffen",
-      "wir": "haben ergriffen",
-      "ihr": "habt ergriffen",
-      "sie_Sie": "haben ergriffen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ergreife die günstige Gelegenheit sofort.",
       "translation": {
         "ru": "Я сразу пользуюсь удобной возможностью.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "ergreife"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ergreifst du jetzt endlich die Initiative?",
       "translation": {
         "ru": "Ты проявишь наконец инициативу?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Ergreifst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei ergreift den flüchtigen Täter.",
       "translation": {
         "ru": "Полиция задерживает беглого преступника.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "ergreift"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ergreifen alle notwendigen Maßnahmen zum Schutz.",
       "translation": {
         "ru": "Мы принимаем все необходимые меры для защиты.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "ergreifen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr ergreift das Wort in der Versammlung.",
       "translation": {
         "ru": "Вы берете слово на собрании.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "ergreift"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Große Panik ergriff die Menschen auf der Straße.",
       "translation": {
         "ru": "Сильная паника охватила людей на улице.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "ergriff"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Flucht vor dem Feuer ergriffen.",
       "translation": {
         "ru": "Они обратились в бегство от огня.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "ergriffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Ergreife deine Chance im neuen Job!",
       "translation": {
         "ru": "Воспользуйся своим шансом на новой работе!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Ergreife"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "arbeitet zusammen",
       "wir": "arbeiten zusammen",
       "ihr": "arbeitet zusammen",
-      "sie_Sie": "arbeiten zusammen"
+      "sie_Sie": "arbeiten zusammen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "arbeitete zusammen",
@@ -57,14 +58,6 @@
       "wir": "arbeiteten zusammen",
       "ihr": "arbeitetet zusammen",
       "sie_Sie": "arbeiteten zusammen"
-    },
-    "perfekt": {
-      "ich": "habe zusammengearbeitet",
-      "du": "hast zusammengearbeitet",
-      "er_sie_es": "hat zusammengearbeitet",
-      "wir": "haben zusammengearbeitet",
-      "ihr": "habt zusammengearbeitet",
-      "sie_Sie": "haben zusammengearbeitet"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich arbeite sehr gerne mit internationalen Kollegen zusammen.",
       "translation": {
         "ru": "Я с большим удовольствием сотрудничаю с международными коллегами.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "arbeite",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Arbeitest du eng mit dem Marketingteam zusammen?",
       "translation": {
         "ru": "Ты тесно сотрудничаешь с отделом маркетинга?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Arbeitest",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Unsere Firma arbeitet erfolgreich mit Universitäten zusammen.",
       "translation": {
         "ru": "Наша фирма успешно сотрудничает с университетами.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "arbeitet",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir arbeiten an dem großen Forschungsprojekt eng zusammen.",
       "translation": {
         "ru": "Мы тесно работаем вместе над крупным исследовательским проектом.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "arbeiten",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr arbeitet vorbildlich im Team zusammen.",
       "translation": {
         "ru": "Вы образцово работаете вместе в команде.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "arbeitet",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die beiden Firmen arbeiteten damals viele Jahre lang zusammen.",
       "translation": {
         "ru": "Обе фирмы тогда сотрудничали много лет подряд.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "arbeiteten",
         "zusammen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben schon oft erfolgreich an Projekten zusammengearbeitet.",
       "translation": {
         "ru": "Мы уже многократно успешно сотрудничали над проектами.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zusammengearbeitet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Arbeitet respektvoll und konstruktiv zusammen!",
       "translation": {
         "ru": "Работайте вместе уважительно и конструктивно!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Arbeitet",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

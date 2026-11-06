@@ -48,7 +48,8 @@
       "er_sie_es": "gewährt",
       "wir": "gewähren",
       "ihr": "gewährt",
-      "sie_Sie": "gewähren"
+      "sie_Sie": "gewähren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "gewährte",
@@ -57,24 +58,18 @@
       "wir": "gewährten",
       "ihr": "gewährtet",
       "sie_Sie": "gewährten"
-    },
-    "perfekt": {
-      "ich": "habe gewährt",
-      "du": "hast gewährt",
-      "er_sie_es": "hat gewährt",
-      "wir": "haben gewährt",
-      "ihr": "habt gewährt",
-      "sie_Sie": "haben gewährt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "Dativ_Akkusativ",
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gewähre dir einen kleinen Rabatt auf diesen Einkauf.",
       "translation": {
         "ru": "Я предоставляю тебе небольшую скидку на эту покупку.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "einen kleinen Rabatt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gewährst dem Gast freundliche Unterkunft für eine Nacht.",
       "translation": {
         "ru": "Ты любезно предоставляешь гостю ночлег на одну ночь.",
@@ -145,10 +141,11 @@
       ],
       "akkusativ_parts": [
         "freundliche Unterkunft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Bank gewährt dem Unternehmer einen langfristigen Kredit.",
       "translation": {
         "ru": "Банк предоставляет предпринимателю долгосрочный кредит.",
@@ -182,10 +179,11 @@
       ],
       "akkusativ_parts": [
         "einen langfristigen Kredit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gewähren unseren Stammkunden besondere Vorteile.",
       "translation": {
         "ru": "Мы предоставляем нашим постоянным клиентам особые преимущества.",
@@ -219,10 +217,11 @@
       ],
       "akkusativ_parts": [
         "besondere Vorteile"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gewährt den Mitarbeitern einen Tag Sonderurlaub.",
       "translation": {
         "ru": "Вы предоставляете сотрудникам один день дополнительного отпуска.",
@@ -256,10 +255,11 @@
       ],
       "akkusativ_parts": [
         "einen Tag Sonderurlaub"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie gewährten damals den Verfolgten sicheren Schutz.",
       "translation": {
         "ru": "Они тогда предоставили преследуемым надежное убежище.",
@@ -293,10 +293,11 @@
       ],
       "akkusativ_parts": [
         "sicheren Schutz"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Staat hat den Betroffenen finanzielle Unterstützung gewährt.",
       "translation": {
         "ru": "Государство предоставило пострадавшим финансовую помощь.",
@@ -331,10 +332,11 @@
       ],
       "akkusativ_parts": [
         "finanzielle Unterstützung"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gewähre mir bitte einen kurzen Einblick in deine Arbeit!",
       "translation": {
         "ru": "Дай мне, пожалуйста, кратко взглянуть на твою работу!",
@@ -368,8 +370,7 @@
       ],
       "akkusativ_parts": [
         "einen kurzen Einblick"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

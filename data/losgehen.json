@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "los",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht los",
-    "preterite_third_singular": "ging los",
-    "past_participle": "losgegangen"
+    "infinitive": "losgehen",
+    "present_3sg": "geht los",
+    "praeteritum_3sg": "ging los",
+    "partizip_2": "losgegangen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "geht los",
       "wir": "gehen los",
       "ihr": "geht los",
-      "sie_Sie": "gehen los"
+      "sie_Sie": "gehen los",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging los",
       "du": "gingst los",
       "er_sie_es": "ging los",
       "wir": "gingen los",
       "ihr": "gingt los",
       "sie_Sie": "gingen los"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "losgegangen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": []
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe jetzt endlich zur Schule los.",
       "translation": {
         "ru": "Я наконец отправляюсь в школу.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du schon zur Haltestelle los?",
       "translation": {
         "ru": "Ты уже отправляешься на остановку?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der spannende Film geht um acht Uhr los.",
       "translation": {
         "ru": "Увлекательный фильм начинается в восемь часов.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen sofort nach dem Frühstück los.",
       "translation": {
         "ru": "Мы отправляемся сразу после завтрака.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Wann geht ihr denn endlich los?",
       "translation": {
         "ru": "Когда же вы наконец отправляетесь?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das laute Konzert ging pünktlich um zwanzig Uhr los.",
       "translation": {
         "ru": "Громкий концерт начался ровно в двадцать часов.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "los"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die aufregende Reise ist gestern früh losgegangen.",
       "translation": {
         "ru": "Увлекательное путешествие началось вчера рано утром.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "losgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh jetzt schnell los, sonst kommst du zu spät!",
       "translation": {
         "ru": "Отправляйся сейчас же, иначе опоздаешь!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "los"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

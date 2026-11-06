@@ -48,7 +48,8 @@
       "er_sie_es": "verbietet",
       "wir": "verbieten",
       "ihr": "verbietet",
-      "sie_Sie": "verbieten"
+      "sie_Sie": "verbieten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verbot",
@@ -57,24 +58,18 @@
       "wir": "verboten",
       "ihr": "verbotet",
       "sie_Sie": "verboten"
-    },
-    "perfekt": {
-      "ich": "habe verboten",
-      "du": "hast verboten",
-      "er_sie_es": "hat verboten",
-      "wir": "haben verboten",
-      "ihr": "habt verboten",
-      "sie_Sie": "haben verboten"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verbiete dir diesen unhöflichen Ton im Haus.",
       "translation": {
         "ru": "Я запрещаю тебе такой грубый тон в доме.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "diesen unhöflichen Ton"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verbietest deinem Kind das lange Fernsehen.",
       "translation": {
         "ru": "Ты запрещаешь своему ребенку долгий просмотр телевизора.",
@@ -145,10 +141,11 @@
       ],
       "akkusativ_parts": [
         "das lange Fernsehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gesetz verbietet das Rauchen in öffentlichen Gebäuden.",
       "translation": {
         "ru": "Закон запрещает курение в общественных зданиях.",
@@ -179,10 +176,11 @@
       ],
       "akkusativ_parts": [
         "das Rauchen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verbieten den Teilnehmern die Nutzung von Handys.",
       "translation": {
         "ru": "Мы запрещаем участникам использование мобильных телефонов.",
@@ -216,10 +214,11 @@
       ],
       "akkusativ_parts": [
         "die Nutzung von Handys"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verbietet den Hunden den Zutritt zum Spielplatz.",
       "translation": {
         "ru": "Вы запрещаете собакам доступ на игровую площадку.",
@@ -253,10 +252,11 @@
       ],
       "akkusativ_parts": [
         "den Zutritt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Behörden verboten damals jegliche Demonstrationen.",
       "translation": {
         "ru": "Власти тогда запретили любые демонстрации.",
@@ -287,10 +287,11 @@
       ],
       "akkusativ_parts": [
         "jegliche Demonstrationen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat dem Patienten das schwere Heben streng verboten.",
       "translation": {
         "ru": "Врач строго запретил пациенту подъем тяжестей.",
@@ -325,10 +326,11 @@
       ],
       "akkusativ_parts": [
         "das schwere Heben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verbiete deinen Kindern nicht jede kleine Freude!",
       "translation": {
         "ru": "Не запрещай своим детям каждую маленькую радость!",
@@ -362,8 +364,7 @@
       ],
       "akkusativ_parts": [
         "jede kleine Freude"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

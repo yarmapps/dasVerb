@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "unter",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "unterdrückt",
-    "preterite_third_singular": "unterdrückte",
-    "past_participle": "unterdrückt"
+    "infinitive": "unterdrücken",
+    "present_3sg": "unterdrückt",
+    "praeteritum_3sg": "unterdrückte",
+    "partizip_2": "unterdrückt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "unterdrückt",
       "wir": "unterdrücken",
       "ihr": "unterdrückt",
-      "sie_Sie": "unterdrücken"
+      "sie_Sie": "unterdrücken",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "unterdrückte",
       "du": "unterdrücktest",
       "er_sie_es": "unterdrückte",
       "wir": "unterdrückten",
       "ihr": "unterdrücktet",
       "sie_Sie": "unterdrückten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "unterdrückt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich unterdrücke mein Lachen während des ernsten Vortrags nur mühsam.",
       "translation": {
         "ru": "Я с трудом сдерживаю смех во время серьезного доклада.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "unterdrücke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Unterdrückst du deine wahren Gefühle oft aus Angst vor Ablehnung?",
       "translation": {
         "ru": "Ты часто подавляешь свои истинные чувства из страха быть отвергнутым?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Unterdrückst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Regime unterdrückt die freie Meinungsäußerung der Bevölkerung.",
       "translation": {
         "ru": "Режим подавляет свободное выражение мнений населения.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "unterdrückt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir unterdrücken keinen berechtigten Protest in unserer Organisation.",
       "translation": {
         "ru": "Мы не подавляем обоснованный протест в нашей организации.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "unterdrücken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Unterdrückt ihr eure Tränen bei traurigen Abschieden?",
       "translation": {
         "ru": "Сдерживаете ли вы слезы при печальных расставаниях?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Unterdrückt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei unterdrückte die Unruhen in der Innenstadt schnell.",
       "translation": {
         "ru": "Полиция быстро подавила беспорядки в центре города.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "unterdrückte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ihre Wut über die Ungerechtigkeit mühsam unterdrückt.",
       "translation": {
         "ru": "Она с трудом подавила свою ярость из-за несправедливости.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "unterdrückt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Unterdrücke niemals deine eigene Persönlichkeit für andere!",
       "translation": {
         "ru": "Никогда не подавляй свою индивидуальность ради других!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Unterdrücke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

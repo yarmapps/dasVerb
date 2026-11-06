@@ -48,7 +48,8 @@
       "er_sie_es": "bereitet",
       "wir": "bereiten",
       "ihr": "bereitet",
-      "sie_Sie": "bereiten"
+      "sie_Sie": "bereiten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bereitete",
@@ -57,24 +58,18 @@
       "wir": "bereiteten",
       "ihr": "bereitetet",
       "sie_Sie": "bereiteten"
-    },
-    "perfekt": {
-      "ich": "habe bereitet",
-      "du": "hast bereitet",
-      "er_sie_es": "hat bereitet",
-      "wir": "haben bereitet",
-      "ihr": "habt bereitet",
-      "sie_Sie": "haben bereitet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bereite meinen Eltern eine große Freude mit dem Geschenk.",
       "translation": {
         "ru": "Я доставляю родителям большую радость подарком.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "bereite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bereitest du deinen Kollegen manchmal unnötige Sorgen?",
       "translation": {
         "ru": "Ты причиняешь коллегам иногда лишние заботы?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Bereitest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Diese schwierige Aufgabe bereitet ihm großes Kopfzerbrechen.",
       "translation": {
         "ru": "Эта сложная задача заставляет его сильно поломать голову.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "bereitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bereiten den Gästen einen herzlichen Empfang.",
       "translation": {
         "ru": "Мы готовим гостям теплый прием.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "bereiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bereitet uns allen eine wunderbare Überraschung.",
       "translation": {
         "ru": "Вы готовите всем нам чудесный сюрприз.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "bereitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Panne bereitete den Reisenden damals viele Probleme.",
       "translation": {
         "ru": "Поломка тогда доставила путешественникам много проблем.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "bereitete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sein Besuch hat der ganzen Familie viel Freude bereitet.",
       "translation": {
         "ru": "Его визит доставил много радости всей семье.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bereitet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bereite deinen Gästen stets einen freundlichen Empfang!",
       "translation": {
         "ru": "Всегда оказывай своим гостям дружелюбный прием!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Bereite"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "erarbeitet",
       "wir": "erarbeiten",
       "ihr": "erarbeitet",
-      "sie_Sie": "erarbeiten"
+      "sie_Sie": "erarbeiten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erarbeitete",
@@ -57,24 +58,18 @@
       "wir": "erarbeiteten",
       "ihr": "erarbeitetet",
       "sie_Sie": "erarbeiteten"
-    },
-    "perfekt": {
-      "ich": "habe erarbeitet",
-      "du": "hast erarbeitet",
-      "er_sie_es": "hat erarbeitet",
-      "wir": "haben erarbeitet",
-      "ihr": "habt erarbeitet",
-      "sie_Sie": "haben erarbeitet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erarbeite ein neues Konzept für den Unterricht.",
       "translation": {
         "ru": "Я разрабатываю новую концепцию для уроков.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erarbeite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erarbeitest du die Lösung für die Matheaufgabe selbst?",
       "translation": {
         "ru": "Ты сам разрабатываешь решение математической задачи?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erarbeitest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Kommission erarbeitet einen detaillierten Bericht.",
       "translation": {
         "ru": "Комиссия разрабатывает подробный отчет.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erarbeitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erarbeiten gemeinsame Richtlinien im Team.",
       "translation": {
         "ru": "Мы вырабатываем совместные правила в команде.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erarbeiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erarbeitet einen Plan für das Seminar.",
       "translation": {
         "ru": "Вы разрабатываете план для семинара.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erarbeitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Experten erarbeiteten damals eine moderne Strategie.",
       "translation": {
         "ru": "Эксперты тогда разработали современную стратегию.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erarbeiteten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben sich das Fachwissen selbstständig erarbeitet.",
       "translation": {
         "ru": "Они самостоятельно освоили эти профессиональные знания.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "erarbeitet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erarbeite dir die Grundlagen Schritt für Schritt!",
       "translation": {
         "ru": "Осваивай основы шаг за шагом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erarbeite"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "belastet",
       "wir": "belasten",
       "ihr": "belastet",
-      "sie_Sie": "belasten"
+      "sie_Sie": "belasten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "belastete",
@@ -57,24 +58,18 @@
       "wir": "belasteten",
       "ihr": "belastetet",
       "sie_Sie": "belasteten"
-    },
-    "perfekt": {
-      "ich": "habe belastet",
-      "du": "hast belastet",
-      "er_sie_es": "hat belastet",
-      "wir": "haben belastet",
-      "ihr": "habt belastet",
-      "sie_Sie": "haben belastet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich belaste mein Konto diesen Monat nicht übermäßig.",
       "translation": {
         "ru": "Я не слишком сильно нагружаю свой счет в этом месяце.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "mein Konto"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du belastest deinen Rücken durch das schwere Tragen.",
       "translation": {
         "ru": "Ты перегружаешь спину ношением тяжестей.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen Rücken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der ständige Arbeitsstress belastet seine Gesundheit spürbar.",
       "translation": {
         "ru": "Постоянный рабочий стресс ощутимо отягощает его здоровье.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "seine Gesundheit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir belasten die Umwelt durch zu viel Plastikmüll.",
       "translation": {
         "ru": "Мы отягощаем окружающую среду слишком большим количеством пластика.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Umwelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr belastet eure Eltern mit endlosen Forderungen.",
       "translation": {
         "ru": "Вы обременяете своих родителей бесконечными требованиями.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Eltern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie belasteten damals die Zeugen mit unangenehmen Fragen.",
       "translation": {
         "ru": "Они тогда давили на свидетелей неприятными вопросами.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Zeugen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die schweren Vorwürfe haben den Angeklagten psychisch belastet.",
       "translation": {
         "ru": "Тяжелые обвинения психологически давили на подсудимого.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "den Angeklagten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Belaste deinen Körper nicht mit zu harter Arbeit!",
       "translation": {
         "ru": "Не перегружай свое тело слишком тяжелой работой!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deinen Körper"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

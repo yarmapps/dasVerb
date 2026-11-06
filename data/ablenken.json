@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lenkt ab",
-    "preterite_third_singular": "lenkte ab",
-    "past_participle": "abgelenkt"
+    "infinitive": "ablenken",
+    "present_3sg": "lenkt ab",
+    "praeteritum_3sg": "lenkte ab",
+    "partizip_2": "abgelenkt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "lenkt ab",
       "wir": "lenken ab",
       "ihr": "lenkt ab",
-      "sie_Sie": "lenken ab"
+      "sie_Sie": "lenken ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "lenkte ab",
       "du": "lenktest ab",
       "er_sie_es": "lenkte ab",
       "wir": "lenkten ab",
       "ihr": "lenktet ab",
       "sie_Sie": "lenkten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgelenkt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lenke mich mit spannender Musik von den Sorgen des Tages ab.",
       "translation": {
         "ru": "Я отвлекаюсь увлекательной музыкой от дневных забот.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "lenke",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lenkst du den Fahrer während der Autofahrt mit lauten Gesprächen ab?",
       "translation": {
         "ru": "Ты отвлекаешь водителя во время движения громкими разговорами?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Lenkst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das laute Smartphone lenkt die Schüler ständig vom Unterricht ab.",
       "translation": {
         "ru": "Громкий смартфон постоянно отвлекает учеников от урока.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "lenkt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lenken den Fluss des Wassers durch einen Damm in das neue Becken ab.",
       "translation": {
         "ru": "Мы отводим поток воды дамбой в новый бассейн.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "lenken",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lenkt ihr euch beim Lernen oft durch soziale Medien ab?",
       "translation": {
         "ru": "Часто ли вы отвлекаетесь на соцсети во время учебы?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Lenkt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Torwart lenkte den platzierten Schuss mit den Fingerspitzen ab.",
       "translation": {
         "ru": "Вратарь кончиками пальцев перевел (отклонил) точный удар.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "lenkte",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ein kurzer Spaziergang hat mich wunderbar von der Arbeit abgelenkt.",
       "translation": {
         "ru": "Короткая прогулка прекрасно отвлекла меня от работы.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgelenkt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lenke den Fokus nicht von den wirklichen Problemen ab!",
       "translation": {
         "ru": "Не отвлекай фокус внимания от реальных проблем!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Lenke",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

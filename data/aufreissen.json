@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "reißt auf",
-    "preterite_third_singular": "riss auf",
-    "past_participle": "aufgerissen"
+    "infinitive": "aufreißen",
+    "present_3sg": "reißt auf",
+    "praeteritum_3sg": "riss auf",
+    "partizip_2": "aufgerissen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "reißt auf",
       "wir": "reißen auf",
       "ihr": "reißt auf",
-      "sie_Sie": "reißen auf"
+      "sie_Sie": "reißen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "riss auf",
       "du": "rissest auf",
       "er_sie_es": "riss auf",
       "wir": "rissen auf",
       "ihr": "risst auf",
       "sie_Sie": "rissen auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgerissen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich reiße das Fenster weit auf, um frische Luft ins Zimmer zu lassen.",
       "translation": {
         "ru": "Я распахиваю окно настежь, чтобы впустить в комнату свежий воздух.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "reiße",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Reißt du den Briefumschlag vor lauter Neugierde sofort auf?",
       "translation": {
         "ru": "Ты тут же разрываешь конверт от сильного любопытства?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Reißt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind reißt vor lauter Staunen die Augen weit auf.",
       "translation": {
         "ru": "Ребенок от изумления широко распахивает глаза.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "reißt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir reißen die alte Verpackung vorsichtig mit einer Schere auf.",
       "translation": {
         "ru": "Мы аккуратно вскрываем старую упаковку ножницами.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "reißen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Reißt ihr die Türen zum Garten bei der Hitze auf?",
       "translation": {
         "ru": "Распахиваете ли вы двери в сад в такую жару?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Reißt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Sturm riss plötzlich die schwere Balkontür auf.",
       "translation": {
         "ru": "Шторм внезапно распахнул тяжелую балконную дверь.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "riss",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat das Paket voller Vorfreude schnell aufgerissen.",
       "translation": {
         "ru": "Он быстро разорвал упаковку посылки в предвкушении.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgerissen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Reiß nicht so ungeduldig an der empfindlichen Folie auf!",
       "translation": {
         "ru": "Не разрывай так нетерпеливо тонкую пленку!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Reiß",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

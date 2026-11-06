@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bricht aus",
-    "preterite_third_singular": "brach aus",
-    "past_participle": "ausgebrochen"
+    "infinitive": "ausbrechen",
+    "present_3sg": "bricht aus",
+    "praeteritum_3sg": "brach aus",
+    "partizip_2": "ausgebrochen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "bricht aus",
       "wir": "brechen aus",
       "ihr": "brecht aus",
-      "sie_Sie": "brechen aus"
+      "sie_Sie": "brechen aus",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brach aus",
       "du": "brachst aus",
       "er_sie_es": "brach aus",
       "wir": "brachen aus",
       "ihr": "bracht aus",
       "sie_Sie": "brachen aus"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "ausgebrochen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich breche aus dem monotonen Alltagstrott aus.",
       "translation": {
         "ru": "Я вырываюсь из монотонной повседневной рутины.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "breche",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Brichst du aus deinen alten Denkmustern aus?",
       "translation": {
         "ru": "Ты вырываешься из своих старых шаблонов мышления?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Brichst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der gefährliche Vulkan bricht nach vielen Jahren wieder aus.",
       "translation": {
         "ru": "Опасный вулкан снова извергается спустя много лет.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "bricht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir brechen gemeinsam aus unserer gewohnten Umgebung aus.",
       "translation": {
         "ru": "Мы вместе вырываемся из нашей привычной обстановки.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "brechen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Brecht ihr aus dem streng bewachten Lager aus?",
       "translation": {
         "ru": "Вы совершаете побег из строго охраняемого лагеря?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Brecht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein verheerendes Feuer brach mitten in der Nacht aus.",
       "translation": {
         "ru": "Опустошительный пожар вспыхнул посреди ночи.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "brach",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ein gefährlicher Häftling ist gestern aus dem Gefängnis ausgebrochen.",
       "translation": {
         "ru": "Опасный заключенный сбежал вчера из тюрьмы.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "ausgebrochen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brich aus deiner Komfortzone aus und lerne Neues!",
       "translation": {
         "ru": "Выйди из зоны комфорта и учи новое!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Brich",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

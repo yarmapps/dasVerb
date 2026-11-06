@@ -48,7 +48,8 @@
       "er_sie_es": "geht vor",
       "wir": "gehen vor",
       "ihr": "geht vor",
-      "sie_Sie": "gehen vor"
+      "sie_Sie": "gehen vor",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging vor",
@@ -57,14 +58,6 @@
       "wir": "gingen vor",
       "ihr": "gingt vor",
       "sie_Sie": "gingen vor"
-    },
-    "perfekt": {
-      "ich": "bin vorgegangen",
-      "du": "bist vorgegangen",
-      "er_sie_es": "ist vorgegangen",
-      "wir": "sind vorgegangen",
-      "ihr": "seid vorgegangen",
-      "sie_Sie": "sind vorgegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe bei der Problemlösung schrittweise vor.",
       "translation": {
         "ru": "Я действую при решении проблемы пошагово.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du schon mal vor zum Restaurant?",
       "translation": {
         "ru": "Ты уже пойдешь вперед в ресторан?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Meine Armbanduhr geht fünf Minuten vor.",
       "translation": {
         "ru": "Мои наручные часы спешат на пять минут.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen gemeinsam gegen die Ungerechtigkeit vor.",
       "translation": {
         "ru": "Мы вместе выступаем против несправедливости.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht sehr methodisch bei der Analyse vor.",
       "translation": {
         "ru": "Вы действуете очень методично при анализе.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei ging damals streng gegen Randalierer vor.",
       "translation": {
         "ru": "Полиция тогда строго действовала против хулиганов.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "vor"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wie seid ihr bei der Renovierung vorgegangen?",
       "translation": {
         "ru": "Как вы действовали при ремонте?",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "seid",
         "vorgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh bitte vorsichtig und überlegt vor!",
       "translation": {
         "ru": "Действуй, пожалуйста, осторожно и обдуманно!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

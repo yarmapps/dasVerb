@@ -48,7 +48,8 @@
       "er_sie_es": "unternimmt",
       "wir": "unternehmen",
       "ihr": "unternehmt",
-      "sie_Sie": "unternehmen"
+      "sie_Sie": "unternehmen",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "unternahm",
@@ -57,24 +58,18 @@
       "wir": "unternahmen",
       "ihr": "unternahmt",
       "sie_Sie": "unternahmen"
-    },
-    "perfekt": {
-      "ich": "habe unternommen",
-      "du": "hast unternommen",
-      "er_sie_es": "hat unternommen",
-      "wir": "haben unternommen",
-      "ihr": "habt unternommen",
-      "sie_Sie": "haben unternommen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich unternehme am Wochenende einen langen Fahrradausflug.",
       "translation": {
         "ru": "В выходные я совершаю долгую велосипедную прогулку.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen langen Fahrradausflug"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du unternimmst etwas Wirksames gegen die Müdigkeit.",
       "translation": {
         "ru": "Ты предпринимаешь что-то эффективное против усталости.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "etwas Wirksames"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadtverwaltung unternimmt rasche Schritte zum Hochwasserschutz.",
       "translation": {
         "ru": "Городская администрация предпринимает быстрые шаги по защите от наводнений.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "rasche Schritte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir unternehmen eine spannende Reise nach Skandinavien.",
       "translation": {
         "ru": "Мы совершаем увлекательное путешествие в Скандинавию.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "eine spannende Reise"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr unternehmt am Feiertag viel Schönes mit Freunden.",
       "translation": {
         "ru": "В праздник вы занимаетесь многими приятными вещами с друзьями.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "viel Schönes"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie unternahmen damals keinen weiteren Versuch zur Rettung.",
       "translation": {
         "ru": "Они тогда не предприняли дальнейших попыток к спасению.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "keinen weiteren Versuch"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Stadtrat hat sofort wirksame Gegenmaßnahmen unternommen.",
       "translation": {
         "ru": "Городской совет сразу предпринял действенные контрмеры.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "wirksame Gegenmaßnahmen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Unternimm endlich etwas gegen die vielen Fehler!",
       "translation": {
         "ru": "Предприми наконец что-нибудь против многочисленных ошибок!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "etwas"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "hebt auf",
       "wir": "heben auf",
       "ihr": "hebt auf",
-      "sie_Sie": "heben auf"
+      "sie_Sie": "heben auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "hob auf",
@@ -57,14 +58,6 @@
       "wir": "hoben auf",
       "ihr": "hobt auf",
       "sie_Sie": "hoben auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgehoben",
-      "du": "hast aufgehoben",
-      "er_sie_es": "hat aufgehoben",
-      "wir": "haben aufgehoben",
-      "ihr": "habt aufgehoben",
-      "sie_Sie": "haben aufgehoben"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich hebe den heruntergefallenen Stift vom Boden auf.",
       "translation": {
         "ru": "Я поднимаю упавшую ручку с пола.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "den heruntergefallenen Stift"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du hebst die wichtigen Quittungen für die Steuer auf.",
       "translation": {
         "ru": "Ты сохраняешь важные чеки для налоговой.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die wichtigen Quittungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gericht hebt das alte Urteil nach neuen Beweisen auf.",
       "translation": {
         "ru": "Суд отменяет старый приговор на основании новых доказательств.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "das alte Urteil"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir heben die schönen Erinnerungsstücke sorgfältig auf.",
       "translation": {
         "ru": "Мы бережно храним памятные вещи.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die schönen Erinnerungsstücke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr hebt den Müll im Park auf und werft ihn in den Eimer.",
       "translation": {
         "ru": "Вы подбираете мусор в парке и выбрасываете его в урну.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "den Müll"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie hoben damals die strengen Reisebeschränkungen auf.",
       "translation": {
         "ru": "Они тогда сняли строгие ограничения на поездки.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die strengen Reisebeschränkungen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Oma hat alle meine alten Kinderzeichnungen aufgehoben.",
       "translation": {
         "ru": "Моя бабушка сохранила все мои старые детские рисунки.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "alle meine alten Kinderzeichnungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Heb bitte das Geldstück dort auf!",
       "translation": {
         "ru": "Подними монетку вон там, пожалуйста!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "das Geldstück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

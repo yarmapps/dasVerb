@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "ruft auf",
-    "preterite_third_singular": "rief auf",
-    "past_participle": "aufgerufen"
+    "infinitive": "aufrufen",
+    "present_3sg": "ruft auf",
+    "praeteritum_3sg": "rief auf",
+    "partizip_2": "aufgerufen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "ruft auf",
       "wir": "rufen auf",
       "ihr": "ruft auf",
-      "sie_Sie": "rufen auf"
+      "sie_Sie": "rufen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "rief auf",
       "du": "riefst auf",
       "er_sie_es": "rief auf",
       "wir": "riefen auf",
       "ihr": "rieft auf",
       "sie_Sie": "riefen auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgerufen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rufe die Datei im Programm per Mausklick auf.",
       "translation": {
         "ru": "Я открываю файл в программе кликом мыши.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "rufe",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rufst du die Bürger zu friedlichem Protest auf?",
       "translation": {
         "ru": "Ты призываешь граждан к мирному протесту?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Rufst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Arzthelferin ruft den nächsten Patienten im Wartezimmer auf.",
       "translation": {
         "ru": "Помощница врача вызывает следующего пациента в приемной.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "ruft",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rufen zu Spenden für die Flutopfer auf.",
       "translation": {
         "ru": "Мы призываем к пожертвованиям для пострадавших от наводнения.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "rufen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ruft ihr die Teilnehmer nach der Startnummer auf?",
       "translation": {
         "ru": "Вы вызываете участников по стартовому номеру?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Ruft",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Bürgermeister rief die Bevölkerung zur Ruhe auf.",
       "translation": {
         "ru": "Мэр призвал население к спокойствию.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "rief",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Organisationen haben weltweit zum Klimaschutz aufgerufen.",
       "translation": {
         "ru": "Организации по всему миру призвали к защите климата.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "aufgerufen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rufe die Webseite bitte noch einmal im Browser auf!",
       "translation": {
         "ru": "Открой сайт еще раз в браузере, пожалуйста!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Rufe",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

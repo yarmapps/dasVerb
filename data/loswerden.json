@@ -29,14 +29,17 @@
   "frequency_rank": 927,
   "auxiliary": "sein",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": true,
-    "is_reflexive": false
+    "verb_class": "strong",
+    "prefix_type": "separable",
+    "prefix": "los",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "wird los",
-    "preterite_third_singular": "wurde los",
-    "past_participle": "losgeworden"
+    "infinitive": "loswerden",
+    "present_3sg": "wird los",
+    "praeteritum_3sg": "wurde los",
+    "partizip_2": "losgeworden"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "wird los",
       "wir": "werden los",
       "ihr": "werdet los",
-      "sie_Sie": "werden los"
+      "sie_Sie": "werden los",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wurde los",
       "du": "wurdest los",
       "er_sie_es": "wurde los",
       "wir": "wurden los",
       "ihr": "wurdet los",
       "sie_Sie": "wurden los"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "losgeworden"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich werde meine lästige Erkältung einfach nicht los.",
       "translation": {
         "ru": "Я никак не могу избавиться от своей надоедливой простуды.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "werde",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wirst du das alte, kaputte Fahrrad endlich auf dem Flohmarkt los?",
       "translation": {
         "ru": "Ты наконец избавишься от старого сломанного велосипеда на барахолке?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Wirst",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Händler wird die restliche Ware zu einem Spottpreis los.",
       "translation": {
         "ru": "Торговец сбывает остатки товара по бросовой цене.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "wird",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir werden unsere alten Möbel vor dem Umzug problemlos los.",
       "translation": {
         "ru": "Мы без проблем избавляемся от старой мебели перед переездом.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "werden",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Werdet ihr die störenden Sorgen vor dem Urlaub schnell los?",
       "translation": {
         "ru": "Вы быстро избавитесь от тревожных забот перед отпуском?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Werdet",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er wurde den aufdringlichen Verkäufer an der Haustür kaum los.",
       "translation": {
         "ru": "Он едва отделался от навязчивого продавца у входной двери.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "wurde",
         "los"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich bin endlich alle alten Schulbücher im Internet losgeworden.",
       "translation": {
         "ru": "Я наконец избавился от всех старых школьных учебников в интернете.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "bin",
         "losgeworden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Werde diesen unnötigen Ballast so schnell wie möglich los!",
       "translation": {
         "ru": "Избавься от этого ненужного балласта как можно скорее!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Werde",
         "los"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

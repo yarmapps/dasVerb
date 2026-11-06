@@ -58,24 +58,18 @@
       "wir": "rieten",
       "ihr": "rietet",
       "sie_Sie": "rieten"
-    },
-    "perfekt": {
-      "ich": "habe geraten",
-      "du": "hast geraten",
-      "er_sie_es": "hat geraten",
-      "wir": "haben geraten",
-      "ihr": "habt geraten",
-      "sie_Sie": "haben geraten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": "zu",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rate dir zu mehr Geduld bei dieser Sache.",
       "translation": {
         "ru": "Я советую тебе больше терпения в этом деле.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "rate"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rätst du gerne bei schweren Kreuzworträtseln mit?",
       "translation": {
         "ru": "Ты любишь разгадывать сложные кроссворды?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Rätst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Arzt rät dem Patienten zu einer Kur.",
       "translation": {
         "ru": "Врач советует пациенту поехать на лечение.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "rät"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir raten jedem Kunden zu einer guten Versicherung.",
       "translation": {
         "ru": "Мы советуем каждому клиенту хорошую страховку.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "raten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr ratet das Lösungswort im Spiel blitzschnell.",
       "translation": {
         "ru": "Вы молниеносно угадываете слово-разгадку в игре.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "ratet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Mein Vater riet mir damals von diesem Kauf ab.",
       "translation": {
         "ru": "Мой отец тогда отговорил меня от этой покупки.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "riet"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Du hast das richtige Ergebnis sofort geraten.",
       "translation": {
         "ru": "Ты сразу угадал правильный результат.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "hast",
         "geraten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rate mal, wen ich heute in der Stadt getroffen habe!",
       "translation": {
         "ru": "Угадай-ка, кого я сегодня встретил в городе!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Rate"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

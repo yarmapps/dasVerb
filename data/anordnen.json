@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "ordnet an",
-    "preterite_third_singular": "ordnete an",
-    "past_participle": "angeordnet"
+    "infinitive": "anordnen",
+    "present_3sg": "ordnet an",
+    "praeteritum_3sg": "ordnete an",
+    "partizip_2": "angeordnet"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "ordnet an",
       "wir": "ordnen an",
       "ihr": "ordnet an",
-      "sie_Sie": "ordnen an"
+      "sie_Sie": "ordnen an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ordnete an",
       "du": "ordnetest an",
       "er_sie_es": "ordnete an",
       "wir": "ordneten an",
       "ihr": "ordnetet an",
       "sie_Sie": "ordneten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angeordnet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ordne die Bücher alphabetisch im Regal an.",
       "translation": {
         "ru": "Я расставляю книги в алфавитном порядке на полке.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "ordne",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ordnest du die Dokumente nach Datum an?",
       "translation": {
         "ru": "Ты раскладываешь документы по дате?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Ordnest",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Richter ordnet eine sofortige Durchsuchung der Wohnung an.",
       "translation": {
         "ru": "Судья постановляет провести немедленный обыск квартиры.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "ordnet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ordnen die Stühle im Kreis für die Diskussion an.",
       "translation": {
         "ru": "Мы расставляем стулья по кругу для дискуссии.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "ordnen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ordnet ihr zusätzliche Sicherheitskontrollen am Eingang an?",
       "translation": {
         "ru": "Вы распоряжаетесь о дополнительных проверках безопасности на входе?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Ordnet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Ministerium ordnete strengere Umweltauflagen für Fabriken an.",
       "translation": {
         "ru": "Министерство предписало более строгие экологические требования для фабрик.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "ordnete",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat strenge Bettruhe für den Patienten angeordnet.",
       "translation": {
         "ru": "Врач предписал пациенту строгий постельный режим.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angeordnet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Ordne die Bausteine ordentlich der Größe nach an!",
       "translation": {
         "ru": "Расставь кубики аккуратно по размеру!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Ordne",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

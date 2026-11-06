@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "zer",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "zerreißt",
-    "preterite_third_singular": "zerriss",
-    "past_participle": "zerrissen"
+    "infinitive": "zerreißen",
+    "present_3sg": "zerreißt",
+    "praeteritum_3sg": "zerriss",
+    "partizip_2": "zerrissen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "zerreißt",
       "wir": "zerreißen",
       "ihr": "zerreißt",
-      "sie_Sie": "zerreißen"
+      "sie_Sie": "zerreißen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "zerriss",
       "du": "zerrissest",
       "er_sie_es": "zerriss",
       "wir": "zerrissen",
       "ihr": "zerrisst",
       "sie_Sie": "zerrissen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zerrissen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zerreiße den alten Vertrag in viele kleine Stücke.",
       "translation": {
         "ru": "Я рву старый договор на множество мелких кусочков.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "zerreiße"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Zerreißt du den Brief aus Wut über die schlechte Nachricht?",
       "translation": {
         "ru": "Ты рвешь письмо от ярости из-за плохой новости?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Zerreißt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Hund zerreißt das alte Kissen im Wohnzimmer beim Spielen.",
       "translation": {
         "ru": "Собака в игре разрывает старую подушку в гостиной.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "zerreißt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zerreißen vertrauliche Dokumente vor der Entsorgung gründlich.",
       "translation": {
         "ru": "Мы тщательно измельчаем конфиденциальные документы перед утилизацией.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "zerreißen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Zerreißt ihr die Rechnungen nach der vollständigen Bezahlung?",
       "translation": {
         "ru": "Рвете ли вы счета после полной оплаты?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Zerreißt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schmerz zerriss ihm damals fast das gebrochene Herz.",
       "translation": {
         "ru": "Боль тогда почти разорвала его разбитое сердце.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "zerriss"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat das Foto aus Enttäuschung in zwei Hälften zerrissen.",
       "translation": {
         "ru": "Он от разочарования разорвал фотографию на две части.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "zerrissen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zerreiß wichtige Unterlagen niemals ohne vorherige Sicherungskopie!",
       "translation": {
         "ru": "Никогда не уничтожай важные документы без предварительной резервной копии!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Zerreiß"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

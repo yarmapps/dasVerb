@@ -48,7 +48,8 @@
       "er_sie_es": "geht hin",
       "wir": "gehen hin",
       "ihr": "geht hin",
-      "sie_Sie": "gehen hin"
+      "sie_Sie": "gehen hin",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging hin",
@@ -57,24 +58,18 @@
       "wir": "gingen hin",
       "ihr": "gingt hin",
       "sie_Sie": "gingen hin"
-    },
-    "perfekt": {
-      "ich": "bin hingegangen",
-      "du": "bist hingegangen",
-      "er_sie_es": "ist hingegangen",
-      "wir": "sind hingegangen",
-      "ihr": "seid hingegangen",
-      "sie_Sie": "sind hingegangen"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe heute Abend trotz Müdigkeit zu der Feier hin.",
       "translation": {
         "ru": "Сегодня вечером, несмотря на усталость, я пойду на праздник.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gehst gerne zu solchen spannenden Ausstellungen hin.",
       "translation": {
         "ru": "Ты охотно ходишь на такие увлекательные выставки.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "gehst",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Zeit geht bei interessanter Arbeit wie im Flug hin.",
       "translation": {
         "ru": "Время при интересной работе пролетает незаметно.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen morgen alle gemeinsam zum neuen Sportplatz hin.",
       "translation": {
         "ru": "Завтра мы все вместе пойдем на новую спортплощадку.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht freiwillig zu diesem schweren Seminar hin.",
       "translation": {
         "ru": "Вы добровольно идете на этот трудный семинар.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie gingen damals regelmäßig zu den Bürgerversammlungen hin.",
       "translation": {
         "ru": "Они тогда регулярно ходили на собрания граждан.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "gingen",
         "hin"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Bruder ist gestern spontan zum Arzt hingegangen.",
       "translation": {
         "ru": "Мой брат вчера спонтанно сходил к врачу.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "hingegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh einfach ohne Furcht zur Beratung hin!",
       "translation": {
         "ru": "Просто сходи без страха на консультацию!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "hin"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

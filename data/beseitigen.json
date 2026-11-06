@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beseitigt",
-    "preterite_third_singular": "beseitigte",
-    "past_participle": "beseitigt"
+    "infinitive": "beseitigen",
+    "present_3sg": "beseitigt",
+    "praeteritum_3sg": "beseitigte",
+    "partizip_2": "beseitigt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "beseitigt",
       "wir": "beseitigen",
       "ihr": "beseitigt",
-      "sie_Sie": "beseitigen"
+      "sie_Sie": "beseitigen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beseitigte",
       "du": "beseitigtest",
       "er_sie_es": "beseitigte",
       "wir": "beseitigten",
       "ihr": "beseitigtet",
       "sie_Sie": "beseitigten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beseitigt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beseitige alle Tippfehler im Text vor dem Druck.",
       "translation": {
         "ru": "Я устраняю все опечатки в тексте перед печатью.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "beseitige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beseitigst du den Schmutz im Hausflur noch heute?",
       "translation": {
         "ru": "Ты уберешь грязь в подъезде еще сегодня?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Beseitigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Techniker beseitigt die Störung an der Telefonanlage.",
       "translation": {
         "ru": "Техник устраняет неполадку на телефонной станции.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "beseitigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beseitigen alle Hindernisse für einen reibungslosen Ablauf.",
       "translation": {
         "ru": "Мы устраняем все препятствия для бесперебойного процесса.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "beseitigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beseitigt ihr die Gefahrenquellen auf der Baustelle sofort?",
       "translation": {
         "ru": "Вы сразу ликвидируете источники опасности на стройплощадке?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Beseitigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Straßenreinigung beseitigte den Müll nach dem großen Fest.",
       "translation": {
         "ru": "Служба уборки улиц убрала мусор после большого праздника.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "beseitigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Experten haben die Ursachen des Problems vollständig beseitigt.",
       "translation": {
         "ru": "Эксперты полностью устранили причины проблемы.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "beseitigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beseitige die Fehler gründlich und sorgfältig!",
       "translation": {
         "ru": "Устраняй ошибки тщательно и аккуратно!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Beseitige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

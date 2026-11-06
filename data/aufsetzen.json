@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "setzt auf",
-    "preterite_third_singular": "setzte auf",
-    "past_participle": "aufgesetzt"
+    "infinitive": "aufsetzen",
+    "present_3sg": "setzt auf",
+    "praeteritum_3sg": "setzte auf",
+    "partizip_2": "aufgesetzt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "setzt auf",
       "wir": "setzen auf",
       "ihr": "setzt auf",
-      "sie_Sie": "setzen auf"
+      "sie_Sie": "setzen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "setzte auf",
       "du": "setztest auf",
       "er_sie_es": "setzte auf",
       "wir": "setzten auf",
       "ihr": "setztet auf",
       "sie_Sie": "setzten auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgesetzt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze meine Lesebrille auf den Schreibtisch.",
       "translation": {
         "ru": "Я надеваю свои очки для чтения за рабочим столом.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "setze",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Setzt du bei dieser Kälte eine warme Mütze auf?",
       "translation": {
         "ru": "Ты надеваешь теплую шапку в такой холод?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Setzt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Anwalt setzt einen rechtssicheren Vertrag auf.",
       "translation": {
         "ru": "Юрист составляет юридически грамотный договор.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "setzt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen frischen Kaffee für unsere Gäste auf.",
       "translation": {
         "ru": "Мы ставим вариться свежий кофе для наших гостей.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "setzen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt eure Helme vor der Fahrradtour auf.",
       "translation": {
         "ru": "Вы надеваете шлемы перед велопрогулкой.",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "setzt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er setzte seinen neuen Hut stolz auf.",
       "translation": {
         "ru": "Он с гордостью надел свою новую шляпу.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "setzte",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben das Schreiben gemeinsam aufgesetzt.",
       "translation": {
         "ru": "Они составили письмо вместе.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "aufgesetzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setz den Schutzhelm sofort auf!",
       "translation": {
         "ru": "Надень защитную каску немедленно!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Setz",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

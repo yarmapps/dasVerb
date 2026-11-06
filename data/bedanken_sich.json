@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": true
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": true,
+    "reflexive_case": "Akkusativ"
   },
   "principal_parts": {
-    "present_third_singular": "bedankt sich",
-    "preterite_third_singular": "bedankte sich",
-    "past_participle": "bedankt"
+    "infinitive": "bedanken",
+    "present_3sg": "bedankt sich",
+    "praeteritum_3sg": "bedankte sich",
+    "partizip_2": "bedankt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "bedankt sich",
       "wir": "bedanken uns",
       "ihr": "bedankt euch",
-      "sie_Sie": "bedanken sich"
+      "sie_Sie": "bedanken sich",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "bedankte mich",
       "du": "bedanktest dich",
       "er_sie_es": "bedankte sich",
       "wir": "bedankten uns",
       "ihr": "bedanktet euch",
       "sie_Sie": "bedankten uns"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "bedankt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "für",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bedanke mich herzlich für Ihre freundliche Einladung.",
       "translation": {
         "ru": "Я сердечно благодарю вас за любезное приглашение.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "bedanke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bedankst du dich bei deiner Oma für das tolle Geschenk?",
       "translation": {
         "ru": "Ты благодаришь бабушку за замечательный подарок?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Bedankst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Redner bedankt sich beim Publikum für den Applaus.",
       "translation": {
         "ru": "Оратор благодарит публику за аплодисменты.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "bedankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bedanken uns bei allen Helfern für die Unterstützung.",
       "translation": {
         "ru": "Мы благодарим всех помощников за поддержку.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "bedanken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bedankt ihr euch brav bei den Nachbarn für die Blumen?",
       "translation": {
         "ru": "Вы вежливо благодарите соседей за цветы?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Bedankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er bedankte sich höflich für die rasche Auskunft.",
       "translation": {
         "ru": "Он вежливо поблагодарил за быстрый ответ.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "bedankte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben sich gestern bei ihren Freunden persönlich bedankt.",
       "translation": {
         "ru": "Они вчера лично поблагодарили своих друзей.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "bedankt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bedanke dich bitte für die schöne Aufmerksamkeit!",
       "translation": {
         "ru": "Поблагодари, пожалуйста, за приятное внимание!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Bedanke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

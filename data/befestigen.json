@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "befestigt",
-    "preterite_third_singular": "befestigte",
-    "past_participle": "befestigt"
+    "infinitive": "befestigen",
+    "present_3sg": "befestigt",
+    "praeteritum_3sg": "befestigte",
+    "partizip_2": "befestigt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "befestigt",
       "wir": "befestigen",
       "ihr": "befestigt",
-      "sie_Sie": "befestigen"
+      "sie_Sie": "befestigen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "befestigte",
       "du": "befestigtest",
       "er_sie_es": "befestigte",
       "wir": "befestigten",
       "ihr": "befestigtet",
       "sie_Sie": "befestigten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "befestigt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "an",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich befestige das Poster mit Reißzwecken an der Wand.",
       "translation": {
         "ru": "Я прикрепляю плакат кнопками к стене.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "befestige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Befestigst du den Kindersitz sicher im Auto?",
       "translation": {
         "ru": "Ты надежно крепишь детское кресло в машине?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "befestigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Bergsteiger befestigt das Seil fest am Haken.",
       "translation": {
         "ru": "Альпинист прочно закрепляет веревку на крюке.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "befestigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir befestigen das Regal mit stabilen Schrauben.",
       "translation": {
         "ru": "Мы крепим полку прочными винтами.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "befestigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Befestigt ihr die Lichterkette am Weihnachtsbaum?",
       "translation": {
         "ru": "Вы крепите гирлянду на новогоднюю елку?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Befestigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Handwerker befestigte das Schutzgitter am Fenster.",
       "translation": {
         "ru": "Мастер закрепил защитную решетку на окне.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "befestigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Ladung vor der Fahrt gut befestigt.",
       "translation": {
         "ru": "Они хорошо закрепили груз перед поездкой.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "befestigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Befestige den Sicherheitsgurt vor der Abfahrt!",
       "translation": {
         "ru": "Пристегни ремень безопасности перед отъездом!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Befestige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

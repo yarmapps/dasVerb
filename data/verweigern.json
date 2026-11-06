@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verweigert",
-    "preterite_third_singular": "verweigerte",
-    "past_participle": "verweigert"
+    "infinitive": "verweigern",
+    "present_3sg": "verweigert",
+    "praeteritum_3sg": "verweigerte",
+    "partizip_2": "verweigert"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "verweigert",
       "wir": "verweigern",
       "ihr": "verweigert",
-      "sie_Sie": "verweigern"
+      "sie_Sie": "verweigern",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verweigerte",
       "du": "verweigertest",
       "er_sie_es": "verweigerte",
       "wir": "verweigerten",
       "ihr": "verweigertet",
       "sie_Sie": "verweigerten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verweigert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verweigere jede weitere Aussage ohne Anwalt.",
       "translation": {
         "ru": "Я отказываюсь от любых дальнейших показаний без адвоката.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "verweigere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verweigerst dem Besucher den Zutritt zum Haus.",
       "translation": {
         "ru": "Ты отказываешь посетителю во входе в дом.",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "verweigerst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Beamte verweigert die Unterschrift auf dem Formular.",
       "translation": {
         "ru": "Чиновник отказывается ставить подпись на бланке.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "verweigert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verweigern die Annahme des beschädigten Pakets.",
       "translation": {
         "ru": "Мы отказываемся принимать поврежденную посылку.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "verweigern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verweigert dem Team die nötige Unterstützung.",
       "translation": {
         "ru": "Вы отказываете команде в необходимой поддержке.",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "verweigert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er verweigerte damals den Dienst an der Waffe.",
       "translation": {
         "ru": "Он тогда отказался от военной службы с оружием.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "verweigerte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Auszahlung des Geldes grundlos verweigert.",
       "translation": {
         "ru": "Они без причин отказали в выплате денег.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verweigert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verweigere die Zustimmung zu diesem unfairen Vertrag!",
       "translation": {
         "ru": "Откажись от согласия на этот несправедливый договор!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Verweigere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

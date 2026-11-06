@@ -48,7 +48,8 @@
       "er_sie_es": "erleichtert",
       "wir": "erleichtern",
       "ihr": "erleichtert",
-      "sie_Sie": "erleichtern"
+      "sie_Sie": "erleichtern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erleichterte",
@@ -57,24 +58,18 @@
       "wir": "erleichterten",
       "ihr": "erleichtertet",
       "sie_Sie": "erleichterten"
-    },
-    "perfekt": {
-      "ich": "habe erleichtert",
-      "du": "hast erleichtert",
-      "er_sie_es": "hat erleichtert",
-      "wir": "haben erleichtert",
-      "ihr": "habt erleichtert",
-      "sie_Sie": "haben erleichtert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erleichtere dir die schwere Arbeit mit diesem Werkzeug.",
       "translation": {
         "ru": "Я облегчаю тебе тяжелую работу этим инструментом.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "die schwere Arbeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erleichterst meinen Alltag durch deine wertvolle Hilfe.",
       "translation": {
         "ru": "Ты облегчаешь мои будни своей ценной помощью.",
@@ -142,10 +138,11 @@
       ],
       "akkusativ_parts": [
         "meinen Alltag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Gesetz erleichtert vielen Einwanderern den Alltag.",
       "translation": {
         "ru": "Новый закон облегчает многим иммигрантам повседневную жизнь.",
@@ -179,10 +176,11 @@
       ],
       "akkusativ_parts": [
         "den Alltag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erleichtern den Schülern das Erlernen der Grammatik.",
       "translation": {
         "ru": "Мы облегчаем ученикам изучение грамматики.",
@@ -216,10 +214,11 @@
       ],
       "akkusativ_parts": [
         "das Erlernen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erleichtert dem Team die tägliche Kommunikation.",
       "translation": {
         "ru": "Вы облегчаете команде ежедневную коммуникацию.",
@@ -253,10 +252,11 @@
       ],
       "akkusativ_parts": [
         "die tägliche Kommunikation"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erleichterten damals den Zugang zu allen Dokumenten.",
       "translation": {
         "ru": "Они облегчили тогда доступ ко всем документам.",
@@ -287,10 +287,11 @@
       ],
       "akkusativ_parts": [
         "den Zugang"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Diese praktische Erfindung hat das Leben der Menschen spürbar erleichtert.",
       "translation": {
         "ru": "Это практичное изобретение ощутимо облегчило жизнь людей.",
@@ -322,10 +323,11 @@
       ],
       "akkusativ_parts": [
         "das Leben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erleichtere dir die Aufgabe mit einer guten Vorbereitung!",
       "translation": {
         "ru": "Облегчи себе задачу хорошей подготовкой!",
@@ -359,8 +361,7 @@
       ],
       "akkusativ_parts": [
         "die Aufgabe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

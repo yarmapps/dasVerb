@@ -48,7 +48,8 @@
       "er_sie_es": "wartet ab",
       "wir": "warten ab",
       "ihr": "wartet ab",
-      "sie_Sie": "warten ab"
+      "sie_Sie": "warten ab",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wartete ab",
@@ -57,24 +58,18 @@
       "wir": "warteten ab",
       "ihr": "wartetet ab",
       "sie_Sie": "warteten ab"
-    },
-    "perfekt": {
-      "ich": "habe abgewartet",
-      "du": "hast abgewartet",
-      "er_sie_es": "hat abgewartet",
-      "wir": "haben abgewartet",
-      "ihr": "habt abgewartet",
-      "sie_Sie": "haben abgewartet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich warte die Entwicklung der Lage in Ruhe ab.",
       "translation": {
         "ru": "Я спокойно выжидаю развитие ситуации.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "warte",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wartest du das Ende des Regens unter dem Dach ab?",
       "translation": {
         "ru": "Ты переждешь конец дождя под крышей?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Wartest",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Arzt wartet den richtigen Moment für die Operation ab.",
       "translation": {
         "ru": "Врач выжидает подходящий момент для операции.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "wartet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir warten das Testergebnis geduldig ab.",
       "translation": {
         "ru": "Мы терпеливо ждем результатов теста.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "warten",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wartet den richtigen Zeitpunkt für den Kauf ab.",
       "translation": {
         "ru": "Вы выжидаете подходящий момент для покупки.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "wartet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie warteten damals den Sturm im Haus ab.",
       "translation": {
         "ru": "Они тогда переждали бурю в доме.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "warteten",
         "ab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben die Entscheidung der Jury lange abgewartet.",
       "translation": {
         "ru": "Мы долго ждали решения жюри.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgewartet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Warte erst mal ab und trink Tee!",
       "translation": {
         "ru": "Подожди сначала и выпей чаю!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Warte",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "verabschiedet",
       "wir": "verabschieden",
       "ihr": "verabschiedet",
-      "sie_Sie": "verabschieden"
+      "sie_Sie": "verabschieden",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verabschiedete",
@@ -57,24 +58,18 @@
       "wir": "verabschiedeten",
       "ihr": "verabschiedetet",
       "sie_Sie": "verabschiedeten"
-    },
-    "perfekt": {
-      "ich": "habe verabschiedet",
-      "du": "hast verabschiedet",
-      "er_sie_es": "hat verabschiedet",
-      "wir": "haben verabschiedet",
-      "ihr": "habt verabschiedet",
-      "sie_Sie": "haben verabschiedet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verabschiede die Abreisenden am Bahnhof.",
       "translation": {
         "ru": "Я провожаю отъезжающих на вокзале.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die Abreisenden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verabschiedest deinen Besuch herzlich an der Haustür.",
       "translation": {
         "ru": "Ты сердечно провожаешь своих гостей у входной двери.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen Besuch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Parlament verabschiedet heute einen neuen Haushaltsplan.",
       "translation": {
         "ru": "Парламент принимает сегодня новый бюджетный план.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "einen neuen Haushaltsplan"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verabschieden unseren geschätzten Direktor in den Ruhestand.",
       "translation": {
         "ru": "Мы провожаем нашего уважаемого директора на пенсию.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "unseren geschätzten Direktor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verabschiedet die Gäste nach dem Abendessen.",
       "translation": {
         "ru": "Вы провожаете гостей после ужина.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie verabschiedeten damals eine wichtige Resolution.",
       "translation": {
         "ru": "Они приняли тогда важную резолюцию.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "eine wichtige Resolution"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Minister haben das Gesetz einstimmig verabschiedet.",
       "translation": {
         "ru": "Министры единогласно приняли этот закон.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das Gesetz"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verabschiede die Kollegen vor deiner Abreise!",
       "translation": {
         "ru": "Проводи коллег перед своим отъездом!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Kollegen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

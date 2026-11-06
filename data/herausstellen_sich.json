@@ -48,7 +48,8 @@
       "er_sie_es": "stellt sich heraus",
       "wir": "stellen uns heraus",
       "ihr": "stellt euch heraus",
-      "sie_Sie": "stellen sich heraus"
+      "sie_Sie": "stellen sich heraus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stellte mich heraus",
@@ -57,14 +58,6 @@
       "wir": "stellten uns heraus",
       "ihr": "stelltet euch heraus",
       "sie_Sie": "stellten sich heraus"
-    },
-    "perfekt": {
-      "ich": "habe mich herausgestellt",
-      "du": "hast dich herausgestellt",
-      "er_sie_es": "hat sich herausgestellt",
-      "wir": "haben uns herausgestellt",
-      "ihr": "habt euch herausgestellt",
-      "sie_Sie": "haben sich herausgestellt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich warte ab, ob sich meine Vermutung als wahr herausstellt.",
       "translation": {
         "ru": "Я жду, подтвердится ли моя догадка на деле.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "herausstellt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du siehst bald, wie sich die Situation in der Praxis herausstellt.",
       "translation": {
         "ru": "Ты скоро увидишь, как сложится ситуация на практике.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "herausstellt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die angebliche Sensation stellt sich schnell als Ente heraus.",
       "translation": {
         "ru": "Мнимая сенсация быстро оказывается газетной уткой.",
@@ -165,10 +162,11 @@
       "bracket_parts": [
         "stellt",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir prüfen, was sich bei der genauen Analyse herausstellt.",
       "translation": {
         "ru": "Мы проверяем, что выяснится при детальном анализе.",
@@ -196,10 +194,11 @@
       },
       "bracket_parts": [
         "herausstellt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr werdet sehen, wie sich die Entscheidung im Nachhinein herausstellt.",
       "translation": {
         "ru": "Вы увидите, каким окажется это решение впоследствии.",
@@ -227,10 +226,11 @@
       },
       "bracket_parts": [
         "herausstellt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der angebliche Fehler stellte sich damals als harmlos heraus.",
       "translation": {
         "ru": "Предполагаемая ошибка оказалась тогда безобидной.",
@@ -259,10 +259,11 @@
       "bracket_parts": [
         "stellte",
         "heraus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Befürchtung hat sich glücklicherweise als völlig unbegründet herausgestellt.",
       "translation": {
         "ru": "Опасение, к счастью, оказалось совершенно необоснованным.",
@@ -291,10 +292,11 @@
       "bracket_parts": [
         "hat",
         "herausgestellt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stelle die Vorteile des neuen Produkts klar heraus!",
       "translation": {
         "ru": "Четко выдели и подчеркни преимущества нового продукта!",
@@ -326,8 +328,7 @@
       ],
       "akkusativ_parts": [
         "die Vorteile des neuen Produkts"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

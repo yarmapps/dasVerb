@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "besorgt",
-    "preterite_third_singular": "besorgte",
-    "past_participle": "besorgt"
+    "infinitive": "besorgen",
+    "present_3sg": "besorgt",
+    "praeteritum_3sg": "besorgte",
+    "partizip_2": "besorgt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "besorgt",
       "wir": "besorgen",
       "ihr": "besorgt",
-      "sie_Sie": "besorgen"
+      "sie_Sie": "besorgen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "besorgte",
       "du": "besorgtest",
       "er_sie_es": "besorgte",
       "wir": "besorgten",
       "ihr": "besorgtet",
       "sie_Sie": "besorgten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "besorgt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich besorge heute die Getränke für unsere Party.",
       "translation": {
         "ru": "Я достаю сегодня напитки для нашей вечеринки.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "besorge"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Besorgst du frische Brötchen beim Bäcker?",
       "translation": {
         "ru": "Ты купишь свежие булочки в пекарне?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Besorgst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Assistent besorgt alle notwendigen Büromaterialien.",
       "translation": {
         "ru": "Ассистент достает все необходимые канцелярские товары.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "besorgt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir besorgen Konzertkarten für das Wochenende.",
       "translation": {
         "ru": "Мы достаем билеты на концерт на выходные.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "besorgen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Besorgt ihr das Geschenk für den Kollegen?",
       "translation": {
         "ru": "Вы покупаете подарок для коллеги?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Besorgt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er besorgte die fehlenden Unterlagen noch am selben Tag.",
       "translation": {
         "ru": "Он раздобыл недостающие документы в тот же день.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "besorgte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben alle Zutaten für das Abendessen besorgt.",
       "translation": {
         "ru": "Они купили все ингредиенты для ужина.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "besorgt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Besorge bitte noch etwas Milch aus dem Supermarkt!",
       "translation": {
         "ru": "Купи, пожалуйста, еще немного молока в супермаркете!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Besorge"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

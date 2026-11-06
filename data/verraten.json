@@ -48,7 +48,8 @@
       "er_sie_es": "verrät",
       "wir": "verraten",
       "ihr": "verratet",
-      "sie_Sie": "verraten"
+      "sie_Sie": "verraten",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "verriet",
@@ -57,24 +58,18 @@
       "wir": "verrieten",
       "ihr": "verrietet",
       "sie_Sie": "verrieten"
-    },
-    "perfekt": {
-      "ich": "habe verraten",
-      "du": "hast verraten",
-      "er_sie_es": "hat verraten",
-      "wir": "haben verraten",
-      "ihr": "habt verraten",
-      "sie_Sie": "haben verraten"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verrate dir das geheime Rezept meiner Großmutter.",
       "translation": {
         "ru": "Я выдаю тебе секретный рецепт моей бабушки.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "das geheime Rezept"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verrätst niemandem das geheime Passwort deines Handys.",
       "translation": {
         "ru": "Ты никому не выдаешь секретный пароль от своего телефона.",
@@ -145,10 +141,11 @@
       ],
       "akkusativ_parts": [
         "das geheime Passwort"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sein nervöser Blick verrät seine innere Unruhe.",
       "translation": {
         "ru": "Его нервный взгляд выдает его внутреннее беспокойство.",
@@ -179,10 +176,11 @@
       ],
       "akkusativ_parts": [
         "seine innere Unruhe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verraten den Kindern die schöne Überraschung noch nicht.",
       "translation": {
         "ru": "Мы пока не выдаем детям приятный сюрприз.",
@@ -216,10 +214,11 @@
       ],
       "akkusativ_parts": [
         "die schöne Überraschung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verratet euren besten Freunden alle Reisepläne.",
       "translation": {
         "ru": "Вы рассказываете своим лучшим друзьям все планы на поездку.",
@@ -253,10 +252,11 @@
       ],
       "akkusativ_parts": [
         "alle Reisepläne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie verrieten damals wichtige militärische Geheimnisse an Spione.",
       "translation": {
         "ru": "Они тогда выдали шпионам важные военные тайны.",
@@ -287,10 +287,11 @@
       ],
       "akkusativ_parts": [
         "wichtige militärische Geheimnisse"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Zeuge hat der Polizei den genauen Tathergang verraten.",
       "translation": {
         "ru": "Свидетель раскрыл полиции точный ход преступления.",
@@ -325,10 +326,11 @@
       ],
       "akkusativ_parts": [
         "den genauen Tathergang"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verrate bitte niemandem diese vertrauliche Mitteilung!",
       "translation": {
         "ru": "Не раскрывай никому это конфиденциальное сообщение, пожалуйста!",
@@ -362,8 +364,7 @@
       ],
       "akkusativ_parts": [
         "diese vertrauliche Mitteilung"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

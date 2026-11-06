@@ -28,12 +28,51 @@ files.forEach(file => {
     return;
   }
 
-  const isModal = verb.morphology.verb_class === 'modal';
+  if (
+    !verb.principal_parts?.infinitive ||
+    !verb.principal_parts?.present_3sg ||
+    !verb.principal_parts?.praeteritum_3sg ||
+    !verb.principal_parts?.partizip_2
+  ) {
+    errors.push({
+      file,
+      message: `Missing required principal_parts fields (infinitive, present_3sg, praeteritum_3sg, partizip_2): ${JSON.stringify(verb.principal_parts)}`,
+    });
+  }
+
+  if (
+    !['weak', 'strong', 'mixed', 'modal', 'auxiliary'].includes(verb.morphology?.verb_class) ||
+    !['none', 'separable', 'inseparable', 'dual'].includes(verb.morphology?.prefix_type)
+  ) {
+    errors.push({
+      file,
+      message: `Invalid morphology block: ${JSON.stringify(verb.morphology)}`,
+    });
+  }
+
+  if (!verb.conjugation?.present || !verb.conjugation?.praeteritum) {
+    errors.push({
+      file,
+      message: `Missing conjugation.present or conjugation.praeteritum`,
+    });
+  }
+
   const isSeparable = verb.morphology.prefix_type === 'separable';
+  const prefix = (verb.morphology.prefix || '').toLowerCase();
 
   verb.sentences.forEach((sentence: VerbSentence) => {
     const german = sentence.german;
     const bracketParts = sentence.bracket_parts || [];
+
+    if (!['Präsens', 'Präteritum', 'Perfekt', 'Imperativ'].includes(sentence.tense)) {
+      errors.push({
+        file,
+        sentenceId: sentence.id,
+        tense: sentence.tense,
+        german,
+        message: `Invalid sentence tense "${sentence.tense}". Expected Präsens, Präteritum, Perfekt, or Imperativ.`,
+      });
+    }
 
     // 1. Check all bracket parts exist in german sentence
     bracketParts.forEach(part => {
@@ -61,15 +100,23 @@ files.forEach(file => {
           message: `Perfekt tense MUST have exactly 2 bracket parts (auxiliary + Partizip II / Ersatzinfinitiv). Found ${bracketParts.length}: ${JSON.stringify(bracketParts)}`,
         });
       }
-    } else if (sentence.tense === 'Präsens' || sentence.tense === 'Präteritum' || sentence.tense === 'Imperativ') {
+    } else if (
+      sentence.tense === 'Präsens' ||
+      sentence.tense === 'Präteritum' ||
+      sentence.tense === 'Imperativ'
+    ) {
       if (isSeparable) {
-        if (bracketParts.length !== 2) {
+        const isUnseparatedSubordinateOrInfinitive =
+          bracketParts.length === 1 &&
+          ((prefix && bracketParts[0].toLowerCase().startsWith(prefix)) ||
+            (prefix === 'her' && german.toLowerCase().includes('hierher')));
+        if (bracketParts.length !== 2 && !isUnseparatedSubordinateOrInfinitive) {
           errors.push({
             file,
             sentenceId: sentence.id,
             tense: sentence.tense,
             german,
-            message: `Separable verb (${verb.infinitive}) in ${sentence.tense} MUST have exactly 2 bracket parts (stem + prefix). Found ${bracketParts.length}: ${JSON.stringify(bracketParts)}`,
+            message: `Separable verb (${verb.infinitive}) in ${sentence.tense} MUST have 2 bracket parts (stem + prefix) or 1 unseparated form in Nebensatz/infinitive. Found ${bracketParts.length}: ${JSON.stringify(bracketParts)}`,
           });
         }
       } else {

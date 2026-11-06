@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zurück",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "weist zurück",
-    "preterite_third_singular": "wies zurück",
-    "past_participle": "zurückgewiesen"
+    "infinitive": "zurückweisen",
+    "present_3sg": "weist zurück",
+    "praeteritum_3sg": "wies zurück",
+    "partizip_2": "zurückgewiesen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "weist zurück",
       "wir": "weisen zurück",
       "ihr": "weist zurück",
-      "sie_Sie": "weisen zurück"
+      "sie_Sie": "weisen zurück",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wies zurück",
       "du": "wiesest zurück",
       "er_sie_es": "wies zurück",
       "wir": "wiesen zurück",
       "ihr": "wiest zurück",
       "sie_Sie": "wiesen zurück"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zurückgewiesen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weise alle unbegründeten Vorwürfe entschieden zurück.",
       "translation": {
         "ru": "Я решительно отвергаю все необоснованные обвинения.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "weise",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Weist du das unverschämt niedrige Angebot des Käufers sofort zurück?",
       "translation": {
         "ru": "Ты сразу отвергаешь нагло заниженное предложение покупателя?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Weist",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gericht weist die Klage mangels ausreichender Beweise zurück.",
       "translation": {
         "ru": "Суд отклоняет иск за неимением достаточных доказательств.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "weist",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir weisen jede Form von politischem Extremismus konsequent zurück.",
       "translation": {
         "ru": "Мы последовательно отвергаем любую форму политического экстремизма.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "weisen",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Weist ihr die fehlerhafte Warenlieferung an den Absender zurück?",
       "translation": {
         "ru": "Отправляете ли вы бракованную поставку товара обратно отправителю?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Weist",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Grenzpolizei wies Reisende ohne gültigen Pass an der Grenze zurück.",
       "translation": {
         "ru": "Пограничная полиция разворачивала путешественников без действующего паспорта на границе.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "wies",
         "zurück"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Minister hat die Rücktrittsforderungen der Opposition scharf zurückgewiesen.",
       "translation": {
         "ru": "Министр резко отверг требования оппозиции об отставке.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zurückgewiesen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Weise falsche Anschuldigungen stets mit klaren Fakten zurück!",
       "translation": {
         "ru": "Всегда отвергай ложные обвинения четкими фактами!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Weise",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

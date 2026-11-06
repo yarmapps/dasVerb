@@ -29,14 +29,17 @@
   "frequency_rank": 844,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": true,
-    "is_reflexive": false
+    "verb_class": "mixed",
+    "prefix_type": "separable",
+    "prefix": "um",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bringt um",
-    "preterite_third_singular": "brachte um",
-    "past_participle": "umgebracht"
+    "infinitive": "umbringen",
+    "present_3sg": "bringt um",
+    "praeteritum_3sg": "brachte um",
+    "partizip_2": "umgebracht"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "bringt um",
       "wir": "bringen um",
       "ihr": "bringt um",
-      "sie_Sie": "bringen um"
+      "sie_Sie": "bringen um",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brachte um",
       "du": "brachtest um",
       "er_sie_es": "brachte um",
       "wir": "brachten um",
       "ihr": "brachtet um",
       "sie_Sie": "brachten um"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "umgebracht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Diese quälende Ungewissheit bringt mich noch um.",
       "translation": {
         "ru": "Эта мучительная неизвестность меня доконает.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "bringt",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bringst du dich mit dieser extremen Überarbeitung noch um?",
       "translation": {
         "ru": "Ты доведешь себя до могилы этой экстремальной переработкой?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Bringst",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der eifersüchtige Täter bringt sein Opfer kaltblütig um.",
       "translation": {
         "ru": "Ревнивый преступник хладнокровно убивает свою жертву.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "bringt",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bringen die Zeit bis zum Abflug mit Kartenspielen um.",
       "translation": {
         "ru": "Мы убиваем время до вылета карточными играми.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "bringen",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bringt ihr euch wegen dieser Kleinigkeit fast um?",
       "translation": {
         "ru": "Вы чуть не убиваете друг друга из-за этого пустяка?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Bringt",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der grausame Bandit brachte damals viele Reisende um.",
       "translation": {
         "ru": "Жестокий бандит убил тогда многих путешественников.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "brachte",
         "um"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei ermittelt, wer den reichen Mann umgebracht hat.",
       "translation": {
         "ru": "Полиция выясняет, кто убил богатого мужчину.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "umgebracht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bring dich nicht durch solchen Leichtsinn um!",
       "translation": {
         "ru": "Не губи себя из-за такого легкомыслия!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Bring",
         "um"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

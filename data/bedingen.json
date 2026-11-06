@@ -48,7 +48,8 @@
       "er_sie_es": "bedingt",
       "wir": "bedingen",
       "ihr": "bedingt",
-      "sie_Sie": "bedingen"
+      "sie_Sie": "bedingen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bedingte",
@@ -57,24 +58,18 @@
       "wir": "bedingten",
       "ihr": "bedingtet",
       "sie_Sie": "bedingten"
-    },
-    "perfekt": {
-      "ich": "habe bedingt",
-      "du": "hast bedingt",
-      "er_sie_es": "hat bedingt",
-      "wir": "haben bedingt",
-      "ihr": "habt bedingt",
-      "sie_Sie": "haben bedingt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bedinge mit meiner Entscheidung den weiteren Ablauf.",
       "translation": {
         "ru": "Своим решением я обусловливаю дальнейший ход событий.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "den weiteren Ablauf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bedingst mit deiner Haltung das gemeinsame Vertrauen.",
       "translation": {
         "ru": "Своей позицией ты обусловливаешь взаимное доверие.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "das gemeinsame Vertrauen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die wirtschaftliche Krise bedingt viele Entlassungen in Firmen.",
       "translation": {
         "ru": "Экономический кризис влечет за собой много увольнений в фирмах.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "viele Entlassungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bedingen durch unsere Nachfrage das breite Angebot.",
       "translation": {
         "ru": "Своим спросом мы обусловливаем широкое предложение.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "das breite Angebot"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bedingt mit eurem Fleiß den schulischen Erfolg.",
       "translation": {
         "ru": "Своим прилежанием вы обусловливаете школьный успех.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "den schulischen Erfolg"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie bedingten damals einander in allen politischen Fragen.",
       "translation": {
         "ru": "Они тогда обусловливали друг друга во всех политических вопросах.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "einander"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der heftige Schneesturm hat viele Zugverspätungen bedingt.",
       "translation": {
         "ru": "Сильная метель вызвала задержки многих поездов.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "viele Zugverspätungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bedinge nicht zu viele neue Vorgaben für das Vorhaben!",
       "translation": {
         "ru": "Не обусловливай слишком много новых требований для этого начинания!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "zu viele neue Vorgaben"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

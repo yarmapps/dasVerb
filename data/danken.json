@@ -48,7 +48,8 @@
       "er_sie_es": "dankt",
       "wir": "danken",
       "ihr": "dankt",
-      "sie_Sie": "danken"
+      "sie_Sie": "danken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "dankte",
@@ -57,24 +58,18 @@
       "wir": "dankten",
       "ihr": "danktet",
       "sie_Sie": "dankten"
-    },
-    "perfekt": {
-      "ich": "habe gedankt",
-      "du": "hast gedankt",
-      "er_sie_es": "hat gedankt",
-      "wir": "haben gedankt",
-      "ihr": "habt gedankt",
-      "sie_Sie": "haben gedankt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": "für",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich danke dir herzlich für deine wertvolle Unterstützung.",
       "translation": {
         "ru": "Я сердечно благодарю тебя за твою ценную поддержку.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "danke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Dankst du deinen Eltern für das schöne Geburtstagsgeschenk?",
       "translation": {
         "ru": "Ты благодаришь родителей за прекрасный подарок на день рождения?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Dankst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Patient dankt dem Arzt für die erfolgreiche Operation.",
       "translation": {
         "ru": "Пациент благодарит врача за успешную операцию.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "dankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir danken allen Helfern für ihren unermüdlichen Einsatz.",
       "translation": {
         "ru": "Мы благодарим всех помощников за их неутомимый труд.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "danken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr dankt den Gastgebern für den wunderbaren Abend.",
       "translation": {
         "ru": "Вы благодарите хозяев за чудесный вечер.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "dankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Bürgermeister dankte damals den Rettern persönlich.",
       "translation": {
         "ru": "Мэр тогда лично поблагодарил спасателей.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "dankte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ihm aufrichtig für seine Hilfe gedankt.",
       "translation": {
         "ru": "Она искренне поблагодарила его за помощь.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gedankt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Danke deinen Freunden immer mit einem Lächeln!",
       "translation": {
         "ru": "Всегда благодари своих друзей с улыбкой!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Danke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

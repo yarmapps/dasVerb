@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erträgt",
-    "preterite_third_singular": "ertrug",
-    "past_participle": "ertragen"
+    "infinitive": "ertragen",
+    "present_3sg": "erträgt",
+    "praeteritum_3sg": "ertrug",
+    "partizip_2": "ertragen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "erträgt",
       "wir": "ertragen",
       "ihr": "ertragt",
-      "sie_Sie": "ertragen"
+      "sie_Sie": "ertragen",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ertrug",
       "du": "ertrugst",
       "er_sie_es": "ertrug",
       "wir": "ertrugen",
       "ihr": "ertrugt",
       "sie_Sie": "ertrugen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "ertragen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ertrage den ständigen Lärm an der Hauptstraße kaum noch.",
       "translation": {
         "ru": "Я едва выношу постоянный шум на главной улице.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "ertrage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erträgst du die sommerliche Schwüle ohne Klimaanlage?",
       "translation": {
         "ru": "Ты переносишь летнюю духоту без кондиционера?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Erträgst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Patient erträgt die Schmerzen mit großer Geduld.",
       "translation": {
         "ru": "Пациент переносит боли с большим терпением.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "erträgt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ertragen keine Ungerechtigkeit in unserem Team.",
       "translation": {
         "ru": "Мы не терпим никакой несправедливости в нашей команде.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "ertragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ertragt ihr diese Kälte bei der Arbeit im Freien?",
       "translation": {
         "ru": "Вы выносите этот холод при работе на открытом воздухе?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Ertragt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie ertrug die schwere Last ohne ein einziges Wort der Klage.",
       "translation": {
         "ru": "Она перенесла тяжелое бремя без единого слова жалобы.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "ertrug"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat die schwierige Situation mit viel Mut ertragen.",
       "translation": {
         "ru": "Он перенес трудную ситуацию с большим мужеством.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "ertragen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Ertrage schwierige Phasen mit Zuversicht und Hoffnung!",
       "translation": {
         "ru": "Переноси трудные периоды с уверенностью и надеждой!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Ertrage"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

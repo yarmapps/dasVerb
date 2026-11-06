@@ -58,24 +58,18 @@
       "wir": "hielten ein",
       "ihr": "hieltet ein",
       "sie_Sie": "hielten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingehalten",
-      "du": "hast eingehalten",
-      "er_sie_es": "hat eingehalten",
-      "wir": "haben eingehalten",
-      "ihr": "habt eingehalten",
-      "sie_Sie": "haben eingehalten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich halte die gesetzliche Frist genau ein.",
       "translation": {
         "ru": "Я строго соблюдаю установленный законом срок.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "halte",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Hältst du die Geschwindigkeitsbegrenzung auf der Straße immer ein?",
       "translation": {
         "ru": "Ты всегда соблюдаешь ограничение скорости на дороге?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Hältst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Jeder Bürger hält die bestehenden Verkehrsregeln ein.",
       "translation": {
         "ru": "Каждый гражданин соблюдает действующие правила дорожного движения.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "hält",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir halten unser gegebenes Versprechen auf jeden Fall ein.",
       "translation": {
         "ru": "Мы в любом случае сдерживаем данное обещание.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "halten",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr haltet den vorgegebenen Zeitplan vorbildlich ein.",
       "translation": {
         "ru": "Вы образцово укладываетесь в заданный график.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "haltet",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Firma hielt damals alle vertraglichen Bedingungen ein.",
       "translation": {
         "ru": "Фирма тогда соблюла все условия договора.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "hielt",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die vereinbarten Termine stets pünktlich eingehalten.",
       "translation": {
         "ru": "Они всегда пунктуально соблюдали согласованные сроки.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingehalten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Halte bitte die Ruhezeiten im Wohnhaus ein!",
       "translation": {
         "ru": "Соблюдай, пожалуйста, часы тишины в жилом доме!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Halte",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

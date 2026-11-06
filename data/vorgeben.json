@@ -58,24 +58,18 @@
       "wir": "gaben vor",
       "ihr": "gabt vor",
       "sie_Sie": "gaben vor"
-    },
-    "perfekt": {
-      "ich": "habe vorgegeben",
-      "du": "hast vorgegeben",
-      "er_sie_es": "hat vorgegeben",
-      "wir": "haben vorgegeben",
-      "ihr": "habt vorgegeben",
-      "sie_Sie": "haben vorgegeben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe das richtige Tempo für die Gruppe vor.",
       "translation": {
         "ru": "Я задаю правильный темп для группы.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "gebe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gibst oft vor, alles genau zu wissen.",
       "translation": {
         "ru": "Ты часто делаешь вид, что знаешь все точно.",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "gibst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lehrerin gibt das Thema für den Aufsatz vor.",
       "translation": {
         "ru": "Учительница задает тему для сочинения.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "gibt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben klare Richtlinien für die Arbeit vor.",
       "translation": {
         "ru": "Мы задаем четкие ориентиры для работы.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "geben",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gebt eine falsche Adresse beim Amt vor.",
       "translation": {
         "ru": "Вы указываете ложный адрес в ведомстве.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "gebt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Chef gab damals den strengen Zeitplan vor.",
       "translation": {
         "ru": "Начальник тогда установил строгий график.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "gab",
         "vor"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Kriterien für den Test vorgegeben.",
       "translation": {
         "ru": "Они определили критерии для теста.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "vorgegeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib den Mitarbeitern das Ziel ganz eindeutig vor!",
       "translation": {
         "ru": "Задай сотрудникам цель совершенно однозначно!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Gib",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

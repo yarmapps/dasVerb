@@ -48,7 +48,8 @@
       "er_sie_es": "profitiert",
       "wir": "profitieren",
       "ihr": "profitiert",
-      "sie_Sie": "profitieren"
+      "sie_Sie": "profitieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "profitierte",
@@ -57,14 +58,6 @@
       "wir": "profitierten",
       "ihr": "profitiertet",
       "sie_Sie": "profitierten"
-    },
-    "perfekt": {
-      "ich": "habe profitiert",
-      "du": "hast profitiert",
-      "er_sie_es": "hat profitiert",
-      "wir": "haben profitiert",
-      "ihr": "habt profitiert",
-      "sie_Sie": "haben profitiert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich profitiere sehr von den wertvollen Tipps meines Mentors.",
       "translation": {
         "ru": "Я извлекаю большую пользу из ценных советов моего наставника.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "profitiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Profitierst du finanziell von dem neuen Steuersystem?",
       "translation": {
         "ru": "Ты выигрываешь финансово от новой налоговой системы?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Profitierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die lokale Wirtschaft profitiert stark vom Tourismus.",
       "translation": {
         "ru": "Местная экономика сильно выигрывает от туризма.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "profitiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir profitieren alle von einer sauberen und gesunden Umwelt.",
       "translation": {
         "ru": "Мы все выигрываем от чистой и здоровой окружающей среды.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "profitieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr profitiert von den flexiblen Arbeitszeiten im Betrieb.",
       "translation": {
         "ru": "Вы пользуетесь преимуществами гибкого графика работы на предприятии.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "profitiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Viele Händler profitierten damals von der offenen Grenze.",
       "translation": {
         "ru": "Многие торговцы тогда извлекли выгоду из открытой границы.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "profitierten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Studenten haben enorm von dem praxisnahen Kurs profitiert.",
       "translation": {
         "ru": "Студенты получили огромную пользу от практического курса.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "profitiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Profitiere von den Erfahrungen deiner älteren Kollegen!",
       "translation": {
         "ru": "Извлекай пользу из опыта своих старших коллег!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Profitiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

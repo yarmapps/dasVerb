@@ -48,7 +48,8 @@
       "er_sie_es": "erlernt",
       "wir": "erlernen",
       "ihr": "erlernt",
-      "sie_Sie": "erlernen"
+      "sie_Sie": "erlernen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erlernte",
@@ -57,24 +58,18 @@
       "wir": "erlernten",
       "ihr": "erlerntet",
       "sie_Sie": "erlernten"
-    },
-    "perfekt": {
-      "ich": "habe erlernt",
-      "du": "hast erlernt",
-      "er_sie_es": "hat erlernt",
-      "wir": "haben erlernt",
-      "ihr": "habt erlernt",
-      "sie_Sie": "haben erlernt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erlerne die deutsche Grammatik mit großer Freude.",
       "translation": {
         "ru": "Я изучаю немецкую грамматику с большой радостью.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erlerne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erlernst du in der Ausbildung einen handwerklichen Beruf?",
       "translation": {
         "ru": "Ты осваиваешь на профессиональном обучении ремесленную специальность?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erlernst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind erlernt spielerisch das Schwimmen.",
       "translation": {
         "ru": "Ребенок в игровой форме учится плаванию.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erlernt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erlernen gemeinsam neue Programmiersprachen.",
       "translation": {
         "ru": "Мы вместе изучаем новые языки программирования.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erlernen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erlernt das Gitarrespielen in der Musikschule.",
       "translation": {
         "ru": "Вы учитесь игре на гитаре в музыкальной школе.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erlernt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Mein Großvater erlernte damals das Tischlerhandwerk von Grund auf.",
       "translation": {
         "ru": "Мой дедушка тогда с самых азов освоил столярное ремесло.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erlernte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat in kurzer Zeit fließend Spanisch erlernt.",
       "translation": {
         "ru": "Она за короткое время свободно выучила испанский язык.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erlernt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erlerne jeden Tag eine neue nützliche Fähigkeit!",
       "translation": {
         "ru": "Осваивай каждый день новый полезный навык!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erlerne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "unter",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht unter",
-    "preterite_third_singular": "ging unter",
-    "past_participle": "untergegangen"
+    "infinitive": "untergehen",
+    "present_3sg": "geht unter",
+    "praeteritum_3sg": "ging unter",
+    "partizip_2": "untergegangen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "geht unter",
       "wir": "gehen unter",
       "ihr": "geht unter",
-      "sie_Sie": "gehen unter"
+      "sie_Sie": "gehen unter",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging unter",
       "du": "gingst unter",
       "er_sie_es": "ging unter",
       "wir": "gingen unter",
       "ihr": "gingt unter",
       "sie_Sie": "gingen unter"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "untergegangen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": []
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe im stressigen Alltagstrubel manchmal fast unter.",
       "translation": {
         "ru": "Я в стрессовой повседневной суете иногда почти тону.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du in dieser großen Menschenmenge nicht unter?",
       "translation": {
         "ru": "Ты не теряешься в этой огромной толпе людей?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die rote Sonne geht malerisch hinter den Bergen unter.",
       "translation": {
         "ru": "Красное солнце живописно заходит за горы.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen bei dieser starken Konkurrenz keinesfalls unter.",
       "translation": {
         "ru": "Мы ни в коем случае не пропадем при такой сильной конкуренции.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht ihr im Lärm der lauten Großstadt unter?",
       "translation": {
         "ru": "Вы теряетесь в шуме большого города?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Geht",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das alte Römische Reich ging im Laufe der Jahrhunderte unter.",
       "translation": {
         "ru": "Древняя Римская империя погибла на протяжении веков.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "unter"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das beschädigte Schiff ist mitten im Ozean untergegangen.",
       "translation": {
         "ru": "Поврежденный корабль затонул посреди океана.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "untergegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Kämpfe für deine Träume und geh niemals unter!",
       "translation": {
         "ru": "Борись за свои мечты и никогда не иди ко дну!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "geh",
         "unter"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

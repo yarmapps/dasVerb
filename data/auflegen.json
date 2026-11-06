@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "legt auf",
-    "preterite_third_singular": "legte auf",
-    "past_participle": "aufgelegt"
+    "infinitive": "auflegen",
+    "present_3sg": "legt auf",
+    "praeteritum_3sg": "legte auf",
+    "partizip_2": "aufgelegt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "legt auf",
       "wir": "legen auf",
       "ihr": "legt auf",
-      "sie_Sie": "legen auf"
+      "sie_Sie": "legen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "legte auf",
       "du": "legtest auf",
       "er_sie_es": "legte auf",
       "wir": "legten auf",
       "ihr": "legtet auf",
       "sie_Sie": "legten auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgelegt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege den Hörer nach dem kurzen Telefongespräch wieder auf.",
       "translation": {
         "ru": "Я кладу трубку после короткого телефонного разговора.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du bei unerwünschter Werbung am Telefon sofort auf?",
       "translation": {
         "ru": "Ты сразу бросаешь трубку при нежелательной рекламе по телефону?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der DJ legt heute Abend im Club elektronische Musik auf.",
       "translation": {
         "ru": "Диджей сегодня вечером ставит в клубе электронную музыку.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen das Buch wegen des großen Erfolgs in zweiter Auflage auf.",
       "translation": {
         "ru": "Из-за большого успеха мы выпускаем книгу вторым тиражом.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Legt ihr bei frechen Anrufen einfach mitten im Satz auf?",
       "translation": {
         "ru": "Вы просто бросаете трубку на полуслове при наглых звонках?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Legt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie legte vor Wut einfach den Telefonhörer auf.",
       "translation": {
         "ru": "От злости она просто бросила телефонную трубку.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Verlag hat das beliebte Lehrbuch neu aufgelegt.",
       "translation": {
         "ru": "Издательство выпустило новое издание популярного учебника.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lege bitte nicht auf, bevor ich dir alles erklärt habe!",
       "translation": {
         "ru": "Не вешай, пожалуйста, трубку, пока я тебе все не объяснил!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Lege",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

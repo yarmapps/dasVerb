@@ -48,7 +48,8 @@
       "er_sie_es": "zuckt",
       "wir": "zucken",
       "ihr": "zuckt",
-      "sie_Sie": "zucken"
+      "sie_Sie": "zucken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zuckte",
@@ -57,14 +58,6 @@
       "wir": "zuckten",
       "ihr": "zucktet",
       "sie_Sie": "zuckten"
-    },
-    "perfekt": {
-      "ich": "habe gezuckt",
-      "du": "hast gezuckt",
-      "er_sie_es": "hat gezuckt",
-      "wir": "haben gezuckt",
-      "ihr": "habt gezuckt",
-      "sie_Sie": "haben gezuckt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zucke bei jedem lauten Knall unwillkürlich zusammen.",
       "translation": {
         "ru": "Я невольно вздрагиваю при каждом громком хлопке.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "zucke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Zuckst du ratlos mit den Schultern bei dieser Frage?",
       "translation": {
         "ru": "Ты растерянно пожимаешь плечами на этот вопрос?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Zuckst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein helles Licht zuckt am dunklen Nachthimmel auf.",
       "translation": {
         "ru": "Яркая вспышка света мелькает на темном ночном небе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "zuckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zucken kurz zusammen, als der Wecker klingelt.",
       "translation": {
         "ru": "Мы слегка вздрагиваем, когда звонит будильник.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "zucken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zuckt vor Schreck bei der plötzlichen Bewegung.",
       "translation": {
         "ru": "Вы вздрагиваете от испуга при внезапном движении.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "zuckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Junge zuckte damals nur stumm mit den Schultern.",
       "translation": {
         "ru": "Мальчик тогда лишь молча пожал плечами.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "zuckte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Muskel am Auge hat den ganzen Tag lang nervös gezuckt.",
       "translation": {
         "ru": "Мышца у глаза нервно дергалась весь день.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gezuckt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zuck nicht bei jedem kleinen Geräusch zusammen!",
       "translation": {
         "ru": "Не вздрагивай при каждом мелком шорохе!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Zuck"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

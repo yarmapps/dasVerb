@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erlässt",
-    "preterite_third_singular": "erließ",
-    "past_participle": "erlassen"
+    "infinitive": "erlassen",
+    "present_3sg": "erlässt",
+    "praeteritum_3sg": "erließ",
+    "partizip_2": "erlassen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "erlässt",
       "wir": "erlassen",
       "ihr": "erlasst",
-      "sie_Sie": "erlassen"
+      "sie_Sie": "erlassen",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erließ",
       "du": "erließest",
       "er_sie_es": "erließ",
       "wir": "erließen",
       "ihr": "erließt",
       "sie_Sie": "erließen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erlassen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erlasse dir ausnahmsweise die restlichen Zinsen für das Darlehen.",
       "translation": {
         "ru": "В виде исключения я прощаю тебе оставшиеся проценты по займу.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "erlasse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erlässt die Regierung heute ein neues Dekret zur Steuersenkung?",
       "translation": {
         "ru": "Издает ли правительство сегодня новый указ о снижении налогов?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Erlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Parlament erlässt strengere Richtlinien zum Schutz der Verbraucher.",
       "translation": {
         "ru": "Парламент издает более строгие директивы по защите потребителей.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "erlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erlassen im Notfall sofortige Sicherheitsvorschriften für alle Bürger.",
       "translation": {
         "ru": "В экстренной ситуации мы издаем немедленные правила безопасности для всех граждан.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "erlassen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erlasst ihr den Schülern heute die schwierigen Hausaufgaben?",
       "translation": {
         "ru": "Освобождаете ли вы учеников сегодня от сложного домашнего задания?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Erlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Minister erließ eine dringende Verordnung zur Seuchenbekämpfung.",
       "translation": {
         "ru": "Министр издал срочное распоряжение по борьбе с эпидемией.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "erließ"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Bank hat dem Schuldner einen Teil der alten Schulden erlassen.",
       "translation": {
         "ru": "Банк простил должнику часть старых долгов.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erlassen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erlass bitte klare und verständliche Regeln für das Zusammenleben!",
       "translation": {
         "ru": "Издай, пожалуйста, ясные и понятные правила совместного проживания!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Erlass"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

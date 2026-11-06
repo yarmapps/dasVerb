@@ -48,7 +48,8 @@
       "er_sie_es": "geht auf",
       "wir": "gehen auf",
       "ihr": "geht auf",
-      "sie_Sie": "gehen auf"
+      "sie_Sie": "gehen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging auf",
@@ -57,14 +58,6 @@
       "wir": "gingen auf",
       "ihr": "gingt auf",
       "sie_Sie": "gingen auf"
-    },
-    "perfekt": {
-      "ich": "bin aufgegangen",
-      "du": "bist aufgegangen",
-      "er_sie_es": "ist aufgegangen",
-      "wir": "sind aufgegangen",
-      "ihr": "seid aufgegangen",
-      "sie_Sie": "sind aufgegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich sehe, wie die Tür langsam aufgeht.",
       "translation": {
         "ru": "Я вижу, как дверь медленно открывается.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "aufgeht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wann gehst du morgens mit der Sonne auf?",
       "translation": {
         "ru": "Когда ты встаешь утром вместе с восходом солнца?",
@@ -134,10 +130,11 @@
       "bracket_parts": [
         "gehst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Sonne geht heute um sechs Uhr auf.",
       "translation": {
         "ru": "Солнце сегодня восходит в шесть часов.",
@@ -166,10 +163,11 @@
       "bracket_parts": [
         "geht",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir freuen uns, wenn die Blumen im Frühling aufgehen.",
       "translation": {
         "ru": "Мы радуемся, когда весной распускаются цветы.",
@@ -197,10 +195,11 @@
       },
       "bracket_parts": [
         "aufgehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr seht, wie der Hefeteig wunderbar aufgeht.",
       "translation": {
         "ru": "Вы видите, как замечательно поднимается дрожжевое тесто.",
@@ -228,10 +227,11 @@
       },
       "bracket_parts": [
         "aufgeht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die automatische Schranke ging damals sofort auf.",
       "translation": {
         "ru": "Автоматический шлагбаум тогда сразу открылся.",
@@ -260,10 +260,11 @@
       "bracket_parts": [
         "ging",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Unser Plan ist am Ende perfekt aufgegangen.",
       "translation": {
         "ru": "Наш план в итоге сработал идеально.",
@@ -292,10 +293,11 @@
       "bracket_parts": [
         "ist",
         "aufgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh auf, du schwere Tür!",
       "translation": {
         "ru": "Откройся, тяжелая дверь!",
@@ -324,8 +326,7 @@
       "bracket_parts": [
         "Geh",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

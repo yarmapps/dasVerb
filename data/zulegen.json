@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zu",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "legt zu",
-    "preterite_third_singular": "legte zu",
-    "past_participle": "zugelegt"
+    "infinitive": "zulegen",
+    "present_3sg": "legt zu",
+    "praeteritum_3sg": "legte zu",
+    "partizip_2": "zugelegt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "legt zu",
       "wir": "legen zu",
       "ihr": "legt zu",
-      "sie_Sie": "legen zu"
+      "sie_Sie": "legen zu",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "legte zu",
       "du": "legtest zu",
       "er_sie_es": "legte zu",
       "wir": "legten zu",
       "ihr": "legtet zu",
       "sie_Sie": "legten zu"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zugelegt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "an",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege mir bald ein neues Fahrrad für den Sommer zu.",
       "translation": {
         "ru": "Я скоро приобрету себе новый велосипед на лето.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du beim Schlusssprint noch einmal an Tempo zu?",
       "translation": {
         "ru": "Ты еще прибавишь темп на финишном спурте?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Wirtschaft des Landes legt in diesem Jahr spürbar zu.",
       "translation": {
         "ru": "Экономика страны ощутимо прибавляет в этом году.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen bei den Verhandlungen ein paar Bedingungen zu.",
       "translation": {
         "ru": "Мы добавляем несколько условий в ходе переговоров.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Legt ihr euch endlich einen modernen Computer zu?",
       "translation": {
         "ru": "Вы наконец приобретаете себе современный компьютер?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Legt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Läufer legte auf den letzten hundert Metern noch einmal mächtig zu.",
       "translation": {
         "ru": "Бегун мощно прибавил на последних ста метрах.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "zu"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich vor kurzem einen treuen Hund zugelegt.",
       "translation": {
         "ru": "Он недавно завел себе преданную собаку.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zugelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Leg einen Zahn zu, sonst verpassen wir den Zug!",
       "translation": {
         "ru": "Прибавь ходу, иначе мы опоздаем на поезд!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Leg",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

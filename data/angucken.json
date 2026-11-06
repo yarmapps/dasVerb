@@ -48,7 +48,8 @@
       "er_sie_es": "guckt an",
       "wir": "gucken an",
       "ihr": "guckt an",
-      "sie_Sie": "gucken an"
+      "sie_Sie": "gucken an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "guckte an",
@@ -57,14 +58,6 @@
       "wir": "guckten an",
       "ihr": "gucktet an",
       "sie_Sie": "guckten an"
-    },
-    "perfekt": {
-      "ich": "habe angeguckt",
-      "du": "hast angeguckt",
-      "er_sie_es": "hat angeguckt",
-      "wir": "haben angeguckt",
-      "ihr": "habt angeguckt",
-      "sie_Sie": "haben angeguckt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gucke mir die schönen Fotos aus dem Urlaub an.",
       "translation": {
         "ru": "Я рассматриваю красивые фотографии из отпуска.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "die schönen Fotos"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du guckst den neuen Film heute Abend im Kino an.",
       "translation": {
         "ru": "Ты смотришь новый фильм сегодня вечером в кинотеатре.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "den neuen Film"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind guckt das bunte Bilderbuch neugierig an.",
       "translation": {
         "ru": "Ребенок с любопытством разглядывает красочную книжку с картинками.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "das bunte Bilderbuch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gucken uns die Sehenswürdigkeiten in der Altstadt an.",
       "translation": {
         "ru": "Мы осматриваем достопримечательности в старом городе.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die Sehenswürdigkeiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr guckt die spektakuläre Show im Fernsehen an.",
       "translation": {
         "ru": "Вы смотрите зрелищное шоу по телевизору.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "die spektakuläre Show"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie guckten damals die alten Kunstwerke im Museum an.",
       "translation": {
         "ru": "Они тогда рассматривали старинные произведения искусства в музее.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die alten Kunstwerke"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe mir den interessanten Bericht gestern ganz angeguckt.",
       "translation": {
         "ru": "Я вчера целиком посмотрел этот интересный репортаж.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "den interessanten Bericht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Guck dir das mal ganz genau an!",
       "translation": {
         "ru": "Взгляни-ка на это повнимательнее!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "das"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

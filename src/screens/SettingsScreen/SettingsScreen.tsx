@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import { View, Text, TouchableOpacity, ScrollView, Switch, Linking, Alert } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { useNavigation } from '@react-navigation/native';
@@ -35,6 +35,7 @@ import {
   cancelStreakReminder,
 } from '../../services/notificationService';
 import { UserNameModal } from '../../components/UserNameModal/UserNameModal';
+import { DebugAccessModal } from '../../components/DebugAccessModal/DebugAccessModal';
 import { PremiumSubscribeSheet } from '../../components/PremiumSubscribeSheet/PremiumSubscribeSheet';
 import {
   getStoredDisplayName,
@@ -67,9 +68,28 @@ export function SettingsScreen(): React.JSX.Element {
   const [displayName, setDisplayName] = useState(() => getStoredDisplayName() || 'Learner');
   const [showNameModal, setShowNameModal] = useState(false);
   const [showPremiumSheet, setShowPremiumSheet] = useState(false);
+  const [showDebugModal, setShowDebugModal] = useState(false);
+  const versionTapCountRef = useRef(0);
+  const lastVersionTapTimeRef = useRef(0);
   const [quizInputMode, setQuizInputMode] = useState<QuizInputMode>(
     () => getSettings().quizInputMode,
   );
+
+  const handleVersionPress = () => {
+    const now = Date.now();
+    if (now - lastVersionTapTimeRef.current > 2000) {
+      versionTapCountRef.current = 1;
+    } else {
+      versionTapCountRef.current += 1;
+    }
+    lastVersionTapTimeRef.current = now;
+
+    if (versionTapCountRef.current >= 5) {
+      versionTapCountRef.current = 0;
+      soundService.playTapSound();
+      setShowDebugModal(true);
+    }
+  };
 
   const handleInputModeSelect = (mode: QuizInputMode) => {
     if (mode === quizInputMode) return;
@@ -590,6 +610,7 @@ export function SettingsScreen(): React.JSX.Element {
         )}
 
         <TouchableOpacity
+          onPress={handleVersionPress}
           onLongPress={() => {
             if (__DEV__) {
               soundService.playTapSound();
@@ -598,6 +619,7 @@ export function SettingsScreen(): React.JSX.Element {
           }}
           delayLongPress={350}
           activeOpacity={0.8}
+          testID="settings-version-button"
         >
           <Text style={styles.versionText}>
             {intl.formatMessage({ id: 'settingsScreen.version' })} {appConfig.expo.version} (
@@ -618,6 +640,11 @@ export function SettingsScreen(): React.JSX.Element {
           source="settings_type_in"
         />
       )}
+      <DebugAccessModal
+        visible={showDebugModal}
+        onSuccess={() => navigation.navigate('Debug')}
+        onClose={() => setShowDebugModal(false)}
+      />
     </ScreenBackground>
   );
 }

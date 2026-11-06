@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "resultiert",
-    "preterite_third_singular": "resultierte",
-    "past_participle": "resultiert"
+    "infinitive": "resultieren",
+    "present_3sg": "resultiert",
+    "praeteritum_3sg": "resultierte",
+    "partizip_2": "resultiert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "resultiert",
       "wir": "resultieren",
       "ihr": "resultiert",
-      "sie_Sie": "resultieren"
+      "sie_Sie": "resultieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "resultierte",
       "du": "resultiertest",
       "er_sie_es": "resultierte",
       "wir": "resultierten",
       "ihr": "resultiertet",
       "sie_Sie": "resultierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "resultiert"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Mein Erfolg resultiert aus kontinuierlicher harter Arbeit.",
       "translation": {
         "ru": "Мой успех проистекает из постоянного упорного труда.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "resultiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Deine guten Noten resultieren aus täglichem Lernen.",
       "translation": {
         "ru": "Твои хорошие оценки являются результатом ежедневной учебы.",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "resultieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Problem resultiert aus einem einfachen Kommunikationsfehler.",
       "translation": {
         "ru": "Проблема проистекает из простой ошибки коммуникации.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "resultiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Viele Missverständnisse resultieren aus mangelnder Klarheit.",
       "translation": {
         "ru": "Многие недопонимания происходят от недостатка ясности.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "resultieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Die hohen Gewinne resultieren aus innovativen Ideen.",
       "translation": {
         "ru": "Высокая прибыль проистекает из инновационных идей.",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "resultieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Verspätung resultierte aus einem technischen Defekt.",
       "translation": {
         "ru": "Опоздание стало следствием технической неисправности.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "resultierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die schweren Schäden haben aus dem Unwetter resultiert.",
       "translation": {
         "ru": "Тяжелые разрушения стали результатом урагана.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "resultiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Achte darauf, welche Konsequenzen aus deinen Taten resultieren!",
       "translation": {
         "ru": "Обращай внимание на то, какие последствия вытекают из твоих поступков!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "resultieren"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

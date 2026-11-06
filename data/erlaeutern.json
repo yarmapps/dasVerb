@@ -48,7 +48,8 @@
       "er_sie_es": "erläutert",
       "wir": "erläutern",
       "ihr": "erläutert",
-      "sie_Sie": "erläutern"
+      "sie_Sie": "erläutern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erläuterte",
@@ -57,24 +58,18 @@
       "wir": "erläuterten",
       "ihr": "erläutertet",
       "sie_Sie": "erläuterten"
-    },
-    "perfekt": {
-      "ich": "habe erläutert",
-      "du": "hast erläutert",
-      "er_sie_es": "hat erläutert",
-      "wir": "haben erläutert",
-      "ihr": "habt erläutert",
-      "sie_Sie": "haben erläutert"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erläutere dem Kunden den neuen Vertrag im Detail.",
       "translation": {
         "ru": "Я подробно разъясняю клиенту новый договор.",
@@ -108,10 +103,11 @@
       ],
       "akkusativ_parts": [
         "den neuen Vertrag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erläuterst deine Vorgehensweise sehr verständlich.",
       "translation": {
         "ru": "Ты очень понятно разъясняешь свой подход.",
@@ -142,10 +138,11 @@
       ],
       "akkusativ_parts": [
         "deine Vorgehensweise"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Professor erläutert die komplexe mathematische Formel.",
       "translation": {
         "ru": "Профессор объясняет сложную математическую формулу.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "die komplexe mathematische Formel"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erläutern den Teilnehmern die Seminarregeln.",
       "translation": {
         "ru": "Мы разъясняем участникам правила семинара.",
@@ -213,10 +211,11 @@
       ],
       "akkusativ_parts": [
         "die Seminarregeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erläutert eure Argumente in der Präsentation überzeugend.",
       "translation": {
         "ru": "Вы убедительно поясняете свои аргументы в презентации.",
@@ -247,10 +246,11 @@
       ],
       "akkusativ_parts": [
         "eure Argumente"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erläuterten damals den historischen Hintergrund des Gesetzes.",
       "translation": {
         "ru": "Они тогда разъяснили историческую подоплеку закона.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "den historischen Hintergrund des Gesetzes"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ärztin hat der Patientin die Diagnose ausführlich erläutert.",
       "translation": {
         "ru": "Врач подробно разъяснила пациентке диагноз.",
@@ -319,10 +320,11 @@
       ],
       "akkusativ_parts": [
         "die Diagnose"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erläutere deinen Standpunkt bitte in klaren Worten!",
       "translation": {
         "ru": "Разъясни свою позицию понятными словами, пожалуйста!",
@@ -353,8 +355,7 @@
       ],
       "akkusativ_parts": [
         "deinen Standpunkt"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

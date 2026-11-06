@@ -48,7 +48,8 @@
       "er_sie_es": "klärt",
       "wir": "klären",
       "ihr": "klärt",
-      "sie_Sie": "klären"
+      "sie_Sie": "klären",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "klärte",
@@ -57,14 +58,6 @@
       "wir": "klärten",
       "ihr": "klärtet",
       "sie_Sie": "klärten"
-    },
-    "perfekt": {
-      "ich": "habe geklärt",
-      "du": "hast geklärt",
-      "er_sie_es": "hat geklärt",
-      "wir": "haben geklärt",
-      "ihr": "habt geklärt",
-      "sie_Sie": "haben geklärt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich kläre das Missverständnis im persönlichen Gespräch.",
       "translation": {
         "ru": "Я выясняю недоразумение в личном разговоре.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "das Missverständnis"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du klärst alle offenen Fragen direkt mit dem Chef.",
       "translation": {
         "ru": "Ты выясняешь все открытые вопросы напрямую с шефом.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "alle offenen Fragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei klärt den mysteriösen Fall Schritt für Schritt auf.",
       "translation": {
         "ru": "Полиция шаг за шагом проясняет таинственное дело.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den mysteriösen Fall"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir klären die genauen Lieferbedingungen vor Vertragsschluss.",
       "translation": {
         "ru": "Мы выясняем точные условия поставки до заключения договора.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die genauen Lieferbedingungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr klärt den Streit untereinander ganz friedlich.",
       "translation": {
         "ru": "Вы улаживаете спор между собой совершенно мирно.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "den Streit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie klärten damals alle Details der Vereinbarung.",
       "translation": {
         "ru": "Они тогда согласовали и прояснили все детали соглашения.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Details der Vereinbarung"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Behörde hat die Angelegenheit nun endgültig geklärt.",
       "translation": {
         "ru": "Ведомство окончательно прояснило и закрыло этот вопрос.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Angelegenheit"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Kläre die Situation bitte ruhig und besonnen!",
       "translation": {
         "ru": "Разберись в ситуации спокойно и рассудительно, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Situation"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

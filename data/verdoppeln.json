@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verdoppelt",
-    "preterite_third_singular": "verdoppelte",
-    "past_participle": "verdoppelt"
+    "infinitive": "verdoppeln",
+    "present_3sg": "verdoppelt",
+    "praeteritum_3sg": "verdoppelte",
+    "partizip_2": "verdoppelt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "verdoppelt",
       "wir": "verdoppeln",
       "ihr": "verdoppelt",
-      "sie_Sie": "verdoppeln"
+      "sie_Sie": "verdoppeln",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verdoppelte",
       "du": "verdoppeltest",
       "er_sie_es": "verdoppelte",
       "wir": "verdoppelten",
       "ihr": "verdoppeltet",
       "sie_Sie": "verdoppelten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verdoppelt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verdopple meinen Einsatz beim Spiel auf volles Risiko.",
       "translation": {
         "ru": "Я удваиваю свою ставку в игре с полным риском.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "verdopple"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verdoppelst du deine tägliche Lernzeit vor den Abschlussprüfungen?",
       "translation": {
         "ru": "Удваиваешь ли ты свое ежедневное время учебы перед выпускными экзаменами?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Verdoppelst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Start-up verdoppelt seinen Umsatz innerhalb eines einzigen Jahres.",
       "translation": {
         "ru": "Стартап удваивает свою выручку в течение одного года.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "verdoppelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verdoppeln die Produktionskapazitäten in unserem neuen Werk.",
       "translation": {
         "ru": "Мы удваиваем производственные мощности на нашем новом заводе.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "verdoppeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verdoppelt ihr eure Anstrengungen zum Schutz des Klimas?",
       "translation": {
         "ru": "Удваиваете ли вы свои усилия по защите климата?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Verdoppelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Stadt verdoppelte die Ausgaben für Bildung und Schulen.",
       "translation": {
         "ru": "Город удвоил расходы на образование и школы.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "verdoppelte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Zahl der Mitglieder hat sich in den letzten Monaten verdoppelt.",
       "translation": {
         "ru": "Число членов удвоилось за последние месяцы.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verdoppelt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verdopple deine Aufmerksamkeit bei schwierigen Verhandlungen!",
       "translation": {
         "ru": "Удвой свое внимание на сложных переговорах!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Verdopple"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "demonstriert",
-    "preterite_third_singular": "demonstrierte",
-    "past_participle": "demonstriert"
+    "infinitive": "demonstrieren",
+    "present_3sg": "demonstriert",
+    "praeteritum_3sg": "demonstrierte",
+    "partizip_2": "demonstriert"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "demonstriert",
       "wir": "demonstrieren",
       "ihr": "demonstriert",
-      "sie_Sie": "demonstrieren"
+      "sie_Sie": "demonstrieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "demonstrierte",
       "du": "demonstriertest",
       "er_sie_es": "demonstrierte",
       "wir": "demonstrierten",
       "ihr": "demonstriertet",
       "sie_Sie": "demonstrierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "demonstriert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "für",
-        "case": "Akkusativ"
-      },
-      {
-        "preposition": "gegen",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich demonstriere die Bedienung der neuen Kaffeemaschine.",
       "translation": {
         "ru": "Я демонстрирую управление новой кофемашиной.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "demonstriere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Demonstrierst du am Samstag für mehr Klimaschutz auf der Straße?",
       "translation": {
         "ru": "Ты выходишь в субботу на демонстрацию за защиту климата?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Demonstrierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Bevölkerung demonstriert friedlich gegen die Erhöhung der Steuern.",
       "translation": {
         "ru": "Население мирно митингует против повышения налогов.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "demonstriert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir demonstrieren unsere Verbundenheit mit den Betroffenen.",
       "translation": {
         "ru": "Мы демонстрируем нашу солидарность с пострадавшими.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "demonstrieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Demonstriert ihr die Funktionsweise der Software im Seminar?",
       "translation": {
         "ru": "Вы показываете работу программы на семинаре?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Demonstriert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Tausende Menschen demonstrierten damals für Freiheit und Demokratie.",
       "translation": {
         "ru": "Тысячи людей митинговали тогда за свободу и демократию.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "demonstrierten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Lehrer hat das physikalische Experiment anschaulich demonstriert.",
       "translation": {
         "ru": "Учитель наглядно продемонстрировал физический эксперимент.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "demonstriert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Demonstriere den Vorgang bitte noch einmal ganz langsam!",
       "translation": {
         "ru": "Продемонстрируй этот процесс еще раз очень медленно, пожалуйста!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Demonstriere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

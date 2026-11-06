@@ -48,7 +48,8 @@
       "er_sie_es": "setzt fort",
       "wir": "setzen fort",
       "ihr": "setzt fort",
-      "sie_Sie": "setzen fort"
+      "sie_Sie": "setzen fort",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "setzte fort",
@@ -57,24 +58,18 @@
       "wir": "setzten fort",
       "ihr": "setztet fort",
       "sie_Sie": "setzten fort"
-    },
-    "perfekt": {
-      "ich": "habe fortgesetzt",
-      "du": "hast fortgesetzt",
-      "er_sie_es": "hat fortgesetzt",
-      "wir": "haben fortgesetzt",
-      "ihr": "habt fortgesetzt",
-      "sie_Sie": "haben fortgesetzt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze meine begonnene Arbeit nach der Pause fort.",
       "translation": {
         "ru": "Я продолжаю начатую работу после перерыва.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meine begonnene Arbeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du setzt dein Studium an einer anderen Universität fort.",
       "translation": {
         "ru": "Ты продолжаешь учебу в другом университете.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "dein Studium"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die beliebte Autorin setzt ihre erfolgreiche Romanreihe fort.",
       "translation": {
         "ru": "Популярная писательница продолжает свою успешную серию романов.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "ihre erfolgreiche Romanreihe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen die schwierigen Verhandlungen morgen früh fort.",
       "translation": {
         "ru": "Мы продолжим трудные переговоры завтра утром.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die schwierigen Verhandlungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt das Training trotz des Regens tapfer fort.",
       "translation": {
         "ru": "Вы стойко продолжаете тренировку, несмотря на дождь.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "das Training"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie setzten damals ihre weite Reise unermüdlich fort.",
       "translation": {
         "ru": "Они тогда неутомимо продолжали свое далекое путешествие.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "ihre weite Reise"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Regierung hat die bisherige Reformpolitik konsequent fortgesetzt.",
       "translation": {
         "ru": "Правительство последовательно продолжило прежнюю политику реформ.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die bisherige Reformpolitik"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setze deinen richtigen Weg ohne jedes Zögern fort!",
       "translation": {
         "ru": "Продолжай свой верный путь без всяких колебаний!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deinen richtigen Weg"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

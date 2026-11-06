@@ -48,7 +48,8 @@
       "er_sie_es": "baut aus",
       "wir": "bauen aus",
       "ihr": "baut aus",
-      "sie_Sie": "bauen aus"
+      "sie_Sie": "bauen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "baute aus",
@@ -57,24 +58,18 @@
       "wir": "bauten aus",
       "ihr": "bautet aus",
       "sie_Sie": "bauten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgebaut",
-      "du": "hast ausgebaut",
-      "er_sie_es": "hat ausgebaut",
-      "wir": "haben ausgebaut",
-      "ihr": "habt ausgebaut",
-      "sie_Sie": "haben ausgebaut"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich baue den Dachboden zu einem gemütlichen Arbeitszimmer aus.",
       "translation": {
         "ru": "Я переоборудую чердак в уютный кабинет.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "baue",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Baust du dein berufliches Netzwerk kontinuierlich aus?",
       "translation": {
         "ru": "Ты постоянно расширяешь свою профессиональную сеть контактов?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Baust",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadt baut das Straßenbahnnetz weiter aus.",
       "translation": {
         "ru": "Город дальше расширяет трамвайную сеть.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "baut",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bauen die Zusammenarbeit mit unseren internationalen Partnern aus.",
       "translation": {
         "ru": "Мы расширяем сотрудничество с нашими международными партнерами.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "bauen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr baut eure Sprachkenntnisse im Kurs aus.",
       "translation": {
         "ru": "Вы углубляете свои языковые знания на курсе.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "baut",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Unternehmen baute damals seine Marktposition stark aus.",
       "translation": {
         "ru": "Компания тогда сильно укрепила и расширила свои позиции на рынке.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "baute",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Mechaniker hat den defekten Motor vorsichtig ausgebaut.",
       "translation": {
         "ru": "Механик осторожно демонтировал неисправный двигатель.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "ausgebaut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Baue deine Stärken gezielt weiter aus!",
       "translation": {
         "ru": "Целенаправленно развивай свои сильные стороны!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Baue",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

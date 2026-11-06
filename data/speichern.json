@@ -48,7 +48,8 @@
       "er_sie_es": "speichert",
       "wir": "speichern",
       "ihr": "speichert",
-      "sie_Sie": "speichern"
+      "sie_Sie": "speichern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "speicherte",
@@ -57,14 +58,6 @@
       "wir": "speicherten",
       "ihr": "speichertet",
       "sie_Sie": "speicherten"
-    },
-    "perfekt": {
-      "ich": "habe gespeichert",
-      "du": "hast gespeichert",
-      "er_sie_es": "hat gespeichert",
-      "wir": "haben gespeichert",
-      "ihr": "habt gespeichert",
-      "sie_Sie": "haben gespeichert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich speichere das bearbeitete Dokument auf meinem Laptop.",
       "translation": {
         "ru": "Я сохраняю отредактированный документ на ноутбуке.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "das bearbeitete Dokument"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du speicherst deine Kontaktdaten im Smartphone ab.",
       "translation": {
         "ru": "Ты сохраняешь свои контакты в смартфоне.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine Kontaktdaten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Computer speichert alle Änderungen in Echtzeit.",
       "translation": {
         "ru": "Компьютер сохраняет все изменения в режиме реального времени.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "alle Änderungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir speichern wichtige Fotos sicher in der Cloud.",
       "translation": {
         "ru": "Мы надежно сохраняем важные фотографии в облаке.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "wichtige Fotos"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr speichert die Energie in großen Akkus für die Nacht.",
       "translation": {
         "ru": "Вы накапливаете энергию в больших аккумуляторах на ночь.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Energie"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie speicherten damals alle Daten auf externen Festplatten.",
       "translation": {
         "ru": "Они тогда сохраняли все данные на внешних жестких дисках.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Daten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das System hat die neuen Einstellungen fehlerfrei gespeichert.",
       "translation": {
         "ru": "Система безошибочно сохранила новые настройки.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die neuen Einstellungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Speichere deine Arbeit regelmäßig vor dem Ausschalten!",
       "translation": {
         "ru": "Регулярно сохраняй свою работу перед выключением!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine Arbeit"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

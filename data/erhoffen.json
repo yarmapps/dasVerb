@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erhofft",
-    "preterite_third_singular": "erhoffte",
-    "past_participle": "erhofft"
+    "infinitive": "erhoffen",
+    "present_3sg": "erhofft",
+    "praeteritum_3sg": "erhoffte",
+    "partizip_2": "erhofft"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "erhofft",
       "wir": "erhoffen",
       "ihr": "erhofft",
-      "sie_Sie": "erhoffen"
+      "sie_Sie": "erhoffen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erhoffte",
       "du": "erhofftest",
       "er_sie_es": "erhoffte",
       "wir": "erhofften",
       "ihr": "erhofftet",
       "sie_Sie": "erhofften"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erhofft"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erhoffe mir von dieser Weiterbildung einen beruflichen Aufstieg.",
       "translation": {
         "ru": "Я надеюсь на профессиональный рост от этого повышения квалификации.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "erhoffe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erhoffst du dir mehr Unterstützung von deinen Kollegen bei der Arbeit?",
       "translation": {
         "ru": "Ты надеешься на большую поддержку от коллег на работе?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Erhoffst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Geschäftsführung erhofft sich durch die Werbung höhere Gewinne.",
       "translation": {
         "ru": "Руководство надеется на более высокую прибыль благодаря рекламе.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "erhofft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erhoffen eine schnelle und friedliche Lösung des Konflikts.",
       "translation": {
         "ru": "Мы надеемся на быстрое и мирное разрешение конфликта.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "erhoffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erhofft ihr euch eine deutliche Verbesserung der Wohnsituation?",
       "translation": {
         "ru": "Надеетесь ли вы на значительное улучшение жилищных условий?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Erhofft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Bürger erhofften sich von der neuen Regierung rasche Reformen.",
       "translation": {
         "ru": "Граждане надеялись на быстрые реформы от нового правительства.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "erhofften"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich von dem Treffen leider deutlich mehr erhofft.",
       "translation": {
         "ru": "Он, к сожалению, ожидал от встречи значительно большего.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erhofft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erhoffe dir nicht zu viel von leeren Versprechungen!",
       "translation": {
         "ru": "Не возлагай слишком больших надежд на пустые обещания!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Erhoffe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

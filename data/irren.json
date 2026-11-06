@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "irrt",
-    "preterite_third_singular": "irrte",
-    "past_participle": "geirrt"
+    "infinitive": "irren",
+    "present_3sg": "irrt",
+    "praeteritum_3sg": "irrte",
+    "partizip_2": "geirrt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "irrt",
       "wir": "irren",
       "ihr": "irrt",
-      "sie_Sie": "irren"
+      "sie_Sie": "irren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "irrte",
       "du": "irrtest",
       "er_sie_es": "irrte",
       "wir": "irrten",
       "ihr": "irrtet",
       "sie_Sie": "irrten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "geirrt"
     }
   },
   "rektion": {
-    "requires_object": false
+    "requires_object": false,
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich irre mich selten bei solchen schwierigen Rechenaufgaben.",
       "translation": {
         "ru": "Я редко ошибаюсь в таких трудных математических задачах.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "irre"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Irren ist bekanntlich menschlich und kein unverzeihlicher Fehler.",
       "translation": {
         "ru": "Ошибаться, как известно, свойственно человеку и не является непростительной ошибкой.",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Irren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Tourist irrt ohne Stadtplan hilflos durch die engen Gassen.",
       "translation": {
         "ru": "Турист без карты беспомощно блуждает по узким улочкам.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "irrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir irren uns alle manchmal bei der Einschätzung von Menschen.",
       "translation": {
         "ru": "Мы все иногда ошибаемся в оценке людей.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "irren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Irrt ihr euch nicht vielleicht bei der angegebenen Uhrzeit?",
       "translation": {
         "ru": "Не ошибаетесь ли вы во времени?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Irrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wanderer irrten stundenlang im dichten Nebel durch den Wald.",
       "translation": {
         "ru": "Путники часами блуждали в густом тумане по лесу.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "irrten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Experte hat sich bei seiner Prognose gründlich geirrt.",
       "translation": {
         "ru": "Эксперт основательно ошибся в своем прогнозе.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geirrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Irr dich nicht in seinen scheinbar ehrlichen Absichten!",
       "translation": {
         "ru": "Не обманись в его кажущихся честными намерениях!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Irr"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

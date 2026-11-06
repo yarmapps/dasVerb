@@ -29,14 +29,17 @@
   "frequency_rank": 793,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": true,
-    "is_reflexive": false
+    "verb_class": "mixed",
+    "prefix_type": "separable",
+    "prefix": "unter",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bringt unter",
-    "preterite_third_singular": "brachte unter",
-    "past_participle": "untergebracht"
+    "infinitive": "unterbringen",
+    "present_3sg": "bringt unter",
+    "praeteritum_3sg": "brachte unter",
+    "partizip_2": "untergebracht"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "bringt unter",
       "wir": "bringen unter",
       "ihr": "bringt unter",
-      "sie_Sie": "bringen unter"
+      "sie_Sie": "bringen unter",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brachte unter",
       "du": "brachtest unter",
       "er_sie_es": "brachte unter",
       "wir": "brachten unter",
       "ihr": "brachtet unter",
       "sie_Sie": "brachten unter"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "untergebracht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bringe meine Gäste im Gästezimmer unter.",
       "translation": {
         "ru": "Я размещаю своих гостей в гостевой комнате.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "bringe",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bringst du alle deine Bücher im neuen Regal unter?",
       "translation": {
         "ru": "Ты умещаешь все свои книги на новой полке?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Bringst",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das moderne Hotel bringt bis zu vierhundert Gäste unter.",
       "translation": {
         "ru": "Современный отель вмещает до четырехсот гостей.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "bringt",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bringen die vielen Kartons auf dem Dachboden unter.",
       "translation": {
         "ru": "Мы размещаем множество коробок на чердаке.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "bringen",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bringt ihr den Hund während eurer Reise bei Freunden unter?",
       "translation": {
         "ru": "Вы пристраиваете собаку на время поездки у друзей?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Bringt",
         "unter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Stadt brachte die Geflüchteten in sicheren Wohnungen unter.",
       "translation": {
         "ru": "Город разместил беженцев в безопасных квартирах.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "brachte",
         "unter"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Sportler in einem guten Hotel untergebracht.",
       "translation": {
         "ru": "Они разместили спортсменов в хорошей гостинице.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "untergebracht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bring die Koffer bitte im Kofferraum unter!",
       "translation": {
         "ru": "Размести чемоданы в багажнике, пожалуйста!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Bring",
         "unter"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

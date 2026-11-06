@@ -48,7 +48,8 @@
       "er_sie_es": "erstellt",
       "wir": "erstellen",
       "ihr": "erstellt",
-      "sie_Sie": "erstellen"
+      "sie_Sie": "erstellen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erstellte",
@@ -57,14 +58,6 @@
       "wir": "erstellten",
       "ihr": "erstelltet",
       "sie_Sie": "erstellten"
-    },
-    "perfekt": {
-      "ich": "habe erstellt",
-      "du": "hast erstellt",
-      "er_sie_es": "hat erstellt",
-      "wir": "haben erstellt",
-      "ihr": "habt erstellt",
-      "sie_Sie": "haben erstellt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erstelle einen übersichtlichen Zeitplan für das Projekt.",
       "translation": {
         "ru": "Я составляю наглядный график для проекта.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen übersichtlichen Zeitplan"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du erstellst ein professionelles Profil im Karrierenetzwerk.",
       "translation": {
         "ru": "Ты создаешь профессиональный профиль в деловой сети.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "ein professionelles Profil"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Software erstellt automatisch einen täglichen Bericht.",
       "translation": {
         "ru": "Программа автоматически формирует ежедневный отчет.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "einen täglichen Bericht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erstellen ein neues Konzept für den Kundenservice.",
       "translation": {
         "ru": "Мы разрабатываем новую концепцию для клиентского сервиса.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "ein neues Konzept"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erstellt eine detaillierte Liste aller benötigten Materialien.",
       "translation": {
         "ru": "Вы составляете подробный список всех необходимых материалов.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eine detaillierte Liste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie erstellten damals die ersten Baupläne für die Brücke.",
       "translation": {
         "ru": "Они тогда разработали первые строительные чертежи моста.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die ersten Baupläne"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Architekt hat eine exakte Zeichnung des Hauses erstellt.",
       "translation": {
         "ru": "Архитектор подготовил точный чертеж дома.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "eine exakte Zeichnung des Hauses"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erstelle bitte eine Sicherheitskopie aller wichtigen Dateien!",
       "translation": {
         "ru": "Создай резервную копию всех важных файлов, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "eine Sicherheitskopie aller wichtigen Dateien"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

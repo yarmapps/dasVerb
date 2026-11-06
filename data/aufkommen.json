@@ -48,7 +48,8 @@
       "er_sie_es": "kommt auf",
       "wir": "kommen auf",
       "ihr": "kommt auf",
-      "sie_Sie": "kommen auf"
+      "sie_Sie": "kommen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "kam auf",
@@ -57,14 +58,6 @@
       "wir": "kamen auf",
       "ihr": "kamt auf",
       "sie_Sie": "kamen auf"
-    },
-    "perfekt": {
-      "ich": "bin aufgekommen",
-      "du": "bist aufgekommen",
-      "er_sie_es": "ist aufgekommen",
-      "wir": "sind aufgekommen",
-      "ihr": "seid aufgekommen",
-      "sie_Sie": "sind aufgekommen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich komme für alle entstandenen Schäden voll auf.",
       "translation": {
         "ru": "Я полностью покрываю все возникшие убытки.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "komme",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Kommst du für die Kosten der Reparatur auf?",
       "translation": {
         "ru": "Ты оплатишь расходы на ремонт?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Kommst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein kühler Wind kommt am Abend über dem See auf.",
       "translation": {
         "ru": "Прохладный ветер поднимается вечером над озером.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "kommt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lassen keine Zweifel an unserer Ehrlichkeit aufkommen.",
       "translation": {
         "ru": "Мы не даем возникнуть никаким сомнениям в нашей честности.",
@@ -198,10 +196,11 @@
       },
       "bracket_parts": [
         "aufkommen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr kommt für die Unkosten der Veranstaltung gemeinsam auf.",
       "translation": {
         "ru": "Вы вместе покрываете издержки мероприятия.",
@@ -230,10 +229,11 @@
       "bracket_parts": [
         "kommt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein schwerer Verdacht kam damals gegen den Verdächtigen auf.",
       "translation": {
         "ru": "Тяжелое подозрение возникло тогда против подозреваемого.",
@@ -262,10 +262,11 @@
       "bracket_parts": [
         "kam",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Versicherung ist für den gesamten Schaden aufgekommen.",
       "translation": {
         "ru": "Страховая компания возместила весь ущерб.",
@@ -294,10 +295,11 @@
       "bracket_parts": [
         "ist",
         "aufgekommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Komm für deine eigenen Fehler selbst auf!",
       "translation": {
         "ru": "Отвечай и плати сам за свои собственные ошибки!",
@@ -326,8 +328,7 @@
       "bracket_parts": [
         "Komm",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "mischt",
       "wir": "mischen",
       "ihr": "mischt",
-      "sie_Sie": "mischen"
+      "sie_Sie": "mischen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "mischte",
@@ -57,14 +58,6 @@
       "wir": "mischten",
       "ihr": "mischtet",
       "sie_Sie": "mischten"
-    },
-    "perfekt": {
-      "ich": "habe gemischt",
-      "du": "hast gemischt",
-      "er_sie_es": "hat gemischt",
-      "wir": "haben gemischt",
-      "ihr": "habt gemischt",
-      "sie_Sie": "haben gemischt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich mische die bunten Zutaten für den frischen Salat.",
       "translation": {
         "ru": "Я смешиваю разнообразные ингредиенты для свежего салата.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die bunten Zutaten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du mischst die Spielkarten vor der neuen Runde gründlich.",
       "translation": {
         "ru": "Ты тщательно тасуешь карты перед новым раундом.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die Spielkarten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Maler mischt blaue und gelbe Farbe zu Grün.",
       "translation": {
         "ru": "Художник смешивает синюю и желтую краски для получения зеленого цвета.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "blaue und gelbe Farbe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir mischen Mehl und Zucker in einer großen Schüssel.",
       "translation": {
         "ru": "Мы смешиваем муку и сахар в большой миске.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "Mehl und Zucker"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr mischt euch nicht in fremde Angelegenheiten ein.",
       "translation": {
         "ru": "Вы не вмешиваетесь в чужие дела.",
@@ -238,10 +237,11 @@
       },
       "bracket_parts": [
         "mischt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie mischten damals verschiedene Kräuter zu einem Heiltee.",
       "translation": {
         "ru": "Они тогда смешали разные травы в целебный чай.",
@@ -272,10 +272,11 @@
       ],
       "akkusativ_parts": [
         "verschiedene Kräuter"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Barkeeper hat einen erfrischenden Cocktail perfekt gemischt.",
       "translation": {
         "ru": "Бармен идеально смешал освежающий коктейль.",
@@ -307,10 +308,11 @@
       ],
       "akkusativ_parts": [
         "einen erfrischenden Cocktail"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Mische die Komponenten vorsichtig im Reagenzglas!",
       "translation": {
         "ru": "Осторожно смешай компоненты в пробирке!",
@@ -341,8 +343,7 @@
       ],
       "akkusativ_parts": [
         "die Komponenten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

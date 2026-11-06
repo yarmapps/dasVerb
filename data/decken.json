@@ -48,7 +48,8 @@
       "er_sie_es": "deckt",
       "wir": "decken",
       "ihr": "deckt",
-      "sie_Sie": "decken"
+      "sie_Sie": "decken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "deckte",
@@ -57,24 +58,18 @@
       "wir": "deckten",
       "ihr": "decktet",
       "sie_Sie": "deckten"
-    },
-    "perfekt": {
-      "ich": "habe gedeckt",
-      "du": "hast gedeckt",
-      "er_sie_es": "hat gedeckt",
-      "wir": "haben gedeckt",
-      "ihr": "habt gedeckt",
-      "sie_Sie": "haben gedeckt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich decke den Tisch für das festliche Abendessen.",
       "translation": {
         "ru": "Я накрываю на стол для праздничного ужина.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "decke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Deckst du bitte noch das Besteck und die Gläser ein?",
       "translation": {
         "ru": "Накроешь, пожалуйста, еще приборы и стаканы?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Deckst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Einnahmen decken kaum die hohen Kosten.",
       "translation": {
         "ru": "Доходы едва покрывают высокие расходы.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "decken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir decken das Dach mit neuen roten Ziegeln.",
       "translation": {
         "ru": "Мы кроем крышу новой красной черепицей.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "decken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr deckt eure Teller mit Servietten ab.",
       "translation": {
         "ru": "Вы прикрываете тарелки салфетками.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "deckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Versicherung deckte damals den gesamten Schaden.",
       "translation": {
         "ru": "Страховка тогда покрыла весь ущерб.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "deckte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Kinder haben den Frühstückstisch schon liebevoll gedeckt.",
       "translation": {
         "ru": "Дети уже с любовью накрыли стол к завтраку.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gedeckt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Deck bitte schnell den Tisch vor der Ankunft der Gäste!",
       "translation": {
         "ru": "Накрой, пожалуйста, быстрее на стол до прихода гостей!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Deck"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

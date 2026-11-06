@@ -48,7 +48,8 @@
       "er_sie_es": "vereinbart",
       "wir": "vereinbaren",
       "ihr": "vereinbart",
-      "sie_Sie": "vereinbaren"
+      "sie_Sie": "vereinbaren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "vereinbarte",
@@ -57,24 +58,18 @@
       "wir": "vereinbarten",
       "ihr": "vereinbartet",
       "sie_Sie": "vereinbarten"
-    },
-    "perfekt": {
-      "ich": "habe vereinbart",
-      "du": "hast vereinbart",
-      "er_sie_es": "hat vereinbart",
-      "wir": "haben vereinbart",
-      "ihr": "habt vereinbart",
-      "sie_Sie": "haben vereinbart"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vereinbare einen neuen Termin beim Zahnarzt.",
       "translation": {
         "ru": "Я согласовываю новую запись к стоматологу.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen neuen Termin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du vereinbarst ein persönliches Treffen mit dem Kunden.",
       "translation": {
         "ru": "Ты договариваешься о личной встрече с клиентом.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "ein persönliches Treffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma vereinbart feste Lieferzeiten mit ihren Partnern.",
       "translation": {
         "ru": "Фирма согласовывает фиксированные сроки поставки со своими партнерами.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "feste Lieferzeiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vereinbaren eine angemessene Probezeit im Arbeitsvertrag.",
       "translation": {
         "ru": "Мы согласовываем разумный испытательный срок в трудовом договоре.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "eine angemessene Probezeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr vereinbart die genauen Spielregeln vor Beginn.",
       "translation": {
         "ru": "Вы согласовываете точные правила игры перед началом.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die genauen Spielregeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie vereinbarten damals einen sofortigen Waffenstillstand.",
       "translation": {
         "ru": "Они тогда договорились о немедленном перемирии.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "einen sofortigen Waffenstillstand"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die beiden Parteien haben einen soliden Kompromiss vereinbart.",
       "translation": {
         "ru": "Обе стороны согласовали надежный компромисс.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "einen soliden Kompromiss"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vereinbare bitte heute noch einen passenden Beratungstermin!",
       "translation": {
         "ru": "Согласуй пожалуйста еще сегодня подходящее время консультации!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "einen passenden Beratungstermin"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

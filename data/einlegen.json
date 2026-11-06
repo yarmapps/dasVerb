@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "legt ein",
-    "preterite_third_singular": "legte ein",
-    "past_participle": "eingelegt"
+    "infinitive": "einlegen",
+    "present_3sg": "legt ein",
+    "praeteritum_3sg": "legte ein",
+    "partizip_2": "eingelegt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "legt ein",
       "wir": "legen ein",
       "ihr": "legt ein",
-      "sie_Sie": "legen ein"
+      "sie_Sie": "legen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "legte ein",
       "du": "legtest ein",
       "er_sie_es": "legte ein",
       "wir": "legten ein",
       "ihr": "legtet ein",
       "sie_Sie": "legten ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingelegt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege eine kurze Kaffeepause nach zwei Stunden Arbeit ein.",
       "translation": {
         "ru": "Я делаю короткий перерыв на кофе после двух часов работы.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du gegen den Bußgeldbescheid fristgerecht Einspruch ein?",
       "translation": {
         "ru": "Подаешь ли ты возражение на штраф в установленный срок?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Anwalt legt Berufung gegen das erstinstanzliche Urteil ein.",
       "translation": {
         "ru": "Адвокат подает апелляцию на решение суда первой инстанции.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen im Sommer frische Gurken und Paprika im Glas ein.",
       "translation": {
         "ru": "Летом мы маринуем свежие огурцы и паприку в банках.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Legt ihr vor der anstrengenden Bergwanderung noch einen Ruhetag ein?",
       "translation": {
         "ru": "Делаете ли вы еще день отдыха перед трудным горным походом?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Legt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Fahrer legte an der roten Ampel rechtzeitig den Rückwärtsgang ein.",
       "translation": {
         "ru": "Водитель вовремя включил заднюю передачу на красный свет.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Team hat einen beeindruckenden Zwischensprint im Rennen eingelegt.",
       "translation": {
         "ru": "Команда сделала впечатляющий рывок в гонке.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "eingelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lege bitte die Speicherkarte vorsichtig in den Kartenslot ein!",
       "translation": {
         "ru": "Вставь, пожалуйста, карту памяти аккуратно в слот!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Lege",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

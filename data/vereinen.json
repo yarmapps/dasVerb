@@ -48,7 +48,8 @@
       "er_sie_es": "vereint",
       "wir": "vereinen",
       "ihr": "vereint",
-      "sie_Sie": "vereinen"
+      "sie_Sie": "vereinen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "vereinte",
@@ -57,24 +58,18 @@
       "wir": "vereinten",
       "ihr": "vereintet",
       "sie_Sie": "vereinten"
-    },
-    "perfekt": {
-      "ich": "habe vereint",
-      "du": "hast vereint",
-      "er_sie_es": "hat vereint",
-      "wir": "haben vereint",
-      "ihr": "habt vereint",
-      "sie_Sie": "haben vereint"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "in",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vereine Beruf und Familie erfolgreich im Alltag.",
       "translation": {
         "ru": "Я успешно совмещаю работу и семью в повседневной жизни.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "vereine"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vereinst du verschiedene Talente in deiner Person?",
       "translation": {
         "ru": "Ты совмещаешь в себе разные таланты?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Vereinst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Musik vereint Menschen aus der ganzen Welt.",
       "translation": {
         "ru": "Музыка объединяет людей со всего мира.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "vereint"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vereinen unsere Kräfte für das gemeinsame Ziel.",
       "translation": {
         "ru": "Мы объединяем наши силы ради общей цели.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "vereinen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr vereint Tradition und moderne Technologie im Betrieb.",
       "translation": {
         "ru": "Вы сочетаете традиции и современные технологии на предприятии.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "vereint"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Vertrag vereinte damals die beiden Nachbarstaaten.",
       "translation": {
         "ru": "Договор тогда объединил два соседних государства.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "vereinte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Großereignis hat viele Nationen friedlich vereint.",
       "translation": {
         "ru": "Это грандиозное событие мирно объединило множество наций.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "vereint"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vereine Mut und Klugheit bei deinen Entscheidungen!",
       "translation": {
         "ru": "Сочетай смелость и разум в своих решениях!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Vereine"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "versammelt",
-    "preterite_third_singular": "versammelte",
-    "past_participle": "versammelt"
+    "infinitive": "versammeln",
+    "present_3sg": "versammelt",
+    "praeteritum_3sg": "versammelte",
+    "partizip_2": "versammelt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "versammelt",
       "wir": "versammeln",
       "ihr": "versammelt",
-      "sie_Sie": "versammeln"
+      "sie_Sie": "versammeln",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "versammelte",
       "du": "versammeltest",
       "er_sie_es": "versammelte",
       "wir": "versammelten",
       "ihr": "versammeltet",
       "sie_Sie": "versammelten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "versammelt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "vor",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich versammle alle Mitarbeiter zur wichtigen Besprechung im Konferenzraum.",
       "translation": {
         "ru": "Я собираю всех сотрудников на важное совещание в конференц-зале.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "versammle"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Versammelst du die Kinder vor dem Start des Ausflugs?",
       "translation": {
         "ru": "Ты собираешь детей перед началом экскурсии?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Versammelst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kapitän versammelt die gesamte Mannschaft an Deck.",
       "translation": {
         "ru": "Капитан собирает всю команду на палубе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "versammelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir versammeln die Familie jedes Jahr an Heiligabend.",
       "translation": {
         "ru": "Мы собираем семью каждый год в сочельник.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "versammeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Versammelt ihr eure Freunde zur großen Geburtstagsfeier?",
       "translation": {
         "ru": "Вы собираете своих друзей на большой праздник?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Versammelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Menschen versammelten sich friedlich auf dem Marktplatz.",
       "translation": {
         "ru": "Люди мирно собрались на рыночной площади.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "versammelten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Direktor hat alle Lehrer in der Aula versammelt.",
       "translation": {
         "ru": "Директор собрал всех учителей в актовом зале.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "versammelt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Versammle dein Team und erkläre die neue Strategie!",
       "translation": {
         "ru": "Собери свою команду и объясни новую стратегию!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Versammle"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zurück",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "legt zurück",
-    "preterite_third_singular": "legte zurück",
-    "past_participle": "zurückgelegt"
+    "infinitive": "zurücklegen",
+    "present_3sg": "legt zurück",
+    "praeteritum_3sg": "legte zurück",
+    "partizip_2": "zurückgelegt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "legt zurück",
       "wir": "legen zurück",
       "ihr": "legt zurück",
-      "sie_Sie": "legen zurück"
+      "sie_Sie": "legen zurück",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "legte zurück",
       "du": "legtest zurück",
       "er_sie_es": "legte zurück",
       "wir": "legten zurück",
       "ihr": "legtet zurück",
       "sie_Sie": "legten zurück"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zurückgelegt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege jeden Tag zehn Kilometer mit dem Fahrrad zurück.",
       "translation": {
         "ru": "Каждый день я проезжаю десять километров на велосипеде.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du das Buch nach dem Lesen bitte wieder ins Regal zurück?",
       "translation": {
         "ru": "Ты положишь книгу обратно на полку после чтения?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sie legt jeden Monat einen festen Geldbetrag für Notfälle zurück.",
       "translation": {
         "ru": "Каждый месяц она откладывает фиксированную сумму на экстренный случай.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen die weite Strecke bis nach München ohne Pause zurück.",
       "translation": {
         "ru": "Мы преодолеваем длинную дистанцию до Мюнхена без перерыва.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Legt ihr Geld für eure nächste Auslandsreise zurück?",
       "translation": {
         "ru": "Вы откладываете деньги на следующую поездку за границу?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Legt",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wandergruppe legte gestern über dreißig Kilometer zu Fuß zurück.",
       "translation": {
         "ru": "Вчера туристическая группа прошла пешком более тридцати километров.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "zurück"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat in seiner Jugend eine beachtliche Karriere zurückgelegt.",
       "translation": {
         "ru": "В молодости он прошел впечатляющий карьерный путь.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zurückgelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lege bitte alle Akten nach der Bearbeitung sorgfältig zurück!",
       "translation": {
         "ru": "Положи, пожалуйста, все документы аккуратно на место после обработки!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Lege",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

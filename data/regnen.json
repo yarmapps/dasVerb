@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "regnet",
-    "preterite_third_singular": "regnete",
-    "past_participle": "geregnet"
+    "infinitive": "regnen",
+    "present_3sg": "regnet",
+    "praeteritum_3sg": "regnete",
+    "partizip_2": "geregnet"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "regnet",
       "wir": "regnen",
       "ihr": "regnet",
-      "sie_Sie": "regnen"
+      "sie_Sie": "regnen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "regnete",
       "du": "regnetest",
       "er_sie_es": "regnete",
       "wir": "regneten",
       "ihr": "regnetet",
       "sie_Sie": "regneten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "geregnet"
     }
   },
   "rektion": {
-    "requires_object": false
+    "requires_object": false,
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bleibe zu Hause, wenn es draußen in Strömen regnet.",
       "translation": {
         "ru": "Я остаюсь дома, когда на улице льет как из ведра.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "regnet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Regnest du etwa Glückwünsche und Geschenke auf das Geburtstagskind herab?",
       "translation": {
         "ru": "Ты осыпаешь именинника поздравлениями и подарками?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Regnest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Es regnet heute schon seit den frühen Morgenstunden ununterbrochen.",
       "translation": {
         "ru": "Дождь идет сегодня непрерывно с раннего утра.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "regnet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir freuen uns, wenn es nach der langen Dürre endlich regnet.",
       "translation": {
         "ru": "Мы радуемся, когда после долгой засухи наконец идет дождь.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "regnet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Hofft ihr auch, dass es am Wochenende nicht regnet?",
       "translation": {
         "ru": "Вы тоже надеетесь, что на выходных не будет дождя?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "regnet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Es regnete gestern den gesamten Tag über ohne Unterlass.",
       "translation": {
         "ru": "Вчера весь день напролет шел дождь.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "regnete"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "In den Bergen hat es letzte Nacht ausgiebig geregnet.",
       "translation": {
         "ru": "В горах прошлой ночью шел обильный дождь.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geregnet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Regne, sanfter Frühlingsregen, und belebe die ausgetrocknete Erde!",
       "translation": {
         "ru": "Иди, нежный весенний дождь, и оживи иссохшую землю!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Regne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

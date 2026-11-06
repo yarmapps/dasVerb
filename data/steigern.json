@@ -48,7 +48,8 @@
       "er_sie_es": "steigert",
       "wir": "steigern",
       "ihr": "steigert",
-      "sie_Sie": "steigern"
+      "sie_Sie": "steigern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "steigerte",
@@ -57,14 +58,6 @@
       "wir": "steigerten",
       "ihr": "steigertet",
       "sie_Sie": "steigerten"
-    },
-    "perfekt": {
-      "ich": "habe gesteigert",
-      "du": "hast gesteigert",
-      "er_sie_es": "hat gesteigert",
-      "wir": "haben gesteigert",
-      "ihr": "habt gesteigert",
-      "sie_Sie": "haben gesteigert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich steigere meine körperliche Fitness durch regelmäßiges Laufen.",
       "translation": {
         "ru": "Я повышаю свою физическую форму регулярным бегом.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine körperliche Fitness"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du steigerst deine Konzentration mit gezielten Pausen.",
       "translation": {
         "ru": "Ты повышаешь свою концентрацию продуманными перерывами.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine Konzentration"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen steigert seinen Jahresgewinn kontinuierlich.",
       "translation": {
         "ru": "Компания непрерывно увеличивает свою годовую прибыль.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "seinen Jahresgewinn"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir steigern die Energieeffizienz in unserem Gebäude.",
       "translation": {
         "ru": "Мы повышаем энергоэффективность в нашем здании.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Energieeffizienz"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr steigert eure Lernleistung durch tägliche Übungen.",
       "translation": {
         "ru": "Вы повышаете успеваемость ежедневными упражнениями.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Lernleistung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie steigerten damals die Produktion in der Fabrik massiv.",
       "translation": {
         "ru": "Они тогда значительно нарастили производство на фабрике.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Produktion"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Sportler hat seine persönliche Bestzeit deutlich gesteigert.",
       "translation": {
         "ru": "Спортсмен существенно улучшил свой личный рекорд.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "seine persönliche Bestzeit"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Steigere deine Ausdauer Schritt für Schritt!",
       "translation": {
         "ru": "Повышай свою выносливость шаг за шагом!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine Ausdauer"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

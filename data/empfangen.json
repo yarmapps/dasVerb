@@ -58,24 +58,18 @@
       "wir": "empfingen",
       "ihr": "empfingt",
       "sie_Sie": "empfingen"
-    },
-    "perfekt": {
-      "ich": "habe empfangen",
-      "du": "hast empfangen",
-      "er_sie_es": "hat empfangen",
-      "wir": "haben empfangen",
-      "ihr": "habt empfangen",
-      "sie_Sie": "haben empfangen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich empfange die Gäste herzlich an der Tür.",
       "translation": {
         "ru": "Я сердечно встречаю гостей у двери.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "empfange"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Empfängst du ein gutes Signal auf deinem Smartphone?",
       "translation": {
         "ru": "Ты ловишь хороший сигнал на смартфоне?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Empfängst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Bundeskanzler empfängt die ausländische Delegation.",
       "translation": {
         "ru": "Федеральный канцлер принимает иностранную делегацию.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "empfängt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir empfangen heute Abend unsere engsten Freunde.",
       "translation": {
         "ru": "Мы принимаем сегодня вечером наших самых близких друзей.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "empfangen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr empfangt täglich viele wichtige Nachrichten.",
       "translation": {
         "ru": "Вы ежедневно получаете много важных сообщений.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "empfangt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie empfingen die Besucher mit großer Freude.",
       "translation": {
         "ru": "Они встретили посетителей с большой радостью.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "empfingen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben das Paket gestern pünktlich empfangen.",
       "translation": {
         "ru": "Мы получили посылку вчера вовремя.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "empfangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Empfange die neuen Kollegen mit einem Lächeln!",
       "translation": {
         "ru": "Встреть новых коллег с улыбкой!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Empfange"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

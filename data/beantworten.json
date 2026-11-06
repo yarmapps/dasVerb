@@ -48,7 +48,8 @@
       "er_sie_es": "beantwortet",
       "wir": "beantworten",
       "ihr": "beantwortet",
-      "sie_Sie": "beantworten"
+      "sie_Sie": "beantworten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beantwortete",
@@ -57,24 +58,18 @@
       "wir": "beantworteten",
       "ihr": "beantwortetet",
       "sie_Sie": "beantworteten"
-    },
-    "perfekt": {
-      "ich": "habe beantwortet",
-      "du": "hast beantwortet",
-      "er_sie_es": "hat beantwortet",
-      "wir": "haben beantwortet",
-      "ihr": "habt beantwortet",
-      "sie_Sie": "haben beantwortet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beantworte deine dringende E-Mail noch heute Abend.",
       "translation": {
         "ru": "Я отвечу на твое срочное письмо еще сегодня вечером.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "deine dringende E-Mail"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du beantwortest alle Prüfungsfragen sehr überlegt.",
       "translation": {
         "ru": "Ты очень обдуманно отвечаешь на все вопросы экзамена.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "alle Prüfungsfragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Pressesprecherin beantwortet jede Frage der Journalisten geduldig.",
       "translation": {
         "ru": "Пресс-секретарь терпеливо отвечает на каждый вопрос журналистов.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "jede Frage der Journalisten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beantworten Kundenanfragen stets innerhalb weniger Stunden.",
       "translation": {
         "ru": "Мы всегда отвечаем на запросы клиентов в течение нескольких часов.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "Kundenanfragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beantwortet die Umfrage zur Kundenzufriedenheit ehrlich.",
       "translation": {
         "ru": "Вы честно отвечаете на опрос о satisfacción клиентов.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Umfrage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie beantworteten damals jeden einzelnen Brief der Bürger.",
       "translation": {
         "ru": "Они тогда отвечали на каждое отдельное письмо граждан.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "jeden einzelnen Brief der Bürger"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Spezialist hat meine schwierige Fachfrage sofort beantwortet.",
       "translation": {
         "ru": "Специалист сразу ответил на мой трудный профессиональный вопрос.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "meine schwierige Fachfrage"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beantworte diese wichtige Nachricht bitte unverzüglich!",
       "translation": {
         "ru": "Ответь на это важное сообщение без промедления, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "diese wichtige Nachricht"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

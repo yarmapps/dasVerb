@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schlägt ein",
-    "preterite_third_singular": "schlug ein",
-    "past_participle": "eingeschlagen"
+    "infinitive": "einschlagen",
+    "present_3sg": "schlägt ein",
+    "praeteritum_3sg": "schlug ein",
+    "partizip_2": "eingeschlagen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "schlägt ein",
       "wir": "schlagen ein",
       "ihr": "schlagt ein",
-      "sie_Sie": "schlagen ein"
+      "sie_Sie": "schlagen ein",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schlug ein",
       "du": "schlugst ein",
       "er_sie_es": "schlug ein",
       "wir": "schlugen ein",
       "ihr": "schlugt ein",
       "sie_Sie": "schlugen ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingeschlagen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schlage einen Nagel mit dem Hammer in die Wand ein.",
       "translation": {
         "ru": "Я забиваю гвоздь молотком в стену.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "schlage",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schlägst du nach dem Abitur eine akademische Laufbahn ein?",
       "translation": {
         "ru": "Ты выбираешь академическую карьеру после школы?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Schlägst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Blitz schlägt bei Gewitter oft in hohe Bäume ein.",
       "translation": {
         "ru": "Молния во время грозы часто ударяет в высокие деревья.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "schlägt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schlagen bei der Einigung per Handschlag ein.",
       "translation": {
         "ru": "Мы бьем по рукам при достижении согласия.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "schlagen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schlagt ihr die neue Reiseroute Richtung Süden ein?",
       "translation": {
         "ru": "Вы берете новый маршрут в южном направлении?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Schlagt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein Einbrecher schlug nachts die Fensterscheibe ein.",
       "translation": {
         "ru": "Взломщик разбил оконное стекло ночью.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "schlug",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das neue Buch hat wie eine Bombe eingeschlagen.",
       "translation": {
         "ru": "Новая книга произвела эффект разорвавшейся бомбы.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "eingeschlagen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schlag den richtigen Weg für deine Zukunft ein!",
       "translation": {
         "ru": "Выбери правильный путь для своего будущего!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Schlag",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

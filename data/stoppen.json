@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stoppt",
-    "preterite_third_singular": "stoppte",
-    "past_participle": "gestoppt"
+    "infinitive": "stoppen",
+    "present_3sg": "stoppt",
+    "praeteritum_3sg": "stoppte",
+    "partizip_2": "gestoppt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "stoppt",
       "wir": "stoppen",
       "ihr": "stoppt",
-      "sie_Sie": "stoppen"
+      "sie_Sie": "stoppen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stoppte",
       "du": "stopptest",
       "er_sie_es": "stoppte",
       "wir": "stoppten",
       "ihr": "stopptet",
       "sie_Sie": "stoppten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gestoppt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stoppe die Zeit mit meiner neuen Stoppuhr.",
       "translation": {
         "ru": "Я засекаю время своим новым секундомером.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "stoppe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stoppst du das Auto vor dem Fußgängerüberweg?",
       "translation": {
         "ru": "Ты останавливаешь машину перед пешеходным переходом?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Stoppst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei stoppt den schnellen Raser auf der Autobahn.",
       "translation": {
         "ru": "Полиция останавливает лихача на автобане.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "stoppt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stoppen das gefährliche Experiment sofort.",
       "translation": {
         "ru": "Мы немедленно прекращаем опасный эксперимент.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "stoppen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stoppt ihr den Countdown bei zehn Sekunden?",
       "translation": {
         "ru": "Вы останавливаете обратный отсчет на десяти секундах?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Stoppt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schiedsrichter stoppte das Spiel wegen eines Gewitters.",
       "translation": {
         "ru": "Судья остановил матч из-за грозы.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "stoppte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ärzte haben die Blutung erfolgreich gestoppt.",
       "translation": {
         "ru": "Врачи успешно остановили кровотечение.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gestoppt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stoppe den Motor und zieh die Handbremse an!",
       "translation": {
         "ru": "Заглуши мотор и затяни ручной тормоз!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Stoppe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

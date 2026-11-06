@@ -48,7 +48,8 @@
       "er_sie_es": "setzt zusammen",
       "wir": "setzen zusammen",
       "ihr": "setzt zusammen",
-      "sie_Sie": "setzen zusammen"
+      "sie_Sie": "setzen zusammen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "setzte zusammen",
@@ -57,24 +58,18 @@
       "wir": "setzten zusammen",
       "ihr": "setztet zusammen",
       "sie_Sie": "setzten zusammen"
-    },
-    "perfekt": {
-      "ich": "habe zusammengesetzt",
-      "du": "hast zusammengesetzt",
-      "er_sie_es": "hat zusammengesetzt",
-      "wir": "haben zusammengesetzt",
-      "ihr": "habt zusammengesetzt",
-      "sie_Sie": "haben zusammengesetzt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "aus",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze das schwierige Puzzle mit Geduld zusammen.",
       "translation": {
         "ru": "Я терпеливо собираю сложный пазл.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "setze",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Setzt du den neuen Tisch nach der Anleitung zusammen?",
       "translation": {
         "ru": "Ты собираешь новый стол по инструкции?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Setzt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Team setzt sich aus erfahrenen Spezialisten zusammen.",
       "translation": {
         "ru": "Команда состоит из опытных специалистов.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "setzt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen uns morgen für ein kurzes Gespräch zusammen.",
       "translation": {
         "ru": "Мы завтра соберемся вместе для короткой беседы.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "setzen",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt die Teile des Modells vorsichtig zusammen.",
       "translation": {
         "ru": "Вы осторожно соединяете детали модели.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "setzt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Mechaniker setzte die Maschine damals wieder zusammen.",
       "translation": {
         "ru": "Механик тогда заново собрал станок.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "setzte",
         "zusammen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die einzelnen Bauteile fehlerfrei zusammengesetzt.",
       "translation": {
         "ru": "Они безошибочно соединили отдельные детали.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zusammengesetzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setz das Regal genau nach der Anleitung zusammen!",
       "translation": {
         "ru": "Собери стеллаж строго по инструкции!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Setz",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

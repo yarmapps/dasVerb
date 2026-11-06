@@ -48,7 +48,8 @@
       "er_sie_es": "dreht sich um",
       "wir": "drehen uns um",
       "ihr": "dreht euch um",
-      "sie_Sie": "drehen sich um"
+      "sie_Sie": "drehen sich um",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "drehte mich um",
@@ -57,14 +58,6 @@
       "wir": "drehten uns um",
       "ihr": "drehtet euch um",
       "sie_Sie": "drehten sich um"
-    },
-    "perfekt": {
-      "ich": "habe mich umgedreht",
-      "du": "hast dich umgedreht",
-      "er_sie_es": "hat sich umgedreht",
-      "wir": "haben uns umgedreht",
-      "ihr": "habt euch umgedreht",
-      "sie_Sie": "haben sich umgedreht"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich drehe mich beim Gehen noch einmal kurz um.",
       "translation": {
         "ru": "На ходу я еще раз ненадолго оборачиваюсь.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "drehe",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du drehst dich überrascht nach der lauten Stimme um.",
       "translation": {
         "ru": "Ты удивленно оборачиваешься на громкий голос.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "drehst",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Junge dreht sich im Schlaf auf die andere Seite um.",
       "translation": {
         "ru": "Мальчик во сне поворачивается на другой бок.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "dreht",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir drehen uns am Bahnsteig zum Abschied nochmals um.",
       "translation": {
         "ru": "На перроне мы еще раз оборачиваемся на прощание.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "drehen",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr dreht euch erschrocken zu dem Geräusch um.",
       "translation": {
         "ru": "Вы испуганно оборачиваетесь на этот звук.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "dreht",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie drehten sich damals kein einziges Mal mehr um.",
       "translation": {
         "ru": "Они тогда больше ни разу не обернулись.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "drehten",
         "um"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Wanderer hat sich auf dem Bergpfad nach uns umgedreht.",
       "translation": {
         "ru": "Путник на горной тропе обернулся на нас.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "umgedreht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Dreh dich bitte nicht ständig während des Gesprächs um!",
       "translation": {
         "ru": "Пожалуйста, не оборачивайся постоянно во время разговора!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Dreh",
         "um"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

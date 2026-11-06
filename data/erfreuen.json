@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erfreut",
-    "preterite_third_singular": "erfreute",
-    "past_participle": "erfreut"
+    "infinitive": "erfreuen",
+    "present_3sg": "erfreut",
+    "praeteritum_3sg": "erfreute",
+    "partizip_2": "erfreut"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "erfreut",
       "wir": "erfreuen",
       "ihr": "erfreut",
-      "sie_Sie": "erfreuen"
+      "sie_Sie": "erfreuen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erfreute",
       "du": "erfreutest",
       "er_sie_es": "erfreute",
       "wir": "erfreuten",
       "ihr": "erfreutet",
       "sie_Sie": "erfreuten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erfreut"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "an",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erfreue meine Großmutter mit einem bunten Blumenstrauß.",
       "translation": {
         "ru": "Я радую свою бабушку красочным букетом цветов.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "erfreue"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erfreust du dich an den ersten warmen Frühlingstagen?",
       "translation": {
         "ru": "Ты радуешься первым теплым весенним дням?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Erfreust"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der schöne Gesang der Vögel erfreut die Spaziergänger.",
       "translation": {
         "ru": "Красивое пение птиц радует гуляющих.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "erfreut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erfreuen unsere Gäste mit leckerem selbstgebackenem Kuchen.",
       "translation": {
         "ru": "Мы радуем наших гостей вкусным домашним пирогом.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "erfreuen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erfreut ihr eure Eltern mit guten Schulnoten?",
       "translation": {
         "ru": "Вы радуете родителей хорошими школьными оценками?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Erfreut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die gelungene Überraschung erfreute das Geburtstagskind sehr.",
       "translation": {
         "ru": "Удавшийся сюрприз очень обрадовал именинника.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "erfreute"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sein freundlicher Besuch hat uns alle sehr erfreut.",
       "translation": {
         "ru": "Его дружеский визит очень порадовал всех нас.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erfreut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erfreue die Menschen in deiner Umgebung mit einem Lächeln!",
       "translation": {
         "ru": "Радуй окружающих людей улыбкой!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Erfreue"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "beteiligt sich",
       "wir": "beteiligen uns",
       "ihr": "beteiligt euch",
-      "sie_Sie": "beteiligen sich"
+      "sie_Sie": "beteiligen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beteiligte mich",
@@ -57,14 +58,6 @@
       "wir": "beteiligten uns",
       "ihr": "beteiligtet euch",
       "sie_Sie": "beteiligten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich beteiligt",
-      "du": "hast dich beteiligt",
-      "er_sie_es": "hat sich beteiligt",
-      "wir": "haben uns beteiligt",
-      "ihr": "habt euch beteiligt",
-      "sie_Sie": "haben sich beteiligt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beteilige mich aktiv am Unterricht.",
       "translation": {
         "ru": "Я активно участвую в уроках.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "beteilige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beteiligst du dich an den Kosten für das Geschenk?",
       "translation": {
         "ru": "Ты скинешься на подарок?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Beteiligst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er beteiligt sich gerne an jeder Diskussion.",
       "translation": {
         "ru": "Он охотно участвует в любой дискуссии.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "beteiligt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beteiligen uns an diesem sozialen Projekt.",
       "translation": {
         "ru": "Мы участвуем в этом социальном проекте.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "beteiligen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beteiligt euch nicht an dem Spiel.",
       "translation": {
         "ru": "Вы не участвуете в игре.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "beteiligt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Viele Bürger beteiligten sich an der Abstimmung.",
       "translation": {
         "ru": "Многие граждане участвовали в голосовании.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "beteiligten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Firma hat sich an der Messe beteiligt.",
       "translation": {
         "ru": "Компания приняла участие в выставке.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beteiligt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beteilige dich doch auch an dem Wettbewerb!",
       "translation": {
         "ru": "Прими и ты участие в конкурсе!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Beteilige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

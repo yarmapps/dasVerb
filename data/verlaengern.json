@@ -48,7 +48,8 @@
       "er_sie_es": "verlängert",
       "wir": "verlängern",
       "ihr": "verlängert",
-      "sie_Sie": "verlängern"
+      "sie_Sie": "verlängern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verlängerte",
@@ -57,24 +58,18 @@
       "wir": "verlängerten",
       "ihr": "verlängertet",
       "sie_Sie": "verlängerten"
-    },
-    "perfekt": {
-      "ich": "habe verlängert",
-      "du": "hast verlängert",
-      "er_sie_es": "hat verlängert",
-      "wir": "haben verlängert",
-      "ihr": "habt verlängert",
-      "sie_Sie": "haben verlängert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "um",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verlängere meinen Reisepass rechtzeitig vor dem Urlaub.",
       "translation": {
         "ru": "Я продлеваю загранпаспорт вовремя перед отпуском.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verlängere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verlängerst du dein Zeitschriftenabonnement um ein weiteres Jahr?",
       "translation": {
         "ru": "Ты продлишь подписку на журнал еще на один год?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Verlängerst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Verein verlängert den Vertrag mit dem erfolgreichen Trainer.",
       "translation": {
         "ru": "Клуб продлевает контракт с успешным тренером.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verlängert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verlängern unseren Aufenthalt um drei Tage.",
       "translation": {
         "ru": "Мы продлеваем наше пребывание на три дня.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verlängern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verlängert die Ausleihfrist für die Bücher in der Bibliothek.",
       "translation": {
         "ru": "Вы продлеваете срок выдачи книг в библиотеке.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verlängert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Gericht verlängerte damals die Frist für den Einspruch.",
       "translation": {
         "ru": "Суд тогда продлил срок подачи апелляции.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verlängerte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Mitgliedschaft im Fitnessstudio online verlängert.",
       "translation": {
         "ru": "Они продлили абонемент в фитнес-клуб онлайн.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verlängert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verlängere bitte deine Fahrkarte vor Fahrtantritt!",
       "translation": {
         "ru": "Продли, пожалуйста, проездной билет перед началом поездки!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verlängere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

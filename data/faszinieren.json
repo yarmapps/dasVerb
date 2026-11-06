@@ -48,7 +48,8 @@
       "er_sie_es": "fasziniert",
       "wir": "faszinieren",
       "ihr": "fasziniert",
-      "sie_Sie": "faszinieren"
+      "sie_Sie": "faszinieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "faszinierte",
@@ -57,24 +58,18 @@
       "wir": "faszinierten",
       "ihr": "fasziniertet",
       "sie_Sie": "faszinierten"
-    },
-    "perfekt": {
-      "ich": "habe fasziniert",
-      "du": "hast fasziniert",
-      "er_sie_es": "hat fasziniert",
-      "wir": "haben fasziniert",
-      "ihr": "habt fasziniert",
-      "sie_Sie": "haben fasziniert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fasziniere das Publikum mit meinen Zaubertricks.",
       "translation": {
         "ru": "Я завораживаю публику своими фокусами.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "fasziniere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Fasziniert dich die Astronomie genauso wie mich?",
       "translation": {
         "ru": "Тебя астрономия завораживает так же, как и меня?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Fasziniert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die fremde Kultur fasziniert viele Reisende aus aller Welt.",
       "translation": {
         "ru": "Чужая культура восхищает многих путешественников со всего мира.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "fasziniert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir faszinieren unsere Zuhörer mit spannenden Geschichten.",
       "translation": {
         "ru": "Мы очаровываем наших слушателей захватывающими историями.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "faszinieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fasziniert die Zuschauer mit eurem Tanz.",
       "translation": {
         "ru": "Вы восхищаете зрителей своим танцем.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "fasziniert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das antike Bauwerk faszinierte damals alle Besucher.",
       "translation": {
         "ru": "Античное сооружение тогда восхищало всех посетителей.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "faszinierte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Natur hat mich auf dieser Reise tief fasziniert.",
       "translation": {
         "ru": "Природа глубоко восхитила меня в этой поездке.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "fasziniert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fasziniere die Leser mit deinem neuen Roman!",
       "translation": {
         "ru": "Очаруй читателей своим новым романом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Fasziniere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

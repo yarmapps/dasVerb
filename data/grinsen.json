@@ -48,7 +48,8 @@
       "er_sie_es": "grinst",
       "wir": "grinsen",
       "ihr": "grinst",
-      "sie_Sie": "grinsen"
+      "sie_Sie": "grinsen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "grinste",
@@ -57,14 +58,6 @@
       "wir": "grinsten",
       "ihr": "grinstet",
       "sie_Sie": "grinsten"
-    },
-    "perfekt": {
-      "ich": "habe gegrinst",
-      "du": "hast gegrinst",
-      "er_sie_es": "hat gegrinst",
-      "wir": "haben gegrinst",
-      "ihr": "habt gegrinst",
-      "sie_Sie": "haben gegrinst"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich grinse über den lustigen Witz meines Freundes.",
       "translation": {
         "ru": "Я ухмыляюсь смешной шутке своего друга.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "grinse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Warum grinst du so verschmitzt vor dich hin?",
       "translation": {
         "ru": "Почему ты так лукаво улыбаешься себе под нос?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "grinst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Junge grinst frech über das ganze Gesicht.",
       "translation": {
         "ru": "Мальчик дерзко улыбается во весь рот.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "grinst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir grinsen, wenn wir uns an alte Zeiten erinnern.",
       "translation": {
         "ru": "Мы ухмыляемся, когда вспоминаем былые времена.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "grinsen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr grinst über das Missgeschick im Video.",
       "translation": {
         "ru": "Вы ухмыляетесь над курьезом в видео.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "grinst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er grinste damals schadenfroh bei seiner Niederlage.",
       "translation": {
         "ru": "Он тогда злорадно ухмыльнулся при ее поражении.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "grinste"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben beide den ganzen Abend nur gegrinst.",
       "translation": {
         "ru": "Они оба весь вечер только и делали, что ухмылялись.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gegrinst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Grins nicht so frech und antworte mir ehrlich!",
       "translation": {
         "ru": "Не ухмыляйся так дерзко и ответь мне честно!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Grins"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

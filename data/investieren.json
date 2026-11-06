@@ -48,7 +48,8 @@
       "er_sie_es": "investiert",
       "wir": "investieren",
       "ihr": "investiert",
-      "sie_Sie": "investieren"
+      "sie_Sie": "investieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "investierte",
@@ -57,14 +58,6 @@
       "wir": "investierten",
       "ihr": "investiertet",
       "sie_Sie": "investierten"
-    },
-    "perfekt": {
-      "ich": "habe investiert",
-      "du": "hast investiert",
-      "er_sie_es": "hat investiert",
-      "wir": "haben investiert",
-      "ihr": "habt investiert",
-      "sie_Sie": "haben investiert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich investiere viel Zeit und Mühe in das Erlernen der Sprache.",
       "translation": {
         "ru": "Я вкладываю много времени и сил в изучение языка.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "viel Zeit und Mühe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du investierst dein Erspartes klug in nachhaltige Fonds.",
       "translation": {
         "ru": "Ты разумно инвестируешь свои сбережения в устойчивые фонды.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "dein Erspartes"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Staat investiert Milliarden in die moderne Infrastruktur.",
       "translation": {
         "ru": "Государство инвестирует миллиарды в современную инфраструктуру.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "Milliarden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir investieren in umweltfreundliche Technologien für die Zukunft.",
       "translation": {
         "ru": "Мы инвестируем в экологически чистые технологии ради будущего.",
@@ -204,10 +202,11 @@
       },
       "bracket_parts": [
         "investieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr investiert euer Kapital in innovative Startups.",
       "translation": {
         "ru": "Вы вкладываете свой капитал в инновационные стартапы.",
@@ -238,10 +237,11 @@
       ],
       "akkusativ_parts": [
         "euer Kapital"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie investierten damals große Geldsummen in Immobilien.",
       "translation": {
         "ru": "Они тогда вложили крупные денежные суммы в недвижимость.",
@@ -272,10 +272,11 @@
       ],
       "akkusativ_parts": [
         "große Geldsummen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Unternehmen hat erfolgreich in erneuerbare Energien investiert.",
       "translation": {
         "ru": "Компания успешно инвестировала в возобновляемую энергетику.",
@@ -304,10 +305,11 @@
       "bracket_parts": [
         "hat",
         "investiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Investiere immer klug in deine eigene Weiterbildung!",
       "translation": {
         "ru": "Всегда разумно инвестируй в собственное повышение квалификации!",
@@ -335,8 +337,7 @@
       },
       "bracket_parts": [
         "Investiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

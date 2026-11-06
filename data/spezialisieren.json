@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "spezialisiert",
-    "preterite_third_singular": "spezialisierte",
-    "past_participle": "spezialisiert"
+    "infinitive": "spezialisieren",
+    "present_3sg": "spezialisiert",
+    "praeteritum_3sg": "spezialisierte",
+    "partizip_2": "spezialisiert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "spezialisiert",
       "wir": "spezialisieren",
       "ihr": "spezialisiert",
-      "sie_Sie": "spezialisieren"
+      "sie_Sie": "spezialisieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "spezialisierte",
       "du": "spezialisiertest",
       "er_sie_es": "spezialisierte",
       "wir": "spezialisierten",
       "ihr": "spezialisiertet",
       "sie_Sie": "spezialisierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "spezialisiert"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich spezialisiere mich während des Masterstudiums auf künstliche Intelligenz.",
       "translation": {
         "ru": "В магистратуре я специализируюсь на искусственном интеллекте.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "spezialisiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Spezialisierst du dich als Facharzt auf Kardiologie?",
       "translation": {
         "ru": "Ты специализируешься как врач на кардиологии?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Spezialisierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen spezialisiert sich auf nachhaltige Verpackungen.",
       "translation": {
         "ru": "Компания специализируется на экологичной упаковке.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "spezialisiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir spezialisieren uns auf individuelle Softwarelösungen für Firmen.",
       "translation": {
         "ru": "Мы специализируемся на индивидуальных программных решениях для фирм.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "spezialisieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Spezialisiert ihr euch im Studium auf Steuerrecht oder Arbeitsrecht?",
       "translation": {
         "ru": "Специализируетесь ли вы во время учебы на налоговом или трудовом праве?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Spezialisiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Werkstatt spezialisierte sich früh auf die Reparatur von Oldtimern.",
       "translation": {
         "ru": "Мастерская рано специализировалась на ремонте раритетных автомобилей.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "spezialisierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der junge Anwalt hat sich auf internationales Handelsrecht spezialisiert.",
       "translation": {
         "ru": "Молодой адвокат специализировался на международном торговом праве.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "spezialisiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Spezialisiere dich auf ein zukunftsträchtiges Fachgebiet!",
       "translation": {
         "ru": "Специализируйся на перспективной области знаний!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Spezialisiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

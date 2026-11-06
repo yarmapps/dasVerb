@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "scheidet aus",
-    "preterite_third_singular": "schied aus",
-    "past_participle": "ausgeschieden"
+    "infinitive": "ausscheiden",
+    "present_3sg": "scheidet aus",
+    "praeteritum_3sg": "schied aus",
+    "partizip_2": "ausgeschieden"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "scheidet aus",
       "wir": "scheiden aus",
       "ihr": "scheidet aus",
-      "sie_Sie": "scheiden aus"
+      "sie_Sie": "scheiden aus",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schied aus",
       "du": "schiedest aus",
       "er_sie_es": "schied aus",
       "wir": "schieden aus",
       "ihr": "schiedet aus",
       "sie_Sie": "schieden aus"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "ausgeschieden"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich scheide zum Jahresende aus dem Unternehmen aus.",
       "translation": {
         "ru": "Я ухожу из компании в конце года.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "scheide",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Scheidest du wegen der Verletzung aus dem Turnier aus?",
       "translation": {
         "ru": "Ты выбываешь из турнира из-за травмы?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Scheidest",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Diese Option scheidet für uns von vornherein aus.",
       "translation": {
         "ru": "Этот вариант для нас исключен с самого начала.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "scheidet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir scheiden nach dieser Niederlage leider aus.",
       "translation": {
         "ru": "Мы, к сожалению, выбываем после этого поражения.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "scheiden",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Scheidet ihr aus dem gemeinsamen Vorstand aus?",
       "translation": {
         "ru": "Вы выходите из общего состава правления?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Scheidet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Mannschaft schied im Halbfinale knapp aus.",
       "translation": {
         "ru": "Команда с небольшим отрывом выбыла в полуфинале.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "schied",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er ist im Alter von 65 Jahren aus dem Berufsleben ausgeschieden.",
       "translation": {
         "ru": "Он вышел на пенсию в возрасте 65 лет.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "ausgeschieden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib dein Bestes, damit du nicht vorzeitig ausscheidest!",
       "translation": {
         "ru": "Выложись на максимум, чтобы не выбыть досрочно!",
@@ -322,8 +328,7 @@
       },
       "bracket_parts": [
         "ausscheidest"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

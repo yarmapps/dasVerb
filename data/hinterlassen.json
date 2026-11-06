@@ -58,24 +58,18 @@
       "wir": "hinterließen",
       "ihr": "hinterließt",
       "sie_Sie": "hinterließen"
-    },
-    "perfekt": {
-      "ich": "habe hinterlassen",
-      "du": "hast hinterlassen",
-      "er_sie_es": "hat hinterlassen",
-      "wir": "haben hinterlassen",
-      "ihr": "habt hinterlassen",
-      "sie_Sie": "haben hinterlassen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich hinterlasse dir eine wichtige Nachricht auf dem Tisch.",
       "translation": {
         "ru": "Я оставляю тебе важное сообщение на столе.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "hinterlasse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Hinterlässt du deine Telefonnummer für eventuelle Rückfragen?",
       "translation": {
         "ru": "Ты оставишь свой номер телефона на случай возможных вопросов?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Hinterlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der berühmte Maler hinterlässt der Welt ein großes Lebenswerk.",
       "translation": {
         "ru": "Знаменитый художник оставляет миру великое наследие всей жизни.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "hinterlässt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir hinterlassen den Konferenzraum immer sauber und ordentlich.",
       "translation": {
         "ru": "Мы всегда оставляем конференц-зал чистым и аккуратным.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "hinterlassen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr hinterlasst einen hervorragenden Eindruck bei den Kunden.",
       "translation": {
         "ru": "Вы производите превосходное впечатление на клиентов.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "hinterlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schriftsteller hinterließ damals viele unvollendete Manuskripte.",
       "translation": {
         "ru": "Писатель тогда оставил после себя много неоконченных рукописей.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "hinterließ"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Sturm hat schwere Zerstörungen in der Region hinterlassen.",
       "translation": {
         "ru": "Буря оставила тяжелые разрушения в регионе.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "hinterlassen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Hinterlasse bitte deinen Namen und deine Kontaktdaten!",
       "translation": {
         "ru": "Оставь, пожалуйста, свое имя и контактные данные!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Hinterlasse"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

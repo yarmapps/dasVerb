@@ -48,7 +48,8 @@
       "er_sie_es": "beeindruckt",
       "wir": "beeindrucken",
       "ihr": "beeindruckt",
-      "sie_Sie": "beeindrucken"
+      "sie_Sie": "beeindrucken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beeindruckte",
@@ -57,14 +58,6 @@
       "wir": "beeindruckten",
       "ihr": "beeindrucktet",
       "sie_Sie": "beeindruckten"
-    },
-    "perfekt": {
-      "ich": "habe beeindruckt",
-      "du": "hast beeindruckt",
-      "er_sie_es": "hat beeindruckt",
-      "wir": "haben beeindruckt",
-      "ihr": "habt beeindruckt",
-      "sie_Sie": "haben beeindruckt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beeindrucke meine Gäste mit einem exzellenten Menü.",
       "translation": {
         "ru": "Я впечатляю своих гостей великолепным ужином.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du beeindruckst deine Lehrer mit deinem fundierten Wissen.",
       "translation": {
         "ru": "Ты впечатляешь своих учителей своими глубокими знаниями.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine Lehrer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die monumentale Architektur der Kathedrale beeindruckt alle Besucher.",
       "translation": {
         "ru": "Монументальная архитектура собора впечатляет всех посетителей.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "alle Besucher"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beeindrucken das Publikum mit einer faszinierenden Show.",
       "translation": {
         "ru": "Мы впечатляем публику захватывающим шоу.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "das Publikum"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beeindruckt die Jury mit eurer sportlichen Leistung.",
       "translation": {
         "ru": "Вы производите впечатление на жюри своими спортивными успехами.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Jury"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie beeindruckten damals die Fachwelt mit ihren Entdeckungen.",
       "translation": {
         "ru": "Они тогда поразили научный мир своими открытиями.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Fachwelt"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der talentierte Künstler hat die Kunstkritiker tief beeindruckt.",
       "translation": {
         "ru": "Талантливый художник глубоко впечатлил арт-критиков.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Kunstkritiker"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beeindrucke deinen neuen Arbeitgeber durch echtes Engagement!",
       "translation": {
         "ru": "Произведи впечатление на нового работодателя искренней самоотдачей!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deinen neuen Arbeitgeber"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

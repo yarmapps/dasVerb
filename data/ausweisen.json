@@ -48,7 +48,8 @@
       "er_sie_es": "weist aus",
       "wir": "weisen aus",
       "ihr": "weist aus",
-      "sie_Sie": "weisen aus"
+      "sie_Sie": "weisen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wies aus",
@@ -57,24 +58,18 @@
       "wir": "wiesen aus",
       "ihr": "wiest aus",
       "sie_Sie": "wiesen aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgewiesen",
-      "du": "hast ausgewiesen",
-      "er_sie_es": "hat ausgewiesen",
-      "wir": "haben ausgewiesen",
-      "ihr": "habt ausgewiesen",
-      "sie_Sie": "haben ausgewiesen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "aus",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weise mich mit meinem Personalausweis aus.",
       "translation": {
         "ru": "Я удостоверяю личность своим паспортом.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "weise",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Weist du dich am Schalter mit deinem Reisepass aus?",
       "translation": {
         "ru": "Ты предъявишь загранпаспорт у стойки?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Weist",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Staat weist illegale Einwanderer aus dem Land aus.",
       "translation": {
         "ru": "Государство высылает нелегальных иммигрантов из страны.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "weist",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir weisen die neuen Parkplätze für Mitarbeiter aus.",
       "translation": {
         "ru": "Мы выделяем новые парковочные места для сотрудников.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "weisen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr weist euch bei der Einlasskontrolle vorbildlich aus.",
       "translation": {
         "ru": "Вы образцово предъявляете документы на контроле входа.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "weist",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Behörden wiesen die Diplomaten damals aus dem Land aus.",
       "translation": {
         "ru": "Власти тогда выслали дипломатов из страны.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "wiesen",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich sofort mit seinem Dienstausweis ausgewiesen.",
       "translation": {
         "ru": "Он сразу предъявил служебное удостоверение.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "ausgewiesen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Weise dich bei der Polizeikontrolle ruhig und höflich aus!",
       "translation": {
         "ru": "Предъяви документы при проверке полиции спокойно и вежливо!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Weise",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

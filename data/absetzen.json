@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "setzt ab",
-    "preterite_third_singular": "setzte ab",
-    "past_participle": "abgesetzt"
+    "infinitive": "absetzen",
+    "present_3sg": "setzt ab",
+    "praeteritum_3sg": "setzte ab",
+    "partizip_2": "abgesetzt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "setzt ab",
       "wir": "setzen ab",
       "ihr": "setzt ab",
-      "sie_Sie": "setzen ab"
+      "sie_Sie": "setzen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "setzte ab",
       "du": "setztest ab",
       "er_sie_es": "setzte ab",
       "wir": "setzten ab",
       "ihr": "setztet ab",
       "sie_Sie": "setzten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgesetzt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze meine Sonnenbrille im Schatten ab.",
       "translation": {
         "ru": "Я снимаю солнцезащитные очки в тени.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "setze",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du setzt deinen Freund vor dem Bahnhof ab.",
       "translation": {
         "ru": "Ты высаживаешь друга перед вокзалом.",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "setzt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er setzt die Kosten bei der Steuer ab.",
       "translation": {
         "ru": "Он списывает расходы с налогов.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "setzt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen das Medikament nach Absprache mit dem Arzt ab.",
       "translation": {
         "ru": "Мы отменяем прием лекарства после консультации с врачом.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "setzen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Setzt ihr die schweren Rucksäcke endlich ab?",
       "translation": {
         "ru": "Вы наконец снимаете тяжелые рюкзаки?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Setzt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Sender setzte die Serie wegen schlechter Quoten ab.",
       "translation": {
         "ru": "Телеканал снял сериал с эфира из-за плохих рейтингов.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "setzte",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben den Vorstandsvorsitzenden gestern abgesetzt.",
       "translation": {
         "ru": "Они вчера сместили председателя правления.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgesetzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setz deine Mütze im Zimmer ab!",
       "translation": {
         "ru": "Сними шапку в комнате!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Setz",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

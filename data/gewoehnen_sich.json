@@ -48,7 +48,8 @@
       "er_sie_es": "gewöhnt sich",
       "wir": "gewöhnen uns",
       "ihr": "gewöhnt euch",
-      "sie_Sie": "gewöhnen sich"
+      "sie_Sie": "gewöhnen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "gewöhnte mich",
@@ -57,14 +58,6 @@
       "wir": "gewöhnten uns",
       "ihr": "gewöhntet euch",
       "sie_Sie": "gewöhnten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich gewöhnt",
-      "du": "hast dich gewöhnt",
-      "er_sie_es": "hat sich gewöhnt",
-      "wir": "haben uns gewöhnt",
-      "ihr": "habt euch gewöhnt",
-      "sie_Sie": "haben sich gewöhnt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gewöhne mich langsam an das kältere Klima.",
       "translation": {
         "ru": "Я медленно привыкаю к более холодному климату.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "gewöhne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gewöhnst du dich schnell an die neue Arbeitsumgebung?",
       "translation": {
         "ru": "Ты быстро привыкаешь к новой рабочей обстановке?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Gewöhnst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Hund gewöhnt sich gut an sein neues Zuhause.",
       "translation": {
         "ru": "Собака хорошо привыкает к своему новому дому.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "gewöhnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gewöhnen uns schnell an den neuen Rhythmus.",
       "translation": {
         "ru": "Мы быстро привыкаем к новому ритму.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "gewöhnen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gewöhnt euch an das frühe Aufstehen am Morgen.",
       "translation": {
         "ru": "Вы привыкаете к раннему подъему по утрам.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "gewöhnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Kinder gewöhnten sich damals schnell an die neue Schule.",
       "translation": {
         "ru": "Дети тогда быстро привыкли к новой школе.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "gewöhnten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe mich schon längst an den Lärm gewöhnt.",
       "translation": {
         "ru": "Я уже давно привык к шуму.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "habe",
         "gewöhnt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gewöhne dich an regelmäßige Pausen bei der Arbeit!",
       "translation": {
         "ru": "Привыкай к регулярным перерывам в работе!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Gewöhne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

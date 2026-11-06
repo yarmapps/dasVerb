@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "heraus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "nimmt heraus",
-    "preterite_third_singular": "nahm heraus",
-    "past_participle": "herausgenommen"
+    "infinitive": "herausnehmen",
+    "present_3sg": "nimmt heraus",
+    "praeteritum_3sg": "nahm heraus",
+    "partizip_2": "herausgenommen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "nimmt heraus",
       "wir": "nehmen heraus",
       "ihr": "nehmt heraus",
-      "sie_Sie": "nehmen heraus"
+      "sie_Sie": "nehmen heraus",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "nahm heraus",
       "du": "nahmst heraus",
       "er_sie_es": "nahm heraus",
       "wir": "nahmen heraus",
       "ihr": "nahmt heraus",
       "sie_Sie": "nahmen heraus"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "herausgenommen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich nehme den frisch gebackenen Kuchen vorsichtig aus dem Ofen heraus.",
       "translation": {
         "ru": "Я осторожно вынимаю свежеиспеченный пирог из духовки.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "nehme",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Nimmst du den Akku aus der Fernbedienung heraus?",
       "translation": {
         "ru": "Ты вынимаешь батарейку из пульта дистанционного управления?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Nimmst",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch nimmt die fertigen Kartoffeln aus dem heißen Wasser heraus.",
       "translation": {
         "ru": "Повар вынимает готовую картошку из горячей воды.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "nimmt",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir nehmen die schadhaften Teile zur Reparatur aus der Maschine heraus.",
       "translation": {
         "ru": "Мы извлекаем поврежденные детали из станка для ремонта.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "nehmen",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Nehmt ihr die gefrorenen Lebensmittel rechtzeitig aus dem Tiefkühlfach heraus?",
       "translation": {
         "ru": "Вы вовремя достаете замороженные продукты из морозилки?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Nehmt",
         "heraus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Arzt nahm den Splitter behutsam mit einer Pinzette heraus.",
       "translation": {
         "ru": "Врач осторожно извлек занозу пинцетом.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "nahm",
         "heraus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich ohne Erlaubnis ein großes Stück Schokolade herausgenommen.",
       "translation": {
         "ru": "Он без спроса взял себе большой кусок шоколада.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "herausgenommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Nimm bitte die Wäsche sofort nach dem Waschgang heraus!",
       "translation": {
         "ru": "Вынь, пожалуйста, белье сразу после стирки!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Nimm",
         "heraus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "aktiviert",
-    "preterite_third_singular": "aktivierte",
-    "past_participle": "aktiviert"
+    "infinitive": "aktivieren",
+    "present_3sg": "aktiviert",
+    "praeteritum_3sg": "aktivierte",
+    "partizip_2": "aktiviert"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "aktiviert",
       "wir": "aktivieren",
       "ihr": "aktiviert",
-      "sie_Sie": "aktivieren"
+      "sie_Sie": "aktivieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "aktivierte",
       "du": "aktiviertest",
       "er_sie_es": "aktivierte",
       "wir": "aktivierten",
       "ihr": "aktiviertet",
       "sie_Sie": "aktivierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aktiviert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich aktiviere die neue SIM-Karte auf meinem Smartphone.",
       "translation": {
         "ru": "Я активирую новую сим-карту на своем смартфоне.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "aktiviere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Aktivierst du den Flugmodus während des Fluges?",
       "translation": {
         "ru": "Ты включаешь режим полета во время перелета?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Aktivierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Bewegungsmelder aktiviert das Licht im Hof automatisch.",
       "translation": {
         "ru": "Датчик движения автоматически включает свет во дворе.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "aktiviert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir aktivieren das Antivirenprogramm auf allen Rechnern.",
       "translation": {
         "ru": "Мы активируем антивирусную программу на всех компьютерах.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "aktivieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Aktiviert ihr euer Benutzerkonto über den Bestätigungslink?",
       "translation": {
         "ru": "Вы активируете свой аккаунт по ссылке подтверждения?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Aktiviert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Alarmanlage aktivierte sich nach dem Einbruchsversuch.",
       "translation": {
         "ru": "Сигнализация сработала после попытки взлома.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "aktivierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Software mit dem Lizenzschlüssel aktiviert.",
       "translation": {
         "ru": "Они активировали программу лицензионным ключом.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "aktiviert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Aktiviere bitte die Kamera für das Online-Meeting!",
       "translation": {
         "ru": "Активируй, пожалуйста, камеру для онлайн-встречи!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Aktiviere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

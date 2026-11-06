@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "weicht aus",
-    "preterite_third_singular": "wich aus",
-    "past_participle": "ausgewichen"
+    "infinitive": "ausweichen",
+    "present_3sg": "weicht aus",
+    "praeteritum_3sg": "wich aus",
+    "partizip_2": "ausgewichen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "weicht aus",
       "wir": "weichen aus",
       "ihr": "weicht aus",
-      "sie_Sie": "weichen aus"
+      "sie_Sie": "weichen aus",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wich aus",
       "du": "wichst aus",
       "er_sie_es": "wich aus",
       "wir": "wichen aus",
       "ihr": "wicht aus",
       "sie_Sie": "wichen aus"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "ausgewichen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weiche dem tiefen Schlagloch auf der Straße geschickt aus.",
       "translation": {
         "ru": "Я ловко объезжаю глубокую яму на дороге.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "weiche",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Warum weichst du meinen direkten Fragen ständig aus?",
       "translation": {
         "ru": "Почему ты постоянно уклоняешься от моих прямых вопросов?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "weichst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Autofahrer weicht dem herannahenden Reh blitzschnell aus.",
       "translation": {
         "ru": "Водитель молниеносно уклоняется от приближающейся косули.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "weicht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir weichen auf einen anderen Termin für das Treffen aus.",
       "translation": {
         "ru": "Мы переходим на другую дату для встречи.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "weichen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Weicht ihr den unangenehmen Themen in der Familie aus?",
       "translation": {
         "ru": "Вы избегаете неприятных тем в семье?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Weicht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Boxer wich dem harten Schlag seines Gegners gekonnt aus.",
       "translation": {
         "ru": "Боксер мастерски уклонился от тяжелого удара своего соперника.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "wich",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Schiff ist dem gefährlichen Eisberg rechtzeitig ausgewichen.",
       "translation": {
         "ru": "Корабль вовремя разминулся с опасным айсбергом.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "ausgewichen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Weiche dem Hindernis vorsichtig nach rechts aus!",
       "translation": {
         "ru": "Осторожно объедь препятствие справа!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Weiche",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

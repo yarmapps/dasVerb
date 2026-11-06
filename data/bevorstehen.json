@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "bevor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "steht bevor",
-    "preterite_third_singular": "stand bevor",
-    "past_participle": "bevorgestanden"
+    "infinitive": "bevorstehen",
+    "present_3sg": "steht bevor",
+    "praeteritum_3sg": "stand bevor",
+    "partizip_2": "bevorgestanden"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "steht bevor",
       "wir": "stehen bevor",
       "ihr": "steht bevor",
-      "sie_Sie": "stehen bevor"
+      "sie_Sie": "stehen bevor",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stand bevor",
       "du": "standest bevor",
       "er_sie_es": "stand bevor",
       "wir": "standen bevor",
       "ihr": "standet bevor",
       "sie_Sie": "standen bevor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "bevorgestanden"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Mir steht eine schwierige Prüfung bevor.",
       "translation": {
         "ru": "Мне предстоит трудный экзамен.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "steht",
         "bevor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Dir steht eine aufregende Auslandsreise bevor.",
       "translation": {
         "ru": "Тебе предстоит захватывающая поездка за границу.",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "steht",
         "bevor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dem Land steht eine wichtige Wahl bevor.",
       "translation": {
         "ru": "Стране предстоят важные выборы.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "steht",
         "bevor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Uns stehen große und spannende Veränderungen bevor.",
       "translation": {
         "ru": "Нам предстоят большие и захватывающие перемены.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "stehen",
         "bevor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Euch steht ein anstrengendes Trainingslager bevor.",
       "translation": {
         "ru": "Вам предстоят утомительные сборы.",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "steht",
         "bevor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein schwerer Sturm stand der Küstenregion damals bevor.",
       "translation": {
         "ru": "Прибрежному региону тогда предстоял сильный шторм.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "stand",
         "bevor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die schwere Operation hat ihm lange Zeit bevorgestanden.",
       "translation": {
         "ru": "Тяжелая операция предстояла ему долгое время.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "bevorgestanden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sei mutig, wenn dir schwere Aufgaben bevorstehen!",
       "translation": {
         "ru": "Будь смелым, когда тебе предстоят тяжелые задачи!",
@@ -317,8 +328,7 @@
       },
       "bracket_parts": [
         "bevorstehen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

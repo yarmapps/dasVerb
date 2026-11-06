@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "vermindert",
-    "preterite_third_singular": "verminderte",
-    "past_participle": "vermindert"
+    "infinitive": "vermindern",
+    "present_3sg": "vermindert",
+    "praeteritum_3sg": "verminderte",
+    "partizip_2": "vermindert"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "vermindert",
       "wir": "vermindern",
       "ihr": "vermindert",
-      "sie_Sie": "vermindern"
+      "sie_Sie": "vermindern",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verminderte",
       "du": "vermindertest",
       "er_sie_es": "verminderte",
       "wir": "verminderten",
       "ihr": "vermindertet",
       "sie_Sie": "verminderten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vermindert"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vermindere meinen Stromverbrauch durch den Einsatz von LED-Lampen.",
       "translation": {
         "ru": "Я уменьшаю потребление электроэнергии с помощью светодиодных ламп.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "vermindere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verminderst du das Unfallrisiko durch vorsichtiges Fahren bei Regen?",
       "translation": {
         "ru": "Снижаешь ли ты риск аварии осторожной ездой в дождь?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Verminderst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die neue Dämmung vermindert den Wärmeverlust des Gebäudes deutlich.",
       "translation": {
         "ru": "Новая изоляция существенно уменьшает потери тепла в здании.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "vermindert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vermindern den Ausstoß von schädlichen Treibhausgasen nachhaltig.",
       "translation": {
         "ru": "Мы устойчиво сокращаем выбросы вредных парниковых газов.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "vermindern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Vermindert ihr die Produktionskosten durch automatisierte Prozesse?",
       "translation": {
         "ru": "Снижаете ли вы производственные затраты за счет автоматизации процессов?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Vermindert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Tempolimit verminderte die Zahl der schweren Verkehrsunfälle.",
       "translation": {
         "ru": "Ограничение скорости снизило число тяжелых дорожно-транспортных происшествий.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "verminderte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Training hat das Verletzungsrisiko der Sportler spürbar vermindert.",
       "translation": {
         "ru": "Тренировки ощутимо снизили риск травм у спортсменов.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "vermindert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vermindere deinen täglichen Plastikmüll Schritt für Schritt!",
       "translation": {
         "ru": "Сокращай свой ежедневный пластиковый мусор шаг за шагом!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Vermindere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

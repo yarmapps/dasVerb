@@ -48,7 +48,8 @@
       "er_sie_es": "steigt an",
       "wir": "steigen an",
       "ihr": "steigt an",
-      "sie_Sie": "steigen an"
+      "sie_Sie": "steigen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stieg an",
@@ -57,14 +58,6 @@
       "wir": "stiegen an",
       "ihr": "stiegt an",
       "sie_Sie": "stiegen an"
-    },
-    "perfekt": {
-      "ich": "bin angestiegen",
-      "du": "bist angestiegen",
-      "er_sie_es": "ist angestiegen",
-      "wir": "sind angestiegen",
-      "ihr": "seid angestiegen",
-      "sie_Sie": "sind angestiegen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beobachte, wie die Temperaturen im Sommer schnell ansteigen.",
       "translation": {
         "ru": "Я наблюдаю, как температуры летом быстро растут.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "ansteigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Siehst du, wie die Kosten für Energie ständig ansteigen?",
       "translation": {
         "ru": "Ты видишь, как расходы на энергию постоянно растут?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "ansteigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Wasserstand des Flusses steigt nach dem Regen bedrohlich an.",
       "translation": {
         "ru": "Уровень воды в реке после дождя угрожающе поднимается.",
@@ -165,10 +162,11 @@
       "bracket_parts": [
         "steigt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rechnen damit, dass die Verkaufszahlen bald kräftig ansteigen.",
       "translation": {
         "ru": "Мы рассчитываем на то, что показатели продаж скоро заметно вырастут.",
@@ -196,10 +194,11 @@
       },
       "bracket_parts": [
         "ansteigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bemerkt, wie die Preise für Mieten im Zentrum ansteigen.",
       "translation": {
         "ru": "Вы замечаете, как растут цены на аренду жилья в центре.",
@@ -227,10 +226,11 @@
       },
       "bracket_parts": [
         "ansteigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Arbeitslosigkeit stieg damals in der Krise sprunghaft an.",
       "translation": {
         "ru": "Безработица тогда во время кризиса скачкообразно выросла.",
@@ -259,10 +259,11 @@
       "bracket_parts": [
         "stieg",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Nachfrage nach Elektrofahrzeugen ist dieses Jahr stark angestiegen.",
       "translation": {
         "ru": "Спрос на электромобили в этом году сильно вырос.",
@@ -291,10 +292,11 @@
       "bracket_parts": [
         "ist",
         "angestiegen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Steig nicht noch weiter an, du hoher Blutdruck!",
       "translation": {
         "ru": "Не поднимайся еще выше, высокое давление!",
@@ -323,8 +325,7 @@
       "bracket_parts": [
         "Steig",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

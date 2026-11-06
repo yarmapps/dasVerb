@@ -48,7 +48,8 @@
       "er_sie_es": "lehrt",
       "wir": "lehren",
       "ihr": "lehrt",
-      "sie_Sie": "lehren"
+      "sie_Sie": "lehren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "lehrte",
@@ -57,14 +58,6 @@
       "wir": "lehrten",
       "ihr": "lehrtet",
       "sie_Sie": "lehrten"
-    },
-    "perfekt": {
-      "ich": "habe gelehrt",
-      "du": "hast gelehrt",
-      "er_sie_es": "hat gelehrt",
-      "wir": "haben gelehrt",
-      "ihr": "habt gelehrt",
-      "sie_Sie": "haben gelehrt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lehre meine Schüler das genaue Beobachten der Natur.",
       "translation": {
         "ru": "Я учу своих учеников внимательному наблюдению за природой.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine Schüler"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du lehrst deinen kleinen Bruder das sichere Schwimmen.",
       "translation": {
         "ru": "Ты учишь своего младшего брата уверенному плаванию.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen kleinen Bruder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lebenserfahrung lehrt uns wichtige und wertvolle Lektionen.",
       "translation": {
         "ru": "Жизненный опыт учит нас важным и ценным урокам.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "uns"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lehren theoretische Physik an der Universität.",
       "translation": {
         "ru": "Мы преподаем теоретическую физику в университете.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "theoretische Physik"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr lehrt den Kindern gegenseitigen Respekt und Höflichkeit.",
       "translation": {
         "ru": "Вы учите детей взаимному уважению и вежливости.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "den Kindern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Meister lehrte damals seine Lehrlinge das alte Handwerk.",
       "translation": {
         "ru": "Мастер тогда обучал своих учеников старинному ремеслу.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "seine Lehrlinge"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Großmutter hat mich das geduldige Gärtnern gelehrt.",
       "translation": {
         "ru": "Моя бабушка научила меня терпеливому садоводству.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "mich"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lehre die Jugend immer mit gutem Vorbild!",
       "translation": {
         "ru": "Учи молодежь всегда личным добрым примером!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Jugend"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

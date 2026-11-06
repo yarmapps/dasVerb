@@ -48,7 +48,8 @@
       "er_sie_es": "verliebt sich",
       "wir": "verlieben uns",
       "ihr": "verliebt euch",
-      "sie_Sie": "verlieben sich"
+      "sie_Sie": "verlieben sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verliebte mich",
@@ -57,14 +58,6 @@
       "wir": "verliebten uns",
       "ihr": "verliebtet euch",
       "sie_Sie": "verliebten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich verliebt",
-      "du": "hast dich verliebt",
-      "er_sie_es": "hat sich verliebt",
-      "wir": "haben uns verliebt",
-      "ihr": "habt euch verliebt",
-      "sie_Sie": "haben sich verliebt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verliebe mich jedes Mal aufs Neue in diese Stadt.",
       "translation": {
         "ru": "Я каждый раз заново влюбляюсь в этот город.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verliebe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verliebst dich Hals über Kopf in deinen netten Kollegen.",
       "translation": {
         "ru": "Ты без памяти влюбляешься в своего милого коллегу.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "verliebst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der junge Mann verliebt sich auf den ersten Blick in sie.",
       "translation": {
         "ru": "Молодой человек влюбляется в нее с первого взгляда.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verliebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verlieben uns in die malerische Landschaft der Toskana.",
       "translation": {
         "ru": "Мы влюбляемся в живописные пейзажи Тосканы.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verlieben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verliebt euch im Urlaub in die italienische Lebensart.",
       "translation": {
         "ru": "В отпуске вы влюбляетесь в итальянский стиль жизни.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verliebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie verliebten sich damals in einem romantischen Sommerurlaub.",
       "translation": {
         "ru": "Они тогда влюбились друг в друга во время романтического летнего отпуска.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verliebten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein bester Freund hat sich unsterblich in seine Nachbarin verliebt.",
       "translation": {
         "ru": "Мой лучший друг безумно влюбился в свою соседку.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verliebt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verliebe dich nicht zu voreilig in jeden Fremden!",
       "translation": {
         "ru": "Не влюбляйся слишком опрометчиво в каждого незнакомца!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verliebe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

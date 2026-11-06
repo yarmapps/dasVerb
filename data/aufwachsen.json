@@ -48,7 +48,8 @@
       "er_sie_es": "wächst auf",
       "wir": "wachsen auf",
       "ihr": "wachst auf",
-      "sie_Sie": "wachsen auf"
+      "sie_Sie": "wachsen auf",
+      "root_vowel_change": "a -> ä"
     },
     "praeteritum": {
       "ich": "wuchs auf",
@@ -57,14 +58,6 @@
       "wir": "wuchsen auf",
       "ihr": "wuchst auf",
       "sie_Sie": "wuchsen auf"
-    },
-    "perfekt": {
-      "ich": "bin aufgewachsen",
-      "du": "bist aufgewachsen",
-      "er_sie_es": "ist aufgewachsen",
-      "wir": "sind aufgewachsen",
-      "ihr": "seid aufgewachsen",
-      "sie_Sie": "sind aufgewachsen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wachse zweisprachig mit Deutsch und Spanisch auf.",
       "translation": {
         "ru": "Я расту двуязычным, владея немецким и испанским.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "wachse",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du wächst in einer sehr liebevollen Familie auf.",
       "translation": {
         "ru": "Ты растешь в очень любящей семье.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "wächst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind wächst behütet auf dem Land auf.",
       "translation": {
         "ru": "Ребенок растет в безопасности в сельской местности.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "wächst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wachsen in einer modernen Großstadt mit vielen Angeboten auf.",
       "translation": {
         "ru": "Мы растем в современном мегаполисе со множеством возможностей.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "wachsen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wachst gemeinsam in einer wunderschönen Umgebung auf.",
       "translation": {
         "ru": "Вы растете вместе в прекрасном окружении.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "wachst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie wuchsen damals unter sehr einfachen Bedingungen auf.",
       "translation": {
         "ru": "Они тогда росли в очень скромных условиях.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "wuchsen",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein bester Freund ist in einem kleinen Dorf aufgewachsen.",
       "translation": {
         "ru": "Мой лучший друг вырос в маленькой деревне.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "aufgewachsen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wachse glücklich und unbeschwert in dieser Welt auf!",
       "translation": {
         "ru": "Расти счастливым и беззаботным в этом мире!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Wachse",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

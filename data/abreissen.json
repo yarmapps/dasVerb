@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "reißt ab",
-    "preterite_third_singular": "riss ab",
-    "past_participle": "abgerissen"
+    "infinitive": "abreißen",
+    "present_3sg": "reißt ab",
+    "praeteritum_3sg": "riss ab",
+    "partizip_2": "abgerissen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "reißt ab",
       "wir": "reißen ab",
       "ihr": "reißt ab",
-      "sie_Sie": "reißen ab"
+      "sie_Sie": "reißen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "riss ab",
       "du": "rissest ab",
       "er_sie_es": "riss ab",
       "wir": "rissen ab",
       "ihr": "risst ab",
       "sie_Sie": "rissen ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgerissen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich reiße den alten Kalenderzettel am Ende des Monats ab.",
       "translation": {
         "ru": "В конце месяца я отрываю старый листок календаря.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "reiße",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Reißt du das alte Preisschild vor dem Verschenken vom Buch ab?",
       "translation": {
         "ru": "Ты отрываешь старый ценник от книги перед тем, как подарить?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Reißt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Baufirma reißt das baufällige Gebäude in der Stadtmitte ab.",
       "translation": {
         "ru": "Строительная фирма сносит ветхое здание в центре города.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "reißt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir reißen den Kontakt zu unseren alten Schulfreunden niemals ab.",
       "translation": {
         "ru": "Мы никогда не обрываем контакт с нашими школьными друзьями.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "reißen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Reißt ihr die Eintrittskarten der Besucher am Einlass ab?",
       "translation": {
         "ru": "Отрываете ли вы входные билеты посетителей на контроле?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Reißt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der schwere Sturm riss viele Äste von den Bäumen ab.",
       "translation": {
         "ru": "Сильный шторм оборвал много веток с деревьев.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "riss",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Stadt hat die marode Brücke vor zwei Wochen komplett abgerissen.",
       "translation": {
         "ru": "Город полностью снес аварийный мост две недели назад.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgerissen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Reiß die Quittung bitte ganz vorsichtig an der Kante ab!",
       "translation": {
         "ru": "Оторви, пожалуйста, чек аккуратно по линии!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Reiß",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

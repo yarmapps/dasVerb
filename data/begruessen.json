@@ -48,7 +48,8 @@
       "er_sie_es": "begrüßt",
       "wir": "begrüßen",
       "ihr": "begrüßt",
-      "sie_Sie": "begrüßen"
+      "sie_Sie": "begrüßen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "begrüßte",
@@ -57,24 +58,18 @@
       "wir": "begrüßten",
       "ihr": "begrüßtet",
       "sie_Sie": "begrüßten"
-    },
-    "perfekt": {
-      "ich": "habe begrüßt",
-      "du": "hast begrüßt",
-      "er_sie_es": "hat begrüßt",
-      "wir": "haben begrüßt",
-      "ihr": "habt begrüßt",
-      "sie_Sie": "haben begrüßt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich begrüße alle anwesenden Gäste sehr herzlich.",
       "translation": {
         "ru": "Я очень тепло приветствую всех присутствующих гостей.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "alle anwesenden Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du begrüßt deinen besten Schulfreund mit einer Umarmung.",
       "translation": {
         "ru": "Ты приветствуешь своего лучшего школьного друга объятием.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen besten Schulfreund"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Gastgeber begrüßt jeden Neuankömmling an der Tür.",
       "translation": {
         "ru": "Хозяин приветствует каждого вновь прибывшего у двери.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "jeden Neuankömmling"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir begrüßen die neue Schulleiterin mit einem Blumenstrauß.",
       "translation": {
         "ru": "Мы приветствуем нового директора школы букетом цветов.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die neue Schulleiterin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr begrüßt eure Verwandten auf dem Bahnsteig.",
       "translation": {
         "ru": "Вы приветствуете своих родственников на перроне.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Verwandten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie begrüßten damals die mutige Entscheidung der Bürger.",
       "translation": {
         "ru": "Они тогда приветствовали смелое решение граждан.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die mutige Entscheidung der Bürger"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Bürgermeister hat die Staatsgäste am Flughafen persönlich begrüßt.",
       "translation": {
         "ru": "Мэр лично поприветствовал государственных гостей в аэропорту.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Staatsgäste"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Begrüße die neuen Nachbarn mit einem freundlichen Lächeln!",
       "translation": {
         "ru": "Поприветствуй новых соседей дружелюбной улыбкой!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die neuen Nachbarn"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "reicht ein",
-    "preterite_third_singular": "reichte ein",
-    "past_participle": "eingereicht"
+    "infinitive": "einreichen",
+    "present_3sg": "reicht ein",
+    "praeteritum_3sg": "reichte ein",
+    "partizip_2": "eingereicht"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "reicht ein",
       "wir": "reichen ein",
       "ihr": "reicht ein",
-      "sie_Sie": "reichen ein"
+      "sie_Sie": "reichen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "reichte ein",
       "du": "reichtest ein",
       "er_sie_es": "reichte ein",
       "wir": "reichten ein",
       "ihr": "reichtet ein",
       "sie_Sie": "reichten ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingereicht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich reiche meine Steuererklärung rechtzeitig beim Finanzamt ein.",
       "translation": {
         "ru": "Я вовремя подаю налоговую декларацию в налоговую инспекцию.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "reiche",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Reichst du deine Bewerbung noch heute online ein?",
       "translation": {
         "ru": "Ты подаешь свое резюме еще сегодня онлайн?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Reichst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Architekt reicht den Bauplan bei der Behörde ein.",
       "translation": {
         "ru": "Архитектор подает строительный план в ведомство.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "reicht",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir reichen einen offiziellen Beschwerdebrief ein.",
       "translation": {
         "ru": "Мы подаем официальную жалобу.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "reichen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Reicht ihr eure Diplomarbeiten vor dem Stichtag ein?",
       "translation": {
         "ru": "Вы сдаете свои дипломные работы до крайнего срока?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Reicht",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Klägerin reichte Klage gegen den Konzern ein.",
       "translation": {
         "ru": "Истица подала иск против концерна.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "reichte",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben alle erforderlichen Unterlagen fristgerecht eingereicht.",
       "translation": {
         "ru": "Они подали все необходимые документы в установленный срок.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingereicht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Reiche den Urlaubsantrag bitte noch diese Woche ein!",
       "translation": {
         "ru": "Подай заявление на отпуск еще на этой неделе, пожалуйста!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Reiche",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

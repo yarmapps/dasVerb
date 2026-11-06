@@ -58,14 +58,6 @@
       "wir": "trafen ein",
       "ihr": "traft ein",
       "sie_Sie": "trafen ein"
-    },
-    "perfekt": {
-      "ich": "bin eingetroffen",
-      "du": "bist eingetroffen",
-      "er_sie_es": "ist eingetroffen",
-      "wir": "sind eingetroffen",
-      "ihr": "seid eingetroffen",
-      "sie_Sie": "sind eingetroffen"
     }
   },
   "rektion": {
@@ -76,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich treffe heute pünktlich um zwölf Uhr am Hauptbahnhof ein.",
       "translation": {
         "ru": "Я прибываю сегодня ровно в двенадцать часов на главный вокзал.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "treffe",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Triffst du rechtzeitig vor Beginn der Konferenz im Hotel ein?",
       "translation": {
         "ru": "Ты прибудешь в отель вовремя до начала конференции?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Triffst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der internationale Gast trifft heute Abend in Berlin ein.",
       "translation": {
         "ru": "Международный гость прибывает сегодня вечером в Берлин.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "trifft",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir treffen gemeinsam mit den Kollegen am Flughafen ein.",
       "translation": {
         "ru": "Мы прибываем в аэропорт вместе с коллегами.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "treffen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr trefft hoffentlich vor Einbruch der Dunkelheit im Lager ein.",
       "translation": {
         "ru": "Вы, надеюсь, доберетесь до лагеря до наступления темноты.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "trefft",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Delegation traf damals mit einem Tag Verspätung ein.",
       "translation": {
         "ru": "Делегация тогда прибыла с опозданием на один день.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "traf",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die erhoffte Lieferung ist gestern sicher bei uns eingetroffen.",
       "translation": {
         "ru": "Долгожданная доставка вчера благополучно прибыла к нам.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "eingetroffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Triff bitte pünktlich zum gemeinsamen Abendessen ein!",
       "translation": {
         "ru": "Прибудь, пожалуйста, вовремя к общему ужину!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Triff",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

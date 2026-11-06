@@ -48,7 +48,8 @@
       "er_sie_es": "passt auf",
       "wir": "passen auf",
       "ihr": "passt auf",
-      "sie_Sie": "passen auf"
+      "sie_Sie": "passen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "passte auf",
@@ -57,14 +58,6 @@
       "wir": "passten auf",
       "ihr": "passtet auf",
       "sie_Sie": "passten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgepasst",
-      "du": "hast aufgepasst",
-      "er_sie_es": "hat aufgepasst",
-      "wir": "haben aufgepasst",
-      "ihr": "habt aufgepasst",
-      "sie_Sie": "haben aufgepasst"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich passe heute Abend auf die kleine Katze meiner Nachbarin auf.",
       "translation": {
         "ru": "Сегодня вечером я присматриваю за маленькой кошкой соседки.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "passe",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du passt im dichten Straßenverkehr immer sehr aufmerksam auf.",
       "translation": {
         "ru": "Ты всегда очень внимателен в плотном уличном движении.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "passt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Schülerin passt im Unterricht immer sehr gut auf.",
       "translation": {
         "ru": "Ученица всегда очень внимательно слушает на уроке.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "passt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir passen gut auf unsere Wertsachen am Bahnhof auf.",
       "translation": {
         "ru": "Мы хорошо следим за своими ценными вещами на вокзале.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "passen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr passt während der Reise sorgsam aufeinander auf.",
       "translation": {
         "ru": "Во время поездки вы заботливо присматриваете друг за другом.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "passt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie passten damals stets auf die jüngeren Geschwister auf.",
       "translation": {
         "ru": "Они тогда всегда присматривали за младшими братьями и сестрами.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "passten",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Onkel hat im Urlaub gewissenhaft auf unser Haus aufgepasst.",
       "translation": {
         "ru": "Мой дядя добросовестно присматривал за нашим домом во время отпуска.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgepasst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Pass bitte gut auf dich und deine Gesundheit auf!",
       "translation": {
         "ru": "Береги себя и свое здоровье, пожалуйста!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Pass",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

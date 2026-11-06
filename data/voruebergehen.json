@@ -48,7 +48,8 @@
       "er_sie_es": "geht vorüber",
       "wir": "gehen vorüber",
       "ihr": "geht vorüber",
-      "sie_Sie": "gehen vorüber"
+      "sie_Sie": "gehen vorüber",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging vorüber",
@@ -57,14 +58,6 @@
       "wir": "gingen vorüber",
       "ihr": "gingt vorüber",
       "sie_Sie": "gingen vorüber"
-    },
-    "perfekt": {
-      "ich": "bin vorübergegangen",
-      "du": "bist vorübergegangen",
-      "er_sie_es": "ist vorübergegangen",
-      "wir": "sind vorübergegangen",
-      "ihr": "seid vorübergegangen",
-      "sie_Sie": "sind vorübergegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe jeden Morgen an dem alten Park vorüber.",
       "translation": {
         "ru": "Я каждое утро прохожу мимо старого парка.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "vorüber"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du einfach an dem schönen Geschäft vorüber?",
       "translation": {
         "ru": "Ты просто проходишь мимо красивого магазина?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "vorüber"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Auch diese schwere Krise geht bald vorüber.",
       "translation": {
         "ru": "И этот тяжелый кризис скоро пройдет.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "vorüber"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wissen, dass alle Schmerzen irgendwann vorübergehen.",
       "translation": {
         "ru": "Мы знаем, что любая боль когда-нибудь проходит.",
@@ -198,10 +196,11 @@
       },
       "bracket_parts": [
         "vorübergehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht wortlos aneinander vorüber.",
       "translation": {
         "ru": "Вы молча проходите мимо друг друга.",
@@ -230,10 +229,11 @@
       "bracket_parts": [
         "geht",
         "vorüber"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der heftige Sommersturm ging damals schnell vorüber.",
       "translation": {
         "ru": "Сильная летняя буря тогда быстро миновала.",
@@ -262,10 +262,11 @@
       "bracket_parts": [
         "ging",
         "vorüber"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Unwetter ist zum Glück ohne Schaden vorübergegangen.",
       "translation": {
         "ru": "Непогода, к счастью, прошла без ущерба.",
@@ -294,10 +295,11 @@
       "bracket_parts": [
         "ist",
         "vorübergegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh nicht achtlos an der Not anderer Menschen vorüber!",
       "translation": {
         "ru": "Не проходи равнодушно мимо беды других людей!",
@@ -326,8 +328,7 @@
       "bracket_parts": [
         "Geh",
         "vorüber"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

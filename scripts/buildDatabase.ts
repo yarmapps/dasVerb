@@ -25,21 +25,6 @@ const OPPOSITES_A2 = [
 
 const DUAL_PREFIXES = ['durch', 'über', 'ueber', 'um', 'unter', 'wieder', 'wider'];
 
-function normalizeTense(tense: string): string {
-  switch (tense) {
-    case 'present':
-      return 'Präsens';
-    case 'past':
-      return 'Präteritum';
-    case 'perfect':
-      return 'Perfekt';
-    case 'imperative':
-      return 'Imperativ';
-    default:
-      return tense;
-  }
-}
-
 function getChunkSizes(n: number): number[] {
   if (n <= 5) return [n];
   for (let a = Math.floor(n / 5); a >= 0; a--) {
@@ -60,26 +45,20 @@ function getChunkSizes(n: number): number[] {
 }
 
 function getSeparationSentences(card: VerbCard): VerbSentence[] {
-  return (card.sentences || [])
-    .map((s, idx) => ({
-      ...s,
-      id: s.id || `s${idx + 1}`,
-      tense: normalizeTense(s.tense) as any,
-    }))
-    .filter(s => {
-      if (s.tense === 'Perfekt') return false;
-      const bp = s.bracket_parts || [];
-      if (card.morphology?.prefix_type === 'separable') {
-        if (bp.length < 2) return false;
-        const part0 = bp[0].trim().toLowerCase();
-        const part1 = bp[1].trim().toLowerCase();
-        const text = s.german.toLowerCase();
-        const idx0 = text.indexOf(part0);
-        const idx1 = text.lastIndexOf(part1);
-        return idx0 !== -1 && idx1 !== -1 && idx0 + part0.length < idx1;
-      }
-      return bp.length >= 1 && s.german.toLowerCase().includes(bp[0].trim().toLowerCase());
-    });
+  return (card.sentences || []).filter(s => {
+    if (s.tense === 'Perfekt') return false;
+    const bp = s.bracket_parts || [];
+    if (card.morphology?.prefix_type === 'separable') {
+      if (bp.length < 2) return false;
+      const part0 = bp[0].trim().toLowerCase();
+      const part1 = bp[1].trim().toLowerCase();
+      const text = s.german.toLowerCase();
+      const idx0 = text.indexOf(part0);
+      const idx1 = text.lastIndexOf(part1);
+      return idx0 !== -1 && idx1 !== -1 && idx0 + part0.length < idx1;
+    }
+    return bp.length >= 1 && s.german.toLowerCase().includes(bp[0].trim().toLowerCase());
+  });
 }
 
 function buildDatabase() {
@@ -212,16 +191,40 @@ function buildDatabase() {
     const content = fs.readFileSync(filePath, 'utf-8');
     const verb: VerbCard = JSON.parse(content);
 
-    // Normalize sentences in card
-    const normalizedSentences = (verb.sentences || []).map((s, idx) => ({
-      ...s,
-      id: s.id || `s${idx + 1}`,
-      tense: normalizeTense(s.tense) as any,
-    }));
-    verb.sentences = normalizedSentences;
+    // Strict validation: Reject invalid or non-standard schema files on the spot
+    if (
+      !verb.principal_parts?.infinitive ||
+      !verb.principal_parts?.present_3sg ||
+      !verb.principal_parts?.praeteritum_3sg ||
+      !verb.principal_parts?.partizip_2
+    ) {
+      throw new Error(`[buildDatabase] File ${file} has incomplete principal_parts! Aborting.`);
+    }
 
-    const prefixType = verb.morphology?.prefix_type || 'none';
-    const prefix = verb.morphology?.prefix || null;
+    if (
+      !['weak', 'strong', 'mixed', 'modal', 'auxiliary'].includes(verb.morphology?.verb_class) ||
+      !['none', 'separable', 'inseparable', 'dual'].includes(verb.morphology?.prefix_type)
+    ) {
+      throw new Error(`[buildDatabase] File ${file} has invalid morphology! Aborting.`);
+    }
+
+    if (!Array.isArray(verb.sentences) || verb.sentences.length !== 8) {
+      throw new Error(`[buildDatabase] File ${file} must have exactly 8 sentences! Aborting.`);
+    }
+
+    for (const s of verb.sentences) {
+      if (!s.id) {
+        throw new Error(`[buildDatabase] File ${file} sentence is missing "id"! Aborting.`);
+      }
+      if (!['Präsens', 'Präteritum', 'Perfekt', 'Imperativ'].includes(s.tense)) {
+        throw new Error(
+          `[buildDatabase] File ${file} has invalid tense "${s.tense}" in sentence ${s.id}! Aborting.`,
+        );
+      }
+    }
+
+    const prefixType = verb.morphology.prefix_type;
+    const prefix = verb.morphology.prefix || null;
 
     const translationTexts = verb.translation ? Object.values(verb.translation).join(' ') : '';
     const principalPartsTexts = verb.principal_parts

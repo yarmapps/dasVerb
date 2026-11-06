@@ -48,7 +48,8 @@
       "er_sie_es": "tanzt",
       "wir": "tanzen",
       "ihr": "tanzt",
-      "sie_Sie": "tanzen"
+      "sie_Sie": "tanzen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "tanzte",
@@ -57,14 +58,6 @@
       "wir": "tanzten",
       "ihr": "tanztet",
       "sie_Sie": "tanzten"
-    },
-    "perfekt": {
-      "ich": "habe getanzt",
-      "du": "hast getanzt",
-      "er_sie_es": "hat getanzt",
-      "wir": "haben getanzt",
-      "ihr": "habt getanzt",
-      "sie_Sie": "haben getanzt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich tanze leidenschaftlich gern Salsa und Tango.",
       "translation": {
         "ru": "Я со страстью люблю танцевать сальсу и танго.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "tanze"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du tanzt sehr elegant zur klassischen Musik.",
       "translation": {
         "ru": "Ты танцуешь очень элегантно под классическую музыку.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "tanzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das glückliche Paar tanzt den ersten Walzer auf der Hochzeit.",
       "translation": {
         "ru": "Счастливая пара танцует первый вальс на свадьбе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "tanzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir tanzen fröhlich zusammen auf dem Sommerfest.",
       "translation": {
         "ru": "Мы весело танцуем вместе на летнем празднике.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "tanzen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr tanzt begeistert im Rhythmus der Trommeln.",
       "translation": {
         "ru": "Вы с восторгом танцуете в ритме барабанов.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "tanzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie tanzten damals die ganze Nacht ausgelassen durch.",
       "translation": {
         "ru": "Они тогда без удержу танцевали всю ночь напролет.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "tanzten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Freundin hat auf der Party stundenlang getanzt.",
       "translation": {
         "ru": "Моя подруга часами танцевала на вечеринке.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "getanzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Tanze einfach frei und genieße den Moment!",
       "translation": {
         "ru": "Просто танцуй свободно и наслаждайся моментом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Tanze"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

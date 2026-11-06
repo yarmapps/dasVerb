@@ -58,14 +58,6 @@
       "wir": "verstarben",
       "ihr": "verstarbt",
       "sie_Sie": "verstarben"
-    },
-    "perfekt": {
-      "ich": "bin verstorben",
-      "du": "bist verstorben",
-      "er_sie_es": "ist verstorben",
-      "wir": "sind verstorben",
-      "ihr": "seid verstorben",
-      "sie_Sie": "sind verstorben"
     }
   },
   "rektion": {
@@ -76,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erfahre mit Trauer, dass alte Bekannte plötzlich versterben.",
       "translation": {
         "ru": "Я с печалью узнаю, что старые знакомые внезапно уходят из жизни.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "versterben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verstirbst du innerlich vor Einsamkeit im kalten Winter?",
       "translation": {
         "ru": "Ты внутренне угасаешь от одиночества в холодную зиму?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Verstirbst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der hochbetagte Künstler verstirbt friedlich im Kreise seiner Familie.",
       "translation": {
         "ru": "Престарелый художник мирно скончался в кругу семьи.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "verstirbt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir trauern um alle Menschen, die in diesem Jahr versterben.",
       "translation": {
         "ru": "Мы скорбим обо всех людях, которые умирают в этом году.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "versterben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wisst, wie schnell geliebte Verwandte versterben können.",
       "translation": {
         "ru": "Вы знаете, как быстро могут уйти из жизни любимые родственники.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "versterben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Mein Urgroßvater verstarb damals im hohen Alter von 95 Jahren.",
       "translation": {
         "ru": "Мой прадедушка тогда скончался в преклонном возрасте 95 лет.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "verstarb"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der ehemalige Bundeskanzler ist vor wenigen Tagen verstorben.",
       "translation": {
         "ru": "Бывший федеральный канцлер скончался несколько дней назад.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "verstorben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gedenke derer, die friedlich im Glauben versterben!",
       "translation": {
         "ru": "Помяни тех, кто мирно отходит в вере!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "versterben"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

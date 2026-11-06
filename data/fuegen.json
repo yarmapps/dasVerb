@@ -48,7 +48,8 @@
       "er_sie_es": "fügt",
       "wir": "fügen",
       "ihr": "fügt",
-      "sie_Sie": "fügen"
+      "sie_Sie": "fügen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "fügte",
@@ -57,24 +58,18 @@
       "wir": "fügten",
       "ihr": "fügtet",
       "sie_Sie": "fügten"
-    },
-    "perfekt": {
-      "ich": "habe gefügt",
-      "du": "hast gefügt",
-      "er_sie_es": "hat gefügt",
-      "wir": "haben gefügt",
-      "ihr": "habt gefügt",
-      "sie_Sie": "haben gefügt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich füge die beiden Holzteile exakt zusammen.",
       "translation": {
         "ru": "Я точно соединяю обе деревянные детали.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die beiden Holzteile"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du fügst dem Text einen wichtigen Absatz hinzu.",
       "translation": {
         "ru": "Ты добавляешь к тексту важный абзац.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "einen wichtigen Absatz"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Handwerker fügt Stein an Stein beim Mauerbau.",
       "translation": {
         "ru": "Мастер кладет камень к камню при строительстве стены.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "Stein an Stein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fügen die gesammelten Daten zu einem Bericht.",
       "translation": {
         "ru": "Мы сводим собранные данные в один отчет.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die gesammelten Daten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fügt die Puzzleteile mit viel Geduld aneinander.",
       "translation": {
         "ru": "Вы с большим терпением соединяете кусочки пазла друг с другом.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Puzzleteile"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie fügten damals alle Elemente zu einem Ganzen.",
       "translation": {
         "ru": "Они соединили тогда все элементы в единое целое.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Elemente"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Tischler hat die Holzbretter nahtlos aneinander gefügt.",
       "translation": {
         "ru": "Столяр бесшовно подогнал доски друг к другу.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Holzbretter"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Füge die Bauteile vorsichtig in die passende Öffnung!",
       "translation": {
         "ru": "Осторожно вставь детали в подходящий паз!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Bauteile"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

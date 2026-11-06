@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zurück",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "tritt zurück",
-    "preterite_third_singular": "trat zurück",
-    "past_participle": "zurückgetreten"
+    "infinitive": "zurücktreten",
+    "present_3sg": "tritt zurück",
+    "praeteritum_3sg": "trat zurück",
+    "partizip_2": "zurückgetreten"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "tritt zurück",
       "wir": "treten zurück",
       "ihr": "tretet zurück",
-      "sie_Sie": "treten zurück"
+      "sie_Sie": "treten zurück",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "trat zurück",
       "du": "tratest zurück",
       "er_sie_es": "trat zurück",
       "wir": "traten zurück",
       "ihr": "tratet zurück",
       "sie_Sie": "traten zurück"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "zurückgetreten"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich trete von der Bahnsteigkante einen Schritt zurück.",
       "translation": {
         "ru": "Я отступаю на шаг назад от края платформы.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "trete",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Trittst du nach dieser Kritik von deinem Amt zurück?",
       "translation": {
         "ru": "Ты уходишь в отставку со своего поста после этой критики?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Trittst",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Minister tritt wegen des Skandals heute zurück.",
       "translation": {
         "ru": "Министр уходит сегодня в отставку из-за скандала.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "tritt",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir treten rechtzeitig vom Kaufvertrag zurück.",
       "translation": {
         "ru": "Мы вовремя отказываемся от договора купли-продажи.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "treten",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Tretet ihr bei Gefahr sofort ein Stück zurück?",
       "translation": {
         "ru": "Вы сразу отступаете немного назад при опасности?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Tretet",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Parteichef trat nach der verlorenen Wahl zurück.",
       "translation": {
         "ru": "Лидер партии ушел в отставку после проигранных выборов.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "trat",
         "zurück"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Präsidentin ist gestern überraschend von ihrem Posten zurückgetreten.",
       "translation": {
         "ru": "Президент вчера неожиданно ушла в отставку со своего поста.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "zurückgetreten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Tritt bitte vorsichtig von der Kante zurück!",
       "translation": {
         "ru": "Отойди, пожалуйста, осторожно назад от края!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Tritt",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

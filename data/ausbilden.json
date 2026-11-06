@@ -48,7 +48,8 @@
       "er_sie_es": "bildet aus",
       "wir": "bilden aus",
       "ihr": "bildet aus",
-      "sie_Sie": "bilden aus"
+      "sie_Sie": "bilden aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bildete aus",
@@ -57,24 +58,18 @@
       "wir": "bildeten aus",
       "ihr": "bildetet aus",
       "sie_Sie": "bildeten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgebildet",
-      "du": "hast ausgebildet",
-      "er_sie_es": "hat ausgebildet",
-      "wir": "haben ausgebildet",
-      "ihr": "habt ausgebildet",
-      "sie_Sie": "haben ausgebildet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bilde junge Nachwuchskräfte im Betrieb aus.",
       "translation": {
         "ru": "Я обучаю молодые перспективные кадры на предприятии.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "junge Nachwuchskräfte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bildest die neuen Lehrlinge sehr gewissenhaft aus.",
       "translation": {
         "ru": "Ты очень добросовестно обучаешь новых учеников.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die neuen Lehrlinge"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen bildet jedes Jahr neue Fachkräfte aus.",
       "translation": {
         "ru": "Компания каждый год готовит новых специалистов.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "neue Fachkräfte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bilden engagierte Studenten zu fähigen Entwicklern aus.",
       "translation": {
         "ru": "Мы готовим из увлеченных студентов способных разработчиков.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "engagierte Studenten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bildet Rettungshunde für schwierige Einsätze aus.",
       "translation": {
         "ru": "Вы обучаете собак-спасателей для сложных операций.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "Rettungshunde"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie bildeten damals viele Generationen von Meistern aus.",
       "translation": {
         "ru": "Они тогда подготовили много поколений мастеров.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "viele Generationen von Meistern"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die renommierte Flugschule hat Hunderte von Piloten ausgebildet.",
       "translation": {
         "ru": "Известная летная школа обучила сотни пилотов.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "Hunderte von Piloten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bilde den neuen Auszubildenden sorgfältig aus!",
       "translation": {
         "ru": "Обучай нового стажера тщательно!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "den neuen Auszubildenden"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

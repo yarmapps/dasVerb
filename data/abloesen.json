@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "löst ab",
-    "preterite_third_singular": "löste ab",
-    "past_participle": "abgelöst"
+    "infinitive": "ablösen",
+    "present_3sg": "löst ab",
+    "praeteritum_3sg": "löste ab",
+    "partizip_2": "abgelöst"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "löst ab",
       "wir": "lösen ab",
       "ihr": "löst ab",
-      "sie_Sie": "lösen ab"
+      "sie_Sie": "lösen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "löste ab",
       "du": "löstest ab",
       "er_sie_es": "löste ab",
       "wir": "lösten ab",
       "ihr": "löstet ab",
       "sie_Sie": "lösten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgelöst"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich löse den alten Aufkleber vorsichtig vom Glas ab.",
       "translation": {
         "ru": "Я осторожно отклеиваю старую наклейку со стекла.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "löse",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Löst du mich an der Kasse um zwölf Uhr ab?",
       "translation": {
         "ru": "Ты сменишь меня на кассе в двенадцать часов?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Löst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die neue Technologie löst die alte Methode bald ab.",
       "translation": {
         "ru": "Новая технология скоро сменит старый метод.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "löst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lösen die Wache pünktlich nach zwei Stunden ab.",
       "translation": {
         "ru": "Мы сменяем караул вовремя через два часа.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "lösen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Löst ihr das Pflaster ganz langsam von der Haut ab?",
       "translation": {
         "ru": "Вы очень медленно отклеиваете пластырь с кожи?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Löst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Kollege löste mich mitten in der Nachtschicht ab.",
       "translation": {
         "ru": "Коллега сменил меня посреди ночной смены.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "löste",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Farbe hat sich wegen der Nässe von der Wand abgelöst.",
       "translation": {
         "ru": "Краска отслоилась от стены из-за сырости.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgelöst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Löse das Etikett mit etwas warmem Wasser ab!",
       "translation": {
         "ru": "Отклей этикетку теплой водой!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Löse",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

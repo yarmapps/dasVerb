@@ -48,7 +48,8 @@
       "er_sie_es": "küsst",
       "wir": "küssen",
       "ihr": "küsst",
-      "sie_Sie": "küssen"
+      "sie_Sie": "küssen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "küsste",
@@ -57,24 +58,18 @@
       "wir": "küssten",
       "ihr": "küsstet",
       "sie_Sie": "küssten"
-    },
-    "perfekt": {
-      "ich": "habe geküsst",
-      "du": "hast geküsst",
-      "er_sie_es": "hat geküsst",
-      "wir": "haben geküsst",
-      "ihr": "habt geküsst",
-      "sie_Sie": "haben geküsst"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "auf",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich küsse meine Tochter jeden Abend vor dem Schlafengehen.",
       "translation": {
         "ru": "Я целую дочку каждый вечер перед сном.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "küsse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Küsst du deinen Partner zum Abschied am Bahnhof?",
       "translation": {
         "ru": "Ты целуешь своего партнера на прощание на вокзале?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Küsst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Mutter küsst ihr Baby zärtlich auf die Stirn.",
       "translation": {
         "ru": "Мать нежно целует своего младенца в лобик.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "küsst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir küssen uns herzlich zur Begrüßung.",
       "translation": {
         "ru": "Мы тепло целуем друг друга при встрече.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "küssen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr küsst euch verliebt unter dem Sternenhimmel.",
       "translation": {
         "ru": "Вы влюбленно целуетесь под звездным небом.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "küsst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Brautpaar küsste sich damals nach dem Ja-Wort.",
       "translation": {
         "ru": "Новобрачные тогда поцеловались после слов согласия.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "küsste"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sie gestern zum ersten Mal zärtlich geküsst.",
       "translation": {
         "ru": "Он вчера впервые нежно поцеловал её.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geküsst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Küss mich und sag mir die Wahrheit!",
       "translation": {
         "ru": "Поцелуй меня и скажи мне правду!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Küss"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -58,14 +58,6 @@
       "wir": "fielen aus",
       "ihr": "fielt aus",
       "sie_Sie": "fielen aus"
-    },
-    "perfekt": {
-      "ich": "bin ausgefallen",
-      "du": "bist ausgefallen",
-      "er_sie_es": "ist ausgefallen",
-      "wir": "sind ausgefallen",
-      "ihr": "seid ausgefallen",
-      "sie_Sie": "sind ausgefallen"
     }
   },
   "rektion": {
@@ -76,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erfahre gerade, dass der heutige Kurs ausfällt.",
       "translation": {
         "ru": "Я как раз узнаю, что сегодняшний курс отменяется.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "ausfällt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Fällst du wegen deiner Erkältung beim Spiel aus?",
       "translation": {
         "ru": "Ты пропустишь игру из-за простуды?",
@@ -135,10 +130,11 @@
       "bracket_parts": [
         "Fällst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Zug nach München fällt heute leider aus.",
       "translation": {
         "ru": "Поезд в Мюнхен сегодня, к сожалению, отменяется.",
@@ -167,10 +163,11 @@
       "bracket_parts": [
         "fällt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir hoffen, dass keine weiteren Flüge ausfallen.",
       "translation": {
         "ru": "Мы надеемся, что больше никакие рейсы не отменятся.",
@@ -198,10 +195,11 @@
       },
       "bracket_parts": [
         "ausfallen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fallt bei diesem wichtigen Test hoffentlich nicht aus.",
       "translation": {
         "ru": "Вы, надеюсь, не выбудете на этом важном тесте.",
@@ -230,10 +228,11 @@
       "bracket_parts": [
         "fallt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Strom fiel damals in der ganzen Stadt aus.",
       "translation": {
         "ru": "Электричество тогда отключилось во всем городе.",
@@ -262,10 +261,11 @@
       "bracket_parts": [
         "fiel",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Konzert ist wegen des schweren Regens ausgefallen.",
       "translation": {
         "ru": "Концерт отменился из-за сильного дождя.",
@@ -294,10 +294,11 @@
       "bracket_parts": [
         "ist",
         "ausgefallen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fall bitte morgen beim Training nicht aus!",
       "translation": {
         "ru": "Не пропускай, пожалуйста, завтра тренировку!",
@@ -326,8 +327,7 @@
       "bracket_parts": [
         "Fall",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

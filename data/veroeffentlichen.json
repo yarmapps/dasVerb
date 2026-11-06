@@ -48,7 +48,8 @@
       "er_sie_es": "veröffentlicht",
       "wir": "veröffentlichen",
       "ihr": "veröffentlicht",
-      "sie_Sie": "veröffentlichen"
+      "sie_Sie": "veröffentlichen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "veröffentlichte",
@@ -57,14 +58,6 @@
       "wir": "veröffentlichten",
       "ihr": "veröffentlichtet",
       "sie_Sie": "veröffentlichten"
-    },
-    "perfekt": {
-      "ich": "habe veröffentlicht",
-      "du": "hast veröffentlicht",
-      "er_sie_es": "hat veröffentlicht",
-      "wir": "haben veröffentlicht",
-      "ihr": "habt veröffentlicht",
-      "sie_Sie": "haben veröffentlicht"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich veröffentliche jeden Monat einen neuen Fachartikel im Blog.",
       "translation": {
         "ru": "Каждый месяц я публикую новую экспертную статью в блоге.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen neuen Fachartikel"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du veröffentlichst deine schönen Urlaubsfotos im Internet.",
       "translation": {
         "ru": "Ты публикуешь свои красивые отпускные фотографии в интернете.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine schönen Urlaubsfotos"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der bekannte Verlag veröffentlicht das neue Buch im Herbst.",
       "translation": {
         "ru": "Известное издательство публикует новую книгу осенью.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "das neue Buch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir veröffentlichen die aktuellen Testergebnisse auf der Webseite.",
       "translation": {
         "ru": "Мы публикуем актуальные результаты тестирования на сайте.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die aktuellen Testergebnisse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr veröffentlicht eine offizielle Stellungnahme zum Vorfall.",
       "translation": {
         "ru": "Вы публикуете официальное заявление по поводу инцидента.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eine offizielle Stellungnahme"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie veröffentlichten damals einen bahnbrechenden Forschungsbericht.",
       "translation": {
         "ru": "Они опубликовали тогда революционный отчет об исследовании.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "einen bahnbrechenden Forschungsbericht"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Autorin hat ihren ersten Roman erfolgreich veröffentlicht.",
       "translation": {
         "ru": "Писательница успешно опубликовала свой первый роман.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "ihren ersten Roman"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Veröffentliche den wichtigen Bericht bitte noch heute!",
       "translation": {
         "ru": "Опубликуй этот важный отчет еще сегодня, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den wichtigen Bericht"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

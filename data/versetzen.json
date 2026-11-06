@@ -48,7 +48,8 @@
       "er_sie_es": "versetzt",
       "wir": "versetzen",
       "ihr": "versetzt",
-      "sie_Sie": "versetzen"
+      "sie_Sie": "versetzen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "versetzte",
@@ -57,24 +58,18 @@
       "wir": "versetzten",
       "ihr": "versetztet",
       "sie_Sie": "versetzten"
-    },
-    "perfekt": {
-      "ich": "habe versetzt",
-      "du": "hast versetzt",
-      "er_sie_es": "hat versetzt",
-      "wir": "haben versetzt",
-      "ihr": "habt versetzt",
-      "sie_Sie": "haben versetzt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "in",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich versetze mich oft in die Lage anderer Menschen.",
       "translation": {
         "ru": "Я часто ставлю себя на место других людей.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "versetze"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Versetzt du deinen Freund heute beim Treffen?",
       "translation": {
         "ru": "Ты продинамишь своего друга сегодня на встрече?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Versetzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma versetzt den Ingenieur in die neue Filiale nach Berlin.",
       "translation": {
         "ru": "Фирма переводит инженера в новый филиал в Берлине.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "versetzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir versetzen den Schrank an die andere Wand.",
       "translation": {
         "ru": "Мы переставляем шкаф к другой стене.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "versetzen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr versetzt die Schüler nach den guten Noten in die nächste Klasse.",
       "translation": {
         "ru": "Вы переводите учеников после хороших оценок в следующий класс.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "versetzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Knall versetzte damals alle Menschen in Schrecken.",
       "translation": {
         "ru": "Грохот тогда поверг всех людей в ужас.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "versetzte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat mich gestern leider ganz umsonst warten lassen und versetzt.",
       "translation": {
         "ru": "Она вчера, к сожалению, заставила меня зря ждать и не пришла.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "versetzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Versetze dich einmal in meine Situation!",
       "translation": {
         "ru": "Поставь-ка себя в мою ситуацию!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Versetze"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

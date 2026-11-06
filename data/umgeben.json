@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "um",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "umgibt",
-    "preterite_third_singular": "umgab",
-    "past_participle": "umgeben"
+    "infinitive": "umgeben",
+    "present_3sg": "umgibt",
+    "praeteritum_3sg": "umgab",
+    "partizip_2": "umgeben"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "umgibt",
       "wir": "umgeben",
       "ihr": "umgebt",
-      "sie_Sie": "umgeben"
+      "sie_Sie": "umgeben",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "umgab",
       "du": "umgabst",
       "er_sie_es": "umgab",
       "wir": "umgaben",
       "ihr": "umgabt",
       "sie_Sie": "umgaben"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "umgeben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich umgebe mich am liebsten mit positiven Menschen.",
       "translation": {
         "ru": "Я предпочитаю окружать себя позитивными людьми.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "umgebe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Umgibst du dein Haus mit einem schönen Zaun?",
       "translation": {
         "ru": "Ты окружаешь свой дом красивым забором?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Umgibst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein dichter grüner Wald umgibt das kleine Dorf.",
       "translation": {
         "ru": "Густой зеленый лес окружает маленькую деревню.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "umgibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir umgeben den Garten mit einer dichten Hecke.",
       "translation": {
         "ru": "Мы окружаем сад густой живой изгородью.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "umgeben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Umgebt ihr euer Grundstück mit einer hohen Mauer?",
       "translation": {
         "ru": "Вы окружаете свой участок высокой стеной?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Umgebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Eine alte Steinmauer umgab die historische Festung.",
       "translation": {
         "ru": "Старая каменная стена окружала историческую крепость.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "umgab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Viele treue Freunde haben den Jubilar herzlich umgeben.",
       "translation": {
         "ru": "Множество верных друзей тепло окружили юбиляра.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "umgeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Umgib dich stets mit ehrlichen und klugen Ratgebern!",
       "translation": {
         "ru": "Всегда окружай себя честными и умными советчиками!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Umgib"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

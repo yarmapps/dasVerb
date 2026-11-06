@@ -48,7 +48,8 @@
       "er_sie_es": "betreut",
       "wir": "betreuen",
       "ihr": "betreut",
-      "sie_Sie": "betreuen"
+      "sie_Sie": "betreuen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "betreute",
@@ -57,24 +58,18 @@
       "wir": "betreuten",
       "ihr": "betreutet",
       "sie_Sie": "betreuten"
-    },
-    "perfekt": {
-      "ich": "habe betreut",
-      "du": "hast betreut",
-      "er_sie_es": "hat betreut",
-      "wir": "haben betreut",
-      "ihr": "habt betreut",
-      "sie_Sie": "haben betreut"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich betreue mehrere wichtige Kunden im Ausland.",
       "translation": {
         "ru": "Я курирую нескольких важных клиентов за рубежом.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "mehrere wichtige Kunden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du betreust die kleinen Kinder am Nachmittag liebevoll.",
       "translation": {
         "ru": "Ты заботливо присматриваешь за маленькими детьми после обеда.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die kleinen Kinder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Pflegerin betreut ältere Menschen in der Seniorenresidenz.",
       "translation": {
         "ru": "Сиделка ухаживает за пожилыми людьми в доме престарелых.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "ältere Menschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir betreuen internationale Austauschstudenten an der Universität.",
       "translation": {
         "ru": "Мы курируем иностранных студентов по обмену в университете.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "internationale Austauschstudenten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr betreut dieses anspruchsvolle IT-Projekt sehr kompetent.",
       "translation": {
         "ru": "Вы очень компетентно ведете этот сложный ИТ-проект.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "dieses anspruchsvolle IT-Projekt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie betreuten damals viele hilfsbedürftige Flüchtlinge.",
       "translation": {
         "ru": "Они тогда опекали многих нуждающихся беженцев.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "viele hilfsbedürftige Flüchtlinge"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Kollege hat das schwierige Kundenkonto jahrelang betreut.",
       "translation": {
         "ru": "Мой коллега годами вел этот сложный клиентский аккаунт.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das schwierige Kundenkonto"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Betreue den neuen Praktikanten während seiner ersten Woche!",
       "translation": {
         "ru": "Курируй нового стажера во время его первой недели!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den neuen Praktikanten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

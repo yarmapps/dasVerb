@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bedauert",
-    "preterite_third_singular": "bedauerte",
-    "past_participle": "bedauert"
+    "infinitive": "bedauern",
+    "present_3sg": "bedauert",
+    "praeteritum_3sg": "bedauerte",
+    "partizip_2": "bedauert"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "bedauert",
       "wir": "bedauern",
       "ihr": "bedauert",
-      "sie_Sie": "bedauern"
+      "sie_Sie": "bedauern",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "bedauerte",
       "du": "bedauertest",
       "er_sie_es": "bedauerte",
       "wir": "bedauerten",
       "ihr": "bedauertet",
       "sie_Sie": "bedauerten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "bedauert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bedauere meine unüberlegte Äußerung zutiefst.",
       "translation": {
         "ru": "Я глубоко сожалею о своем необдуманном высказывании.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "bedauere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bedauerst du deine Entscheidung von damals?",
       "translation": {
         "ru": "Ты сожалеешь о своем тогдашнем решении?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Bedauerst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Chef bedauert den Weggang der geschätzten Mitarbeiterin.",
       "translation": {
         "ru": "Шеф сожалеет об уходе ценной сотрудницы.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "bedauert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bedauern die entstandenen Unannehmlichkeiten sehr.",
       "translation": {
         "ru": "Мы очень сожалеем о возникших неудобствах.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "bedauern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bedauert ihr eure Absage für das Fest?",
       "translation": {
         "ru": "Вы сожалеете о своем отказе от участия в празднике?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Bedauert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie bedauerte ihren Fehler noch viele Jahre lang.",
       "translation": {
         "ru": "Она сожалела о своей ошибке еще многие годы.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "bedauerte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat diesen mutigen Schritt jemals bedauert.",
       "translation": {
         "ru": "Никто никогда не пожалел об этом смелом шаге.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bedauert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bedauere nicht die Vergangenheit, sondern blicke nach vorne!",
       "translation": {
         "ru": "Не жалей о прошлом, а смотри вперед!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Bedauere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

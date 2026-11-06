@@ -48,7 +48,8 @@
       "er_sie_es": "weckt",
       "wir": "wecken",
       "ihr": "weckt",
-      "sie_Sie": "wecken"
+      "sie_Sie": "wecken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "weckte",
@@ -57,14 +58,6 @@
       "wir": "weckten",
       "ihr": "wecktet",
       "sie_Sie": "weckten"
-    },
-    "perfekt": {
-      "ich": "habe geweckt",
-      "du": "hast geweckt",
-      "er_sie_es": "hat geweckt",
-      "wir": "haben geweckt",
-      "ihr": "habt geweckt",
-      "sie_Sie": "haben geweckt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wecke meine schlafenden Kinder jeden Morgen um sieben Uhr.",
       "translation": {
         "ru": "Каждое утро в семь часов я бужу своих спящих детей.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine schlafenden Kinder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du weckst deinen müden Bruder mit einem lauten Rufen.",
       "translation": {
         "ru": "Ты будишь своего сонного брата громким окриком.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen müden Bruder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der laute Wecker weckt die ganze Familie zuverlässig.",
       "translation": {
         "ru": "Громкий будильник надежно будит всю семью.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die ganze Familie"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wecken neues Interesse für dieses wichtige Thema.",
       "translation": {
         "ru": "Мы пробуждаем новый интерес к этой важной теме.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "neues Interesse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr weckt die Gäste im Hotel zur vereinbarten Zeit.",
       "translation": {
         "ru": "Вы будите гостей в отеле в назначенное время.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie weckten damals große Hoffnungen auf einen schnellen Frieden.",
       "translation": {
         "ru": "Они тогда пробудили большие надежды на скорый мир.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "große Hoffnungen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Vogelgezwitscher am Morgen hat mich sanft geweckt.",
       "translation": {
         "ru": "Утреннее щебетание птиц мягко разбудило меня.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "mich"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wecke mich morgen bitte rechtzeitig vor der Abreise!",
       "translation": {
         "ru": "Разбуди меня завтра вовремя перед отъездом, пожалуйста!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "mich"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

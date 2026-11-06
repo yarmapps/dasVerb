@@ -48,7 +48,8 @@
       "er_sie_es": "scheidet",
       "wir": "scheiden",
       "ihr": "scheidet",
-      "sie_Sie": "scheiden"
+      "sie_Sie": "scheiden",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "schied",
@@ -57,24 +58,18 @@
       "wir": "schieden",
       "ihr": "schiedet",
       "sie_Sie": "schieden"
-    },
-    "perfekt": {
-      "ich": "habe geschieden",
-      "du": "hast geschieden",
-      "er_sie_es": "hat geschieden",
-      "wir": "haben geschieden",
-      "ihr": "habt geschieden",
-      "sie_Sie": "haben geschieden"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "von",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich scheide die Spreu vom Weizen mit großer Sorgfalt.",
       "translation": {
         "ru": "Я с большой тщательностью отделяю зерна от плевел.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "scheide"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Scheidest du dich nach dem Streit von deinem Partner?",
       "translation": {
         "ru": "Ты разводишься с партнером после ссоры?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Scheidest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Richter scheidet das unglückliche Ehepaar vor Gericht.",
       "translation": {
         "ru": "Судья разводит несчастную супружескую пару в суде.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "scheidet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir scheiden im Guten voneinander.",
       "translation": {
         "ru": "Мы расстаемся по-хорошему друг с другом.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "scheiden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr scheidet am Ende des Semesters aus der Gruppe aus.",
       "translation": {
         "ru": "Вы выбываете из группы в конце семестра.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "scheidet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Kollege schied damals freiwillig aus dem Unternehmen aus.",
       "translation": {
         "ru": "Коллега тогда добровольно ушел из компании.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "schied"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die beiden haben sich vor zwei Jahren offiziell scheiden lassen.",
       "translation": {
         "ru": "Они двое официально развелись два года назад.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "scheiden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Scheide Wahres von Falschem mit klarem Verstand!",
       "translation": {
         "ru": "Отделяй истинное от ложного ясным умом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Scheide"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

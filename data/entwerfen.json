@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ent",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "entwirft",
-    "preterite_third_singular": "entwarf",
-    "past_participle": "entworfen"
+    "infinitive": "entwerfen",
+    "present_3sg": "entwirft",
+    "praeteritum_3sg": "entwarf",
+    "partizip_2": "entworfen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "entwirft",
       "wir": "entwerfen",
       "ihr": "entwerft",
-      "sie_Sie": "entwerfen"
+      "sie_Sie": "entwerfen",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "entwarf",
       "du": "entwarfst",
       "er_sie_es": "entwarf",
       "wir": "entwarfen",
       "ihr": "entwarft",
       "sie_Sie": "entwarfen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "entworfen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entwerfe ein modernes Logo für mein neues Startup.",
       "translation": {
         "ru": "Я разрабатываю современный логотип для своего нового стартапа.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "entwerfe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Entwirfst du die Pläne für das neue Haus selbst?",
       "translation": {
         "ru": "Ты сам разрабатываешь проекты для нового дома?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Entwirfst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Designerin entwirft eine elegante Kollektion für den Sommer.",
       "translation": {
         "ru": "Дизайнер создает элегантную коллекцию на лето.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "entwirft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entwerfen ein umfassendes Konzept für das Festival.",
       "translation": {
         "ru": "Мы разрабатываем масштабную концепцию фестиваля.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "entwerfen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Entwerft ihr das neue Werbeplakat gemeinsam im Team?",
       "translation": {
         "ru": "Вы разрабатываете новый рекламный плакат вместе в команде?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Entwerft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Architekt entwarf das beeindruckende Museum vor zehn Jahren.",
       "translation": {
         "ru": "Архитектор спроектировал этот впечатляющий музей десять лет назад.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "entwarf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben einen detaillierten Finanzplan entworfen.",
       "translation": {
         "ru": "Они составили подробный финансовый план.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "entworfen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entwirf zuerst eine Skizze, bevor du mit dem Bau beginnst!",
       "translation": {
         "ru": "Сначала разработай эскиз, прежде чем начинать строительство!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Entwirf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

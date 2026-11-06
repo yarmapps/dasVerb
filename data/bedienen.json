@@ -48,7 +48,8 @@
       "er_sie_es": "bedient",
       "wir": "bedienen",
       "ihr": "bedient",
-      "sie_Sie": "bedienen"
+      "sie_Sie": "bedienen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bediente",
@@ -57,24 +58,18 @@
       "wir": "bedienten",
       "ihr": "bedientet",
       "sie_Sie": "bedienten"
-    },
-    "perfekt": {
-      "ich": "habe bedient",
-      "du": "hast bedient",
-      "er_sie_es": "hat bedient",
-      "wir": "haben bedient",
-      "ihr": "habt bedient",
-      "sie_Sie": "haben bedient"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bediene die komplizierte Kaffeemaschine im Büro.",
       "translation": {
         "ru": "Я управляю сложной кофемашиной в офисе.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die komplizierte Kaffeemaschine"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du bedienst die Gäste im Restaurant sehr aufmerksam.",
       "translation": {
         "ru": "Ты очень внимательно обслуживаешь гостей в ресторане.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kellner bedient den Tisch am Fenster freundlich.",
       "translation": {
         "ru": "Официант приветливо обслуживает столик у окна.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den Tisch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bedienen unsere Kunden immer schnell und zuverlässig.",
       "translation": {
         "ru": "Мы всегда быстро и надежно обслуживаем наших клиентов.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "unsere Kunden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bedient diese moderne Werkzeugmaschine ohne Probleme.",
       "translation": {
         "ru": "Вы без проблем управляете этим современным станком.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "diese moderne Werkzeugmaschine"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie bedienten damals alle Passagiere an Bord des Schiffes.",
       "translation": {
         "ru": "Они обслуживали тогда всех пассажиров на борту корабля.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Passagiere"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der erfahrene Facharbeiter hat den großen Kran sicher bedient.",
       "translation": {
         "ru": "Опытный рабочий уверенно управлял большим краном.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "den großen Kran"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bediene das Gerät genau nach der Anleitung!",
       "translation": {
         "ru": "Управляй прибором строго по инструкции!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "das Gerät"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

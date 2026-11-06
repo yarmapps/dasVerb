@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "gleicht aus",
-    "preterite_third_singular": "glich aus",
-    "past_participle": "ausgeglichen"
+    "infinitive": "ausgleichen",
+    "present_3sg": "gleicht aus",
+    "praeteritum_3sg": "glich aus",
+    "partizip_2": "ausgeglichen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "gleicht aus",
       "wir": "gleichen aus",
       "ihr": "gleicht aus",
-      "sie_Sie": "gleichen aus"
+      "sie_Sie": "gleichen aus",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "glich aus",
       "du": "glichst aus",
       "er_sie_es": "glich aus",
       "wir": "glichen aus",
       "ihr": "glicht aus",
       "sie_Sie": "glichen aus"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "ausgeglichen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "durch",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gleiche das finanzielle Defizit mit Ersparnissen aus.",
       "translation": {
         "ru": "Я компенсирую финансовый дефицит сбережениями.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "gleiche",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gleichst deine Schwächen durch großen Fleiß aus.",
       "translation": {
         "ru": "Ты компенсируешь свои слабые стороны большим усердием.",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "gleichst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Fußballmannschaft gleicht den Rückstand kurz vor Schluss aus.",
       "translation": {
         "ru": "Футбольная команда сравнивает счет незадолго до конца.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "gleicht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gleichen Temperaturunterschiede im Gebäude aus.",
       "translation": {
         "ru": "Мы выравниваем перепады температур в здании.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "gleichen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Gleicht ihr das Kontominus bis morgen aus?",
       "translation": {
         "ru": "Вы покроете минус на счете до завтра?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Gleicht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er glich den Verlust durch zusätzliche Arbeit aus.",
       "translation": {
         "ru": "Он компенсировал потерю дополнительной работой.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "glich",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben alle offenen Rechnungen vollständig ausgeglichen.",
       "translation": {
         "ru": "Они полностью погасили все открытые счета.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "ausgeglichen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gleich die Ungerechtigkeit so schnell wie möglich aus!",
       "translation": {
         "ru": "Сгладь несправедливость как можно скорее!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Gleich",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

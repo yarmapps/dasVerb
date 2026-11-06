@@ -48,7 +48,8 @@
       "er_sie_es": "zieht aus",
       "wir": "ziehen aus",
       "ihr": "zieht aus",
-      "sie_Sie": "ziehen aus"
+      "sie_Sie": "ziehen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zog aus",
@@ -57,24 +58,18 @@
       "wir": "zogen aus",
       "ihr": "zogt aus",
       "sie_Sie": "zogen aus"
-    },
-    "perfekt": {
-      "ich": "bin ausgezogen",
-      "du": "bist ausgezogen",
-      "er_sie_es": "ist ausgezogen",
-      "wir": "sind ausgezogen",
-      "ihr": "seid ausgezogen",
-      "sie_Sie": "sind ausgezogen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "aus",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ziehe Ende des Monats aus der alten Wohnung aus.",
       "translation": {
         "ru": "Я в конце месяца съезжаю со старой квартиры.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "ziehe",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ziehst du die nassen Schuhe vor der Tür aus?",
       "translation": {
         "ru": "Ты снимешь мокрую обувь перед дверью?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Ziehst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Mieter zieht nächste Woche aus.",
       "translation": {
         "ru": "Арендатор съезжает на следующей неделе.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "zieht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ziehen im Haus immer die Jacken aus.",
       "translation": {
         "ru": "Мы в доме всегда снимаем куртки.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "ziehen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zieht bald aus dem Studentenwohnheim aus.",
       "translation": {
         "ru": "Вы скоро съезжаете из студенческого общежития.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "zieht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zogen damals mit zwanzig Jahren von zu Hause aus.",
       "translation": {
         "ru": "Они тогда в двадцать лет съехали из родительского дома.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "zogen",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Bruder ist vor einem Jahr hier ausgezogen.",
       "translation": {
         "ru": "Мой брат год назад отсюда выехал.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "ausgezogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zieh bitte deine nassen Stiefel im Flur aus!",
       "translation": {
         "ru": "Сними, пожалуйста, свои мокрые сапоги в прихожей!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Zieh",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

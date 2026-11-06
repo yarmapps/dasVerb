@@ -48,7 +48,8 @@
       "er_sie_es": "gefährdet",
       "wir": "gefährden",
       "ihr": "gefährdet",
-      "sie_Sie": "gefährden"
+      "sie_Sie": "gefährden",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "gefährdete",
@@ -57,14 +58,6 @@
       "wir": "gefährdeten",
       "ihr": "gefährdetet",
       "sie_Sie": "gefährdeten"
-    },
-    "perfekt": {
-      "ich": "habe gefährdet",
-      "du": "hast gefährdet",
-      "er_sie_es": "hat gefährdet",
-      "wir": "haben gefährdet",
-      "ihr": "habt gefährdet",
-      "sie_Sie": "haben gefährdet"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gefährde meine Gesundheit nicht durch ungesunde Gewohnheiten.",
       "translation": {
         "ru": "Я не ставлю под угрозу свое здоровье нездоровыми привычками.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine Gesundheit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gefährdest andere Verkehrsteilnehmer durch zu schnelles Fahren.",
       "translation": {
         "ru": "Ты подвергаешь опасности других участников движения слишком быстрой ездой.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "andere Verkehrsteilnehmer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Starker Frost gefährdet die empfindlichen Pflanzen im Garten.",
       "translation": {
         "ru": "Сильный мороз угрожает чувствительным растениям в саду.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die empfindlichen Pflanzen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gefährden den Erfolg des gesamten Projekts durch Verzögerungen.",
       "translation": {
         "ru": "Мы ставим под угрозу успех всего проекта из-за задержек.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "den Erfolg des gesamten Projekts"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gefährdet eure berufliche Zukunft durch leichtsinniges Verhalten.",
       "translation": {
         "ru": "Вы ставите под угрозу свое профессиональное будущее легкомысленным поведением.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure berufliche Zukunft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie gefährdeten damals wissentlich die Sicherheit aller Anwesenden.",
       "translation": {
         "ru": "Они тогда сознательно подвергли опасности безопасность всех присутствующих.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Sicherheit aller Anwesenden"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Sturm hat die Schifffahrt auf dem See schwer gefährdet.",
       "translation": {
         "ru": "Шторм создал серьезную угрозу судоходству на озере.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die Schifffahrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gefährde niemanden durch unvorsichtiges Hantieren mit Feuer!",
       "translation": {
         "ru": "Никого не подвергай опасности неосторожным обращением с огнем!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "niemanden"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

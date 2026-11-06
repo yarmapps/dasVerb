@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "aus",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "legt aus",
-    "preterite_third_singular": "legte aus",
-    "past_participle": "ausgelegt"
+    "infinitive": "auslegen",
+    "present_3sg": "legt aus",
+    "praeteritum_3sg": "legte aus",
+    "partizip_2": "ausgelegt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "legt aus",
       "wir": "legen aus",
       "ihr": "legt aus",
-      "sie_Sie": "legen aus"
+      "sie_Sie": "legen aus",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "legte aus",
       "du": "legtest aus",
       "er_sie_es": "legte aus",
       "wir": "legten aus",
       "ihr": "legtet aus",
       "sie_Sie": "legten aus"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "ausgelegt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "als",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege das Geld für dein Kinoticket gerne erst einmal aus.",
       "translation": {
         "ru": "Я с удовольствием сначала внесу (заплачу) деньги за твой билет в кино.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du die neuen Flyer gut sichtbar am Empfang aus?",
       "translation": {
         "ru": "Ты раскладываешь новые флаеры на видном месте на ресепшене?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Richter legt das Gesetz im Sinne des Verbrauchers aus.",
       "translation": {
         "ru": "Судья толкует закон в пользу потребителя.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen den Boden des Zimmers mit einem weichen Teppich aus.",
       "translation": {
         "ru": "Мы застилаем пол комнаты мягким ковром.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Legt ihr seine kritischen Worte etwa als persönliche Beleidigung aus?",
       "translation": {
         "ru": "Вы расцениваете (истолковываете) его критические слова как личное оскорбление?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Legt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Handwerker legte den Fußboden mit feinen Fliesen aus.",
       "translation": {
         "ru": "Мастер выложил пол качественной плиткой.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "aus"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat die Informationsbroschüren im gesamten Gebäude ausgelegt.",
       "translation": {
         "ru": "Она разложила информационные брошюры по всему зданию.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "ausgelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lege bitte meine vorsichtige Warnung nicht falsch aus!",
       "translation": {
         "ru": "Не истолкуй, пожалуйста, мое осторожное предупреждение превратно!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Lege",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

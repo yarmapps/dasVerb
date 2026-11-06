@@ -48,7 +48,8 @@
       "er_sie_es": "setzt um",
       "wir": "setzen um",
       "ihr": "setzt um",
-      "sie_Sie": "setzen um"
+      "sie_Sie": "setzen um",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "setzte um",
@@ -57,24 +58,18 @@
       "wir": "setzten um",
       "ihr": "setztet um",
       "sie_Sie": "setzten um"
-    },
-    "perfekt": {
-      "ich": "habe umgesetzt",
-      "du": "hast umgesetzt",
-      "er_sie_es": "hat umgesetzt",
-      "wir": "haben umgesetzt",
-      "ihr": "habt umgesetzt",
-      "sie_Sie": "haben umgesetzt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze meine kreativen Pläne schrittweise in die Tat um.",
       "translation": {
         "ru": "Я постепенно воплощаю свои творческие планы в жизнь.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meine kreativen Pläne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du setzt die guten Ratschläge deines Lehrers sofort um.",
       "translation": {
         "ru": "Ты сразу претворяешь в жизнь хорошие советы своего учителя.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die guten Ratschläge deines Lehrers"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma setzt ein modernes Sicherheitskonzept erfolgreich um.",
       "translation": {
         "ru": "Компания успешно внедряет современную концепцию безопасности.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "ein modernes Sicherheitskonzept"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen die neuen gesetzlichen Vorschriften zügig um.",
       "translation": {
         "ru": "Мы быстро внедряем новые законодательные нормы.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die neuen gesetzlichen Vorschriften"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt eure theoretischen Ideen in der Praxis um.",
       "translation": {
         "ru": "Вы реализуете свои теоретические идеи на практике.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "eure theoretischen Ideen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie setzten damals die schwierige Reform trotz Widerstands um.",
       "translation": {
         "ru": "Они тогда провели трудную реформу, несмотря на сопротивление.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die schwierige Reform"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Projektteam hat die Vorgaben des Kunden perfekt umgesetzt.",
       "translation": {
         "ru": "Проектная команда идеально реализовала требования заказчика.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die Vorgaben des Kunden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setze deine klugen Gedanken endlich mutig um!",
       "translation": {
         "ru": "Воплоти наконец свои умные мысли смело в жизнь!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deine klugen Gedanken"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

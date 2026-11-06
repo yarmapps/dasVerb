@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "vertreibt",
-    "preterite_third_singular": "vertrieb",
-    "past_participle": "vertrieben"
+    "infinitive": "vertreiben",
+    "present_3sg": "vertreibt",
+    "praeteritum_3sg": "vertrieb",
+    "partizip_2": "vertrieben"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "vertreibt",
       "wir": "vertreiben",
       "ihr": "vertreibt",
-      "sie_Sie": "vertreiben"
+      "sie_Sie": "vertreiben",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "vertrieb",
       "du": "vertriebst",
       "er_sie_es": "vertrieb",
       "wir": "vertrieben",
       "ihr": "vertriebt",
       "sie_Sie": "vertrieben"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vertrieben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vertreibe mir die lange Wartezeit mit einem Buch.",
       "translation": {
         "ru": "Я коротаю долгое время ожидания за книгой.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "vertreibe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vertreibst du die lästigen Mücken mit speziellem Spray?",
       "translation": {
         "ru": "Ты прогоняешь назойливых комаров специальным спреем?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Vertreibst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma vertreibt ihre hochwertigen Produkte weltweit.",
       "translation": {
         "ru": "Компания распространяет свою качественную продукцию по всему миру.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "vertreibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vertreiben trübe Gedanken durch fröhliche Musik.",
       "translation": {
         "ru": "Мы прогоняем мрачные мысли веселой музыкой.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "vertreiben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Vertreibt ihr diese Software exklusiv in Europa?",
       "translation": {
         "ru": "Вы продаете эту программу эксклюзивно в Европе?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Vertreibt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Sturm vertrieb die dunklen Wolken am Himmel.",
       "translation": {
         "ru": "Буря разогнала темные тучи на небе.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "vertrieb"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Krieg und Not haben viele Familien aus ihrer Heimat vertrieben.",
       "translation": {
         "ru": "Война и нужда изгнали многие семьи из их родины.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "vertrieben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vertreibe die Sorgen und genieße den schönen Tag!",
       "translation": {
         "ru": "Прогони тревоги и наслаждайся прекрасным днем!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Vertreibe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

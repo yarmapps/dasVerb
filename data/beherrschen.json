@@ -48,7 +48,8 @@
       "er_sie_es": "beherrscht",
       "wir": "beherrschen",
       "ihr": "beherrscht",
-      "sie_Sie": "beherrschen"
+      "sie_Sie": "beherrschen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beherrschte",
@@ -57,24 +58,18 @@
       "wir": "beherrschten",
       "ihr": "beherrschtet",
       "sie_Sie": "beherrschten"
-    },
-    "perfekt": {
-      "ich": "habe beherrscht",
-      "du": "hast beherrscht",
-      "er_sie_es": "hat beherrscht",
-      "wir": "haben beherrscht",
-      "ihr": "habt beherrscht",
-      "sie_Sie": "haben beherrscht"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beherrsche drei verschiedene Fremdsprachen fließend.",
       "translation": {
         "ru": "Я свободно владею тремя иностранными языками.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "drei verschiedene Fremdsprachen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du beherrschst dein Musikinstrument wirklich meisterhaft.",
       "translation": {
         "ru": "Ты действительно виртуозно владеешь своим музыкальным инструментом.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "dein Musikinstrument"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der erfahrene Kapitän beherrscht das Schiff bei Sturm.",
       "translation": {
         "ru": "Опытный капитан справляется с кораблем во время шторма.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "das Schiff"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beherrschen die Grundlagen der modernen Programmierung.",
       "translation": {
         "ru": "Мы владеем основами современного программирования.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Grundlagen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beherrscht die Regeln des Spiels ganz genau.",
       "translation": {
         "ru": "Вы точно знаете и соблюдаете правила игры.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Regeln des Spiels"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie beherrschten damals ein riesiges Weltreich.",
       "translation": {
         "ru": "Они господствовали тогда над огромной мировой империей.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "ein riesiges Weltreich"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Politiker hat seine Gefühle in der Debatte gut beherrscht.",
       "translation": {
         "ru": "Политик хорошо контролировал свои эмоции на дебатах.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "seine Gefühle"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beherrsche deine Wut in solchen Momenten!",
       "translation": {
         "ru": "Контролируй свой гнев в такие моменты!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine Wut"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

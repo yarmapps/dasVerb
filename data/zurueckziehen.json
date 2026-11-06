@@ -48,7 +48,8 @@
       "er_sie_es": "zieht zurück",
       "wir": "ziehen zurück",
       "ihr": "zieht zurück",
-      "sie_Sie": "ziehen zurück"
+      "sie_Sie": "ziehen zurück",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zog zurück",
@@ -57,24 +58,18 @@
       "wir": "zogen zurück",
       "ihr": "zogt zurück",
       "sie_Sie": "zogen zurück"
-    },
-    "perfekt": {
-      "ich": "habe zurückgezogen",
-      "du": "hast zurückgezogen",
-      "er_sie_es": "hat zurückgezogen",
-      "wir": "haben zurückgezogen",
-      "ihr": "habt zurückgezogen",
-      "sie_Sie": "haben zurückgezogen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ziehe mein Angebot vorerst zurück.",
       "translation": {
         "ru": "Я пока отзываю свое предложение.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "mein Angebot"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du ziehst deine Hand schnell von der Flamme zurück.",
       "translation": {
         "ru": "Ты быстро отдергиваешь руку от пламени.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "deine Hand"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Regierung zieht das umstrittene Gesetz zurück.",
       "translation": {
         "ru": "Правительство отзывает спорный закон.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "das umstrittene Gesetz"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ziehen unsere Mannschaft aus dem Turnier zurück.",
       "translation": {
         "ru": "Мы отзываем нашу команду из турнира.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "unsere Mannschaft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zieht den gestellten Antrag freiwillig zurück.",
       "translation": {
         "ru": "Вы добровольно отзываете поданное заявление.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "den gestellten Antrag"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zogen damals die Klage vor Gericht zurück.",
       "translation": {
         "ru": "Они тогда отозвали иск в суде.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die Klage"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Kandidat hat seine Kandidatur gestern offiziell zurückgezogen.",
       "translation": {
         "ru": "Кандидат вчера официально снял свою кандидатуру.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "seine Kandidatur"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zieh deine falsche Behauptung sofort zurück!",
       "translation": {
         "ru": "Немедленно забери свое ложное утверждение назад!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deine falsche Behauptung"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

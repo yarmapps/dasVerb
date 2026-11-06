@@ -48,7 +48,8 @@
       "er_sie_es": "dreht um",
       "wir": "drehen um",
       "ihr": "dreht um",
-      "sie_Sie": "drehen um"
+      "sie_Sie": "drehen um",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "drehte um",
@@ -57,14 +58,6 @@
       "wir": "drehten um",
       "ihr": "drehtet um",
       "sie_Sie": "drehten um"
-    },
-    "perfekt": {
-      "ich": "habe umgedreht",
-      "du": "hast umgedreht",
-      "er_sie_es": "hat umgedreht",
-      "wir": "haben umgedreht",
-      "ihr": "habt umgedreht",
-      "sie_Sie": "haben umgedreht"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich drehe das Fleisch in der heißen Pfanne rechtzeitig um.",
       "translation": {
         "ru": "Я вовремя переворачиваю мясо на горячей сковороде.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "das Fleisch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du drehst die Spielkarte vor allen Mitspielern um.",
       "translation": {
         "ru": "Ты переворачиваешь игровую карту перед всеми игроками.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die Spielkarte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch dreht den knusprigen Pfannkuchen geschickt um.",
       "translation": {
         "ru": "Повар ловко переворачивает хрустящий блин.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "den knusprigen Pfannkuchen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir drehen das Blatt Papier für weitere Notizen um.",
       "translation": {
         "ru": "Мы переворачиваем лист бумаги для дальнейших заметок.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "das Blatt Papier"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr dreht jeden Stein bei der Suche im Garten um.",
       "translation": {
         "ru": "Вы переворачиваете каждый камень при поиске в саду.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "jeden Stein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie drehten damals die schweren Kisten zur Kontrolle um.",
       "translation": {
         "ru": "Они тогда перевернули тяжелые ящики для проверки.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die schweren Kisten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Lehrer hat das Blatt auf dem Schreibtisch umgedreht.",
       "translation": {
         "ru": "Учитель перевернул лист на письменном столе.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "das Blatt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Dreh die Sanduhr für die nächste Runde um!",
       "translation": {
         "ru": "Переверни песочные часы для следующего раунда!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "die Sanduhr"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

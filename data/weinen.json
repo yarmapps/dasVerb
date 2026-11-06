@@ -48,7 +48,8 @@
       "er_sie_es": "weint",
       "wir": "weinen",
       "ihr": "weint",
-      "sie_Sie": "weinen"
+      "sie_Sie": "weinen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "weinte",
@@ -57,24 +58,18 @@
       "wir": "weinten",
       "ihr": "weintet",
       "sie_Sie": "weinten"
-    },
-    "perfekt": {
-      "ich": "habe geweint",
-      "du": "hast geweint",
-      "er_sie_es": "hat geweint",
-      "wir": "haben geweint",
-      "ihr": "habt geweint",
-      "sie_Sie": "haben geweint"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weine manchmal bei einem traurigen Liebesfilm.",
       "translation": {
         "ru": "Я иногда плачу во время грустного фильма о любви.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "weine"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du weinst vor lauter Rührung über das Lied.",
       "translation": {
         "ru": "Ты плачешь от искреннего умиления от этой песни.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "weinst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind weint bitterlich nach dem Sturz.",
       "translation": {
         "ru": "Маленький ребенок горько плачет после падения.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "weint"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir weinen vor Freude beim Wiedersehen am Flughafen.",
       "translation": {
         "ru": "Мы плачем от радости при встрече в аэропорту.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "weinen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr weint beim Abschied von euren liebsten Freunden.",
       "translation": {
         "ru": "Вы плачете при прощании с самыми близкими друзьями.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "weint"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie weinten damals leise im dunklen Zimmer.",
       "translation": {
         "ru": "Они тогда тихо плакали в темной комнате.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "weinten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Schwester hat vor Erleichterung lange geweint.",
       "translation": {
         "ru": "Моя сестра долго плакала от облегчения.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geweint"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Weine bitte nicht mehr, alles wird wieder gut!",
       "translation": {
         "ru": "Не плачь больше пожалуйста, все наладится!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Weine"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

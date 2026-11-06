@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "meldet an",
-    "preterite_third_singular": "meldete an",
-    "past_participle": "angemeldet"
+    "infinitive": "anmelden",
+    "present_3sg": "meldet an",
+    "praeteritum_3sg": "meldete an",
+    "partizip_2": "angemeldet"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "meldet an",
       "wir": "melden an",
       "ihr": "meldet an",
-      "sie_Sie": "melden an"
+      "sie_Sie": "melden an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "meldete an",
       "du": "meldetest an",
       "er_sie_es": "meldete an",
       "wir": "meldeten an",
       "ihr": "meldetet an",
       "sie_Sie": "meldeten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angemeldet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "für",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich melde meinen Wohnsitz beim Bürgeramt an.",
       "translation": {
         "ru": "Я регистрирую свое место жительства в отделе обслуживания граждан.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "melde",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Meldest du dein neues Auto heute an?",
       "translation": {
         "ru": "Ты регистрируешь свою новую машину сегодня?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Meldest",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Mutter meldet ihr Kind für den Schwimmkurs an.",
       "translation": {
         "ru": "Мать записывает своего ребенка на курс плавания.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "meldet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir melden unseren Besuch rechtzeitig bei den Großeltern an.",
       "translation": {
         "ru": "Мы предупреждаем о своем визите дедушку с бабушкой заранее.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "melden",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Meldet ihr die Konferenzteilnehmer online an?",
       "translation": {
         "ru": "Вы регистрируете участников конференции онлайн?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Meldet",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er meldete das Patent vor einem halben Jahr an.",
       "translation": {
         "ru": "Он зарегистрировал патент полгода назад.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "meldete",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben alle Schüler für die Prüfung angemeldet.",
       "translation": {
         "ru": "Они зарегистрировали всех учеников на экзамен.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "angemeldet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Melde deinen Anspruch sofort schriftlich an!",
       "translation": {
         "ru": "Заяви о своих претензиях немедленно в письменной форме!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Melde",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

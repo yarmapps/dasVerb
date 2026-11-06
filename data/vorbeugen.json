@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beugt vor",
-    "preterite_third_singular": "beugte vor",
-    "past_participle": "vorgebeugt"
+    "infinitive": "vorbeugen",
+    "present_3sg": "beugt vor",
+    "praeteritum_3sg": "beugte vor",
+    "partizip_2": "vorgebeugt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "beugt vor",
       "wir": "beugen vor",
       "ihr": "beugt vor",
-      "sie_Sie": "beugen vor"
+      "sie_Sie": "beugen vor",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beugte vor",
       "du": "beugtest vor",
       "er_sie_es": "beugte vor",
       "wir": "beugten vor",
       "ihr": "beugtet vor",
       "sie_Sie": "beugten vor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vorgebeugt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "gegen",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beuge einer Erkältung mit vielen Vitaminen und Sport vor.",
       "translation": {
         "ru": "Я предотвращаю простуду большим количеством витаминов и спортом.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "beuge",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beugst du möglichen Zahnschäden durch regelmäßige Pflege vor?",
       "translation": {
         "ru": "Предотвращаешь ли ты возможные повреждения зубов регулярным уходом?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Beugst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Eine gesunde Ernährung beugt vielen chronischen Krankheiten wirksam vor.",
       "translation": {
         "ru": "Здоровое питание эффективно предотвращает многие хронические заболевания.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "beugt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beugen künftigen Missverständnissen durch offene Kommunikation vor.",
       "translation": {
         "ru": "Мы предотвращаем будущие недоразумения открытым общением.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "beugen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beugt ihr Verletzungen beim Training durch gründliches Dehnen vor?",
       "translation": {
         "ru": "Предотвращаете ли вы травмы на тренировке тщательной растяжкой?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Beugt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Stadt beugte Überschwemmungen durch neue Deiche vor.",
       "translation": {
         "ru": "Город предотвратил наводнения строительством новых дамб.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "beugte",
         "vor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat der Ausbreitung der Infektion rechtzeitig vorgebeugt.",
       "translation": {
         "ru": "Врач своевременно предотвратил распространение инфекции.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgebeugt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beuge Risiken stets mit kluger Voraussicht vor!",
       "translation": {
         "ru": "Всегда предотвращай риски разумной предусмотрительностью!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Beuge",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

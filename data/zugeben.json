@@ -48,7 +48,8 @@
       "er_sie_es": "gibt zu",
       "wir": "geben zu",
       "ihr": "gebt zu",
-      "sie_Sie": "geben zu"
+      "sie_Sie": "geben zu",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "gab zu",
@@ -57,14 +58,6 @@
       "wir": "gaben zu",
       "ihr": "gabt zu",
       "sie_Sie": "gaben zu"
-    },
-    "perfekt": {
-      "ich": "habe zugegeben",
-      "du": "hast zugegeben",
-      "er_sie_es": "hat zugegeben",
-      "wir": "haben zugegeben",
-      "ihr": "habt zugegeben",
-      "sie_Sie": "haben zugegeben"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe meinen großen Fehler offen und ehrlich zu.",
       "translation": {
         "ru": "Я открыто и честно признаю свою большую ошибку.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meinen großen Fehler"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gibst dem Teig noch etwas frische Milch zu.",
       "translation": {
         "ru": "Ты добавляешь в тесто еще немного свежего молока.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "etwas frische Milch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Angeklagte gibt die Tat vor Gericht vollständig zu.",
       "translation": {
         "ru": "Обвиняемый полностью признает содеянное в суде.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "die Tat"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben unsere anfänglichen Zweifel an dem Plan zu.",
       "translation": {
         "ru": "Мы признаем свои первоначальные сомнения по поводу плана.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "unsere anfänglichen Zweifel"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gebt euren Irrtum in der Diskussion endlich zu.",
       "translation": {
         "ru": "Вы наконец признаете свое заблуждение в дискуссии.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "euren Irrtum"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie gaben damals ihre Niederlage im Wahlkampf zu.",
       "translation": {
         "ru": "Они тогда признали свое поражение в предвыборной гонке.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "ihre Niederlage"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Minister hat die Versäumnisse im Ministerium zugegeben.",
       "translation": {
         "ru": "Министр признал упущения в министерстве.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die Versäumnisse"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib deinen Fehler einfach mutig zu!",
       "translation": {
         "ru": "Просто смело признай свою ошибку!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deinen Fehler"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

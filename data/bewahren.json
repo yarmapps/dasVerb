@@ -48,7 +48,8 @@
       "er_sie_es": "bewahrt",
       "wir": "bewahren",
       "ihr": "bewahrt",
-      "sie_Sie": "bewahren"
+      "sie_Sie": "bewahren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bewahrte",
@@ -57,24 +58,18 @@
       "wir": "bewahrten",
       "ihr": "bewahrtet",
       "sie_Sie": "bewahrten"
-    },
-    "perfekt": {
-      "ich": "habe bewahrt",
-      "du": "hast bewahrt",
-      "er_sie_es": "hat bewahrt",
-      "wir": "haben bewahrt",
-      "ihr": "habt bewahrt",
-      "sie_Sie": "haben bewahrt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "vor",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bewahre immer die Ruhe in schwierigen Situationen.",
       "translation": {
         "ru": "Я всегда сохраняю спокойствие в трудных ситуациях.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "bewahre"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bewahrst du die alten Fotos sicher in der Schatulle auf?",
       "translation": {
         "ru": "Ты бережешь старые фотографии в шкатулке?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Bewahrst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schutzhelm bewahrt den Bauarbeiter vor schweren Kopfverletzungen.",
       "translation": {
         "ru": "Защитная каска уберегает строителя от тяжелых травм головы.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "bewahrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bewahren die wertvollen Traditionen unserer Vorfahren.",
       "translation": {
         "ru": "Мы храним ценные традиции наших предков.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "bewahren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bewahrt einen klaren Kopf trotz des Stresses.",
       "translation": {
         "ru": "Вы сохраняете ясную голову, несмотря на стресс.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "bewahrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein glücklicher Zufall bewahrte uns damals vor einem Unfall.",
       "translation": {
         "ru": "Счастливый случай тогда уберег нас от аварии.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "bewahrte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Stadt hat ihr historisches Zentrum über Jahrhunderte bewahrt.",
       "translation": {
         "ru": "Город сохранил свой исторический центр на протяжении веков.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bewahrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bewahre stets die Fassung und bleibe gelassen!",
       "translation": {
         "ru": "Всегда сохраняй самообладание и оставайся спокойным!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Bewahre"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

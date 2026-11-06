@@ -48,7 +48,8 @@
       "er_sie_es": "kennzeichnet",
       "wir": "kennzeichnen",
       "ihr": "kennzeichnet",
-      "sie_Sie": "kennzeichnen"
+      "sie_Sie": "kennzeichnen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "kennzeichnete",
@@ -57,14 +58,6 @@
       "wir": "kennzeichneten",
       "ihr": "kennzeichnetet",
       "sie_Sie": "kennzeichneten"
-    },
-    "perfekt": {
-      "ich": "habe gekennzeichnet",
-      "du": "hast gekennzeichnet",
-      "er_sie_es": "hat gekennzeichnet",
-      "wir": "haben gekennzeichnet",
-      "ihr": "habt gekennzeichnet",
-      "sie_Sie": "haben gekennzeichnet"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich kennzeichne die wichtigen Textstellen mit einem gelben Marker.",
       "translation": {
         "ru": "Я выделяю важные места текста желтым маркером.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die wichtigen Textstellen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du kennzeichnest die verpackten Umzugskartons sehr sorgfältig.",
       "translation": {
         "ru": "Ты очень аккуратно маркируешь упакованные коробки для переезда.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die verpackten Umzugskartons"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Große Hilfsbereitschaft kennzeichnet seinen Charakter.",
       "translation": {
         "ru": "Большая готовность помочь характеризует его характер.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "seinen Charakter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir kennzeichnen alle Wanderwege mit bunten Schildern.",
       "translation": {
         "ru": "Мы маркируем все туристические тропы цветными указателями.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "alle Wanderwege"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr kennzeichnet fehlerhafte Produkte sofort im Lager.",
       "translation": {
         "ru": "Вы сразу маркируете бракованные товары на складе.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "fehlerhafte Produkte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie kennzeichneten damals die Grenze mit schweren Steinen.",
       "translation": {
         "ru": "Они тогда обозначили границу тяжелыми камнями.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Grenze"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Hersteller hat gefährliche Inhaltsstoffe deutlich gekennzeichnet.",
       "translation": {
         "ru": "Производитель четко обозначил опасные ингредиенты.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "gefährliche Inhaltsstoffe"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Kennzeichne die fehlerhaften Aufgaben in der Übung!",
       "translation": {
         "ru": "Отметь задания с ошибками в упражнении!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die fehlerhaften Aufgaben"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

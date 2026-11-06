@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "entgegen",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "kommt entgegen",
-    "preterite_third_singular": "kam entgegen",
-    "past_participle": "entgegengekommen"
+    "infinitive": "entgegenkommen",
+    "present_3sg": "kommt entgegen",
+    "praeteritum_3sg": "kam entgegen",
+    "partizip_2": "entgegengekommen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "kommt entgegen",
       "wir": "kommen entgegen",
       "ihr": "kommt entgegen",
-      "sie_Sie": "kommen entgegen"
+      "sie_Sie": "kommen entgegen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "kam entgegen",
       "du": "kamst entgegen",
       "er_sie_es": "kam entgegen",
       "wir": "kamen entgegen",
       "ihr": "kamt entgegen",
       "sie_Sie": "kamen entgegen"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "entgegengekommen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich komme dem Kunden beim Preis gerne ein Stück entgegen.",
       "translation": {
         "ru": "Я с удовольствием немного уступаю клиенту в цене.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "komme",
         "entgegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Kommst du mir bei den Verhandlungen etwas entgegen?",
       "translation": {
         "ru": "Ты пойдешь мне немного навстречу в переговорах?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Kommst",
         "entgegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein freundlicher Mann kommt mir auf dem Gehweg entgegen.",
       "translation": {
         "ru": "Приветливый мужчина идет мне навстречу по тротуару.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "kommt",
         "entgegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir kommen unseren Mitarbeitern bei den Arbeitszeiten entgegen.",
       "translation": {
         "ru": "Мы идем навстречу сотрудникам в вопросе рабочего времени.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "kommen",
         "entgegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Kommt ihr den Wünschen der Gäste freundlich entgegen?",
       "translation": {
         "ru": "Вы любезно идете навстречу пожеланиям гостей?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Kommt",
         "entgegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Auto kam uns auf der falschen Spur plötzlich entgegen.",
       "translation": {
         "ru": "Автомобиль неожиданно выехал нам навстречу по встречной полосе.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "kam",
         "entgegen"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Vermieter ist uns bei der Monatsmiete großzügig entgegengekommen.",
       "translation": {
         "ru": "Арендодатель великодушно пошел нам навстречу с ежемесячной арендой.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "entgegengekommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Komm deinem Partner in schwierigen Situationen entgegen!",
       "translation": {
         "ru": "Иди навстречу своему партнеру в трудных ситуациях!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Komm",
         "entgegen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

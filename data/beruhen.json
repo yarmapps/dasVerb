@@ -48,7 +48,8 @@
       "er_sie_es": "beruht",
       "wir": "beruhen",
       "ihr": "beruht",
-      "sie_Sie": "beruhen"
+      "sie_Sie": "beruhen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beruhte",
@@ -57,14 +58,6 @@
       "wir": "beruhten",
       "ihr": "beruhtet",
       "sie_Sie": "beruhten"
-    },
-    "perfekt": {
-      "ich": "habe beruht",
-      "du": "hast beruht",
-      "er_sie_es": "hat beruht",
-      "wir": "haben beruht",
-      "ihr": "habt beruht",
-      "sie_Sie": "haben beruht"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Meine Argumentation beruht auf gesicherten wissenschaftlichen Fakten.",
       "translation": {
         "ru": "Моя аргументация основывается на проверенных научных фактах.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "beruht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Deine Vermutung beruht auf einem reinen Missverständnis.",
       "translation": {
         "ru": "Твое предположение основано на чистом недоразумении.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "beruht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Erfolg der Firma beruht auf harter und disziplinierter Arbeit.",
       "translation": {
         "ru": "Успех компании зиждется на упорном и дисциплинированном труде.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "beruht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wissen, dass echte Freundschaft auf gegenseitigem Vertrauen beruht.",
       "translation": {
         "ru": "Мы знаем, что настоящая дружба держится на взаимном доверии.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "beruht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Eure Bedenken beruhen auf unvollständigen Informationen.",
       "translation": {
         "ru": "Ваши опасения основаны на неполной информации.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "beruhen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das alte Urteil beruhte damals auf falschen Zeugenaussagen.",
       "translation": {
         "ru": "Старый приговор основывался тогда на ложных показаниях свидетелей.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "beruhte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Entscheidung hat auf einer gründlichen Analyse beruht.",
       "translation": {
         "ru": "Решение опиралось на тщательный анализ.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beruht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beruhe in deinen Urteilen immer auf verlässlichen Tatsachen!",
       "translation": {
         "ru": "Опирайся в своих суждениях всегда на достоверные факты!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Beruhe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

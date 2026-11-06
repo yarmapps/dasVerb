@@ -48,7 +48,8 @@
       "er_sie_es": "wagt",
       "wir": "wagen",
       "ihr": "wagt",
-      "sie_Sie": "wagen"
+      "sie_Sie": "wagen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wagte",
@@ -57,24 +58,18 @@
       "wir": "wagten",
       "ihr": "wagtet",
       "sie_Sie": "wagten"
-    },
-    "perfekt": {
-      "ich": "habe gewagt",
-      "du": "hast gewagt",
-      "er_sie_es": "hat gewagt",
-      "wir": "haben gewagt",
-      "ihr": "habt gewagt",
-      "sie_Sie": "haben gewagt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wage einen mutigen Schritt in die Selbstständigkeit.",
       "translation": {
         "ru": "Я решаюсь на смелый шаг к открытию своего дела.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen mutigen Schritt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du wagst einen riskanten Sprung ins kalte Wasser.",
       "translation": {
         "ru": "Ты отваживаешься на рискованный прыжок в холодную воду.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "einen riskanten Sprung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Niemand wagt ein kritisches Wort gegen den Chef.",
       "translation": {
         "ru": "Никто не осмеливается сказать критическое слово против шефа.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "ein kritisches Wort"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wagen einen Neuanfang in einer anderen Stadt.",
       "translation": {
         "ru": "Мы решаемся на новое начало в другом городе.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "einen Neuanfang"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wagt ein großes Abenteuer in den Bergen.",
       "translation": {
         "ru": "Вы решаетесь на большое приключение в горах.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "ein großes Abenteuer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie wagten damals die gefährliche Flucht über das Meer.",
       "translation": {
         "ru": "Они тогда решились на опасный побег через море.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die gefährliche Flucht"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Erfinder hat ein enormes finanzielles Risiko gewagt.",
       "translation": {
         "ru": "Изобретатель пошел на огромный финансовый риск.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "ein enormes finanzielles Risiko"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wage ruhig den ersten Schritt auf den Fremden zu!",
       "translation": {
         "ru": "Смело сделай первый шаг навстречу незнакомцу!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den ersten Schritt"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

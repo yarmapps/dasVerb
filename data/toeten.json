@@ -48,7 +48,8 @@
       "er_sie_es": "tötet",
       "wir": "töten",
       "ihr": "tötet",
-      "sie_Sie": "töten"
+      "sie_Sie": "töten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "tötete",
@@ -57,24 +58,18 @@
       "wir": "töteten",
       "ihr": "tötetet",
       "sie_Sie": "töteten"
-    },
-    "perfekt": {
-      "ich": "habe getötet",
-      "du": "hast getötet",
-      "er_sie_es": "hat getötet",
-      "wir": "haben getötet",
-      "ihr": "habt getötet",
-      "sie_Sie": "haben getötet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich töte keine nützlichen Insekten im Garten.",
       "translation": {
         "ru": "Я не убиваю полезных насекомых в саду.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "keine nützlichen Insekten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du tötest die Zeit mit sinnlosen Handyspielen.",
       "translation": {
         "ru": "Ты убиваешь время бессмысленными играми на телефоне.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die Zeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das starke Gift tötet alle Bakterien im Wasser.",
       "translation": {
         "ru": "Сильный яд убивает все бактерии в воде.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "alle Bakterien"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir töten Schädlinge auf biologische Weise.",
       "translation": {
         "ru": "Мы уничтожаем вредителей биологическим способом.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "Schädlinge"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr tötet die Langeweile mit einem spannenden Buch.",
       "translation": {
         "ru": "Вы убиваете скуку увлекательной книгой.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Langeweile"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie töteten damals Tiere nur zur Nahrungsaufnahme.",
       "translation": {
         "ru": "Они тогда убивали животных только ради пропитания.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "Tiere"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die extreme Hitze hat viele empfindliche Pflanzen getötet.",
       "translation": {
         "ru": "Экстремальная жара погубила много чувствительных растений.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "viele empfindliche Pflanzen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Töte die Spinne nicht, setze sie lieber nach draußen!",
       "translation": {
         "ru": "Не убивай паука, лучше высади его на улицу!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Spinne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

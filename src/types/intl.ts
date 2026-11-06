@@ -590,6 +590,14 @@ export interface Translation {
     dayRemaining: string;
     unlocked: string;
   };
+  debugAccessModal?: {
+    title: string;
+    message: string;
+    placeholder: string;
+    confirm: string;
+    cancel: string;
+    invalidCode: string;
+  };
 }
 
 export interface LanguageOption {

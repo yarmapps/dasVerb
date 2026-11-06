@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "fällt an",
-    "preterite_third_singular": "fiel an",
-    "past_participle": "angefallen"
+    "infinitive": "anfallen",
+    "present_3sg": "fällt an",
+    "praeteritum_3sg": "fiel an",
+    "partizip_2": "angefallen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "fällt an",
       "wir": "fallen an",
       "ihr": "fallt an",
-      "sie_Sie": "fallen an"
+      "sie_Sie": "fallen an",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "fiel an",
       "du": "fielst an",
       "er_sie_es": "fiel an",
       "wir": "fielen an",
       "ihr": "fielt an",
       "sie_Sie": "fielen an"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "angefallen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Bei dieser Arbeit fallen viele verschiedene Aufgaben an.",
       "translation": {
         "ru": "При этой работе возникает много разных задач.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "fallen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Welche Gebühren fallen bei der Überweisung an?",
       "translation": {
         "ru": "Какие комиссии возникают при переводе?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "fallen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein hoher Stromverbrauch fällt im Winter an.",
       "translation": {
         "ru": "Зимой накапливается высокое потребление электроэнергии.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "fällt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bezahlen alle Kosten, die zusätzlich anfallen.",
       "translation": {
         "ru": "Мы оплачиваем все расходы, которые возникают дополнительно.",
@@ -194,10 +196,11 @@
       },
       "bracket_parts": [
         "anfallen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bei eurem Umzug fallen sicher viele Renovierungsarbeiten an.",
       "translation": {
         "ru": "При вашем переезде наверняка возникнет много ремонтных работ.",
@@ -226,10 +229,11 @@
       "bracket_parts": [
         "fallen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Im vergangenen Monat fielen hohe Reparaturkosten an.",
       "translation": {
         "ru": "В прошлом месяце возникли высокие расходы на ремонт.",
@@ -258,10 +262,11 @@
       "bracket_parts": [
         "fielen",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Bei dem großen Bauprojekt sind unerwartete Mehrkosten angefallen.",
       "translation": {
         "ru": "В ходе крупного строительного проекта возникли непредвиденные дополнительные расходы.",
@@ -290,10 +295,11 @@
       "bracket_parts": [
         "sind",
         "angefallen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erledige die Arbeiten sofort, wenn sie anfallen!",
       "translation": {
         "ru": "Выполняй работы сразу же, как только они возникают!",
@@ -321,8 +327,7 @@
       },
       "bracket_parts": [
         "anfallen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

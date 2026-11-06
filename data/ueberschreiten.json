@@ -48,7 +48,8 @@
       "er_sie_es": "überschreitet",
       "wir": "überschreiten",
       "ihr": "überschreitet",
-      "sie_Sie": "überschreiten"
+      "sie_Sie": "überschreiten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "überschritt",
@@ -57,24 +58,18 @@
       "wir": "überschritten",
       "ihr": "überschrittet",
       "sie_Sie": "überschritten"
-    },
-    "perfekt": {
-      "ich": "habe überschritten",
-      "du": "hast überschritten",
-      "er_sie_es": "hat überschritten",
-      "wir": "haben überschritten",
-      "ihr": "habt überschritten",
-      "sie_Sie": "haben überschritten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich überschreite die Höchstgeschwindigkeit beim Fahren nie.",
       "translation": {
         "ru": "Я никогда не превышаю максимальную скорость при вождении.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "überschreite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Überschreitest du die Grenze nach Österreich ohne Pass?",
       "translation": {
         "ru": "Ты пересекаешь границу с Австрией без паспорта?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Überschreitest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma überschreitet ihr monatliches Budget deutlich.",
       "translation": {
         "ru": "Фирма заметно превышает свой месячный бюджет.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "überschreitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir überschreiten die Schwelle in ein neues Zeitalter.",
       "translation": {
         "ru": "Мы переступаем порог новой эпохи.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "überschreiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr überschreitet eure Kompetenzen bei dieser Entscheidung.",
       "translation": {
         "ru": "Вы превышаете свои полномочия при этом решении.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "überschreitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wanderer überschritten damals den schmalen Gebirgspass.",
       "translation": {
         "ru": "Путники тогда перешли узкий горный перевал.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "überschritten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Gesamtkosten haben das Limit bei weitem überschritten.",
       "translation": {
         "ru": "Общие расходы далеко превысили лимит.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "überschritten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Überschreite bitte nicht die vorgegebene Zeit!",
       "translation": {
         "ru": "Не превышай, пожалуйста, отведенное время!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Überschreite"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

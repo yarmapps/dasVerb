@@ -48,7 +48,8 @@
       "er_sie_es": "nimmt mit",
       "wir": "nehmen mit",
       "ihr": "nehmt mit",
-      "sie_Sie": "nehmen mit"
+      "sie_Sie": "nehmen mit",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "nahm mit",
@@ -57,24 +58,18 @@
       "wir": "nahmen mit",
       "ihr": "nahmt mit",
       "sie_Sie": "nahmen mit"
-    },
-    "perfekt": {
-      "ich": "habe mitgenommen",
-      "du": "hast mitgenommen",
-      "er_sie_es": "hat mitgenommen",
-      "wir": "haben mitgenommen",
-      "ihr": "habt mitgenommen",
-      "sie_Sie": "haben mitgenommen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich nehme einen Regenschirm zur Sicherheit mit.",
       "translation": {
         "ru": "Я беру зонт для подстраховки с собой.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "einen Regenschirm"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du nimmst deine warme Jacke auf den Ausflug mit.",
       "translation": {
         "ru": "Ты берешь свою теплую куртку на прогулку.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "deine warme Jacke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er nimmt seinen kleinen Hund überallhin mit.",
       "translation": {
         "ru": "Он берет свою маленькую собаку повсюду с собой.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "seinen kleinen Hund"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir nehmen genügend Proviant für die Wanderung mit.",
       "translation": {
         "ru": "Мы берем с собой достаточно провизии в поход.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "genügend Proviant"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr nehmt eure Freunde zur Party mit.",
       "translation": {
         "ru": "Вы берете своих друзей с собой на вечеринку.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "eure Freunde"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie nahmen damals nur das Nötigste auf die Reise mit.",
       "translation": {
         "ru": "Они взяли тогда в путешествие только самое необходимое.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "das Nötigste"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Kollege hat mich gestern im Auto mitgenommen.",
       "translation": {
         "ru": "Коллега вчера подвез меня на машине.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "mich"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Nimm deinen Reisepass unbedingt mit!",
       "translation": {
         "ru": "Обязательно возьми свой загранпаспорт с собой!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deinen Reisepass"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

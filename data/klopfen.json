@@ -48,7 +48,8 @@
       "er_sie_es": "klopft",
       "wir": "klopfen",
       "ihr": "klopft",
-      "sie_Sie": "klopfen"
+      "sie_Sie": "klopfen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "klopfte",
@@ -57,14 +58,6 @@
       "wir": "klopften",
       "ihr": "klopftet",
       "sie_Sie": "klopften"
-    },
-    "perfekt": {
-      "ich": "habe geklopft",
-      "du": "hast geklopft",
-      "er_sie_es": "hat geklopft",
-      "wir": "haben geklopft",
-      "ihr": "habt geklopft",
-      "sie_Sie": "haben geklopft"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich klopfe dreimal leise an die Tür.",
       "translation": {
         "ru": "Я тихо трижды стучу в дверь.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "klopfe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Klopfst du vor dem Eintreten immer an?",
       "translation": {
         "ru": "Ты всегда стучишь перед входом?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Klopfst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Mein Herz klopft vor Aufregung sehr schnell.",
       "translation": {
         "ru": "Мое сердце бьется от волнения очень быстро.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "klopft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir klopfen an das Fenster, um Aufmerksamkeit zu bekommen.",
       "translation": {
         "ru": "Мы стучим в окно, чтобы привлечь внимание.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "klopfen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr klopft den Staub aus dem alten Teppich.",
       "translation": {
         "ru": "Вы выбиваете пыль из старого ковра.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "klopft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Jemand klopfte damals mitten in der Nacht ans Tor.",
       "translation": {
         "ru": "Кто-то тогда постучал посреди ночи в ворота.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "klopfte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Briefträger hat schon zweimal an der Haustür geklopft.",
       "translation": {
         "ru": "Почтальон уже дважды постучал во входную дверь.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geklopft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Klopf bitte an, bevor du ins Zimmer gehst!",
       "translation": {
         "ru": "Постучи, пожалуйста, прежде чем заходить в комнату!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Klopf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

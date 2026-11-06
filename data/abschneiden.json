@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schneidet ab",
-    "preterite_third_singular": "schnitt ab",
-    "past_participle": "abgeschnitten"
+    "infinitive": "abschneiden",
+    "present_3sg": "schneidet ab",
+    "praeteritum_3sg": "schnitt ab",
+    "partizip_2": "abgeschnitten"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "schneidet ab",
       "wir": "schneiden ab",
       "ihr": "schneidet ab",
-      "sie_Sie": "schneiden ab"
+      "sie_Sie": "schneiden ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schnitt ab",
       "du": "schnittest ab",
       "er_sie_es": "schnitt ab",
       "wir": "schnitten ab",
       "ihr": "schnittet ab",
       "sie_Sie": "schnitten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgeschnitten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schneide ein dickes Stück frisches Brot ab.",
       "translation": {
         "ru": "Я отрезаю толстый кусок свежего хлеба.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "schneide",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schneidest du die verwelkten Blüten im Garten ab?",
       "translation": {
         "ru": "Ты срезаешь увядшие цветы в саду?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Schneidest",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schüler schneidet bei der Mathematikprüfung hervorragend ab.",
       "translation": {
         "ru": "Ученик превосходно справляется с экзаменом по математике.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "schneidet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schneiden das überstehende Klebeband sauber ab.",
       "translation": {
         "ru": "Мы аккуратно отрезаем выступающую клейкую ленту.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "schneiden",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schneidet ihr beim heutigen Sportwettkampf gut ab?",
       "translation": {
         "ru": "Вы хорошо покажете себя на сегодняшних спортивных соревнованиях?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Schneidet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Gärtner schnitt die trockenen Äste der Hecke ab.",
       "translation": {
         "ru": "Садовник срезал сухие ветви живой изгороди.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "schnitt",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Team hat im internationalen Vergleich sehr gut abgeschnitten.",
       "translation": {
         "ru": "Команда показала очень хорошие результаты в международном сравнении.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgeschnitten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schneide die Enden der Schnur vorsichtig ab!",
       "translation": {
         "ru": "Отрежь концы веревки осторожно!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Schneide",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

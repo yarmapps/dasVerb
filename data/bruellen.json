@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "brüllt",
-    "preterite_third_singular": "brüllte",
-    "past_participle": "gebrüllt"
+    "infinitive": "brüllen",
+    "present_3sg": "brüllt",
+    "praeteritum_3sg": "brüllte",
+    "partizip_2": "gebrüllt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "brüllt",
       "wir": "brüllen",
       "ihr": "brüllt",
-      "sie_Sie": "brüllen"
+      "sie_Sie": "brüllen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brüllte",
       "du": "brülltest",
       "er_sie_es": "brüllte",
       "wir": "brüllten",
       "ihr": "brülltet",
       "sie_Sie": "brüllten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gebrüllt"
     }
   },
   "rektion": {
-    "requires_object": false
+    "requires_object": false,
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich brülle niemals meine Mitarbeiter an, wenn Probleme auftreten.",
       "translation": {
         "ru": "Я никогда не кричу на своих сотрудников при возникновении проблем.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "brülle"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Brüllst du im Stadion bei jedem Tor deiner Mannschaft lautstark mit?",
       "translation": {
         "ru": "Ты громко кричишь на стадионе при каждом голе своей команды?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Brüllst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der hungrige Löwe brüllt laut in der weiten Savanne.",
       "translation": {
         "ru": "Голодный лев громко рычит в широкой саванне.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "brüllt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir brüllen vor Lachen über den lustigen Witz des Kollegen.",
       "translation": {
         "ru": "Мы ревем от смеха над смешным анекдотом коллеги.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "brüllen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Brüllt ihr auch, wenn ihr euch beim Spiel furchtbar ärgert?",
       "translation": {
         "ru": "Вы тоже кричите, когда ужасно злитесь во время игры?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Brüllt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der wütende Autofahrer brüllte den anderen Fahrer aus dem Fenster an.",
       "translation": {
         "ru": "Разъяренный водитель наорал на другого водителя из окна.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "brüllte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Publikum hat nach der Aufführung begeistert vor Freude gebrüllt.",
       "translation": {
         "ru": "Публика после спектакля восторженно кричала от радости.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gebrüllt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brüll mich bitte nicht so grundlos und unhöflich an!",
       "translation": {
         "ru": "Не кричи на меня, пожалуйста, так беспричинно и невежливо!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Brüll"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

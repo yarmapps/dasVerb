@@ -48,7 +48,8 @@
       "er_sie_es": "versorgt",
       "wir": "versorgen",
       "ihr": "versorgt",
-      "sie_Sie": "versorgen"
+      "sie_Sie": "versorgen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "versorgte",
@@ -57,14 +58,6 @@
       "wir": "versorgten",
       "ihr": "versorgtet",
       "sie_Sie": "versorgten"
-    },
-    "perfekt": {
-      "ich": "habe versorgt",
-      "du": "hast versorgt",
-      "er_sie_es": "hat versorgt",
-      "wir": "haben versorgt",
-      "ihr": "habt versorgt",
-      "sie_Sie": "haben versorgt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich versorge die hungrigen Haustiere jeden Morgen pünktlich.",
       "translation": {
         "ru": "Каждое утро я пунктуально кормлю голодных домашних животных.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die hungrigen Haustiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du versorgst deine kranke Nachbarin mit frischen Lebensmitteln.",
       "translation": {
         "ru": "Ты снабжаешь больную соседку свежими продуктами.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine kranke Nachbarin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadtwerke versorgen die gesamte Region zuverlässig mit Strom.",
       "translation": {
         "ru": "Коммунальные службы надежно обеспечивают весь регион электричеством.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die gesamte Region"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir versorgen die Bedürftigen mit warmer Kleidung.",
       "translation": {
         "ru": "Мы обеспечиваем нуждающихся теплой одеждой.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Bedürftigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr versorgt die Gäste auf dem Fest mit Getränken.",
       "translation": {
         "ru": "Вы обеспечиваете гостей на празднике напитками.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie versorgten damals die Verletzten im Feldlazarett.",
       "translation": {
         "ru": "Они тогда оказывали помощь раненым в полевом госпитале.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die Verletzten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Sanitäter hat die offene Wunde fachmännisch versorgt.",
       "translation": {
         "ru": "Санитар профессионально обработал открытую рану.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die offene Wunde"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Versorge die Blumen im Garten ausreichend mit Wasser!",
       "translation": {
         "ru": "Обеспечь цветы в саду достаточным количеством воды!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die Blumen im Garten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

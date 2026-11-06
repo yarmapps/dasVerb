@@ -48,7 +48,8 @@
       "er_sie_es": "fordert auf",
       "wir": "fordern auf",
       "ihr": "fordert auf",
-      "sie_Sie": "fordern auf"
+      "sie_Sie": "fordern auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "forderte auf",
@@ -57,24 +58,18 @@
       "wir": "forderten auf",
       "ihr": "fordertet auf",
       "sie_Sie": "forderten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgefordert",
-      "du": "hast aufgefordert",
-      "er_sie_es": "hat aufgefordert",
-      "wir": "haben aufgefordert",
-      "ihr": "habt aufgefordert",
-      "sie_Sie": "haben aufgefordert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fordere dich zur Mithilfe bei diesem Projekt auf.",
       "translation": {
         "ru": "Я призываю тебя помочь в этом проекте.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "dich"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du forderst die Gäste zum Tanzen auf dem Fest auf.",
       "translation": {
         "ru": "Ты приглашаешь гостей потанцевать на празднике.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die Gäste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lehrerin fordert die Schüler zur Ruhe im Klassenraum auf.",
       "translation": {
         "ru": "Учительница призывает учеников к тишине в классе.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "die Schüler"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fordern die Regierung zu schnellen Maßnahmen auf.",
       "translation": {
         "ru": "Мы призываем правительство к быстрым мерам.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die Regierung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fordert alle Teilnehmer zum pünktlichen Erscheinen auf.",
       "translation": {
         "ru": "Вы призываете всех участников явиться вовремя.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "alle Teilnehmer"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie forderten damals die Bürger zur Abstimmung auf.",
       "translation": {
         "ru": "Они тогда призвали граждан к голосованию.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die Bürger"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei hat den Fahrer zum Aussteigen aufgefordert.",
       "translation": {
         "ru": "Полиция потребовала от водителя выйти из машины.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "den Fahrer"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fordere ihn freundlich zur Rückgabe des Buches auf!",
       "translation": {
         "ru": "Вежливо попроси его вернуть книгу!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "ihn"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

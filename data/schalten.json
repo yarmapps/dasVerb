@@ -48,7 +48,8 @@
       "er_sie_es": "schaltet",
       "wir": "schalten",
       "ihr": "schaltet",
-      "sie_Sie": "schalten"
+      "sie_Sie": "schalten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "schaltete",
@@ -57,24 +58,18 @@
       "wir": "schalteten",
       "ihr": "schaltetet",
       "sie_Sie": "schalteten"
-    },
-    "perfekt": {
-      "ich": "habe geschaltet",
-      "du": "hast geschaltet",
-      "er_sie_es": "hat geschaltet",
-      "wir": "haben geschaltet",
-      "ihr": "habt geschaltet",
-      "sie_Sie": "haben geschaltet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schalte beim Autofahren in den dritten Gang.",
       "translation": {
         "ru": "Я переключаюсь при вождении на третью передачу.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "schalte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schaltest du den Fernseher auf einen anderen Kanal?",
       "translation": {
         "ru": "Ты переключишь телевизор на другой канал?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Schaltest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Ampel schaltet langsam auf Grün.",
       "translation": {
         "ru": "Светофор медленно переключается на зеленый.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "schaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schalten eine große Anzeige in der Zeitung.",
       "translation": {
         "ru": "Мы размещаем большое объявление в газете.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "schalten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr schaltet die Scheinwerfer am Auto an.",
       "translation": {
         "ru": "Вы включаете фары на машине.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "schaltet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Fahrer schaltete damals schnell in den Rückwärtsgang.",
       "translation": {
         "ru": "Водитель тогда быстро переключился на заднюю передачу.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "schaltete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Firma hat online viel Werbung geschaltet.",
       "translation": {
         "ru": "Фирма разместила много рекламы в интернете.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geschaltet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schalte bitte rechtzeitig in den nächsten Gang!",
       "translation": {
         "ru": "Переключись, пожалуйста, вовремя на следующую передачу!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Schalte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

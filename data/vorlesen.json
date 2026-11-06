@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "liest vor",
-    "preterite_third_singular": "las vor",
-    "past_participle": "vorgelesen"
+    "infinitive": "vorlesen",
+    "present_3sg": "liest vor",
+    "praeteritum_3sg": "las vor",
+    "partizip_2": "vorgelesen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "liest vor",
       "wir": "lesen vor",
       "ihr": "lest vor",
-      "sie_Sie": "lesen vor"
+      "sie_Sie": "lesen vor",
+      "root_vowel_change": "e -> ie"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "las vor",
       "du": "lasest vor",
       "er_sie_es": "las vor",
       "wir": "lasen vor",
       "ihr": "last vor",
       "sie_Sie": "lasen vor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vorgelesen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lese meinen Kindern jeden Abend eine schöne Gute-Nacht-Geschichte vor.",
       "translation": {
         "ru": "Я каждый вечер читаю детям красивую сказку на ночь.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "lese",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Liest du der Klasse das neue Gedicht mit lauter Stimme vor?",
       "translation": {
         "ru": "Ты читаешь классу новое стихотворение громким голосом?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Liest",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lehrerin liest den Schülern ein spannendes Kapitel aus dem Buch vor.",
       "translation": {
         "ru": "Учительница читает ученикам захватывающую главу из книги.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "liest",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lesen im Deutschunterricht abwechselnd verschiedene Texte vor.",
       "translation": {
         "ru": "На уроке немецкого мы по очереди читаем вслух разные тексты.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "lesen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lest ihr euren Großeltern die interessanten Zeitungsartikel vor?",
       "translation": {
         "ru": "Читаете ли вы бабушке и дедушке интересные газетные статьи?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Lest",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Autor las dem begeisterten Publikum aus seinem neuen Werk vor.",
       "translation": {
         "ru": "Автор читал восторженной публике отрывки из своего нового произведения.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "las",
         "vor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat ihrem kleinen Bruder das ganze Märchenbuch vorgelesen.",
       "translation": {
         "ru": "Она прочитала младшему брату всю книгу сказок.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgelesen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lies den Brief bitte laut und deutlich vor!",
       "translation": {
         "ru": "Прочитай, пожалуйста, письмо громко и отчетливо!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Lies",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

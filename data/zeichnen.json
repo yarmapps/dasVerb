@@ -48,7 +48,8 @@
       "er_sie_es": "zeichnet",
       "wir": "zeichnen",
       "ihr": "zeichnet",
-      "sie_Sie": "zeichnen"
+      "sie_Sie": "zeichnen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "zeichnete",
@@ -57,24 +58,18 @@
       "wir": "zeichneten",
       "ihr": "zeichnetet",
       "sie_Sie": "zeichneten"
-    },
-    "perfekt": {
-      "ich": "habe gezeichnet",
-      "du": "hast gezeichnet",
-      "er_sie_es": "hat gezeichnet",
-      "wir": "haben gezeichnet",
-      "ihr": "habt gezeichnet",
-      "sie_Sie": "haben gezeichnet"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich zeichne gern Porträts von interessanten Menschen.",
       "translation": {
         "ru": "Я охотно рисую портреты интересных людей.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "Porträts von interessanten Menschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du zeichnest einen maßstabsgetreuen Plan für das Gebäude.",
       "translation": {
         "ru": "Ты чертишь точный масштабный план здания.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "einen maßstabsgetreuen Plan"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Künstlerin zeichnet beeindruckende Landschaften mit Kreide.",
       "translation": {
         "ru": "Художница рисует впечатляющие пейзажи мелками.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "beeindruckende Landschaften"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir zeichnen eine genaue Skizze des neuen Hauses.",
       "translation": {
         "ru": "Мы чертим точный эскиз нового дома.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "eine genaue Skizze"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr zeichnet lustige Karikaturen für die Schülerzeitung.",
       "translation": {
         "ru": "Вы рисуете забавные карикатуры для школьной газеты.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "lustige Karikaturen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie zeichneten damals eine genaue Landkarte der Insel.",
       "translation": {
         "ru": "Они тогда начертили точную карту острова.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "eine genaue Landkarte der Insel"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Sohn hat gestern ein schönes Tierbild gezeichnet.",
       "translation": {
         "ru": "Мой сын вчера нарисовал красивый рисунок животного.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "ein schönes Tierbild"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Zeichne bitte einen sauberen Kreis auf dieses Blatt!",
       "translation": {
         "ru": "Нарисуй пожалуйста ровный круг на этом листе!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "einen sauberen Kreis"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

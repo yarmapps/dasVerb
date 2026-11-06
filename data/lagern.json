@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lagert",
-    "preterite_third_singular": "lagerte",
-    "past_participle": "gelagert"
+    "infinitive": "lagern",
+    "present_3sg": "lagert",
+    "praeteritum_3sg": "lagerte",
+    "partizip_2": "gelagert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "lagert",
       "wir": "lagern",
       "ihr": "lagert",
-      "sie_Sie": "lagern"
+      "sie_Sie": "lagern",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "lagerte",
       "du": "lagertest",
       "er_sie_es": "lagerte",
       "wir": "lagerten",
       "ihr": "lagertet",
       "sie_Sie": "lagerten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gelagert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lagere alte Möbel und Kisten trocken auf dem Dachboden.",
       "translation": {
         "ru": "Я храню старую мебель и коробки в сухом месте на чердаке.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "lagere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lagerst du frische Äpfel im kühlen und dunklen Keller?",
       "translation": {
         "ru": "Ты хранишь свежие яблоки в прохладном и темном погребе?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Lagerst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Wein lagert mehrere Jahre in großen Eichenfässern.",
       "translation": {
         "ru": "Вино хранится (выдерживается) несколько лет в больших дубовых бочках.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "lagert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lagern die Rohstoffe sicher in modernen Lagerhallen.",
       "translation": {
         "ru": "Мы надежно складируем сырье в современных складских помещениях.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "lagern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lagert ihr eure Fahrräder im Winter in der Garage?",
       "translation": {
         "ru": "Храните ли вы велосипеды зимой в гараже?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Lagert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Pfadfinder lagerten drei Tage lang am Ufer des Flusses.",
       "translation": {
         "ru": "Скауты стояли лагерем три дня на берегу реки.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "lagerten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Betrieb hat gefährliche Stoffe vorschriftsmäßig gelagert.",
       "translation": {
         "ru": "Предприятие складировало опасные вещества по всем правилам.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gelagert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lagere leicht verderbliche Lebensmittel immer im Kühlschrank!",
       "translation": {
         "ru": "Всегда храни скоропортящиеся продукты в холодильнике!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Lagere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

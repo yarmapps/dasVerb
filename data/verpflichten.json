@@ -48,7 +48,8 @@
       "er_sie_es": "verpflichtet",
       "wir": "verpflichten",
       "ihr": "verpflichtet",
-      "sie_Sie": "verpflichten"
+      "sie_Sie": "verpflichten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verpflichtete",
@@ -57,24 +58,18 @@
       "wir": "verpflichteten",
       "ihr": "verpflichtetet",
       "sie_Sie": "verpflichteten"
-    },
-    "perfekt": {
-      "ich": "habe verpflichtet",
-      "du": "hast verpflichtet",
-      "er_sie_es": "hat verpflichtet",
-      "wir": "haben verpflichtet",
-      "ihr": "habt verpflichtet",
-      "sie_Sie": "haben verpflichtet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "zu",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verpflichte den Zeugen zur Wahrheit.",
       "translation": {
         "ru": "Я обязываю свидетеля говорить правду.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verpflichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du verpflichtest deine Mitarbeiter zur Geheimhaltung.",
       "translation": {
         "ru": "Ты обязываешь своих сотрудников к секретности.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "verpflichtest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gesetz verpflichtet alle Bürger zur Mithilfe.",
       "translation": {
         "ru": "Закон обязывает всех граждан оказывать содействие.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verpflichtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verpflichten den neuen Stürmer für drei Jahre.",
       "translation": {
         "ru": "Мы подписываем нового нападающего на три года.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verpflichten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verpflichtet niemanden gegen seinen Willen.",
       "translation": {
         "ru": "Вы никого не обязываете против его воли.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verpflichtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Vertrag verpflichtete die Firma zu regelmäßigen Zahlungen.",
       "translation": {
         "ru": "Договор обязывал фирму к регулярным платежам.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verpflichtete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Verein hat einen erfahrenen Trainer verpflichtet.",
       "translation": {
         "ru": "Клуб нанял опытного тренера.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verpflichtet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verpflichte alle Beteiligten zur Pünktlichkeit!",
       "translation": {
         "ru": "Обяжи всех участников соблюдать пунктуальность!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verpflichte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

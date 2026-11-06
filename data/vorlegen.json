@@ -48,7 +48,8 @@
       "er_sie_es": "legt vor",
       "wir": "legen vor",
       "ihr": "legt vor",
-      "sie_Sie": "legen vor"
+      "sie_Sie": "legen vor",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "legte vor",
@@ -57,24 +58,18 @@
       "wir": "legten vor",
       "ihr": "legtet vor",
       "sie_Sie": "legten vor"
-    },
-    "perfekt": {
-      "ich": "habe vorgelegt",
-      "du": "hast vorgelegt",
-      "er_sie_es": "hat vorgelegt",
-      "wir": "haben vorgelegt",
-      "ihr": "habt vorgelegt",
-      "sie_Sie": "haben vorgelegt"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege der Behörde alle erforderlichen Nachweise vor.",
       "translation": {
         "ru": "Я предъявляю ведомству все необходимые подтверждения.",
@@ -109,10 +104,11 @@
       ],
       "akkusativ_parts": [
         "alle erforderlichen Nachweise"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du legst dem Beamten deinen gültigen Reisepass vor.",
       "translation": {
         "ru": "Ты предъявляешь чиновнику свой действующий загранпаспорт.",
@@ -147,10 +143,11 @@
       ],
       "akkusativ_parts": [
         "deinen gültigen Reisepass"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Architekt legt dem Bauherrn den neuen Entwurf vor.",
       "translation": {
         "ru": "Архитектор представляет заказчику новый проект.",
@@ -185,10 +182,11 @@
       ],
       "akkusativ_parts": [
         "den neuen Entwurf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen der Kommission einen detaillierten Bericht vor.",
       "translation": {
         "ru": "Мы представляем комиссии подробный отчет.",
@@ -223,10 +221,11 @@
       ],
       "akkusativ_parts": [
         "einen detaillierten Bericht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr legt dem Chef die aktuellen Verkaufszahlen vor.",
       "translation": {
         "ru": "Вы представляете шефу актуальные показатели продаж.",
@@ -261,10 +260,11 @@
       ],
       "akkusativ_parts": [
         "die aktuellen Verkaufszahlen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie legten damals dem Gericht entscheidende Beweise vor.",
       "translation": {
         "ru": "Они представили тогда суду решающие доказательства.",
@@ -299,10 +299,11 @@
       ],
       "akkusativ_parts": [
         "entscheidende Beweise"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ministerin hat der Presse ihren Reformplan vorgelegt.",
       "translation": {
         "ru": "Министр представила прессе свой план реформ.",
@@ -337,10 +338,11 @@
       ],
       "akkusativ_parts": [
         "ihren Reformplan"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lege bitte deine Ausweispapiere an der Kontrolle vor!",
       "translation": {
         "ru": "Предъяви пожалуйста свои документы на контроле!",
@@ -372,8 +374,7 @@
       ],
       "akkusativ_parts": [
         "deine Ausweispapiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

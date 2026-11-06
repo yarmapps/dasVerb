@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "hervor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht hervor",
-    "preterite_third_singular": "ging hervor",
-    "past_participle": "hervorgegangen"
+    "infinitive": "hervorgehen",
+    "present_3sg": "geht hervor",
+    "praeteritum_3sg": "ging hervor",
+    "partizip_2": "hervorgegangen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "geht hervor",
       "wir": "gehen hervor",
       "ihr": "geht hervor",
-      "sie_Sie": "gehen hervor"
+      "sie_Sie": "gehen hervor",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging hervor",
       "du": "gingst hervor",
       "er_sie_es": "ging hervor",
       "wir": "gingen hervor",
       "ihr": "gingt hervor",
       "sie_Sie": "gingen hervor"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "hervorgegangen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "aus",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe aus dieser harten Prüfung gestärkt hervor.",
       "translation": {
         "ru": "Я выхожу из этого тяжелого испытания окрепшим.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "hervor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du als Sieger aus der heutigen Debatte hervor?",
       "translation": {
         "ru": "Выйдешь ли ты победителем из сегодняшних дебатов?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "hervor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Aus dem Bericht geht die genaue Ursache des Unfalls klar hervor.",
       "translation": {
         "ru": "Из отчета четко следует точная причина аварии.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "hervor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen voller Zuversicht aus den Koalitionsverhandlungen hervor.",
       "translation": {
         "ru": "Мы выходим из коалиционных переговоров с уверенностью.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "hervor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht ihr aus dem heutigen Wettbewerb als Gewinner hervor?",
       "translation": {
         "ru": "Выйдете ли вы победителями из сегодняшнего конкурса?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Geht",
         "hervor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Aus den alten Dokumenten ging die wahre Eigentümerschaft hervor.",
       "translation": {
         "ru": "Из старых документов следовало истинное право собственности.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "hervor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Partei ist als stärkste Kraft aus den Wahlen hervorgegangen.",
       "translation": {
         "ru": "Партия вышла самой сильной силой по итогам выборов.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "hervorgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh stets aufrecht und selbstbewusst aus jeder Niederlage hervor!",
       "translation": {
         "ru": "Всегда выходи с высоко поднятой головой и уверенностью из любого поражения!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "hervor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

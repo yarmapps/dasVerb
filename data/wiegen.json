@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "wiegt",
-    "preterite_third_singular": "wog",
-    "past_participle": "gewogen"
+    "infinitive": "wiegen",
+    "present_3sg": "wiegt",
+    "praeteritum_3sg": "wog",
+    "partizip_2": "gewogen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "wiegt",
       "wir": "wiegen",
       "ihr": "wiegt",
-      "sie_Sie": "wiegen"
+      "sie_Sie": "wiegen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wog",
       "du": "wogst",
       "er_sie_es": "wog",
       "wir": "wogen",
       "ihr": "wogt",
       "sie_Sie": "wogen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gewogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wiege das reife Obst auf der Küchenwaage.",
       "translation": {
         "ru": "Я взвешиваю спелые фрукты на кухонных весах.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "wiege"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wie viel wiegst du nach dem intensiven Training?",
       "translation": {
         "ru": "Сколько ты весишь после интенсивной тренировки?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "wiegst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das schwere Paket wiegt genau zehn Kilogramm.",
       "translation": {
         "ru": "Тяжелая посылка весит ровно десять килограммов.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "wiegt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wiegen alle Zutaten für den Kuchen exakt ab.",
       "translation": {
         "ru": "Мы точно взвешиваем все ингредиенты для пирога.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "wiegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Wiegt ihr das Gepäck vor dem Abflug am Flughafen?",
       "translation": {
         "ru": "Вы взвешиваете багаж перед вылетом в аэропорту?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Wiegt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der alte Koffer wog deutlich mehr als erlaubt.",
       "translation": {
         "ru": "Старый чемодан весил значительно больше дозволенного.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "wog"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Verkäuferin hat das frische Gemüse sorgfältig gewogen.",
       "translation": {
         "ru": "Продавщица тщательно взвесила свежие овощи.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gewogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wiege das Mehl bitte ganz genau!",
       "translation": {
         "ru": "Взвесь муку, пожалуйста, очень точно!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Wiege"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

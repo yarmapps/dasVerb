@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": true
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": true,
+    "reflexive_case": "Akkusativ"
   },
   "principal_parts": {
-    "present_third_singular": "erholt sich",
-    "preterite_third_singular": "erholte sich",
-    "past_participle": "erholt"
+    "infinitive": "erholen",
+    "present_3sg": "erholt sich",
+    "praeteritum_3sg": "erholte sich",
+    "partizip_2": "erholt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "erholt sich",
       "wir": "erholen uns",
       "ihr": "erholt euch",
-      "sie_Sie": "erholen sich"
+      "sie_Sie": "erholen sich",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erholte mich",
       "du": "erholtest dich",
       "er_sie_es": "erholte sich",
       "wir": "erholten uns",
       "ihr": "erholtet euch",
       "sie_Sie": "erholten uns"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erholt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erhole mich im Urlaub am sonnigen Strand von dem Alltagsstress.",
       "translation": {
         "ru": "Я отдыхаю в отпуске на солнечном пляже от повседневного стресса.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "erhole"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erholst du dich gut nach der anstrengenden Operation?",
       "translation": {
         "ru": "Ты хорошо восстанавливаешься после тяжелой операции?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Erholst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Natur erholt sich nach dem langen kalten Winter schnell.",
       "translation": {
         "ru": "Природа быстро восстанавливается после долгой холодной зимы.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "erholt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erholen uns am Wochenende beim Wandern in den Bergen.",
       "translation": {
         "ru": "Мы отдыхаем на выходных во время походов в горах.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "erholen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erholt ihr euch bei einem ruhigen Spaziergang im Wald?",
       "translation": {
         "ru": "Вы отдыхаете во время спокойной прогулки по лесу?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Erholt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Kranke erholte sich langsam von der schweren Grippe.",
       "translation": {
         "ru": "Больной медленно поправлялся после тяжелого гриппа.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "erholte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben sich in den Ferien wunderbar erholt.",
       "translation": {
         "ru": "Они чудесно отдохнули на каникулах.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "erholt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erhole dich gut und schlaf dich richtig aus!",
       "translation": {
         "ru": "Отдохни хорошенько и выспись как следует!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Erhole"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

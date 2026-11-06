@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "durch",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht durch",
-    "preterite_third_singular": "ging durch",
-    "past_participle": "durchgegangen"
+    "infinitive": "durchgehen",
+    "present_3sg": "geht durch",
+    "praeteritum_3sg": "ging durch",
+    "partizip_2": "durchgegangen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "geht durch",
       "wir": "gehen durch",
       "ihr": "geht durch",
-      "sie_Sie": "gehen durch"
+      "sie_Sie": "gehen durch",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging durch",
       "du": "gingst durch",
       "er_sie_es": "ging durch",
       "wir": "gingen durch",
       "ihr": "gingt durch",
       "sie_Sie": "gingen durch"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "durchgegangen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe die Notizen vor der Klausur noch einmal gründlich durch.",
       "translation": {
         "ru": "Перед контрольной я еще раз тщательно прохожусь по конспектам.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "durch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du den Vertrag vor der Unterschrift Punkt für Punkt durch?",
       "translation": {
         "ru": "Ты проходишься по договору пункт за пунктом перед подписью?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "durch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Lehrerin lässt solche frechen Antworten im Unterricht nicht durchgehen.",
       "translation": {
         "ru": "Учительница не спускает таких дерзких ответов на уроке (не оставляет безнаказанными).",
@@ -156,10 +163,11 @@
       },
       "bracket_parts": [
         "durchgehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen die Tagesordnung für das morgige Meeting gemeinsam durch.",
       "translation": {
         "ru": "Мы вместе проходимся по повестке завтрашней встречи.",
@@ -188,10 +196,11 @@
       "bracket_parts": [
         "gehen",
         "durch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht ihr alle Prüfungsfragen vor dem Test noch einmal durch?",
       "translation": {
         "ru": "Проходитесь ли вы по всем экзаменационным вопросам перед тестом еще раз?",
@@ -220,10 +229,11 @@
       "bracket_parts": [
         "Geht",
         "durch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Inspektor ging die Sicherheitscheckliste sehr gewissenhaft durch.",
       "translation": {
         "ru": "Инспектор очень добросовестно прошелся по чек-листу безопасности.",
@@ -252,10 +262,11 @@
       "bracket_parts": [
         "ging",
         "durch"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir sind alle Details der Urlaubsreise ausführlich durchgegangen.",
       "translation": {
         "ru": "Мы подробно прошлись по всем деталям поездки в отпуск.",
@@ -284,10 +295,11 @@
       "bracket_parts": [
         "sind",
         "durchgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh die Rechnung vor dem Bezahlen bitte noch einmal genau durch!",
       "translation": {
         "ru": "Пройдись, пожалуйста, внимательно по счету еще раз перед оплатой!",
@@ -316,8 +328,7 @@
       "bracket_parts": [
         "Geh",
         "durch"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

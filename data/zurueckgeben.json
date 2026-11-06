@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zurück",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "gibt zurück",
-    "preterite_third_singular": "gab zurück",
-    "past_participle": "zurückgegeben"
+    "infinitive": "zurückgeben",
+    "present_3sg": "gibt zurück",
+    "praeteritum_3sg": "gab zurück",
+    "partizip_2": "zurückgegeben"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "gibt zurück",
       "wir": "geben zurück",
       "ihr": "gebt zurück",
-      "sie_Sie": "geben zurück"
+      "sie_Sie": "geben zurück",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "gab zurück",
       "du": "gabst zurück",
       "er_sie_es": "gab zurück",
       "wir": "gaben zurück",
       "ihr": "gabt zurück",
       "sie_Sie": "gaben zurück"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zurückgegeben"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe das geliehene Buch morgen pünktlich in der Bibliothek zurück.",
       "translation": {
         "ru": "Завтра я вовремя верну взятую книгу в библиотеку.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "gebe",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gibst du mir meinen Autoschlüssel nach der Fahrt gleich zurück?",
       "translation": {
         "ru": "Ты сразу вернешь мне ключ от машины после поездки?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Gibst",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kunde gibt das beschädigte Kleidungsstück im Geschäft zurück.",
       "translation": {
         "ru": "Покупатель возвращает поврежденный предмет одежды в магазин.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "gibt",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben den Mietwagen mit vollem Tank am Schalter zurück.",
       "translation": {
         "ru": "Мы сдаем арендованную машину с полным баком на стойке.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "geben",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Gebt ihr die geliehenen Werkzeuge heute Abend wieder zurück?",
       "translation": {
         "ru": "Вернете ли вы одолженные инструменты сегодня вечером обратно?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Gebt",
         "zurück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er gab dem Finder eine großzügige Belohnung für die Geldbörse zurück.",
       "translation": {
         "ru": "Он вернул нашедшему щедрое вознаграждение за кошелек.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "gab",
         "zurück"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe alle geliehenen Sachen ordnungsgemäß zurückgegeben.",
       "translation": {
         "ru": "Я вернул все одолженные вещи в надлежащем порядке.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "habe",
         "zurückgegeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib bitte das ausgeliehene Geld so bald wie möglich zurück!",
       "translation": {
         "ru": "Верни, пожалуйста, одолженные деньги как можно скорее!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Gib",
         "zurück"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

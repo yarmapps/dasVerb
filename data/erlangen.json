@@ -48,7 +48,8 @@
       "er_sie_es": "erlangt",
       "wir": "erlangen",
       "ihr": "erlangt",
-      "sie_Sie": "erlangen"
+      "sie_Sie": "erlangen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erlangte",
@@ -57,24 +58,18 @@
       "wir": "erlangten",
       "ihr": "erlangtet",
       "sie_Sie": "erlangten"
-    },
-    "perfekt": {
-      "ich": "habe erlangt",
-      "du": "hast erlangt",
-      "er_sie_es": "hat erlangt",
-      "wir": "haben erlangt",
-      "ihr": "habt erlangt",
-      "sie_Sie": "haben erlangt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erlange durch fleißiges Lernen neue Fachkenntnisse.",
       "translation": {
         "ru": "Я приобретаю новые профессиональные знания благодаря прилежной учебе.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erlange"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erlangst du die nötige Qualifikation für den Job?",
       "translation": {
         "ru": "Ты получаешь необходимую квалификацию для работы?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erlangst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Sportler erlangt weltweite Berühmtheit durch seinen Sieg.",
       "translation": {
         "ru": "Спортсмен обретает всемирную известность благодаря своей победе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erlangt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erlangen wichtige Einblicke in die Marktforschung.",
       "translation": {
         "ru": "Мы получаем важное представление об исследованиях рынка.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erlangen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erlangt das Vertrauen der neuen Kunden.",
       "translation": {
         "ru": "Вы завоевываете доверие новых клиентов.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erlangt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Land erlangte damals nach langem Kampf seine Unabhängigkeit.",
       "translation": {
         "ru": "Страна тогда после долгой борьбы обрела независимость.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erlangte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat großes Ansehen in der wissenschaftlichen Welt erlangt.",
       "translation": {
         "ru": "Она снискала высокий авторитет в научном мире.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erlangt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erlange Meisterschaft durch ständige Übung!",
       "translation": {
         "ru": "Достигай мастерства через постоянную практику!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erlange"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

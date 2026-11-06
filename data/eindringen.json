@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "dringt ein",
-    "preterite_third_singular": "drang ein",
-    "past_participle": "eingedrungen"
+    "infinitive": "eindringen",
+    "present_3sg": "dringt ein",
+    "praeteritum_3sg": "drang ein",
+    "partizip_2": "eingedrungen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "dringt ein",
       "wir": "dringen ein",
       "ihr": "dringt ein",
-      "sie_Sie": "dringen ein"
+      "sie_Sie": "dringen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "drang ein",
       "du": "drangst ein",
       "er_sie_es": "drang ein",
       "wir": "drangen ein",
       "ihr": "drangt ein",
       "sie_Sie": "drangen ein"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "eingedrungen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich dringe tief in die Geheimnisse der Wissenschaft ein.",
       "translation": {
         "ru": "Я глубоко проникаю в тайны науки.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "dringe",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Dringst du unbefugt in das fremde Grundstück ein?",
       "translation": {
         "ru": "Ты вторгаешься без разрешения на чужой участок?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Dringst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein gefährliches Computervirus dringt in das System ein.",
       "translation": {
         "ru": "Опасный компьютерный вирус проникает в систему.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "dringt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir dringen bei der Recherche weit in die Materie ein.",
       "translation": {
         "ru": "Мы глубоко вникаем в суть вопроса при исследовании.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "dringen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Dringt ihr in das alte verlassene Schloss ein?",
       "translation": {
         "ru": "Вы проникаете в старый заброшенный замок?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Dringt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Einbrecher drangen nachts lautlos in die Villa ein.",
       "translation": {
         "ru": "Грабители проникли на виллу ночью бесшумно.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "drangen",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wasser ist nach dem Starkregen in das Gebäude eingedrungen.",
       "translation": {
         "ru": "Вода проникла в здание после сильного ливня.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "eingedrungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Dringe niemals ohne Erlaubnis in fremde Bereiche ein!",
       "translation": {
         "ru": "Никогда не проникай на чужую территорию без разрешения!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Dringe",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

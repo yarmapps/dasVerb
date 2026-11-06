@@ -48,7 +48,8 @@
       "er_sie_es": "ahnt",
       "wir": "ahnen",
       "ihr": "ahnt",
-      "sie_Sie": "ahnen"
+      "sie_Sie": "ahnen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ahnte",
@@ -57,24 +58,18 @@
       "wir": "ahnten",
       "ihr": "ahntet",
       "sie_Sie": "ahnten"
-    },
-    "perfekt": {
-      "ich": "habe geahnt",
-      "du": "hast geahnt",
-      "er_sie_es": "hat geahnt",
-      "wir": "haben geahnt",
-      "ihr": "habt geahnt",
-      "sie_Sie": "haben geahnt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ahne schon, wer die Überraschung vorbereitet hat.",
       "translation": {
         "ru": "Я уже догадываюсь, кто подготовил сюрприз.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "ahne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Ahnst du die wahre Ursache für das Problem?",
       "translation": {
         "ru": "Ты догадываешься об истинной причине проблемы?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Ahnst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Niemand ahnt die böse Absicht des Betrügers.",
       "translation": {
         "ru": "Никто не подозревает о злом умысле мошенника.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "ahnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ahnen nichts Gutes bei diesem schlechten Wetter.",
       "translation": {
         "ru": "Мы не предчувствуем ничего хорошего при этой плохой погоде.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "ahnen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr ahnt sicher schon das richtige Ergebnis.",
       "translation": {
         "ru": "Вы наверняка уже догадываетесь о правильном результате.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "ahnt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie ahnte damals die drohende Gefahr nicht.",
       "translation": {
         "ru": "Она тогда не подозревала о грозящей опасности.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "ahnte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das hat vorher wirklich niemand geahnt.",
       "translation": {
         "ru": "Об этом заранее действительно никто не догадывался.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geahnt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Ahne die Konsequenzen, bevor du handelst!",
       "translation": {
         "ru": "Предугадывай последствия, прежде чем действовать!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Ahne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

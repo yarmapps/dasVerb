@@ -48,7 +48,8 @@
       "er_sie_es": "steuert",
       "wir": "steuern",
       "ihr": "steuert",
-      "sie_Sie": "steuern"
+      "sie_Sie": "steuern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "steuerte",
@@ -57,24 +58,18 @@
       "wir": "steuerten",
       "ihr": "steuertet",
       "sie_Sie": "steuerten"
-    },
-    "perfekt": {
-      "ich": "habe gesteuert",
-      "du": "hast gesteuert",
-      "er_sie_es": "hat gesteuert",
-      "wir": "haben gesteuert",
-      "ihr": "habt gesteuert",
-      "sie_Sie": "haben gesteuert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich steuere das Boot sicher durch die Strömung.",
       "translation": {
         "ru": "Я уверенно веду лодку через течение.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "das Boot"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du steuerst die kleine Drohne mit der Fernbedienung.",
       "translation": {
         "ru": "Ты управляешь маленьким дроном с помощью пульта.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die kleine Drohne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Pilot steuert das große Flugzeug ruhig durch Turbulenzen.",
       "translation": {
         "ru": "Пилот спокойно ведет большой самолет сквозь турбулентность.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "das große Flugzeug"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir steuern die Heizung im Haus über ein Smartphone.",
       "translation": {
         "ru": "Мы управляем отоплением в доме со смартфона.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Heizung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr steuert das gemeinsame Projekt mit klaren Zielen.",
       "translation": {
         "ru": "Вы управляете совместным проектом с ясными целями.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "das gemeinsame Projekt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie steuerten damals das Schiff durch schwere Stürme.",
       "translation": {
         "ru": "Они тогда вели корабль сквозь сильные бури.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "das Schiff"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der erfahrene Kapitän hat das Segelboot sicher in den Hafen gesteuert.",
       "translation": {
         "ru": "Опытный капитан благополучно завел парусник в гавань.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das Segelboot"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Steuere den Wagen vorsichtig um die enge Kurve!",
       "translation": {
         "ru": "Осторожно веди машину вокруг крутого поворота!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "den Wagen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

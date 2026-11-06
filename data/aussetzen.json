@@ -48,7 +48,8 @@
       "er_sie_es": "setzt aus",
       "wir": "setzen aus",
       "ihr": "setzt aus",
-      "sie_Sie": "setzen aus"
+      "sie_Sie": "setzen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "setzte aus",
@@ -57,14 +58,6 @@
       "wir": "setzten aus",
       "ihr": "setztet aus",
       "sie_Sie": "setzten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgesetzt",
-      "du": "hast ausgesetzt",
-      "er_sie_es": "hat ausgesetzt",
-      "wir": "haben ausgesetzt",
-      "ihr": "habt ausgesetzt",
-      "sie_Sie": "haben ausgesetzt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze bei diesem anstrengenden Spiel eine Runde aus.",
       "translation": {
         "ru": "Я пропускаю один раунд в этой утомительной игре.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "eine Runde"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du setzt deine Augen ohne Brille der grellen Sonne aus.",
       "translation": {
         "ru": "Ты подвергаешь свои глаза яркому солнцу без очков.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "deine Augen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gericht setzt die Strafe zur Bewährung aus.",
       "translation": {
         "ru": "Суд приостанавливает исполнение наказания условно.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "die Strafe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen die regelmäßigen Zahlungen vorübergehend aus.",
       "translation": {
         "ru": "Мы временно приостанавливаем регулярные платежи.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die regelmäßigen Zahlungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr setzt euch bei der Wanderung unnötigen Gefahren aus.",
       "translation": {
         "ru": "В походе вы подвергаете себя ненужным опасностям.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "euch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie setzten damals die Verhandlungen wegen des Streits aus.",
       "translation": {
         "ru": "Они тогда приостановили переговоры из-за спора.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die Verhandlungen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Regierung hat die Wehrpflicht vor einigen Jahren ausgesetzt.",
       "translation": {
         "ru": "Правительство приостановило обязательный призыв несколько лет назад.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die Wehrpflicht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setze das kleine Tier bitte sofort im Wald aus!",
       "translation": {
         "ru": "Выпусти зверька в лесу немедленно, пожалуйста!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "das kleine Tier"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

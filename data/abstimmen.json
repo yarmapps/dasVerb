@@ -48,7 +48,8 @@
       "er_sie_es": "stimmt ab",
       "wir": "stimmen ab",
       "ihr": "stimmt ab",
-      "sie_Sie": "stimmen ab"
+      "sie_Sie": "stimmen ab",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stimmte ab",
@@ -57,14 +58,6 @@
       "wir": "stimmten ab",
       "ihr": "stimmtet ab",
       "sie_Sie": "stimmten ab"
-    },
-    "perfekt": {
-      "ich": "habe abgestimmt",
-      "du": "hast abgestimmt",
-      "er_sie_es": "hat abgestimmt",
-      "wir": "haben abgestimmt",
-      "ihr": "habt abgestimmt",
-      "sie_Sie": "haben abgestimmt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stimme für den vorgeschlagenen Kandidaten ab.",
       "translation": {
         "ru": "Я голосую за предложенного кандидата.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "stimme",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stimmst du mit deinem Team den genauen Zeitplan ab?",
       "translation": {
         "ru": "Ты согласуешь со своей командой точный график?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Stimmst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Parlament stimmt heute über das neue Gesetz ab.",
       "translation": {
         "ru": "Парламент голосует сегодня по новому закону.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "stimmt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stimmen alle Details mit dem Kunden ab.",
       "translation": {
         "ru": "Мы согласовываем все детали с клиентом.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "stimmen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stimmt über den besten Entwurf ab.",
       "translation": {
         "ru": "Вы голосуете за лучший проект.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "stimmt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Mitglieder stimmten damals mehrheitlich für den Antrag ab.",
       "translation": {
         "ru": "Члены организации тогда большинством проголосовали за заявку.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "stimmten",
         "ab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben das Vorgehen mit den Partnern genau abgestimmt.",
       "translation": {
         "ru": "Мы точно согласовали план действий с партнерами.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgestimmt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stimm die Termine bitte frühzeitig mit allen ab!",
       "translation": {
         "ru": "Согласуй даты, пожалуйста, заранее со всеми!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Stimm",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

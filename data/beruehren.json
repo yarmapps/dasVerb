@@ -48,7 +48,8 @@
       "er_sie_es": "berührt",
       "wir": "berühren",
       "ihr": "berührt",
-      "sie_Sie": "berühren"
+      "sie_Sie": "berühren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "berührte",
@@ -57,24 +58,18 @@
       "wir": "berührten",
       "ihr": "berührtet",
       "sie_Sie": "berührten"
-    },
-    "perfekt": {
-      "ich": "habe berührt",
-      "du": "hast berührt",
-      "er_sie_es": "hat berührt",
-      "wir": "haben berührt",
-      "ihr": "habt berührt",
-      "sie_Sie": "haben berührt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich berühre das wertvolle Kunstwerk nicht.",
       "translation": {
         "ru": "Я не прикасаюсь к ценному произведению искусства.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "berühre"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Berührst du die heiße Herdplatte?",
       "translation": {
         "ru": "Ты трогаешь горячую конфорку?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Berührst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Seine emotionale Rede berührt die Herzen der Zuhörer.",
       "translation": {
         "ru": "Его эмоциональная речь трогает сердца слушателей.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "berührt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir berühren dieses heikle Thema heute nicht.",
       "translation": {
         "ru": "Мы не затрагиваем эту деликатную тему сегодня.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "berühren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr berührt die Skulptur im Museum trotz des Verbots.",
       "translation": {
         "ru": "Вы трогаете скульптуру в музее вопреки запрету.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "berührt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die traurige Geschichte berührte damals alle Anwesenden.",
       "translation": {
         "ru": "Печальная история тогда тронула всех присутствующих.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "berührte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Seine Worte haben mich tief im Herzen berührt.",
       "translation": {
         "ru": "Его слова глубоко тронули меня в сердце.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "berührt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Berühre bitte die frisch gestrichene Wand nicht!",
       "translation": {
         "ru": "Не трогай, пожалуйста, свежевыкрашенную стену!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Berühre"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

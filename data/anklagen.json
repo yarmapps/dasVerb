@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "klagt an",
-    "preterite_third_singular": "klagte an",
-    "past_participle": "angeklagt"
+    "infinitive": "anklagen",
+    "present_3sg": "klagt an",
+    "praeteritum_3sg": "klagte an",
+    "partizip_2": "angeklagt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "klagt an",
       "wir": "klagen an",
       "ihr": "klagt an",
-      "sie_Sie": "klagen an"
+      "sie_Sie": "klagen an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "klagte an",
       "du": "klagtest an",
       "er_sie_es": "klagte an",
       "wir": "klagten an",
       "ihr": "klagtet an",
       "sie_Sie": "klagten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angeklagt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "wegen",
-        "case": "Genitiv"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich klage den Betrüger wegen schweren Diebstahls an.",
       "translation": {
         "ru": "Я обвиняю мошенника в крупной краже.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "klage",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Klagst du ihn öffentlich wegen seiner Lügen an?",
       "translation": {
         "ru": "Ты публично обвиняешь его во лжи?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Klagst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Staatsanwaltschaft klagt den Verdächtigen wegen Mordes an.",
       "translation": {
         "ru": "Прокуратура обвиняет подозреваемого в убийстве.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "klagt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir klagen die Verantwortlichen für die Umweltzerstörung an.",
       "translation": {
         "ru": "Мы обвиняем ответственных за разрушение окружающей среды.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "klagen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Klagt ihr den Beschuldigten vor dem Schiedsgericht an?",
       "translation": {
         "ru": "Вы предъявляете обвинение ответчику перед третейским судом?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Klagt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Gericht klagte den Manager wegen Untreue an.",
       "translation": {
         "ru": "Суд обвинил менеджера в растрате.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "klagte",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben den Politiker wegen Korruption angeklagt.",
       "translation": {
         "ru": "Они обвинили политика в коррупции.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "angeklagt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Klage niemanden ohne eindeutige Beweise an!",
       "translation": {
         "ru": "Никого не обвиняй без однозначных доказательств!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Klage",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

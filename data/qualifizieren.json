@@ -48,7 +48,8 @@
       "er_sie_es": "qualifiziert",
       "wir": "qualifizieren",
       "ihr": "qualifiziert",
-      "sie_Sie": "qualifizieren"
+      "sie_Sie": "qualifizieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "qualifizierte",
@@ -57,24 +58,18 @@
       "wir": "qualifizierten",
       "ihr": "qualifiziertet",
       "sie_Sie": "qualifizierten"
-    },
-    "perfekt": {
-      "ich": "habe qualifiziert",
-      "du": "hast qualifiziert",
-      "er_sie_es": "hat qualifiziert",
-      "wir": "haben qualifiziert",
-      "ihr": "habt qualifiziert",
-      "sie_Sie": "haben qualifiziert"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "für",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich qualifiziere mich durch Weiterbildung für die neue Führungsposition.",
       "translation": {
         "ru": "Я квалифицируюсь через повышение квалификации на новую руководящую должность.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "qualifiziere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Qualifizierst du dich für das Finale im Wettbewerb?",
       "translation": {
         "ru": "Ты квалифицируешься в финал конкурса?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Qualifizierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Seine langjährige Erfahrung qualifiziert ihn für dieses Amt.",
       "translation": {
         "ru": "Его многолетний опыт делает его квалифицированным для этой должности.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "qualifiziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir qualifizieren unsere Mitarbeiter in internen Workshops.",
       "translation": {
         "ru": "Мы повышаем квалификацию наших сотрудников на внутренних семинарах.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "qualifizieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr qualifiziert euch für die nächste Runde.",
       "translation": {
         "ru": "Вы квалифицируетесь в следующий раунд.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "qualifiziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Mannschaft qualifizierte sich damals überraschend für die WM.",
       "translation": {
         "ru": "Команда тогда неожиданно квалифицировалась на чемпионат мира.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "qualifizierte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat sich durch Fleiß für die Promotion qualifiziert.",
       "translation": {
         "ru": "Она своим усердием получила квалификацию для аспирантуры.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "qualifiziert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Qualifiziere dich durch Fleiß und Wissen!",
       "translation": {
         "ru": "Квалифицируйся благодаря усердию и знаниям!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Qualifiziere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

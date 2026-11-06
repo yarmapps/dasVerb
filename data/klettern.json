@@ -48,7 +48,8 @@
       "er_sie_es": "klettert",
       "wir": "klettern",
       "ihr": "klettert",
-      "sie_Sie": "klettern"
+      "sie_Sie": "klettern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "kletterte",
@@ -57,14 +58,6 @@
       "wir": "kletterten",
       "ihr": "klettertet",
       "sie_Sie": "kletterten"
-    },
-    "perfekt": {
-      "ich": "bin geklettert",
-      "du": "bist geklettert",
-      "er_sie_es": "ist geklettert",
-      "wir": "sind geklettert",
-      "ihr": "seid geklettert",
-      "sie_Sie": "sind geklettert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich klettere gerne an der künstlichen Kletterwand in der Halle.",
       "translation": {
         "ru": "Я с удовольствием лазаю по искусственному скалодрому в зале.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "klettere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Kletterst du ohne Seil auf den hohen Baum?",
       "translation": {
         "ru": "Ты лазаешь без страховки на высокое дерево?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Kletterst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind klettert geschickt auf den Stuhl.",
       "translation": {
         "ru": "Маленький ребенок ловко залезает на стул.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "klettert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir klettern am Wochenende in den Bergen.",
       "translation": {
         "ru": "Мы лазаем по скалам в горах на выходных.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "klettern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr klettert über den niedrigen Holzzaun im Garten.",
       "translation": {
         "ru": "Вы перелезаете через низкий деревянный забор в саду.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "klettert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Bergsteiger kletterten damals über die steile Felswand.",
       "translation": {
         "ru": "Альпинисты тогда карабкались по отвесной скале.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "kletterten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Kinder sind mutig auf das Dach der Hütte geklettert.",
       "translation": {
         "ru": "Дети смело залезли на крышу хижины.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "sind",
         "geklettert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Klettere vorsichtig und sichere dich gut ab!",
       "translation": {
         "ru": "Карабкайся осторожно и хорошо страхуйся!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Klettere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

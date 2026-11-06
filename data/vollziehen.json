@@ -48,7 +48,8 @@
       "er_sie_es": "vollzieht",
       "wir": "vollziehen",
       "ihr": "vollzieht",
-      "sie_Sie": "vollziehen"
+      "sie_Sie": "vollziehen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "vollzog",
@@ -57,24 +58,18 @@
       "wir": "vollzogen",
       "ihr": "vollzogt",
       "sie_Sie": "vollzogen"
-    },
-    "perfekt": {
-      "ich": "habe vollzogen",
-      "du": "hast vollzogen",
-      "er_sie_es": "hat vollzogen",
-      "wir": "haben vollzogen",
-      "ihr": "habt vollzogen",
-      "sie_Sie": "haben vollzogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vollziehe den Wechsel in eine andere Abteilung problemlos.",
       "translation": {
         "ru": "Я без проблем совершаю переход в другой отдел.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "vollziehe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vollziehst du den Vertragsschluss noch heute?",
       "translation": {
         "ru": "Ты оформишь заключение договора еще сегодня?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Vollziehst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Standesbeamte vollzieht die festliche Trauung.",
       "translation": {
         "ru": "Сотрудник загса совершает праздничное бракосочетание.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "vollzieht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vollziehen die notwendigen Änderungen Schritt für Schritt.",
       "translation": {
         "ru": "Мы производим необходимые изменения шаг за шагом.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "vollziehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr vollzieht den Umbau nach dem neuen Plan.",
       "translation": {
         "ru": "Вы проводите перестройку по новому плану.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "vollzieht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein tiefgreifender Wandel vollzog sich damals in der Gesellschaft.",
       "translation": {
         "ru": "Глубокие перемены произошли тогда в обществе.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "vollzog"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Behörden haben den Beschluss vollständig vollzogen.",
       "translation": {
         "ru": "Власти полностью исполнили решение.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "vollzogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vollziehe deine Pflichten stets mit großer Sorgfalt!",
       "translation": {
         "ru": "Исполняй свои обязанности всегда с величайшей тщательностью!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Vollziehe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

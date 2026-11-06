@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verschärft",
-    "preterite_third_singular": "verschärfte",
-    "past_participle": "verschärft"
+    "infinitive": "verschärfen",
+    "present_3sg": "verschärft",
+    "praeteritum_3sg": "verschärfte",
+    "partizip_2": "verschärft"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "verschärft",
       "wir": "verschärfen",
       "ihr": "verschärft",
-      "sie_Sie": "verschärfen"
+      "sie_Sie": "verschärfen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verschärfte",
       "du": "verschärftest",
       "er_sie_es": "verschärfte",
       "wir": "verschärften",
       "ihr": "verschärftet",
       "sie_Sie": "verschärften"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verschärft"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verschärfe die Sicherheitskontrollen am Eingang des Gebäudes.",
       "translation": {
         "ru": "Я ужесточаю контроль безопасности на входе в здание.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "verschärfe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verschärfst du die Regeln für das Projekt nach den vielen Fehlern?",
       "translation": {
         "ru": "Ужесточаешь ли ты правила для проекта после множества ошибок?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Verschärfst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Dürre verschärft den akuten Wassermangel in der Region zusehends.",
       "translation": {
         "ru": "Засуха заметно обостряет острую нехватку воды в регионе.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "verschärft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verschärfen unsere Maßnahmen gegen illegale Grenzübertritte.",
       "translation": {
         "ru": "Мы ужесточаем наши меры против незаконного пересечения границы.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "verschärfen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verschärft ihr die Qualitätskriterien bei der Endprüfung?",
       "translation": {
         "ru": "Ужесточаете ли вы критерии качества при финальной проверке?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Verschärft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Krise verschärfte die soziale Ungleichheit im ganzen Land.",
       "translation": {
         "ru": "Кризис обострил социальное неравенство во всей стране.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "verschärfte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Regierung hat das Waffenrecht nach dem Vorfall drastisch verschärft.",
       "translation": {
         "ru": "Правительство радикально ужесточило закон об оружии после инцидента.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verschärft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verschärfe bitte die Tonart in diesem Streit nicht unnötig!",
       "translation": {
         "ru": "Не обостряй, пожалуйста, тон в этом споре без нужды!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Verschärfe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

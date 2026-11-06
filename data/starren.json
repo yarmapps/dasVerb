@@ -48,7 +48,8 @@
       "er_sie_es": "starrt",
       "wir": "starren",
       "ihr": "starrt",
-      "sie_Sie": "starren"
+      "sie_Sie": "starren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "starrte",
@@ -57,24 +58,18 @@
       "wir": "starrten",
       "ihr": "starrtet",
       "sie_Sie": "starrten"
-    },
-    "perfekt": {
-      "ich": "habe gestarrt",
-      "du": "hast gestarrt",
-      "er_sie_es": "hat gestarrt",
-      "wir": "haben gestarrt",
-      "ihr": "habt gestarrt",
-      "sie_Sie": "haben gestarrt"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich starre gedankenverloren aus dem Zugfenster in die Ferne.",
       "translation": {
         "ru": "Я задумчиво смотрю вдаль из окна поезда.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "starre"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du starrst wie gebannt auf das Smartphone in deiner Hand.",
       "translation": {
         "ru": "Ты словно завороженный смотришь в смартфон в своей руке.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "starrst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Mann starrt regungslos vor sich auf den Boden.",
       "translation": {
         "ru": "Мужчина неподвижно смотрит перед собой в пол.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "starrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir starren ungläubig auf die schrecklichen Nachrichten.",
       "translation": {
         "ru": "Мы недоверчиво смотрим на ужасные новости.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "starren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr starrt alle gespannt auf die weiße Leinwand.",
       "translation": {
         "ru": "Вы все напряженно смотрите на белый экран.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "starrt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie starrten damals entsetzt auf das brennende Haus.",
       "translation": {
         "ru": "Они тогда в ужасе смотрели на горящий дом.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "starrten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Kind hat stundenlang ins flackernde Kaminfeuer gestarrt.",
       "translation": {
         "ru": "Ребенок часами смотрел на мерцающий огонь в камине.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gestarrt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Starre nicht so unverwandt auf fremde Personen!",
       "translation": {
         "ru": "Не пялься так неотрывно на незнакомых людей!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Starre"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

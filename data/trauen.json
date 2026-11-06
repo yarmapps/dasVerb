@@ -48,7 +48,8 @@
       "er_sie_es": "traut",
       "wir": "trauen",
       "ihr": "traut",
-      "sie_Sie": "trauen"
+      "sie_Sie": "trauen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "traute",
@@ -57,24 +58,18 @@
       "wir": "trauten",
       "ihr": "trautet",
       "sie_Sie": "trauten"
-    },
-    "perfekt": {
-      "ich": "habe getraut",
-      "du": "hast getraut",
-      "er_sie_es": "hat getraut",
-      "wir": "haben getraut",
-      "ihr": "habt getraut",
-      "sie_Sie": "haben getraut"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich traue meinen eigenen Augen kaum.",
       "translation": {
         "ru": "Я едва верю своим собственным глазам.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "traue"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Traust du diesem fremden Mann an der Tür?",
       "translation": {
         "ru": "Ты доверяешь этому незнакомому человеку у двери?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Traust"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sie traut keinem Versprechen der Politiker.",
       "translation": {
         "ru": "Она не верит ни одному обещанию политиков.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "traut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir trauen dem ruhigen Wetter heute nicht ganz.",
       "translation": {
         "ru": "Мы не совсем доверяем сегодняшней спокойной погоде.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "trauen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr traut euch nicht ins kalte Wasser.",
       "translation": {
         "ru": "Вы не решаетесь зайти в холодную воду.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "traut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Niemand traute dem alten Zeugen vor Gericht.",
       "translation": {
         "ru": "Никто не доверял старому свидетелю в суде.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "traute"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe ihm von Anfang an voll vertraut und getraut.",
       "translation": {
         "ru": "Я с самого начала полностью ему верил.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "habe",
         "getraut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Trau deinen eigenen Fähigkeiten beim Test!",
       "translation": {
         "ru": "Доверяй своим собственным способностям на тесте!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Trau"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

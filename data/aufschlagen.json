@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schlägt auf",
-    "preterite_third_singular": "schlug auf",
-    "past_participle": "aufgeschlagen"
+    "infinitive": "aufschlagen",
+    "present_3sg": "schlägt auf",
+    "praeteritum_3sg": "schlug auf",
+    "partizip_2": "aufgeschlagen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "schlägt auf",
       "wir": "schlagen auf",
       "ihr": "schlagt auf",
-      "sie_Sie": "schlagen auf"
+      "sie_Sie": "schlagen auf",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schlug auf",
       "du": "schlugst auf",
       "er_sie_es": "schlug auf",
       "wir": "schlugen auf",
       "ihr": "schlugt auf",
       "sie_Sie": "schlugen auf"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "aufgeschlagen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schlage das Wörterbuch auf Seite hundert auf.",
       "translation": {
         "ru": "Я открываю словарь на сотой странице.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "schlage",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schlägst du für den Kuchen drei frische Eier in die Schüssel auf?",
       "translation": {
         "ru": "Разобьешь для пирога три свежих яйца в миску?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Schlägst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schüler schlägt sein Lehrbuch auf und liest den Text vor.",
       "translation": {
         "ru": "Ученик открывает учебник и читает текст вслух.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "schlägt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schlagen unsere Zelte direkt am Ufer des Sees auf.",
       "translation": {
         "ru": "Мы разбиваем наши палатки прямо на берегу озера.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "schlagen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schlagt ihr eure Hefte auf und notiert die Hausaufgaben?",
       "translation": {
         "ru": "Открываете ли вы тетради и записываете домашнее задание?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Schlagt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wanderer schlugen ihr Lager mitten im dichten Wald auf.",
       "translation": {
         "ru": "Путники разбили свой лагерь посреди густого леса.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "schlugen",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Tennisspieler hat den Ball mit voller Wucht aufgeschlagen.",
       "translation": {
         "ru": "Теннисист подал мяч со всей силы.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgeschlagen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schlag bitte dein Buch auf Seite fünfzig auf!",
       "translation": {
         "ru": "Открой, пожалуйста, свою книгу на пятидесятой странице!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Schlag",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

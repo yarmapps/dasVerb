@@ -48,7 +48,8 @@
       "er_sie_es": "teilt mit",
       "wir": "teilen mit",
       "ihr": "teilt mit",
-      "sie_Sie": "teilen mit"
+      "sie_Sie": "teilen mit",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "teilte mit",
@@ -57,24 +58,18 @@
       "wir": "teilten mit",
       "ihr": "teiltet mit",
       "sie_Sie": "teilten mit"
-    },
-    "perfekt": {
-      "ich": "habe mitgeteilt",
-      "du": "hast mitgeteilt",
-      "er_sie_es": "hat mitgeteilt",
-      "wir": "haben mitgeteilt",
-      "ihr": "habt mitgeteilt",
-      "sie_Sie": "haben mitgeteilt"
     }
   },
   "rektion": {
-    "case": "dativ_akkusativ",
+    "requires_object": true,
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich teile dir die genaue Uhrzeit per Nachricht mit.",
       "translation": {
         "ru": "Я сообщу тебе точное время в сообщении.",
@@ -109,10 +104,11 @@
       ],
       "akkusativ_parts": [
         "die genaue Uhrzeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du teilst dem Team deine guten Ideen sofort mit.",
       "translation": {
         "ru": "Ты сразу сообщаешь команде свои хорошие идеи.",
@@ -147,10 +143,11 @@
       ],
       "akkusativ_parts": [
         "deine guten Ideen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Bahn teilt den Fahrgästen die Verspätung rechtzeitig mit.",
       "translation": {
         "ru": "Железная дорога вовремя сообщает пассажирам об опоздании.",
@@ -185,10 +182,11 @@
       ],
       "akkusativ_parts": [
         "die Verspätung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir teilen Ihnen unsere Entscheidung in Kürze schriftlich mit.",
       "translation": {
         "ru": "Мы сообщим вам наше решение в скором времени письменно.",
@@ -223,10 +221,11 @@
       ],
       "akkusativ_parts": [
         "unsere Entscheidung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr teilt euren Eltern die erfreuliche Nachricht mit.",
       "translation": {
         "ru": "Вы сообщаете родителям радостную новость.",
@@ -261,10 +260,11 @@
       ],
       "akkusativ_parts": [
         "die erfreuliche Nachricht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie teilten damals allen Mitarbeitern die Kündigung mit.",
       "translation": {
         "ru": "Они тогда сообщили всем сотрудникам об увольнении.",
@@ -299,10 +299,11 @@
       ],
       "akkusativ_parts": [
         "die Kündigung"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat mir die Laborbefunde telefonisch mitgeteilt.",
       "translation": {
         "ru": "Врач сообщил мне результаты анализов по телефону.",
@@ -337,10 +338,11 @@
       ],
       "akkusativ_parts": [
         "die Laborbefunde"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Teile mir bitte deine neue Adresse bald mit!",
       "translation": {
         "ru": "Сообщи мне, пожалуйста, свой новый адрес в скором времени!",
@@ -375,8 +377,7 @@
       ],
       "akkusativ_parts": [
         "deine neue Adresse"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

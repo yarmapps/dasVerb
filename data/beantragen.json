@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beantragt",
-    "preterite_third_singular": "beantragte",
-    "past_participle": "beantragt"
+    "infinitive": "beantragen",
+    "present_3sg": "beantragt",
+    "praeteritum_3sg": "beantragte",
+    "partizip_2": "beantragt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "beantragt",
       "wir": "beantragen",
       "ihr": "beantragt",
-      "sie_Sie": "beantragen"
+      "sie_Sie": "beantragen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beantragte",
       "du": "beantragtest",
       "er_sie_es": "beantragte",
       "wir": "beantragten",
       "ihr": "beantragtet",
       "sie_Sie": "beantragten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beantragt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beantrage ein neues Visum für meine Urlaubsreise.",
       "translation": {
         "ru": "Я запрашиваю новую визу для туристической поездки.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "beantrage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beantragst du heute schon das Kindergeld?",
       "translation": {
         "ru": "Ты подаешь заявление на детское пособие уже сегодня?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Beantragst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Bürger beantragt einen neuen Reisepass beim Amt.",
       "translation": {
         "ru": "Гражданин подает заявление на новый паспорт в ведомстве.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "beantragt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beantragen finanzielle Unterstützung für das Projekt.",
       "translation": {
         "ru": "Мы запрашиваем финансовую поддержку для проекта.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "beantragen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beantragt ihr die Baugenehmigung noch diesen Monat?",
       "translation": {
         "ru": "Вы подаете заявление на разрешение на строительство еще в этом месяце?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Beantragt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie beantragte die Verlängerung ihres Stipendiums rechtzeitig.",
       "translation": {
         "ru": "Она подала заявление на продление стипендии вовремя.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "beantragte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Haben Sie die Mitgliedschaft bereits online beantragt?",
       "translation": {
         "ru": "Вы уже подали заявку на членство онлайн?",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "Haben",
         "beantragt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beantrage die Förderung so schnell wie möglich!",
       "translation": {
         "ru": "Подай заявление на субсидию как можно скорее!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Beantrage"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

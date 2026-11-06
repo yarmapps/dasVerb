@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "konzipiert",
-    "preterite_third_singular": "konzipierte",
-    "past_participle": "konzipiert"
+    "infinitive": "konzipieren",
+    "present_3sg": "konzipiert",
+    "praeteritum_3sg": "konzipierte",
+    "partizip_2": "konzipiert"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "konzipiert",
       "wir": "konzipieren",
       "ihr": "konzipiert",
-      "sie_Sie": "konzipieren"
+      "sie_Sie": "konzipieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "konzipierte",
       "du": "konzipiertest",
       "er_sie_es": "konzipierte",
       "wir": "konzipierten",
       "ihr": "konzipiertet",
       "sie_Sie": "konzipierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "konzipiert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "für",
-        "case": "Akkusativ"
-      },
-      {
-        "preposition": "als",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich konzipiere eine neue Marketingstrategie für unsere Zielgruppe.",
       "translation": {
         "ru": "Я разрабатываю новую маркетинговую стратегию для нашей целевой аудитории.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "konzipiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Konzipierst du die neue App speziell für ältere Nutzer?",
       "translation": {
         "ru": "Ты проектируешь новое приложение специально для пожилых пользователей?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Konzipierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Architekt konzipiert das Gebäude als modernes Nullenergiehaus.",
       "translation": {
         "ru": "Архитектор проектирует здание как современный дом с нулевым потреблением энергии.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "konzipiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir konzipieren innovative Workshops für Führungskräfte.",
       "translation": {
         "ru": "Мы разрабатываем инновационные воркшопы для руководителей.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "konzipieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Konzipiert ihr den neuen Lehrplan nach modernen pädagogischen Standards?",
       "translation": {
         "ru": "Проектируете ли вы новый учебный план по современным педагогическим стандартам?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Konzipiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Ingenieurteam konzipierte ein völlig neuartiges Antriebssystem.",
       "translation": {
         "ru": "Команда инженеров разработала концепцию совершенно новой системы привода.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "konzipierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Agentur hat eine preisgekrönte Werbekampagne konzipiert.",
       "translation": {
         "ru": "Агентство разработало концепцию отмеченной наградами рекламной кампании.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "konzipiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Konzipiere das Projekt von Anfang an gründlich und nachhaltig!",
       "translation": {
         "ru": "Проектируй проект с самого начала основательно и надежно!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Konzipiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

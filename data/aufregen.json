@@ -48,7 +48,8 @@
       "er_sie_es": "regt auf",
       "wir": "regen auf",
       "ihr": "regt auf",
-      "sie_Sie": "regen auf"
+      "sie_Sie": "regen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "regte auf",
@@ -57,24 +58,18 @@
       "wir": "regten auf",
       "ihr": "regtet auf",
       "sie_Sie": "regten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgeregt",
-      "du": "hast aufgeregt",
-      "er_sie_es": "hat aufgeregt",
-      "wir": "haben aufgeregt",
-      "ihr": "habt aufgeregt",
-      "sie_Sie": "haben aufgeregt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rege mich nicht über den Stau auf.",
       "translation": {
         "ru": "Я не выхожу из себя из-за пробки.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "rege",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Regst du dich schon wieder über die Nachbarn auf?",
       "translation": {
         "ru": "Ты снова нервничаешь из-за соседей?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Regst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der laute Lärm auf der Straße regt die kranke Patientin auf.",
       "translation": {
         "ru": "Громкий шум на улице волнует и тревожит больную пациентку.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "regt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir regen uns über ungerechte Urteile auf.",
       "translation": {
         "ru": "Мы возмущаемся несправедливыми приговорами.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "regen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr regt euch wegen einer kleinen Verspätung auf.",
       "translation": {
         "ru": "Вы нервничаете из-за маленького опоздания.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "regt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die schlechte Nachricht regte damals alle im Büro auf.",
       "translation": {
         "ru": "Плохая новость тогда встревожила всех в офисе.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "regte",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich furchtbar über das kaputte Auto aufgeregt.",
       "translation": {
         "ru": "Он страшно расстроился из-за сломанной машины.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgeregt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Reg dich bitte nicht unnötig auf!",
       "translation": {
         "ru": "Не волнуйся, пожалуйста, понапрасну!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Reg",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

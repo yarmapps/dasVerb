@@ -48,7 +48,8 @@
       "er_sie_es": "verschließt",
       "wir": "verschließen",
       "ihr": "verschließt",
-      "sie_Sie": "verschließen"
+      "sie_Sie": "verschließen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verschloss",
@@ -57,24 +58,18 @@
       "wir": "verschlossen",
       "ihr": "verschlosst",
       "sie_Sie": "verschlossen"
-    },
-    "perfekt": {
-      "ich": "habe verschlossen",
-      "du": "hast verschlossen",
-      "er_sie_es": "hat verschlossen",
-      "wir": "haben verschlossen",
-      "ihr": "habt verschlossen",
-      "sie_Sie": "haben verschlossen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "vor",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verschließe die Eingangstür jeden Abend mit zwei Umdrehungen.",
       "translation": {
         "ru": "Я запираю входную дверь каждый вечер на два оборота.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verschließe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verschließt du den Safe immer sorgfältig?",
       "translation": {
         "ru": "Ты всегда тщательно запираешь сейф?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Verschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Niemand verschließt die Augen vor der offensichtlichen Wahrheit.",
       "translation": {
         "ru": "Никто не закрывает глаза на очевидную правду.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verschließen alle Fenster vor dem Unwetter.",
       "translation": {
         "ru": "Мы закрываем наглухо все окна перед грозой.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verschließen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verschließt euch nicht neuen Ideen und Vorschlägen.",
       "translation": {
         "ru": "Вы не закрываетесь от новых идей и предложений.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verschließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Hausmeister verschloss damals alle Tore pünktlich um zehn Uhr.",
       "translation": {
         "ru": "Завхоз тогда запер все ворота ровно в десять часов.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verschloss"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat die Wertsachen im Schrank sicher verschlossen.",
       "translation": {
         "ru": "Он надежно запер ценности в шкафу.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verschlossen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verschließe bitte die Terrassentür, wenn du gehst!",
       "translation": {
         "ru": "Запри, пожалуйста, дверь на террасу, когда будешь уходить!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verschließe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

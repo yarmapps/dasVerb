@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ent",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "entspannt",
-    "preterite_third_singular": "entspannte",
-    "past_participle": "entspannt"
+    "infinitive": "entspannen",
+    "present_3sg": "entspannt",
+    "praeteritum_3sg": "entspannte",
+    "partizip_2": "entspannt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "entspannt",
       "wir": "entspannen",
       "ihr": "entspannt",
-      "sie_Sie": "entspannen"
+      "sie_Sie": "entspannen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "entspannte",
       "du": "entspanntest",
       "er_sie_es": "entspannte",
       "wir": "entspannten",
       "ihr": "entspanntet",
       "sie_Sie": "entspannten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "entspannt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entspanne meine verspannten Muskeln mit warmem Wasser.",
       "translation": {
         "ru": "Я расслабляю напряженные мышцы теплой водой.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "entspanne"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Entspannst du deine Augen nach der langen Bildschirmarbeit?",
       "translation": {
         "ru": "Ты даешь отдых глазам после долгой работы за экраном?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Entspannst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Eine sanfte Massage entspannt den ganzen Körper.",
       "translation": {
         "ru": "Мягкий массаж расслабляет все тело.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "entspannt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entspannen die angespannte Lage durch ruhige Gespräche.",
       "translation": {
         "ru": "Мы разряжаем напряженную обстановку спокойными беседами.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "entspannen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr entspannt die müden Beine nach dem Spaziergang.",
       "translation": {
         "ru": "Вы расслабляете уставшие ноги после прогулки.",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "entspannt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die ruhige Musik entspannte die aufgeregten Gäste.",
       "translation": {
         "ru": "Спокойная музыка расслабила взволнованных гостей.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "entspannte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Urlaub am Meer hat meine Nerven wunderbar entspannt.",
       "translation": {
         "ru": "Отпуск на море чудесно успокоил мои нервы.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "entspannt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entspanne deine Schultern und atme tief durch!",
       "translation": {
         "ru": "Расслабь плечи и сделай глубокий вдох!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Entspanne"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

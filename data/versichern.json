@@ -48,7 +48,8 @@
       "er_sie_es": "versichert",
       "wir": "versichern",
       "ihr": "versichert",
-      "sie_Sie": "versichern"
+      "sie_Sie": "versichern",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "versicherte",
@@ -103,11 +104,11 @@
       "bracket_parts": [
         "versichere"
       ],
-      "akkusativ_parts": [
-        "meine uneingeschränkte Unterstützung"
-      ],
       "dativ_parts": [
         "dir"
+      ],
+      "akkusativ_parts": [
+        "meine uneingeschränkte Unterstützung"
       ]
     },
     {
@@ -141,10 +142,10 @@
       "bracket_parts": [
         "Versicherst"
       ],
+      "dativ_parts": [],
       "akkusativ_parts": [
         "dein teures Fahrrad"
-      ],
-      "dativ_parts": []
+      ]
     },
     {
       "id": "s3",
@@ -177,10 +178,10 @@
       "bracket_parts": [
         "versichert"
       ],
+      "dativ_parts": [],
       "akkusativ_parts": [
         "das Gebäude"
-      ],
-      "dativ_parts": []
+      ]
     },
     {
       "id": "s4",
@@ -213,11 +214,11 @@
       "bracket_parts": [
         "versichern"
       ],
-      "akkusativ_parts": [
-        "beste Qualität"
-      ],
       "dativ_parts": [
         "unseren Kunden"
+      ],
+      "akkusativ_parts": [
+        "beste Qualität"
       ]
     },
     {
@@ -251,10 +252,10 @@
       "bracket_parts": [
         "Versichert"
       ],
+      "dativ_parts": [],
       "akkusativ_parts": [
         "euer Gepäck"
-      ],
-      "dativ_parts": []
+      ]
     },
     {
       "id": "s6",
@@ -287,10 +288,10 @@
       "bracket_parts": [
         "versicherte"
       ],
+      "dativ_parts": [],
       "akkusativ_parts": [
         "die Echtheit des antiken Gemäldes"
-      ],
-      "dativ_parts": []
+      ]
     },
     {
       "id": "s7",
@@ -324,10 +325,10 @@
         "hat",
         "versichert"
       ],
+      "dativ_parts": [],
       "akkusativ_parts": [
         "ihr Haus"
-      ],
-      "dativ_parts": []
+      ]
     },
     {
       "id": "s8",
@@ -360,10 +361,10 @@
       "bracket_parts": [
         "Versichere"
       ],
-      "akkusativ_parts": [],
       "dativ_parts": [
         "mir"
-      ]
+      ],
+      "akkusativ_parts": []
     }
   ]
 }

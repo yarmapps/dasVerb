@@ -48,7 +48,8 @@
       "er_sie_es": "spricht aus",
       "wir": "sprechen aus",
       "ihr": "sprecht aus",
-      "sie_Sie": "sprechen aus"
+      "sie_Sie": "sprechen aus",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "sprach aus",
@@ -57,24 +58,18 @@
       "wir": "sprachen aus",
       "ihr": "spracht aus",
       "sie_Sie": "sprachen aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgesprochen",
-      "du": "hast ausgesprochen",
-      "er_sie_es": "hat ausgesprochen",
-      "wir": "haben ausgesprochen",
-      "ihr": "habt ausgesprochen",
-      "sie_Sie": "haben ausgesprochen"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich spreche meinen Dank für die Hilfe aus.",
       "translation": {
         "ru": "Я выражаю благодарность за помощь.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meinen Dank"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du sprichst das deutsche Wort ganz richtig aus.",
       "translation": {
         "ru": "Ты произносишь это немецкое слово совершенно правильно.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "das deutsche Wort"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er spricht eine deutliche Warnung vor Gefahren aus.",
       "translation": {
         "ru": "Он высказывает четкое предупреждение об опасностях.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "eine deutliche Warnung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir sprechen die schwierigen Laute im Sprachkurs aus.",
       "translation": {
         "ru": "Мы произносим трудные звуки на языковом курсе.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die schwierigen Laute"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr sprecht euer Mitgefühl für die Familie aus.",
       "translation": {
         "ru": "Вы выражаете свое сочувствие семье.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "euer Mitgefühl"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie sprachen damals ihre ehrliche Meinung offen aus.",
       "translation": {
         "ru": "Они тогда открыто высказали свое честное мнение.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "ihre ehrliche Meinung"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Chef hat gestern eine offizielle Kündigung ausgesprochen.",
       "translation": {
         "ru": "Шеф вчера озвучил официальное увольнение.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "eine offizielle Kündigung"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sprich den Satz noch einmal ganz langsam aus!",
       "translation": {
         "ru": "Произнеси предложение еще раз очень медленно!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "den Satz"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

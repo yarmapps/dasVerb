@@ -48,7 +48,8 @@
       "er_sie_es": "ordnet zu",
       "wir": "ordnen zu",
       "ihr": "ordnet zu",
-      "sie_Sie": "ordnen zu"
+      "sie_Sie": "ordnen zu",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ordnete zu",
@@ -57,24 +58,18 @@
       "wir": "ordneten zu",
       "ihr": "ordnetet zu",
       "sie_Sie": "ordneten zu"
-    },
-    "perfekt": {
-      "ich": "habe zugeordnet",
-      "du": "hast zugeordnet",
-      "er_sie_es": "hat zugeordnet",
-      "wir": "haben zugeordnet",
-      "ihr": "habt zugeordnet",
-      "sie_Sie": "haben zugeordnet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "Dativ_Akkusativ",
+    "direct_case": "Dativ + Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich ordne die neuen Belege den passenden Kategorien zu.",
       "translation": {
         "ru": "Я отношу новые чеки к подходящим категориям.",
@@ -109,10 +104,11 @@
       ],
       "akkusativ_parts": [
         "die neuen Belege"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du ordnest jedes Bild dem richtigen Begriff zu.",
       "translation": {
         "ru": "Ты сопоставляешь каждую картинку с правильным понятием.",
@@ -147,10 +143,11 @@
       ],
       "akkusativ_parts": [
         "jedes Bild"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Programm ordnet die eingehende Post den Mitarbeitern zu.",
       "translation": {
         "ru": "Программа распределяет входящую почту по сотрудникам.",
@@ -185,10 +182,11 @@
       ],
       "akkusativ_parts": [
         "die eingehende Post"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir ordnen die Fundstücke der Bronzezeit zu.",
       "translation": {
         "ru": "Мы относим найденные артефакты к бронзовому веку.",
@@ -223,10 +221,11 @@
       ],
       "akkusativ_parts": [
         "die Fundstücke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr ordnet die Zahlen den entsprechenden Spalten zu.",
       "translation": {
         "ru": "Вы распределяете числа по соответствующим столбцам.",
@@ -261,10 +260,11 @@
       ],
       "akkusativ_parts": [
         "die Zahlen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie ordneten damals alle Akten den jeweiligen Abteilungen zu.",
       "translation": {
         "ru": "Они тогда распределили все дела по соответствующим отделам.",
@@ -299,10 +299,11 @@
       ],
       "akkusativ_parts": [
         "alle Akten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Forscher hat die neu entdeckte Tierart der Gattung zugeordnet.",
       "translation": {
         "ru": "Исследователь отнес вновь открытый вид животных к этому роду.",
@@ -337,10 +338,11 @@
       ],
       "akkusativ_parts": [
         "die neu entdeckte Tierart"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Ordne die Wörter den richtigen Sätzen zu!",
       "translation": {
         "ru": "Сопоставь слова с правильными предложениями!",
@@ -375,8 +377,7 @@
       ],
       "akkusativ_parts": [
         "die Wörter"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

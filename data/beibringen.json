@@ -29,14 +29,17 @@
   "frequency_rank": 779,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": true,
-    "is_reflexive": false
+    "verb_class": "mixed",
+    "prefix_type": "separable",
+    "prefix": "bei",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bringt bei",
-    "preterite_third_singular": "brachte bei",
-    "past_participle": "beigebracht"
+    "infinitive": "beibringen",
+    "present_3sg": "bringt bei",
+    "praeteritum_3sg": "brachte bei",
+    "partizip_2": "beigebracht"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "bringt bei",
       "wir": "bringen bei",
       "ihr": "bringt bei",
-      "sie_Sie": "bringen bei"
+      "sie_Sie": "bringen bei",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "brachte bei",
       "du": "brachtest bei",
       "er_sie_es": "brachte bei",
       "wir": "brachten bei",
       "ihr": "brachtet bei",
       "sie_Sie": "brachten bei"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beigebracht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bringe meinem kleinen Bruder das Schwimmen bei.",
       "translation": {
         "ru": "Я учу своего младшего брата плавать.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "bringe",
         "bei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bringst du deiner Freundin ein paar deutsche Wörter bei?",
       "translation": {
         "ru": "Ты учишь свою подругу нескольким немецким словам?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Bringst",
         "bei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Vater bringt seiner Tochter das Fahrradfahren bei.",
       "translation": {
         "ru": "Отец учит свою дочь кататься на велосипеде.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "bringt",
         "bei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bringen den Schülern logisches Denken bei.",
       "translation": {
         "ru": "Мы учим учеников логическому мышлению.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "bringen",
         "bei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bringt ihr dem Hund neue Kunststücke bei?",
       "translation": {
         "ru": "Вы учите собаку новым трюкам?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Bringt",
         "bei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Mein Großvater brachte mir damals das Schachspiel bei.",
       "translation": {
         "ru": "Мой дедушка научил меня тогда игре в шахматы.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "brachte",
         "bei"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie hat sich das Gitarrespielen selbst beigebracht.",
       "translation": {
         "ru": "Она научилась играть на гитаре самостоятельно.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "beigebracht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bring mir bitte diesen Zaubertrick bei!",
       "translation": {
         "ru": "Научи меня, пожалуйста, этому фокусу!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Bring",
         "bei"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

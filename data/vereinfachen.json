@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "vereinfacht",
-    "preterite_third_singular": "vereinfachte",
-    "past_participle": "vereinfacht"
+    "infinitive": "vereinfachen",
+    "present_3sg": "vereinfacht",
+    "praeteritum_3sg": "vereinfachte",
+    "partizip_2": "vereinfacht"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "vereinfacht",
       "wir": "vereinfachen",
       "ihr": "vereinfacht",
-      "sie_Sie": "vereinfachen"
+      "sie_Sie": "vereinfachen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "vereinfachte",
       "du": "vereinfachtest",
       "er_sie_es": "vereinfachte",
       "wir": "vereinfachten",
       "ihr": "vereinfachtet",
       "sie_Sie": "vereinfachten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vereinfacht"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich vereinfache die komplizierte Erklärung für ein breites Publikum.",
       "translation": {
         "ru": "Я упрощаю сложное объяснение для широкой публики.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "vereinfache"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Vereinfachst du den Anmeldeprozess für neue Kunden auf der Website?",
       "translation": {
         "ru": "Ты упрощаешь процесс регистрации для новых клиентов на сайте?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Vereinfachst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die neue App vereinfacht die tägliche Buchhaltung für Freiberufler enorm.",
       "translation": {
         "ru": "Новое приложение колоссально упрощает ежедневную бухгалтерию для фрилансеров.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "vereinfacht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir vereinfachen alle internen Arbeitsabläufe in der Firma.",
       "translation": {
         "ru": "Мы упрощаем все внутренние рабочие процессы в компании.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "vereinfachen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Vereinfacht ihr die mathematische Formel vor der Berechnung?",
       "translation": {
         "ru": "Упрощаете ли вы математическую формулу перед расчетом?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Vereinfacht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Reform vereinfachte das Steuerrecht für kleine Unternehmen.",
       "translation": {
         "ru": "Реформа упростила налоговое законодательство для малого бизнеса.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "vereinfachte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Digitalisierung hat viele bürokratische Schritte spürbar vereinfacht.",
       "translation": {
         "ru": "Цифровизация ощутимо упростила многие бюрократические шаги.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "vereinfacht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vereinfache deine Sprache, damit dich jeder gut versteht!",
       "translation": {
         "ru": "Упрощай свой язык, чтобы тебя каждый хорошо понимал!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Vereinfache"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

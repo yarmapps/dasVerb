@@ -58,24 +58,18 @@
       "wir": "versahen",
       "ihr": "versaht",
       "sie_Sie": "versahen"
-    },
-    "perfekt": {
-      "ich": "habe versehen",
-      "du": "hast versehen",
-      "er_sie_es": "hat versehen",
-      "wir": "haben versehen",
-      "ihr": "habt versehen",
-      "sie_Sie": "haben versehen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "mit",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich versehe das Dokument mit meiner Unterschrift.",
       "translation": {
         "ru": "Я снабжаю документ своей подписью.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "versehe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Versiehst du das Buch mit einem schützenden Umschlag?",
       "translation": {
         "ru": "Ты снабжаешь книгу защитной обложкой?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Versiehst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Beamte versieht seinen täglichen Dienst gewissenhaft.",
       "translation": {
         "ru": "Служащий добросовестно несет свою ежедневную службу.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "versieht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir versehen die Produkte mit einem deutlichen Etikett.",
       "translation": {
         "ru": "Мы снабжаем продукты четкой этикеткой.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "versehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verseht die Pakete mit der richtigen Adresse.",
       "translation": {
         "ru": "Вы снабжаете посылки правильным адресом.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "verseht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Notar versah die Urkunde damals mit einem Siegel.",
       "translation": {
         "ru": "Нотариус тогда снабдил документ печатью.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "versah"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Kisten mit Warnhinweisen versehen.",
       "translation": {
         "ru": "Они снабдили ящики предупреждающими знаками.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "versehen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Versieh den Brief mit einer Briefmarke!",
       "translation": {
         "ru": "Снабди письмо почтовой маркой!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Versieh"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

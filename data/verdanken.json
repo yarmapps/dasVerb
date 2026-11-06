@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verdankt",
-    "preterite_third_singular": "verdankte",
-    "past_participle": "verdankt"
+    "infinitive": "verdanken",
+    "present_3sg": "verdankt",
+    "praeteritum_3sg": "verdankte",
+    "partizip_2": "verdankt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "verdankt",
       "wir": "verdanken",
       "ihr": "verdankt",
-      "sie_Sie": "verdanken"
+      "sie_Sie": "verdanken",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verdankte",
       "du": "verdanktest",
       "er_sie_es": "verdankte",
       "wir": "verdankten",
       "ihr": "verdanktet",
       "sie_Sie": "verdankten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verdankt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verdanke meinen beruflichen Erfolg meinen fleißigen Eltern.",
       "translation": {
         "ru": "Я обязан своим профессиональным успехом трудолюбивым родителям.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "verdanke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wem verdankst du diese wunderbare Gelegenheit?",
       "translation": {
         "ru": "Кому ты обязан этой чудесной возможностью?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "verdankst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Patient verdankt sein Überleben der schnellen Hilfe des Notarztes.",
       "translation": {
         "ru": "Пациент обязан своим спасением быстрой помощи врача скорой помощи.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "verdankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verdanken unseren Sieg einem starken Teamgeist.",
       "translation": {
         "ru": "Мы обязаны нашей победой сильному командному духу.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "verdanken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verdankt ihr die guten Noten eurem täglichen Lernen?",
       "translation": {
         "ru": "Вы обязаны хорошими оценками вашей ежедневной учебе?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Verdankt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er verdankte seine Rettung einem mutigen Feuerwehrmann.",
       "translation": {
         "ru": "Он был обязан своим спасением храброму пожарному.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "verdankte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben dieser Stiftung sehr viel Unterstützung verdankt.",
       "translation": {
         "ru": "Они были обязаны этому фонду огромной поддержкой.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verdankt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Vergiss nie, wem du deine Bildung verdankst!",
       "translation": {
         "ru": "Никогда не забывай, кому ты обязан своим образованием!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "verdankst"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

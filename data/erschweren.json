@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erschwert",
-    "preterite_third_singular": "erschwerte",
-    "past_participle": "erschwert"
+    "infinitive": "erschweren",
+    "present_3sg": "erschwert",
+    "praeteritum_3sg": "erschwerte",
+    "partizip_2": "erschwert"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "erschwert",
       "wir": "erschweren",
       "ihr": "erschwert",
-      "sie_Sie": "erschweren"
+      "sie_Sie": "erschweren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erschwerte",
       "du": "erschwertest",
       "er_sie_es": "erschwerte",
       "wir": "erschwerten",
       "ihr": "erschwertet",
       "sie_Sie": "erschwerten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erschwert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erschwere mir die Arbeit durch mangelnde Organisation.",
       "translation": {
         "ru": "Я усложняю себе работу из-за плохой организации.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "erschwere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erschwerst du die Suche durch deine ständige Unordnung?",
       "translation": {
         "ru": "Ты затрудняешь поиски своим постоянным беспорядком?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Erschwerst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Starker Nebel erschwert die Sicht auf der Autobahn.",
       "translation": {
         "ru": "Густой туман затрудняет видимость на автобане.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "erschwert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erschweren niemandem den Zugang zu wichtiger Bildung.",
       "translation": {
         "ru": "Мы никому не затрудняем доступ к важному образованию.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "erschweren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erschwert der Regen eure Wanderung im Gebirge?",
       "translation": {
         "ru": "Дождь осложняет ваш поход в горах?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Erschwert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schneesturm erschwerte die Rettungsarbeiten in den Bergen.",
       "translation": {
         "ru": "Снежная буря осложнила спасательные работы в горах.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "erschwerte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Bürokratische Vorschriften haben den Neuanfang sehr erschwert.",
       "translation": {
         "ru": "Бюрократические предписания очень осложнили начало с нуля.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "erschwert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erschwere dir das Leben nicht durch unnötige Zweifel!",
       "translation": {
         "ru": "Не осложняй себе жизнь ненужными сомнениями!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Erschwere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

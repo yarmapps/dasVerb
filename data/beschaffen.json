@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beschafft",
-    "preterite_third_singular": "beschaffte",
-    "past_participle": "beschafft"
+    "infinitive": "beschaffen",
+    "present_3sg": "beschafft",
+    "praeteritum_3sg": "beschaffte",
+    "partizip_2": "beschafft"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "beschafft",
       "wir": "beschaffen",
       "ihr": "beschafft",
-      "sie_Sie": "beschaffen"
+      "sie_Sie": "beschaffen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beschaffte",
       "du": "beschafftest",
       "er_sie_es": "beschaffte",
       "wir": "beschafften",
       "ihr": "beschafftet",
       "sie_Sie": "beschafften"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beschafft"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beschaffe die nötigen Baumaterialien für die Renovierung.",
       "translation": {
         "ru": "Я закупаю необходимые стройматериалы для ремонта.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "beschaffe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beschaffst du kurzfristig Karten für das ausverkaufte Konzert?",
       "translation": {
         "ru": "Достанешь ли ты билеты на распроданный концерт в кратчайшие сроки?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Beschaffst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Einkaufsabteilung beschafft hochwertige Rohstoffe zum besten Preis.",
       "translation": {
         "ru": "Отдел закупок приобретает качественное сырье по лучшей цене.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "beschafft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beschaffen neue Laptops für alle Mitarbeiter im Homeoffice.",
       "translation": {
         "ru": "Мы закупаем новые ноутбуки для всех сотрудников на удаленке.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "beschaffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beschafft ihr zusätzliche Informationen über das Bauprojekt?",
       "translation": {
         "ru": "Добываете ли вы дополнительную информацию о строительном проекте?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Beschafft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Organisation beschaffte Hilfsgüter für das Krisengebiet.",
       "translation": {
         "ru": "Организация доставила и закупила гуманитарную помощь для зоны бедствия.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "beschaffte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Kollege hat alle fehlenden Ersatzteile rechtzeitig beschafft.",
       "translation": {
         "ru": "Мой коллега вовремя достал все недостающие запчасти.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beschafft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beschaffe bitte schnellstmöglich die fehlenden Unterlagen!",
       "translation": {
         "ru": "Добудь, пожалуйста, недостающие документы как можно скорее!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Beschaffe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

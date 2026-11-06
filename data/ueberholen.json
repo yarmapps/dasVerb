@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "über",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "überholt",
-    "preterite_third_singular": "überholte",
-    "past_participle": "überholt"
+    "infinitive": "überholen",
+    "present_3sg": "überholt",
+    "praeteritum_3sg": "überholte",
+    "partizip_2": "überholt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "überholt",
       "wir": "überholen",
       "ihr": "überholt",
-      "sie_Sie": "überholen"
+      "sie_Sie": "überholen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "überholte",
       "du": "überholtest",
       "er_sie_es": "überholte",
       "wir": "überholten",
       "ihr": "überholtet",
       "sie_Sie": "überholten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "überholt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich überhole den langsamen Traktor auf der Landstraße nur bei freier Sicht.",
       "translation": {
         "ru": "Я обгоняю медленный трактор на загородной дороге только при хорошем обзоре.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "überhole"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Überholst du den Führenden im Rennen kurz vor der Ziellinie?",
       "translation": {
         "ru": "Обгонишь ли ты лидера в гонке незадолго до финиша?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Überholst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Sportwagen überholt mehrere Fahrzeuge auf der linken Spur.",
       "translation": {
         "ru": "Спорткар обгоняет несколько машин по левой полосе.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "überholt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir überholen unsere Konkurrenten durch herausragende Qualität und Service.",
       "translation": {
         "ru": "Мы обгоняем конкурентов за счет выдающегося качества и сервиса.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "überholen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Überholt ihr alte Maschinen regelmäßig in der eigenen Werkstatt?",
       "translation": {
         "ru": "Проводите ли вы регулярный капремонт старых станков в собственной мастерской?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Überholt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Läufer überholte seinen Rivalen auf den letzten hundert Metern.",
       "translation": {
         "ru": "Бегун обогнал соперника на последних ста метрах.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "überholte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Mechaniker hat den Motor des Oldtimers komplett überholt.",
       "translation": {
         "ru": "Механик полностью перебрал (отремонтировал) мотор раритетного авто.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "überholt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Überhole niemals im absoluten Überholverbot oder bei dichtem Nebel!",
       "translation": {
         "ru": "Никогда не обгоняй под знаком запрета обгона или в густом тумане!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Überhole"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

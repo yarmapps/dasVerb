@@ -48,7 +48,8 @@
       "er_sie_es": "schränkt ein",
       "wir": "schränken ein",
       "ihr": "schränkt ein",
-      "sie_Sie": "schränken ein"
+      "sie_Sie": "schränken ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "schränkte ein",
@@ -57,24 +58,18 @@
       "wir": "schränkten ein",
       "ihr": "schränktet ein",
       "sie_Sie": "schränkten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingeschränkt",
-      "du": "hast eingeschränkt",
-      "er_sie_es": "hat eingeschränkt",
-      "wir": "haben eingeschränkt",
-      "ihr": "habt eingeschränkt",
-      "sie_Sie": "haben eingeschränkt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schränke meinen Zuckerkonsum aus Gesundheitsgründen ein.",
       "translation": {
         "ru": "Я ограничиваю потребление сахара по состоянию здоровья.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "meinen Zuckerkonsum"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du schränkst deine Arbeitszeit zugunsten der Familie ein.",
       "translation": {
         "ru": "Ты сокращаешь рабочее время в пользу семьи.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "deine Arbeitszeit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Baustelle schränkt den Verkehr auf der Straße ein.",
       "translation": {
         "ru": "Стройка ограничивает движение на улице.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "den Verkehr"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schränken unsere monatlichen Ausgaben spürbar ein.",
       "translation": {
         "ru": "Мы ощутимо сокращаем наши ежемесячные расходы.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "unsere monatlichen Ausgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr schränkt eure Freizeitaktivitäten vor der Prüfung ein.",
       "translation": {
         "ru": "Вы сокращаете свой досуг перед экзаменом.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "eure Freizeitaktivitäten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie schränkten damals die Bürgerrechte massiv ein.",
       "translation": {
         "ru": "Они тогда сильно ограничили гражданские права.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die Bürgerrechte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Regierung hat den Export bestimmter Güter stark eingeschränkt.",
       "translation": {
         "ru": "Правительство сильно ограничило экспорт определенных товаров.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "den Export bestimmter Güter"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schränke deine Bildschirmzeit am Abend deutlich ein!",
       "translation": {
         "ru": "Значительно сократи время перед экраном по вечерам!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deine Bildschirmzeit"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

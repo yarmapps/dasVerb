@@ -48,7 +48,8 @@
       "er_sie_es": "erstaunt",
       "wir": "erstaunen",
       "ihr": "erstaunt",
-      "sie_Sie": "erstaunen"
+      "sie_Sie": "erstaunen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erstaunte",
@@ -57,24 +58,18 @@
       "wir": "erstaunten",
       "ihr": "erstauntet",
       "sie_Sie": "erstaunten"
-    },
-    "perfekt": {
-      "ich": "habe erstaunt",
-      "du": "hast erstaunt",
-      "er_sie_es": "hat erstaunt",
-      "wir": "haben erstaunt",
-      "ihr": "habt erstaunt",
-      "sie_Sie": "haben erstaunt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erstaune das Publikum mit meinen neuen Kunststücken.",
       "translation": {
         "ru": "Я изумляю публику своими новыми трюками.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erstaune"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erstaunst du deine Lehrer mit deinem großen Wissen?",
       "translation": {
         "ru": "Ты удивляешь своих учителей глубокими знаниями?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erstaunst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sein schneller Erfolg erstaunt alle Kollegen im Büro.",
       "translation": {
         "ru": "Его быстрый успех изумляет всех коллег в офисе.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erstaunt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erstaunen unsere Freunde mit einem köstlichen Menü.",
       "translation": {
         "ru": "Мы удивляем наших друзей изысканным ужином.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erstaunen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erstaunt die Jury mit eurer kreativen Idee.",
       "translation": {
         "ru": "Вы удивляете жюри своей креативной идеей.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erstaunt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das kleine Wunderkind erstaunte damals die ganze Welt.",
       "translation": {
         "ru": "Маленький вундеркинд тогда изумил весь мир.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erstaunte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Deine unerwartete Antwort hat mich sehr erstaunt.",
       "translation": {
         "ru": "Твой неожиданный ответ меня сильно удивил.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erstaunt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erstaune die Welt mit deinem einzigartigen Talent!",
       "translation": {
         "ru": "Удиви мир своим уникальным талантом!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erstaune"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

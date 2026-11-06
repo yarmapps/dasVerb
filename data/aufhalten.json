@@ -58,24 +58,18 @@
       "wir": "hielten auf",
       "ihr": "hieltet auf",
       "sie_Sie": "hielten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgehalten",
-      "du": "hast aufgehalten",
-      "er_sie_es": "hat aufgehalten",
-      "wir": "haben aufgehalten",
-      "ihr": "habt aufgehalten",
-      "sie_Sie": "haben aufgehalten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich halte dich nicht länger von deiner Arbeit auf.",
       "translation": {
         "ru": "Я не задерживаю тебя дольше от твоей работы.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "halte",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Hältst du mir bitte kurz die schwere Tür auf?",
       "translation": {
         "ru": "Придержишь мне, пожалуйста, тяжелую дверь?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Hältst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Niemand hält den technischen Fortschritt auf.",
       "translation": {
         "ru": "Никто не остановит технический прогресс.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "hält",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir halten den Verkehr an der Kreuzung nicht auf.",
       "translation": {
         "ru": "Мы не задерживаем движение на перекрестке.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "halten",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr haltet mit euren Fragen die ganze Gruppe auf.",
       "translation": {
         "ru": "Вы своими вопросами задерживаете всю группу.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "haltet",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Ein langer Stau hielt uns auf der Autobahn auf.",
       "translation": {
         "ru": "Длинная пробка задержала нас на автобане.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "hielt",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei hat den Flüchtigen schnell aufgehalten.",
       "translation": {
         "ru": "Полиция быстро остановила беглеца.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgehalten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Halte den Busfahrer bitte ganz kurz auf!",
       "translation": {
         "ru": "Задержи, пожалуйста, водителя автобуса на секундочку!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Halte",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

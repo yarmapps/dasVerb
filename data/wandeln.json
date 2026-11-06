@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "wandelt",
-    "preterite_third_singular": "wandelte",
-    "past_participle": "gewandelt"
+    "infinitive": "wandeln",
+    "present_3sg": "wandelt",
+    "praeteritum_3sg": "wandelte",
+    "partizip_2": "gewandelt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "wandelt",
       "wir": "wandeln",
       "ihr": "wandelt",
-      "sie_Sie": "wandeln"
+      "sie_Sie": "wandeln",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wandelte",
       "du": "wandeltest",
       "er_sie_es": "wandelte",
       "wir": "wandelten",
       "ihr": "wandeltet",
       "sie_Sie": "wandelten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gewandelt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wandle den theoretischen Ansatz in praktische Schritte um.",
       "translation": {
         "ru": "Я трансформирую теоретический подход в практические шаги.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "wandle"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wandelst du deine Gewohnheiten für ein gesünderes Leben?",
       "translation": {
         "ru": "Ты меняешь свои привычки ради более здоровой жизни?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Wandelst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die moderne Gesellschaft wandelt sich rasant.",
       "translation": {
         "ru": "Современное общество стремительно меняется.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "wandelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wandeln das alte Industriegebäude in moderne Lofts um.",
       "translation": {
         "ru": "Мы переделываем старое заводское здание в современные лофты.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "wandeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Wandelt ihr die Sonnenenergie direkt in Strom um?",
       "translation": {
         "ru": "Вы преобразуете солнечную энергию напрямую в электричество?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Wandelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Stadtbild wandelte sich in den letzten Jahrzehnten stark.",
       "translation": {
         "ru": "Облик города сильно изменился за последние десятилетия.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "wandelte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Einstellung der Bevölkerung hat sich grundlegend gewandelt.",
       "translation": {
         "ru": "Отношение населения коренным образом изменилось.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gewandelt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wandle negative Energie in kreative Kraft um!",
       "translation": {
         "ru": "Превращай негативную энергию в творческую силу!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Wandle"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

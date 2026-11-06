@@ -48,7 +48,8 @@
       "er_sie_es": "übersetzt",
       "wir": "übersetzen",
       "ihr": "übersetzt",
-      "sie_Sie": "übersetzen"
+      "sie_Sie": "übersetzen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "übersetzte",
@@ -57,24 +58,18 @@
       "wir": "übersetzten",
       "ihr": "übersetztet",
       "sie_Sie": "übersetzten"
-    },
-    "perfekt": {
-      "ich": "habe übersetzt",
-      "du": "hast übersetzt",
-      "er_sie_es": "hat übersetzt",
-      "wir": "haben übersetzt",
-      "ihr": "habt übersetzt",
-      "sie_Sie": "haben übersetzt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich übersetze diesen Fachtext aus dem Englischen ins Deutsche.",
       "translation": {
         "ru": "Я перевожу этот специальный текст с английского на немецкий.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "diesen Fachtext"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du übersetzt die kurzen Dialoge für deine Mitschüler.",
       "translation": {
         "ru": "Ты переводишь короткие диалоги для своих одноклассников.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die kurzen Dialoge"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Programm übersetzt den Text in Sekundenschnelle.",
       "translation": {
         "ru": "Программа переводит текст за считанные секунды.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den Text"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir übersetzen das neue Buch gemeinsam mit Kollegen.",
       "translation": {
         "ru": "Мы переводим новую книгу вместе с коллегами.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "das neue Buch"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr übersetzt die Speisekarte für ausländische Touristen.",
       "translation": {
         "ru": "Вы переводите меню для иностранных туристов.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Speisekarte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie übersetzten damals klassische Werke der Weltliteratur.",
       "translation": {
         "ru": "Они тогда переводили классические произведения мировой литературы.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "klassische Werke der Weltliteratur"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Dolmetscher hat die lange Rede fehlerfrei übersetzt.",
       "translation": {
         "ru": "Переводчик безошибочно перевел длинную речь.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die lange Rede"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Übersetze diesen wichtigen Absatz bitte ganz genau!",
       "translation": {
         "ru": "Переведи этот важный абзац, пожалуйста, очень точно!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "diesen wichtigen Absatz"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

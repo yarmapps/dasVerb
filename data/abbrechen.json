@@ -58,24 +58,18 @@
       "wir": "brachen ab",
       "ihr": "bracht ab",
       "sie_Sie": "brachen ab"
-    },
-    "perfekt": {
-      "ich": "habe abgebrochen",
-      "du": "hast abgebrochen",
-      "er_sie_es": "hat abgebrochen",
-      "wir": "haben abgebrochen",
-      "ihr": "habt abgebrochen",
-      "sie_Sie": "haben abgebrochen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich breche das morsche Holzstück vorsichtig ab.",
       "translation": {
         "ru": "Я осторожно отламываю гнилую деревяшку.",
@@ -104,10 +98,11 @@
       "bracket_parts": [
         "breche",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Brichst du dein Studium wirklich nach dem ersten Semester ab?",
       "translation": {
         "ru": "Ты действительно бросаешь учебу после первого семестра?",
@@ -136,10 +131,11 @@
       "bracket_parts": [
         "Brichst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schiedsrichter bricht das Spiel wegen des starken Unwetters ab.",
       "translation": {
         "ru": "Судья прерывает матч из-за сильной грозы.",
@@ -168,10 +164,11 @@
       "bracket_parts": [
         "bricht",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir brechen den Versuch vorzeitig ab.",
       "translation": {
         "ru": "Мы прекращаем эксперимент досрочно.",
@@ -200,10 +197,11 @@
       "bracket_parts": [
         "brechen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr brecht den Kontakt zu den alten Bekannten ab.",
       "translation": {
         "ru": "Вы обрываете контакт со старыми знакомыми.",
@@ -232,10 +230,11 @@
       "bracket_parts": [
         "brecht",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Bergsteiger brachen damals die Expedition wegen Lawinengefahr ab.",
       "translation": {
         "ru": "Альпинисты тогда прервали экспедицию из-за лавинной опасности.",
@@ -264,10 +263,11 @@
       "bracket_parts": [
         "brachen",
         "ab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Firma hat die Verhandlungen mit dem Partner abgebrochen.",
       "translation": {
         "ru": "Компания прервала переговоры с партнером.",
@@ -296,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgebrochen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brich die Zelte hier rechtzeitig vor dem Sturm ab!",
       "translation": {
         "ru": "Сворачивай палатки здесь вовремя до бури!",
@@ -328,8 +329,7 @@
       "bracket_parts": [
         "Brich",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

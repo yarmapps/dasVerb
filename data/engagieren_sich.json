@@ -48,7 +48,8 @@
       "er_sie_es": "engagiert sich",
       "wir": "engagieren uns",
       "ihr": "engagiert euch",
-      "sie_Sie": "engagieren sich"
+      "sie_Sie": "engagieren sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "engagierte mich",
@@ -57,14 +58,6 @@
       "wir": "engagierten uns",
       "ihr": "engagiertet euch",
       "sie_Sie": "engagierten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich engagiert",
-      "du": "hast dich engagiert",
-      "er_sie_es": "hat sich engagiert",
-      "wir": "haben uns engagiert",
-      "ihr": "habt euch engagiert",
-      "sie_Sie": "haben sich engagiert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich engagiere mich ehrenamtlich für den Tierschutz.",
       "translation": {
         "ru": "Я на общественных началах участвую в защите животных.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "engagiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du engagierst dich vorbildlich in deiner Kirchengemeinde.",
       "translation": {
         "ru": "Ты образцово проявляешь активность в своей общине.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "engagierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Studentin engagiert sich für soziale Gerechtigkeit.",
       "translation": {
         "ru": "Студентка выступает за социальную справедливость.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "engagiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir engagieren uns gemeinsam für saubere Energie.",
       "translation": {
         "ru": "Мы вместе выступаем за чистую энергию.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "engagieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr engagiert euch stark für die Rechte der Arbeitnehmer.",
       "translation": {
         "ru": "Вы активно боретесь за права работников.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "engagiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie engagierten sich damals im Kampf gegen die Armut.",
       "translation": {
         "ru": "Они тогда активно участвовали в борьбе с бедностью.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "engagierten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Bruder hat sich viele Jahre im Sportverein engagiert.",
       "translation": {
         "ru": "Мой брат много лет активно участвовал в жизни спортклуба.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "engagiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Engagiere dich aktiv für eine bessere Zukunft!",
       "translation": {
         "ru": "Активно участвуй в создании лучшего будущего!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Engagiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "passt sich an",
       "wir": "passen uns an",
       "ihr": "passt euch an",
-      "sie_Sie": "passen sich an"
+      "sie_Sie": "passen sich an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "passte mich an",
@@ -57,14 +58,6 @@
       "wir": "passten uns an",
       "ihr": "passtet euch an",
       "sie_Sie": "passten sich an"
-    },
-    "perfekt": {
-      "ich": "habe mich angepasst",
-      "du": "hast dich angepasst",
-      "er_sie_es": "hat sich angepasst",
-      "wir": "haben uns angepasst",
-      "ihr": "habt euch angepasst",
-      "sie_Sie": "haben sich angepasst"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich passe mich im neuen Wohnort schnell an die Gepflogenheiten an.",
       "translation": {
         "ru": "На новом месте жительства я быстро приспосабливаюсь к обычаям.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "passe",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du passt dich neuen Situationen immer bemerkenswert flexibel an.",
       "translation": {
         "ru": "Ты всегда замечательно гибко адаптируешься к новым ситуациям.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "passt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Chamäleon passt sich seiner Umgebung täuschend echt an.",
       "translation": {
         "ru": "Хамелеон обманчиво точно подстраивается под свое окружение.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "passt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir passen uns den kulturellen Besonderheiten des Landes an.",
       "translation": {
         "ru": "Мы приспосабливаемся к культурным особенностям страны.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "passen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr passt euch den Regeln der Gemeinschaft vorbildlich an.",
       "translation": {
         "ru": "Вы образцово соблюдаете и принимаете правила общества.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "passt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie passten sich damals den schwierigen Lebensbedingungen an.",
       "translation": {
         "ru": "Они тогда приспособились к трудным жизненным условиям.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "passten",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Einwanderer hat sich sehr gut in der neuen Heimat angepasst.",
       "translation": {
         "ru": "Иммигрант очень хорошо освоился и адаптировался на новой родине.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angepasst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Passe dich der Gruppe an, aber bleib du selbst!",
       "translation": {
         "ru": "Подстраивайся под группу, но оставайся самим собой!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Passe",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

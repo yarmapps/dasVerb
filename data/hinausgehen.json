@@ -48,7 +48,8 @@
       "er_sie_es": "geht hinaus",
       "wir": "gehen hinaus",
       "ihr": "geht hinaus",
-      "sie_Sie": "gehen hinaus"
+      "sie_Sie": "gehen hinaus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging hinaus",
@@ -57,14 +58,6 @@
       "wir": "gingen hinaus",
       "ihr": "gingt hinaus",
       "sie_Sie": "gingen hinaus"
-    },
-    "perfekt": {
-      "ich": "bin hinausgegangen",
-      "du": "bist hinausgegangen",
-      "er_sie_es": "ist hinausgegangen",
-      "wir": "sind hinausgegangen",
-      "ihr": "seid hinausgegangen",
-      "sie_Sie": "sind hinausgegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe kurz an die frische Luft hinaus.",
       "translation": {
         "ru": "Я ненадолго выхожу наружу на свежий воздух.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "hinaus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du trotz des Regens in den Garten hinaus?",
       "translation": {
         "ru": "Ты выходишь в сад, несмотря на дождь?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "hinaus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Fenster des Zimmers geht auf einen ruhigen Innenhof hinaus.",
       "translation": {
         "ru": "Окно комнаты выходит в тихий внутренний дворик.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "hinaus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen gemeinsam vor die Tür hinaus.",
       "translation": {
         "ru": "Мы вместе выходим за дверь наружу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "hinaus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht über die normalen Anforderungen weit hinaus.",
       "translation": {
         "ru": "Вы далеко выходите за рамки обычных требований.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "hinaus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Kinder gingen damals voller Freude in den Schnee hinaus.",
       "translation": {
         "ru": "Дети тогда полные радости выбежали на снег.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "gingen",
         "hinaus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Kosten sind weit über den ursprünglichen Plan hinausgegangen.",
       "translation": {
         "ru": "Расходы далеко вышли за рамки первоначального плана.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "hinausgegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh bitte kurz hinaus und hol die Post!",
       "translation": {
         "ru": "Выйди, пожалуйста, ненадолго на улицу и забери почту!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "hinaus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

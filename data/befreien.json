@@ -48,7 +48,8 @@
       "er_sie_es": "befreit",
       "wir": "befreien",
       "ihr": "befreit",
-      "sie_Sie": "befreien"
+      "sie_Sie": "befreien",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "befreite",
@@ -57,24 +58,18 @@
       "wir": "befreiten",
       "ihr": "befreitet",
       "sie_Sie": "befreiten"
-    },
-    "perfekt": {
-      "ich": "habe befreit",
-      "du": "hast befreit",
-      "er_sie_es": "hat befreit",
-      "wir": "haben befreit",
-      "ihr": "habt befreit",
-      "sie_Sie": "haben befreit"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "von",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich befreie den Vogel aus dem engen Käfig.",
       "translation": {
         "ru": "Я освобождаю птицу из тесной клетки.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "befreie"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du befreist mich von einer großen Sorge.",
       "translation": {
         "ru": "Ты избавляешь меня от большой заботы.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "befreist"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Medizin befreit den Patienten von starken Schmerzen.",
       "translation": {
         "ru": "Лекарство избавляет пациента от сильных болей.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "befreit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir befreien den Gehweg gründlich vom Schnee.",
       "translation": {
         "ru": "Мы тщательно очищаем тротуар от снега.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "befreien"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr befreit die gefangenen Tiere heute.",
       "translation": {
         "ru": "Вы освобождаете пойманных животных сегодня.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "befreit"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Einsatzkräfte befreiten die Bewohner aus dem brennenden Haus.",
       "translation": {
         "ru": "Спасатели освободили жителей из горящего дома.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "befreiten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben das Land von der Tyrannei befreit.",
       "translation": {
         "ru": "Они освободили страну от тирании.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "befreit"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Befreie deinen Geist von Vorurteilen!",
       "translation": {
         "ru": "Освободи свой разум от предрассудков!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Befreie"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

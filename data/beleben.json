@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "belebt",
-    "preterite_third_singular": "belebte",
-    "past_participle": "belebt"
+    "infinitive": "beleben",
+    "present_3sg": "belebt",
+    "praeteritum_3sg": "belebte",
+    "partizip_2": "belebt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "belebt",
       "wir": "beleben",
       "ihr": "belebt",
-      "sie_Sie": "beleben"
+      "sie_Sie": "beleben",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "belebte",
       "du": "belebtest",
       "er_sie_es": "belebte",
       "wir": "belebten",
       "ihr": "belegtet",
       "sie_Sie": "belebten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "belebt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich belebe den müden Geist am Morgen mit einer kalten Dusche.",
       "translation": {
         "ru": "Утром я бодрю уставший дух холодным душем.",
@@ -92,10 +97,11 @@
       },
       "bracket_parts": [
         "belebe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Belebst du die Diskussion mit deinen kreativen Vorschlägen?",
       "translation": {
         "ru": "Оживляешь ли ты дискуссию своими креативными предложениями?",
@@ -123,10 +129,11 @@
       },
       "bracket_parts": [
         "Belebst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein starker Espresso belebt den Kreislauf nach dem Essen.",
       "translation": {
         "ru": "Крепкий эспрессо стимулирует кровообращение после еды.",
@@ -154,10 +161,11 @@
       },
       "bracket_parts": [
         "belebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beleben die historische Innenstadt durch neue Kulturprojekte.",
       "translation": {
         "ru": "Мы оживляем исторический центр города новыми культурными проектами.",
@@ -185,10 +193,11 @@
       },
       "bracket_parts": [
         "beleben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Belebt ihr die langweilige Party mit guter Musik und Tanz?",
       "translation": {
         "ru": "Оживите ли вы скучную вечеринку хорошей музыкой и танцами?",
@@ -216,10 +225,11 @@
       },
       "bracket_parts": [
         "Belebt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Steuersenkung belebte die heimische Wirtschaft spürbar.",
       "translation": {
         "ru": "Снижение налогов ощутимо оживило отечественную экономику.",
@@ -247,10 +257,11 @@
       },
       "bracket_parts": [
         "belebte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Tourismus hat die ganze Region wirtschaftlich belebt.",
       "translation": {
         "ru": "Туризм экономически оживил весь регион.",
@@ -279,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "belebt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Belebe das Gespräch mit einer humorvollen Anekdote!",
       "translation": {
         "ru": "Оживи беседу забавным анекдотом!",
@@ -310,8 +322,7 @@
       },
       "bracket_parts": [
         "Belebe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

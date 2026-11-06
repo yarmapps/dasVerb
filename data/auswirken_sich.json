@@ -48,7 +48,8 @@
       "er_sie_es": "wirkt sich aus",
       "wir": "wirken uns aus",
       "ihr": "wirkt euch aus",
-      "sie_Sie": "wirken sich aus"
+      "sie_Sie": "wirken sich aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wirkte mich aus",
@@ -57,14 +58,6 @@
       "wir": "wirkten uns aus",
       "ihr": "wirktet euch aus",
       "sie_Sie": "wirkten sich aus"
-    },
-    "perfekt": {
-      "ich": "habe mich ausgewirkt",
-      "du": "hast dich ausgewirkt",
-      "er_sie_es": "hat sich ausgewirkt",
-      "wir": "haben uns ausgewirkt",
-      "ihr": "habt euch ausgewirkt",
-      "sie_Sie": "haben sich ausgewirkt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weiß, wie meine Entscheidungen sich auf das Team auswirken.",
       "translation": {
         "ru": "Я знаю, как мои решения сказываются на команде.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "auswirken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wirkt sich der Schlafmangel negativ auf deine Noten aus?",
       "translation": {
         "ru": "Недосып отрицательно сказывается на твоих оценках?",
@@ -134,10 +130,11 @@
       "bracket_parts": [
         "Wirkt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Inflation wirkt sich spürbar auf die Preise aus.",
       "translation": {
         "ru": "Инфляция ощутимо отражается на ценах.",
@@ -166,10 +163,11 @@
       "bracket_parts": [
         "wirkt",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir sehen, wie neue Gesetze sich positiv auf die Umwelt auswirken.",
       "translation": {
         "ru": "Мы видим, как новые законы положительно влияют на окружающую среду.",
@@ -197,10 +195,11 @@
       },
       "bracket_parts": [
         "auswirken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bemerkt, wie die Maßnahmen sich direkt auf die Arbeit auswirken.",
       "translation": {
         "ru": "Вы замечаете, как меры напрямую отражаются на работе.",
@@ -228,10 +227,11 @@
       },
       "bracket_parts": [
         "auswirken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Krise wirkte sich damals schwer auf die Wirtschaft aus.",
       "translation": {
         "ru": "Кризис тогда тяжело отразился на экономике.",
@@ -260,10 +260,11 @@
       "bracket_parts": [
         "wirkte",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Reform hat sich sehr positiv auf das Bildungssystem ausgewirkt.",
       "translation": {
         "ru": "Реформа очень положительно повлияла на систему образования.",
@@ -292,10 +293,11 @@
       "bracket_parts": [
         "hat",
         "ausgewirkt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Handle klug, damit deine Taten sich gut auswirken!",
       "translation": {
         "ru": "Поступай умно, чтобы твои действия принесли добрые плоды!",
@@ -323,8 +325,7 @@
       },
       "bracket_parts": [
         "auswirken"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

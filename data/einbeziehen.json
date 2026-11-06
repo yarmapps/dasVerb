@@ -48,7 +48,8 @@
       "er_sie_es": "bezieht ein",
       "wir": "beziehen ein",
       "ihr": "bezieht ein",
-      "sie_Sie": "beziehen ein"
+      "sie_Sie": "beziehen ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bezog ein",
@@ -57,24 +58,18 @@
       "wir": "bezogen ein",
       "ihr": "bezogt ein",
       "sie_Sie": "bezogen ein"
-    },
-    "perfekt": {
-      "ich": "habe einbezogen",
-      "du": "hast einbezogen",
-      "er_sie_es": "hat einbezogen",
-      "wir": "haben einbezogen",
-      "ihr": "habt einbezogen",
-      "sie_Sie": "haben einbezogen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "in",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beziehe alle Mitarbeiter in die Entscheidung ein.",
       "translation": {
         "ru": "Я привлекаю всех сотрудников к принятию решения.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "beziehe",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beziehst du deine Familie in deine Pläne ein?",
       "translation": {
         "ru": "Ты посвящаешь свою семью в свои планы?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Beziehst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Lehrer bezieht alle Schüler aktiv in den Unterricht ein.",
       "translation": {
         "ru": "Учитель активно вовлекает всех учеников в урок.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "bezieht",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beziehen die aktuellen Kosten in unsere Kalkulation ein.",
       "translation": {
         "ru": "Мы включаем текущие расходы в нашу калькуляцию.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "beziehen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bezieht die Nachbarn in das Fest ein.",
       "translation": {
         "ru": "Вы привлекаете соседей к празднику.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "bezieht",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Forscher bezogen damals alle Faktoren in die Studie ein.",
       "translation": {
         "ru": "Исследователи тогда включили все факторы в исследование.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "bezogen",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Experten frühzeitig in das Projekt einbezogen.",
       "translation": {
         "ru": "Они заблаговременно привлекли экспертов к проекту.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "einbezogen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beziehe bitte auch die anderen Meinungen mit ein!",
       "translation": {
         "ru": "Учитывай, пожалуйста, и другие мнения тоже!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Beziehe",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

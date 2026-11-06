@@ -48,7 +48,8 @@
       "er_sie_es": "breitet aus",
       "wir": "breiten aus",
       "ihr": "breitet aus",
-      "sie_Sie": "breiten aus"
+      "sie_Sie": "breiten aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "breitete aus",
@@ -57,24 +58,18 @@
       "wir": "breiteten aus",
       "ihr": "breitetet aus",
       "sie_Sie": "breiteten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgebreitet",
-      "du": "hast ausgebreitet",
-      "er_sie_es": "hat ausgebreitet",
-      "wir": "haben ausgebreitet",
-      "ihr": "habt ausgebreitet",
-      "sie_Sie": "haben ausgebreitet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "über",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich breite die große Decke für das Picknick im Park aus.",
       "translation": {
         "ru": "Я расстилаю большое покрывало для пикника в парке.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "breite",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Breitest du die Landkarte zur Orientierung auf dem Tisch aus?",
       "translation": {
         "ru": "Ты раскладываешь карту на столе для ориентирования?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Breitest",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Vogel breitet seine Flügel majestätisch zum Flug aus.",
       "translation": {
         "ru": "Птица величественно расправляет крылья для полета.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "breitet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir breiten alle Unterlagen zur Prüfung auf dem Schreibtisch aus.",
       "translation": {
         "ru": "Мы раскладываем все документы для проверки на письменном столе.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "breiten",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr breitet eure Arme zur herzlichen Begrüßung aus.",
       "translation": {
         "ru": "Вы распахиваете руки для теплого приветствия.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "breitet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Feuer breitete sich damals rasend schnell im Wald aus.",
       "translation": {
         "ru": "Огонь тогда молниеносно распространился по лесу.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "breitete",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Nachricht hat sich blitzschnell im ganzen Land ausgebreitet.",
       "translation": {
         "ru": "Новость молниеносно разнеслась по всей стране.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "ausgebreitet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Breite die Pläne bitte übersichtlich auf dem Konferenztisch aus!",
       "translation": {
         "ru": "Разложи, пожалуйста, чертежи наглядно на столе переговоров!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Breite",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

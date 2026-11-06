@@ -48,7 +48,8 @@
       "er_sie_es": "regt an",
       "wir": "regen an",
       "ihr": "regt an",
-      "sie_Sie": "regen an"
+      "sie_Sie": "regen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "regte an",
@@ -57,24 +58,18 @@
       "wir": "regten an",
       "ihr": "regtet an",
       "sie_Sie": "regten an"
-    },
-    "perfekt": {
-      "ich": "habe angeregt",
-      "du": "hast angeregt",
-      "er_sie_es": "hat angeregt",
-      "wir": "haben angeregt",
-      "ihr": "habt angeregt",
-      "sie_Sie": "haben angeregt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "zu",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rege eine offene Diskussion im Kollegium an.",
       "translation": {
         "ru": "Я инициирую открытую дискуссию среди коллег.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "rege",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Regst du deine Freunde zum Nachdenken an?",
       "translation": {
         "ru": "Ты побуждаешь своих друзей к размышлениям?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Regst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Kaffee regt den Kreislauf und die Konzentration an.",
       "translation": {
         "ru": "Кофе стимулирует кровообращение и концентрацию.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "regt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir regen Veränderungen in unserer Gemeinde an.",
       "translation": {
         "ru": "Мы инициируем перемены в нашей общине.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "regen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr regt neue Ideen für das Projekt an.",
       "translation": {
         "ru": "Вы подаете новые идеи для проекта.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "regt",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Vortrag regte damals viele Zuhörer zum Handeln an.",
       "translation": {
         "ru": "Лекция тогда побудила многих слушателей к действиям.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "regte",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Buch hat mich zu einem neuen Hobby angeregt.",
       "translation": {
         "ru": "Книга вдохновила меня на новое хобби.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angeregt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Reg bitte die Schüler zu mehr Kreativität an!",
       "translation": {
         "ru": "Побуждай учеников к большему творчеству!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Reg",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

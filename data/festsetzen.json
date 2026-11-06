@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "fest",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "setzt fest",
-    "preterite_third_singular": "setzte fest",
-    "past_participle": "festgesetzt"
+    "infinitive": "festsetzen",
+    "present_3sg": "setzt fest",
+    "praeteritum_3sg": "setzte fest",
+    "partizip_2": "festgesetzt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "setzt fest",
       "wir": "setzen fest",
       "ihr": "setzt fest",
-      "sie_Sie": "setzen fest"
+      "sie_Sie": "setzen fest",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "setzte fest",
       "du": "setztest fest",
       "er_sie_es": "setzte fest",
       "wir": "setzten fest",
       "ihr": "setztet fest",
       "sie_Sie": "setzten fest"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "festgesetzt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich setze den Termin für die Konferenz verbindlich auf nächsten Montag fest.",
       "translation": {
         "ru": "Я окончательно назначаю дату конференции на следующий понедельник.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "setze",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Setzt du die Preise für die Produkte nach den Herstellungskosten fest?",
       "translation": {
         "ru": "Ты устанавливаешь цены на продукцию в соответствии с себестоимостью?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Setzt",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gericht setzt die Kaution auf zehntausend Euro fest.",
       "translation": {
         "ru": "Суд устанавливает залог в размере десяти тысяч евро.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "setzt",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir setzen gemeinsame Regeln für die Teamarbeit fest.",
       "translation": {
         "ru": "Мы устанавливаем общие правила для работы в команде.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "setzen",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Setzt ihr die Frist für die Abgabe der Arbeiten fest?",
       "translation": {
         "ru": "Устанавливаете ли вы крайний срок сдачи работ?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Setzt",
         "fest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei setzte die Verdächtigen am Tatort vorläufig fest.",
       "translation": {
         "ru": "Полиция временно задержала подозреваемых на месте преступления.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "setzte",
         "fest"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Ausschuss hat den offiziellen Tagungsort einstimmig festgesetzt.",
       "translation": {
         "ru": "Комитет единогласно утвердил официальное место проведения конференции.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "festgesetzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Setze die Prioritäten für deine Arbeit von Anfang an klar fest!",
       "translation": {
         "ru": "Четко расставляй приоритеты для своей работы с самого начала!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Setze",
         "fest"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

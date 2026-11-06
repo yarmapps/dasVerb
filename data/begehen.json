@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "begeht",
-    "preterite_third_singular": "beging",
-    "past_participle": "begangen"
+    "infinitive": "begehen",
+    "present_3sg": "begeht",
+    "praeteritum_3sg": "beging",
+    "partizip_2": "begangen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "begeht",
       "wir": "begehen",
       "ihr": "begeht",
-      "sie_Sie": "begehen"
+      "sie_Sie": "begehen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beging",
       "du": "begingst",
       "er_sie_es": "beging",
       "wir": "begingen",
       "ihr": "begingt",
       "sie_Sie": "begingen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "begangen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich begehe hoffentlich keinen folgenschweren Denkfehler.",
       "translation": {
         "ru": "Я, надеюсь, не совершаю роковой ошибки в рассуждениях.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "begehe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Begehst du mit deinen Freunden heute ein großes Jubiläum?",
       "translation": {
         "ru": "Ты празднуешь с друзьями сегодня большой юбилей?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Begehst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Täter begeht einen schwerwiegenden Rechtsbruch.",
       "translation": {
         "ru": "Преступник совершает серьезное правонарушение.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "begeht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir begehen das Fest mit festlicher Musik und gutem Essen.",
       "translation": {
         "ru": "Мы празднуем торжество с праздничной музыкой и вкусной едой.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "begehen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Begeht ihr den Jahrestag eures Vereins jedes Jahr feierlich?",
       "translation": {
         "ru": "Вы торжественно отмечаете годовщину клуба каждый год?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Begeht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Diebe begingen den Einbruch mitten in der Nacht.",
       "translation": {
         "ru": "Воры совершили кражу со взломом посреди ночи.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "begingen"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Angeklagte hat vor Gericht eine schwere Straftat begangen.",
       "translation": {
         "ru": "Подсудимый совершил тяжкое преступление.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "begangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Begehe nicht denselben Fehler ein zweites Mal!",
       "translation": {
         "ru": "Не совершай ту же ошибку второй раз!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Begehe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

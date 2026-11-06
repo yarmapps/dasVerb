@@ -48,7 +48,8 @@
       "er_sie_es": "schüttelt",
       "wir": "schütteln",
       "ihr": "schüttelt",
-      "sie_Sie": "schütteln"
+      "sie_Sie": "schütteln",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "schüttelte",
@@ -57,24 +58,18 @@
       "wir": "schüttelten",
       "ihr": "schütteltet",
       "sie_Sie": "schüttelten"
-    },
-    "perfekt": {
-      "ich": "habe geschüttelt",
-      "du": "hast geschüttelt",
-      "er_sie_es": "hat geschüttelt",
-      "wir": "haben geschüttelt",
-      "ihr": "habt geschüttelt",
-      "sie_Sie": "haben geschüttelt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schüttle die Saftflasche vor dem Einschenken kräftig.",
       "translation": {
         "ru": "Я сильно встряхиваю бутылку с соком перед тем, как налить.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die Saftflasche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du schüttelst ungläubig den Kopf über die Neuigkeit.",
       "translation": {
         "ru": "Ты недоверчиво качаешь головой при этой новости.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "den Kopf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der starke Herbstwind schüttelt die alten Äste.",
       "translation": {
         "ru": "Сильный осенний ветер сотрясает старые ветви.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die alten Äste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schütteln dem neuen Kollegen herzlich die Hand.",
       "translation": {
         "ru": "Мы сердечно пожимаем руку новому коллеге.",
@@ -210,10 +208,11 @@
       ],
       "akkusativ_parts": [
         "die Hand"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr schüttelt den Staub gründlich aus den Decken.",
       "translation": {
         "ru": "Вы тщательно вытряхиваете пыль из пледов.",
@@ -244,10 +243,11 @@
       ],
       "akkusativ_parts": [
         "den Staub"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie schüttelten damals nur ratlos die Köpfe.",
       "translation": {
         "ru": "Они тогда лишь беспомощно качали головами.",
@@ -278,10 +278,11 @@
       ],
       "akkusativ_parts": [
         "die Köpfe"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Arzt hat die Medizin vor dem Test gut geschüttelt.",
       "translation": {
         "ru": "Врач хорошо взболтал лекарство перед тестом.",
@@ -313,10 +314,11 @@
       ],
       "akkusativ_parts": [
         "die Medizin"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schüttle die Flasche vor dem Gebrauch!",
       "translation": {
         "ru": "Встряхни бутылку перед употреблением!",
@@ -347,8 +349,7 @@
       ],
       "akkusativ_parts": [
         "die Flasche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

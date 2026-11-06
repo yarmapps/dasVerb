@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "wieder",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "sieht wieder",
-    "preterite_third_singular": "sah wieder",
-    "past_participle": "wiedergesehen"
+    "infinitive": "wiedersehen",
+    "present_3sg": "sieht wieder",
+    "praeteritum_3sg": "sah wieder",
+    "partizip_2": "wiedergesehen"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "sieht wieder",
       "wir": "sehen wieder",
       "ihr": "seht wieder",
-      "sie_Sie": "sehen wieder"
+      "sie_Sie": "sehen wieder",
+      "root_vowel_change": "e -> ie"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "sah wieder",
       "du": "sahst wieder",
       "er_sie_es": "sah wieder",
       "wir": "sahen wieder",
       "ihr": "saht wieder",
       "sie_Sie": "sahen wieder"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "wiedergesehen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich sehe meine beste Schulfreundin heute nach Jahren wieder.",
       "translation": {
         "ru": "Я снова вижу лучшую школьную подругу сегодня спустя годы.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "sehe",
         "wieder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Siehst du deine Familie an Weihnachten wieder?",
       "translation": {
         "ru": "Ты снова увидишь свою семью на Рождество?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Siehst",
         "wieder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Vater sieht seinen Sohn nach der langen Reise wieder.",
       "translation": {
         "ru": "Отец снова видит сына после долгой поездки.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "sieht",
         "wieder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir sehen uns hoffentlich bald in Berlin wieder.",
       "translation": {
         "ru": "Мы, надеемся, скоро снова увидимся в Берлине.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "sehen",
         "wieder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Seht ihr eure alten Nachbarn beim Sommerfest wieder?",
       "translation": {
         "ru": "Вы снова увидите старых соседей на летнем празднике?",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Seht",
         "wieder"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie sahen die vertrauten Berge nach vielen Jahren wieder.",
       "translation": {
         "ru": "Они снова увидели знакомые горы спустя много лет.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "sahen",
         "wieder"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Ich habe meinen alten Professor zufällig auf der Straße wiedergesehen.",
       "translation": {
         "ru": "Я случайно снова встретил своего старого профессора на улице.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "habe",
         "wiedergesehen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Komm bald zurück, damit wir dich bald wiedersehen!",
       "translation": {
         "ru": "Возвращайся скорее, чтобы мы скоро снова тебя увидели!",
@@ -317,8 +328,7 @@
       },
       "bracket_parts": [
         "wiedersehen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "weiter",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "gibt weiter",
-    "preterite_third_singular": "gab weiter",
-    "past_participle": "weitergegeben"
+    "infinitive": "weitergeben",
+    "present_3sg": "gibt weiter",
+    "praeteritum_3sg": "gab weiter",
+    "partizip_2": "weitergegeben"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "gibt weiter",
       "wir": "geben weiter",
       "ihr": "gebt weiter",
-      "sie_Sie": "geben weiter"
+      "sie_Sie": "geben weiter",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "gab weiter",
       "du": "gabst weiter",
       "er_sie_es": "gab weiter",
       "wir": "gaben weiter",
       "ihr": "gabt weiter",
       "sie_Sie": "gaben weiter"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "weitergegeben"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "an",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe mein Fachwissen gerne an junge Kollegen weiter.",
       "translation": {
         "ru": "Я с удовольствием передаю свои профессиональные знания молодым коллегам.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "gebe",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gibst du die wichtige Nachricht an deinen Chef weiter?",
       "translation": {
         "ru": "Ты передаешь важное сообщение своему шефу?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Gibst",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Lehrer gibt die Prüfungsaufgaben an die Schüler weiter.",
       "translation": {
         "ru": "Учитель раздает экзаменационные задания ученикам.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "gibt",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben die gebrauchte Kinderkleidung an Freunde weiter.",
       "translation": {
         "ru": "Мы передаем подержанную детскую одежду друзьям.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "geben",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Gebt ihr die vertraulichen Informationen an Dritte weiter?",
       "translation": {
         "ru": "Вы передаете конфиденциальную информацию третьим лицам?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Gebt",
         "weiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Großmutter gab alte Familientraditionen liebevoll weiter.",
       "translation": {
         "ru": "Бабушка с любовью передавала старые семейные традиции.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "gab",
         "weiter"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Kontaktdaten der Firma an mich weitergegeben.",
       "translation": {
         "ru": "Они передали мне контактные данные компании.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "weitergegeben"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib die Einladung bitte an alle Nachbarn weiter!",
       "translation": {
         "ru": "Передай приглашение всем соседям, пожалуйста!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Gib",
         "weiter"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

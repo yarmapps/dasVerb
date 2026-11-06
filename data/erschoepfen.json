@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "er",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "erschöpft",
-    "preterite_third_singular": "erschöpfte",
-    "past_participle": "erschöpft"
+    "infinitive": "erschöpfen",
+    "present_3sg": "erschöpft",
+    "praeteritum_3sg": "erschöpfte",
+    "partizip_2": "erschöpft"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "erschöpft",
       "wir": "erschöpfen",
       "ihr": "erschöpft",
-      "sie_Sie": "erschöpfen"
+      "sie_Sie": "erschöpfen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "erschöpfte",
       "du": "erschöpftest",
       "er_sie_es": "erschöpfte",
       "wir": "erschöpften",
       "ihr": "erschöpftet",
       "sie_Sie": "erschöpften"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "erschöpft"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Die lange Reise erschöpft meine letzten körperlichen Kräfte.",
       "translation": {
         "ru": "Долгая поездка истощает мои последние физические силы.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "erschöpft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erschöpfst du deine finanziellen Reserven mit diesem teuren Kauf?",
       "translation": {
         "ru": "Ты исчерпываешь свои финансовые резервы этой дорогой покупкой?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Erschöpfst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die schwere Krankheit erschöpft den alten Mann von Tag zu Tag mehr.",
       "translation": {
         "ru": "Тяжелая болезнь истощает старика день ото дня все сильнее.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "erschöpft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erschöpfen alle juristischen Möglichkeiten vor Gericht.",
       "translation": {
         "ru": "Мы исчерпываем все юридические возможности в суде.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "erschöpfen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Erschöpft ihr eure Geduld bei diesen endlosen Diskussionen?",
       "translation": {
         "ru": "Вы исчерпываете свое терпение в этих бесконечных дискуссиях?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Erschöpft"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der intensive Marathonlauf erschöpfte die Athleten vollkommen.",
       "translation": {
         "ru": "Интенсивный марафонский забег полностью истощил атлетов.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "erschöpfte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Bauprojekt hat das gesamte Budget vorzeitig erschöpft.",
       "translation": {
         "ru": "Строительный проект досрочно исчерпал весь бюджет.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erschöpft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erschöpfe dich nicht mit sinnlosem Streit!",
       "translation": {
         "ru": "Не истощай себя бессмысленными спорами!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Erschöpfe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

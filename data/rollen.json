@@ -48,7 +48,8 @@
       "er_sie_es": "rollt",
       "wir": "rollen",
       "ihr": "rollt",
-      "sie_Sie": "rollen"
+      "sie_Sie": "rollen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "rollte",
@@ -57,24 +58,18 @@
       "wir": "rollten",
       "ihr": "rolltet",
       "sie_Sie": "rollten"
-    },
-    "perfekt": {
-      "ich": "bin gerollt",
-      "du": "bist gerollt",
-      "er_sie_es": "ist gerollt",
-      "wir": "sind gerollt",
-      "ihr": "seid gerollt",
-      "sie_Sie": "sind gerollt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rolle den schweren Teppich im Wohnzimmer aus.",
       "translation": {
         "ru": "Я раскатываю тяжелый ковер в гостиной.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "rolle"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rollst du den bunten Ball zum kleinen Kind hinüber?",
       "translation": {
         "ru": "Ты катишь цветной мяч к маленькому ребенку?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Rollst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Ball rollt schnell über die Wiese.",
       "translation": {
         "ru": "Мяч быстро катится по лужайке.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "rollt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rollen die Koffer gemütlich zum Bahnsteig.",
       "translation": {
         "ru": "Мы не спеша катим чемоданы к перрону.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "rollen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr rollt den Teig mit dem Nudelholz ganz dünn aus.",
       "translation": {
         "ru": "Вы раскатываете тесто скалкой очень тонко.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "rollt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Stein rollte damals den steilen Berg hinab.",
       "translation": {
         "ru": "Камень тогда покатился вниз по крутой горе.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "rollte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Auto ist langsam die Straße hinunter gerollt.",
       "translation": {
         "ru": "Машина медленно покатилась вниз по улице.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "gerollt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Roll den Ball vorsichtig über den Boden!",
       "translation": {
         "ru": "Кати мяч осторожно по полу!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Roll"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

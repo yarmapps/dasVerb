@@ -48,7 +48,8 @@
       "er_sie_es": "verarbeitet",
       "wir": "verarbeiten",
       "ihr": "verarbeitet",
-      "sie_Sie": "verarbeiten"
+      "sie_Sie": "verarbeiten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "verarbeitete",
@@ -57,24 +58,18 @@
       "wir": "verarbeiteten",
       "ihr": "verarbeitetet",
       "sie_Sie": "verarbeiteten"
-    },
-    "perfekt": {
-      "ich": "habe verarbeitet",
-      "du": "hast verarbeitet",
-      "er_sie_es": "hat verarbeitet",
-      "wir": "haben verarbeitet",
-      "ihr": "habt verarbeitet",
-      "sie_Sie": "haben verarbeitet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "zu",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich verarbeite die frischen Äpfel zu leckerem Saft.",
       "translation": {
         "ru": "Я перерабатываю свежие яблоки во вкусный сок.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "verarbeite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verarbeitest du die Erlebnisse der Reise in einem Tagebuch?",
       "translation": {
         "ru": "Ты осмысливаешь впечатления от поездки в дневнике?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Verarbeitest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Fabrik verarbeitet täglich viele Tonnen Holz.",
       "translation": {
         "ru": "Фабрика ежедневно перерабатывает много тонн древесины.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "verarbeitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verarbeiten nur hochwertige Rohstoffe bei der Produktion.",
       "translation": {
         "ru": "Мы используем только высококачественное сырье при производстве.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "verarbeiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr verarbeitet den Schock über den Verlust nur langsam.",
       "translation": {
         "ru": "Вы лишь медленно справляетесь с шоком от потери.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "verarbeitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Handwerker verarbeitete das Leder damals sehr kunstvoll.",
       "translation": {
         "ru": "Ремесленник тогда очень искусно обработал кожу.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "verarbeitete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Computer hat alle Daten blitzschnell verarbeitet.",
       "translation": {
         "ru": "Компьютер молниеносно обработал все данные.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "verarbeitet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verarbeite die Trauer in Ruhe und nimm dir Zeit!",
       "translation": {
         "ru": "Переживай печаль спокойно и удели себе время!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Verarbeite"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

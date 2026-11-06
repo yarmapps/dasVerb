@@ -58,24 +58,18 @@
       "wir": "besprachen",
       "ihr": "bespracht",
       "sie_Sie": "besprachen"
-    },
-    "perfekt": {
-      "ich": "habe besprochen",
-      "du": "hast besprochen",
-      "er_sie_es": "hat besprochen",
-      "wir": "haben besprochen",
-      "ihr": "habt besprochen",
-      "sie_Sie": "haben besprochen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bespreche den neuen Plan mit meinem Chef.",
       "translation": {
         "ru": "Я обсуждаю новый план со своим шефом.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "bespreche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Besprichst du das Problem heute noch mit ihr?",
       "translation": {
         "ru": "Ты обсудишь эту проблему с ней еще сегодня?",
@@ -134,10 +129,11 @@
       },
       "bracket_parts": [
         "Besprichst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Journalist bespricht das neue Buch im Radio.",
       "translation": {
         "ru": "Журналист рецензирует новую книгу на радио.",
@@ -165,10 +161,11 @@
       },
       "bracket_parts": [
         "bespricht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir besprechen alle wichtigen Details im Meeting.",
       "translation": {
         "ru": "Мы обсуждаем все важные детали на совещании.",
@@ -196,10 +193,11 @@
       },
       "bracket_parts": [
         "besprechen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr besprecht die nächsten Schritte gemeinsam.",
       "translation": {
         "ru": "Вы обсуждаете следующие шаги вместе.",
@@ -227,10 +225,11 @@
       },
       "bracket_parts": [
         "besprecht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie besprachen das Thema gestern sehr ausführlich.",
       "translation": {
         "ru": "Они вчера очень подробно обсудили эту тему.",
@@ -258,10 +257,11 @@
       },
       "bracket_parts": [
         "besprachen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben das Angebot bereits telefonisch besprochen.",
       "translation": {
         "ru": "Мы уже обсудили предложение по телефону.",
@@ -290,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "besprochen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Besprich das bitte direkt mit deinem Team!",
       "translation": {
         "ru": "Обсуди это, пожалуйста, напрямую со своей командой!",
@@ -321,8 +322,7 @@
       },
       "bracket_parts": [
         "Besprich"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

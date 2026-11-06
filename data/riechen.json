@@ -48,7 +48,8 @@
       "er_sie_es": "riecht",
       "wir": "riechen",
       "ihr": "riecht",
-      "sie_Sie": "riechen"
+      "sie_Sie": "riechen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "roch",
@@ -57,24 +58,18 @@
       "wir": "rochen",
       "ihr": "rocht",
       "sie_Sie": "rochen"
-    },
-    "perfekt": {
-      "ich": "habe gerochen",
-      "du": "hast gerochen",
-      "er_sie_es": "hat gerochen",
-      "wir": "haben gerochen",
-      "ihr": "habt gerochen",
-      "sie_Sie": "haben gerochen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "nach",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rieche den frischen Kaffee schon vom Flur aus.",
       "translation": {
         "ru": "Я чувствую запах свежего кофе прямо из коридора.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "rieche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Riechst du diesen seltsamen Rauch?",
       "translation": {
         "ru": "Ты чувствуешь этот странный дым?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Riechst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die rote Rose riecht einfach herrlich.",
       "translation": {
         "ru": "Красная роза пахнет просто восхитительно.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "riecht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir riechen den leckeren Kuchen im ganzen Haus.",
       "translation": {
         "ru": "Мы чувствуем запах вкусного пирога по всему дому.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "riechen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr riecht nach teurem Parfüm.",
       "translation": {
         "ru": "Вы пахнете дорогими духами.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "riecht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Es roch in der Backstube nach Zimt und Vanille.",
       "translation": {
         "ru": "В пекарне пахло корицей и ванилью.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "roch"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Hund hat die Spur sofort gerochen.",
       "translation": {
         "ru": "Собака сразу почуяла след.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gerochen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Riech mal an diesem frischen Brot!",
       "translation": {
         "ru": "Понюхай-ка этот свежий хлеб!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Riech"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

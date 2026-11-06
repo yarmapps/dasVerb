@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "wendet ab",
-    "preterite_third_singular": "wendete ab",
-    "past_participle": "abgewendet"
+    "infinitive": "abwenden",
+    "present_3sg": "wendet ab",
+    "praeteritum_3sg": "wendete ab",
+    "partizip_2": "abgewendet"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "wendet ab",
       "wir": "wenden ab",
       "ihr": "wendet ab",
-      "sie_Sie": "wenden ab"
+      "sie_Sie": "wenden ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wendete ab",
       "du": "wendetest ab",
       "er_sie_es": "wendete ab",
       "wir": "wendeten ab",
       "ihr": "wendetet ab",
       "sie_Sie": "wendeten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgewendet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wende meinen Blick beschämt von dem schrecklichen Anblick ab.",
       "translation": {
         "ru": "Я смущенно отвожу взгляд от ужасного зрелища.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "wende",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wendest du die drohende Gefahr durch schnelles Handeln ab?",
       "translation": {
         "ru": "Предотвратишь ли ты нависшую опасность быстрыми действиями?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Wendest",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Regierung wendet eine schwere Wirtschaftskrise rechtzeitig ab.",
       "translation": {
         "ru": "Правительство своевременно предотвращает тяжелый экономический кризис.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "wendet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wenden jeden finanziellen Schaden vom Unternehmen ab.",
       "translation": {
         "ru": "Мы предотвращаем любой финансовый ущерб компании.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "wenden",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Wendet ihr eure Augen bewusst von den Problemen ab?",
       "translation": {
         "ru": "Отводите ли вы сознательно глаза от проблем?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Wendet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Pilot wendete die Katastrophe im letzten Moment erfolgreich ab.",
       "translation": {
         "ru": "Пилот в последний момент успешно предотвратил катастрофу.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "wendete",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Gemeinsam haben wir den Bankrott der Firma abgewendet.",
       "translation": {
         "ru": "Вместе мы предотвратили банкротство фирмы.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgewendet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wende die Augen nicht von Menschen in Not ab!",
       "translation": {
         "ru": "Не отводи глаз от людей, попавших в беду!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Wende",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

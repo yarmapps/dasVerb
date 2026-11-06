@@ -48,7 +48,8 @@
       "er_sie_es": "sucht aus",
       "wir": "suchen aus",
       "ihr": "sucht aus",
-      "sie_Sie": "suchen aus"
+      "sie_Sie": "suchen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "suchte aus",
@@ -57,24 +58,18 @@
       "wir": "suchten aus",
       "ihr": "suchtet aus",
       "sie_Sie": "suchten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgesucht",
-      "du": "hast ausgesucht",
-      "er_sie_es": "hat ausgesucht",
-      "wir": "haben ausgesucht",
-      "ihr": "habt ausgesucht",
-      "sie_Sie": "haben ausgesucht"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich suche mir ein schönes Buch im Laden aus.",
       "translation": {
         "ru": "Я выбираю себе красивую книгу в магазине.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "suche",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Suchst du dir ein leckeres Dessert aus?",
       "translation": {
         "ru": "Ты выберешь себе вкусный десерт?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Suchst",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind sucht sich ein Spielzeug im Regal aus.",
       "translation": {
         "ru": "Ребенок выбирает себе игрушку на полке.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "sucht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir suchen gemeinsam die neuen Möbel aus.",
       "translation": {
         "ru": "Мы вместе выбираем новую мебель.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "suchen",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr sucht euch die besten Plätze im Kino aus.",
       "translation": {
         "ru": "Вы выбираете себе лучшие места в кино.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "sucht",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie suchte damals die schönsten Blumen für den Garten aus.",
       "translation": {
         "ru": "Она тогда выбрала самые красивые цветы для сада.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "suchte",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben das Hotel sorgfältig ausgesucht.",
       "translation": {
         "ru": "Мы тщательно выбрали отель.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "ausgesucht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Such dir etwas Schönes zum Geburtstag aus!",
       "translation": {
         "ru": "Выбери себе что-нибудь красивое на день рождения!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Such",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zu",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "sagt zu",
-    "preterite_third_singular": "sagte zu",
-    "past_participle": "zugesagt"
+    "infinitive": "zusagen",
+    "present_3sg": "sagt zu",
+    "praeteritum_3sg": "sagte zu",
+    "partizip_2": "zugesagt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "sagt zu",
       "wir": "sagen zu",
       "ihr": "sagt zu",
-      "sie_Sie": "sagen zu"
+      "sie_Sie": "sagen zu",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "sagte zu",
       "du": "sagtest zu",
       "er_sie_es": "sagte zu",
       "wir": "sagten zu",
       "ihr": "sagtet zu",
       "sie_Sie": "sagten zu"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zugesagt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich sage der Einladung zu deiner Geburtstagsfeier gerne zu.",
       "translation": {
         "ru": "Я с удовольствием принимаю приглашение на твой день рождения.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "sage",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Sagst du dem potenziellen Arbeitgeber für die neue Stelle zu?",
       "translation": {
         "ru": "Ты соглашаешься на новую должность у потенциального работодателя?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Sagst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Sein neuester Vorschlag sagt mir persönlich sehr zu.",
       "translation": {
         "ru": "Его последнее предложение мне лично очень нравится.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "sagt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir sagen der Teilnahme an der internationalen Konferenz zu.",
       "translation": {
         "ru": "Мы подтверждаем наше участие в международной конференции.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "sagen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Sagt ihr euren Freunden heute noch rechtzeitig zu?",
       "translation": {
         "ru": "Вы сегодня вовремя подтвердите встречу друзьям?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Sagt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Minister sagte seine persönliche Unterstützung für das Projekt zu.",
       "translation": {
         "ru": "Министр пообещал свою личную поддержку проекту.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "sagte",
         "zu"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Alle geladenen Gäste haben bereits fest für die Hochzeit zugesagt.",
       "translation": {
         "ru": "Все приглашенные гости уже твердо подтвердили участие в свадьбе.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zugesagt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sage bitte dem Veranstalter so schnell wie möglich zu!",
       "translation": {
         "ru": "Дай, пожалуйста, согласие организатору как можно быстрее!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Sage",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

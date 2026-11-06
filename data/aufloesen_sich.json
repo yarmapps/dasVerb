@@ -48,7 +48,8 @@
       "er_sie_es": "löst sich auf",
       "wir": "lösen uns auf",
       "ihr": "löst euch auf",
-      "sie_Sie": "lösen sich auf"
+      "sie_Sie": "lösen sich auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "löste mich auf",
@@ -57,24 +58,18 @@
       "wir": "lösten uns auf",
       "ihr": "löstet euch auf",
       "sie_Sie": "lösten sich auf"
-    },
-    "perfekt": {
-      "ich": "habe mich aufgelöst",
-      "du": "hast dich aufgelöst",
-      "er_sie_es": "hat sich aufgelöst",
-      "wir": "haben uns aufgelöst",
-      "ihr": "habt euch aufgelöst",
-      "sie_Sie": "haben sich aufgelöst"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fühle mich so müde, als löse ich mich gleich auf.",
       "translation": {
         "ru": "Я чувствую себя настолько усталым, словно вот-вот растворюсь.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "löse",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du siehst zu, wie die Tablette sich im Wasser auflöst.",
       "translation": {
         "ru": "Ты наблюдаешь, как таблетка растворяется в воде.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "löst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der dichte Morgennebel löst sich bei Sonnenaufgang schnell auf.",
       "translation": {
         "ru": "Густой утренний туман быстро рассеивается при восходе солнца.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "löst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beobachten, wie die Wolken am blauen Himmel sich auflösen.",
       "translation": {
         "ru": "Мы наблюдаем, как облака рассеиваются на синем небе.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "lösen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr seht, wie eure Sorgen sich in Luft auflösen.",
       "translation": {
         "ru": "Вы видите, как ваши тревоги растворяются в воздухе.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "lösen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Menschenmenge löste sich damals nach dem Platzregen rasch auf.",
       "translation": {
         "ru": "Толпа людей тогда быстро рассеялась после проливного дождя.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "löste",
         "auf"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Problem hat sich nach dem offenen Gespräch von selbst aufgelöst.",
       "translation": {
         "ru": "Проблема решилась сама собой после откровенного разговора.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "aufgelöst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Löse dich im warmen Badewasser von allen Sorgen auf!",
       "translation": {
         "ru": "Растворись в теплой воде ванны, отпустив все заботы!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Löse",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

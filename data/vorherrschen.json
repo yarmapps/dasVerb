@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vor",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "herrscht vor",
-    "preterite_third_singular": "herrschte vor",
-    "past_participle": "vorgeherrscht"
+    "infinitive": "vorherrschen",
+    "present_3sg": "herrscht vor",
+    "praeteritum_3sg": "herrschte vor",
+    "partizip_2": "vorgeherrscht"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "herrscht vor",
       "wir": "herrschen vor",
       "ihr": "herrscht vor",
-      "sie_Sie": "herrschen vor"
+      "sie_Sie": "herrschen vor",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "herrschte vor",
       "du": "herrschtest vor",
       "er_sie_es": "herrschte vor",
       "wir": "herrschten vor",
       "ihr": "herrschtet vor",
       "sie_Sie": "herrschten vor"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "vorgeherrscht"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "In diesem Unternehmen herrscht ein ausgesprochen freundliches Arbeitsklima vor.",
       "translation": {
         "ru": "В этой компании преобладает исключительно дружелюбная рабочая атмосфера.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "herrscht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Herrschst du als Meinungsmacher in deiner Online-Community immer noch vor?",
       "translation": {
         "ru": "Доминируешь (преобладаешь) ли ты как лидер мнений в своем онлайн-сообществе?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Herrschst",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "In den Sommermonaten herrscht an der Küste trockenes und warmes Wetter vor.",
       "translation": {
         "ru": "В летние месяцы на побережье преобладает сухая и теплая погода.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "herrscht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "In unserer Fraktion herrschen liberale und fortschrittliche Ansichten vor.",
       "translation": {
         "ru": "В нашей фракции преобладают либеральные и прогрессивные взгляды.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "herrschen",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Herrscht in eurem Team stets ein konstruktiver Geist der Zusammenarbeit vor?",
       "translation": {
         "ru": "Преобладает ли в вашей команде всегда конструктивный дух сотрудничества?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Herrscht",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Im Mittelalter herrschte tiefer Aberglaube in weiten Teilen Europas vor.",
       "translation": {
         "ru": "В Средние века в большей части Европы господствовало глубокое суеверие.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "herrschte",
         "vor"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Unter den Bürgern hat nach der Wahl große Erleichterung vorgeherrscht.",
       "translation": {
         "ru": "Среди граждан после выборов преобладало огромное облегчение.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "vorgeherrscht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Sorge dafür, dass Fairness und Gerechtigkeit in deiner Gruppe stets vorherrschen!",
       "translation": {
         "ru": "Позаботься о том, чтобы справедливость и честность всегда преобладали в твоей группе!",
@@ -322,8 +328,7 @@
       },
       "bracket_parts": [
         "vorherrschen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

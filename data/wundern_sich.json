@@ -48,7 +48,8 @@
       "er_sie_es": "wundert sich",
       "wir": "wundern uns",
       "ihr": "wundert euch",
-      "sie_Sie": "wundern sich"
+      "sie_Sie": "wundern sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wunderte mich",
@@ -57,14 +58,6 @@
       "wir": "wunderten uns",
       "ihr": "wundertet euch",
       "sie_Sie": "wunderten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich gewundert",
-      "du": "hast dich gewundert",
-      "er_sie_es": "hat sich gewundert",
-      "wir": "haben uns gewundert",
-      "ihr": "habt euch gewundert",
-      "sie_Sie": "haben sich gewundert"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wundere mich sehr über sein plötzliches Verhalten.",
       "translation": {
         "ru": "Я очень удивляюсь его внезапному поведению.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "wundere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Wunderst du dich über die hohen Preise hier?",
       "translation": {
         "ru": "Ты удивляешься высоким ценам здесь?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Wunderst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er wundert sich über das schlechte Wetter im Sommer.",
       "translation": {
         "ru": "Он удивляется плохой погоде летом.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "wundert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wundern uns über die vielen Gäste auf der Party.",
       "translation": {
         "ru": "Мы удивляемся большому количеству гостей на вечеринке.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "wundern"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wundert euch nicht über diese Nachricht?",
       "translation": {
         "ru": "Вы не удивляетесь этой новости?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "wundert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Touristen wunderten sich damals über die alten Bräuche.",
       "translation": {
         "ru": "Туристы тогда удивлялись древним обычаям.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "wunderten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat sich über seine Entscheidung gewundert.",
       "translation": {
         "ru": "Никто не удивился его решению.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gewundert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wundere dich nicht über kleine Fehler am Anfang!",
       "translation": {
         "ru": "Не удивляйся мелким ошибкам в начале!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Wundere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

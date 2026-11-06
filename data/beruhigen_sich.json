@@ -48,7 +48,8 @@
       "er_sie_es": "beruhigt sich",
       "wir": "beruhigen uns",
       "ihr": "beruhigt euch",
-      "sie_Sie": "beruhigen sich"
+      "sie_Sie": "beruhigen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "beruhigte mich",
@@ -57,24 +58,18 @@
       "wir": "beruhigten uns",
       "ihr": "beruhigtet euch",
       "sie_Sie": "beruhigten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich beruhigt",
-      "du": "hast dich beruhigt",
-      "er_sie_es": "hat sich beruhigt",
-      "wir": "haben uns beruhigt",
-      "ihr": "habt euch beruhigt",
-      "sie_Sie": "haben sich beruhigt"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beruhige mich bei einem Spaziergang am See.",
       "translation": {
         "ru": "Я успокаиваюсь во время прогулки у озера.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "beruhige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du beruhigst dich nach dem großen Schreck schnell wieder.",
       "translation": {
         "ru": "Ты быстро снова успокаиваешься после сильного испуга.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "beruhigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das weinende Baby beruhigt sich auf dem Arm der Mutter.",
       "translation": {
         "ru": "Плачущий малыш успокаивается на руках у мамы.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "beruhigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beruhigen uns nach der stressigen Prüfungsphase.",
       "translation": {
         "ru": "Мы успокаиваемся после стрессовой сессии.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "beruhigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr beruhigt euch bei einer Tasse heißem Kräutertee.",
       "translation": {
         "ru": "Вы успокаиваетесь за чашкой горячего травяного чая.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "beruhigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der stürmische Wind beruhigte sich damals erst am Abend.",
       "translation": {
         "ru": "Штормовой ветер тогда стих только к вечеру.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "beruhigte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die aufgeregte Situation hat sich glücklicherweise bald beruhigt.",
       "translation": {
         "ru": "Напряженная ситуация к счастью скоро успокоилась.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beruhigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Beruhige dich bitte und atme erst einmal tief durch!",
       "translation": {
         "ru": "Успокойся, пожалуйста, и сначала глубоко вдохни!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Beruhige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "gehört an",
-    "preterite_third_singular": "gehörte an",
-    "past_participle": "angehört"
+    "infinitive": "angehören",
+    "present_3sg": "gehört an",
+    "praeteritum_3sg": "gehörte an",
+    "partizip_2": "angehört"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "gehört an",
       "wir": "gehören an",
       "ihr": "gehört an",
-      "sie_Sie": "gehören an"
+      "sie_Sie": "gehören an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "gehörte an",
       "du": "gehörtest an",
       "er_sie_es": "gehörte an",
       "wir": "gehörten an",
       "ihr": "gehörtet an",
       "sie_Sie": "gehörten an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angehört"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Dativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehöre seit vielen Jahren einem gemeinnützigen Verein an.",
       "translation": {
         "ru": "Я много лет состою в некоммерческой общественной организации.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "gehöre",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehörst du auch dem Prüfungsausschuss der Universität an?",
       "translation": {
         "ru": "Входишь ли ты тоже в состав экзаменационной комиссии университета?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Gehörst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Abgeordnete gehört der demokratischen Fraktion im Bundestag an.",
       "translation": {
         "ru": "Депутат состоит в демократической фракции в бундестаге.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "gehört",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehören einer internationalen Forschungsgruppe für Klimawandel an.",
       "translation": {
         "ru": "Мы входим в международную исследовательскую группу по изменению климата.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "gehören",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Gehört ihr dem Vorstand des örtlichen Sportvereins an?",
       "translation": {
         "ru": "Входите ли вы в правление местного спортивного клуба?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Gehört",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Wissenschaftler gehörte mehreren angesehenen Akademien an.",
       "translation": {
         "ru": "Ученый состоял в нескольких авторитетных академиях.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "gehörte",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Großvater hat diesem Traditionsverein über fünfzig Jahre lang angehört.",
       "translation": {
         "ru": "Мой дедушка состоял в этом традиционном клубе более полувека.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "angehört"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gehöre stets Gemeinschaften an, die deine Werte teilen!",
       "translation": {
         "ru": "Всегда будь частью сообществ, которые разделяют твои ценности!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Gehöre",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

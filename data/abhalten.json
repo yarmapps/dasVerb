@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "hält ab",
-    "preterite_third_singular": "hielt ab",
-    "past_participle": "abgehalten"
+    "infinitive": "abhalten",
+    "present_3sg": "hält ab",
+    "praeteritum_3sg": "hielt ab",
+    "partizip_2": "abgehalten"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "hält ab",
       "wir": "halten ab",
       "ihr": "haltet ab",
-      "sie_Sie": "halten ab"
+      "sie_Sie": "halten ab",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "hielt ab",
       "du": "hieltst ab",
       "er_sie_es": "hielt ab",
       "wir": "hielten ab",
       "ihr": "hieltet ab",
       "sie_Sie": "hielten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgehalten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich halte heute eine wichtige Konferenz im Festsaal ab.",
       "translation": {
         "ru": "Я провожу сегодня важную конференцию в банкетном зале.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "halte",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Hältst du deinen Freund von diesem dummen Fehler ab?",
       "translation": {
         "ru": "Ты удерживаешь друга от этой глупой ошибки?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Hältst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Zaun hält wilde Tiere vom Garten ab.",
       "translation": {
         "ru": "Забор удерживает диких зверей от проникновения в сад.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "hält",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir halten unsere wöchentliche Sitzung online ab.",
       "translation": {
         "ru": "Мы проводим наше еженедельное заседание онлайн.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "halten",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Haltet ihr die Prüfung im großen Hörsaal ab?",
       "translation": {
         "ru": "Вы проводите экзамен в большой аудитории?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Haltet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Niemand hielt ihn damals von seinen Plänen ab.",
       "translation": {
         "ru": "Никто не удержал его тогда от его планов.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "hielt",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Verein hat gestern eine erfolgreiche Versammlung abgehalten.",
       "translation": {
         "ru": "Клуб вчера провел успешное собрание.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "abgehalten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Halte mich bitte nicht vom konzentrierten Lernen ab!",
       "translation": {
         "ru": "Пожалуйста, не отвлекай меня от сосредоточенной учебы!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Halte",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

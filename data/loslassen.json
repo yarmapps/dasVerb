@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "los",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lässt los",
-    "preterite_third_singular": "ließ los",
-    "past_participle": "losgelassen"
+    "infinitive": "loslassen",
+    "present_3sg": "lässt los",
+    "praeteritum_3sg": "ließ los",
+    "partizip_2": "losgelassen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "lässt los",
       "wir": "lassen los",
       "ihr": "lasst los",
-      "sie_Sie": "lassen los"
+      "sie_Sie": "lassen los",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ließ los",
       "du": "ließest los",
       "er_sie_es": "ließ los",
       "wir": "ließen los",
       "ihr": "ließt los",
       "sie_Sie": "ließen los"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "losgelassen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lasse die Vergangenheit endlich los und blicke voller Zuversicht nach vorn.",
       "translation": {
         "ru": "Я наконец отпускаю прошлое и с уверенностью смотрю вперед.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "lasse",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lässt du das Seil erst los, wenn ich festen Halt gefunden habe?",
       "translation": {
         "ru": "Ты отпустишь веревку только тогда, когда я надежно зафиксируюсь?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Lässt",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Kind lässt den bunten Luftballon in den Himmel los.",
       "translation": {
         "ru": "Ребенок отпускает яркий воздушный шарик в небо.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "lässt",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lassen alte Gewohnheiten los, um Platz für Neues zu schaffen.",
       "translation": {
         "ru": "Мы отпускаем старые привычки, чтобы освободить место для нового.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "lassen",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lasst ihr das gespannte Gummiband vorsichtig los?",
       "translation": {
         "ru": "Отпускаете ли вы натянутую резинку осторожно?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Lasst",
         "los"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Hundebesitzer ließ die Leine im Park aus Versehen los.",
       "translation": {
         "ru": "Владелец собаки случайно выпустил поводок из рук в парке.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "ließ",
         "los"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat meine Hand während des ganzen Spaziergangs nicht losgelassen.",
       "translation": {
         "ru": "Он не отпускал мою руку на протяжении всей прогулки.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "losgelassen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lass jetzt bitte los und vertraue auf deine Fähigkeiten!",
       "translation": {
         "ru": "Отпусти сейчас, пожалуйста, и доверься своим способностям!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Lass",
         "los"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

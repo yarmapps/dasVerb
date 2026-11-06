@@ -48,7 +48,8 @@
       "er_sie_es": "kontrolliert",
       "wir": "kontrollieren",
       "ihr": "kontrolliert",
-      "sie_Sie": "kontrollieren"
+      "sie_Sie": "kontrollieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "kontrollierte",
@@ -57,24 +58,18 @@
       "wir": "kontrollierten",
       "ihr": "kontrolliertet",
       "sie_Sie": "kontrollierten"
-    },
-    "perfekt": {
-      "ich": "habe kontrolliert",
-      "du": "hast kontrolliert",
-      "er_sie_es": "hat kontrolliert",
-      "wir": "haben kontrolliert",
-      "ihr": "habt kontrolliert",
-      "sie_Sie": "haben kontrolliert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich kontrolliere die Rechnungen jeden Freitag sehr gründlich.",
       "translation": {
         "ru": "Каждую пятницу я очень тщательно проверяю счета.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die Rechnungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du kontrollierst deine Ausgaben mit einer Haushalts-App.",
       "translation": {
         "ru": "Ты контролируешь свои расходы с помощью приложения для бюджета.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deine Ausgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Schaffner kontrolliert die Fahrkarten im ICE.",
       "translation": {
         "ru": "Кондуктор проверяет билеты в поезде ICE.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die Fahrkarten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir kontrollieren die Qualität der neuen Produkte im Labor.",
       "translation": {
         "ru": "Мы проверяем качество новых продуктов в лаборатории.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Qualität der neuen Produkte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr kontrolliert die Ergebnisse vor der Abgabe des Berichts.",
       "translation": {
         "ru": "Вы проверяете результаты перед сдачей отчета.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "die Ergebnisse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie kontrollierten damals alle Reisenden an der Grenze.",
       "translation": {
         "ru": "Они тогда проверяли всех путешественников на границе.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Reisenden"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Polizei hat gestern viele Autofahrer auf der Landstraße kontrolliert.",
       "translation": {
         "ru": "Полиция вчера проверила многих автомобилистов на загородном шоссе.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "viele Autofahrer"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Kontrolliere deine Antworten vor der Abgabe der Klausur!",
       "translation": {
         "ru": "Проверь свои ответы перед сдачей контрольной работы!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "deine Antworten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

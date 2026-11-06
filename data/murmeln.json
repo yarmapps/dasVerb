@@ -48,7 +48,8 @@
       "er_sie_es": "murmelt",
       "wir": "murmeln",
       "ihr": "murmelt",
-      "sie_Sie": "murmeln"
+      "sie_Sie": "murmeln",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "murmelte",
@@ -57,24 +58,18 @@
       "wir": "murmelten",
       "ihr": "murmeltet",
       "sie_Sie": "murmelten"
-    },
-    "perfekt": {
-      "ich": "habe gemurmelt",
-      "du": "hast gemurmelt",
-      "er_sie_es": "hat gemurmelt",
-      "wir": "haben gemurmelt",
-      "ihr": "habt gemurmelt",
-      "sie_Sie": "haben gemurmelt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich murmele ein leises Dankeschön vor mich hin.",
       "translation": {
         "ru": "Я бормочу тихое спасибо себе под нос.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "murmele"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Was murmelst du da die ganze Zeit unverständlich?",
       "translation": {
         "ru": "Что ты там все время невнятно бормочешь?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "murmelst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der kleine Bach murmelt sanft durch den Wald.",
       "translation": {
         "ru": "Маленький ручей мягко журчит по лесу.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "murmelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir murmeln leise Antworten während des Vortrags.",
       "translation": {
         "ru": "Мы тихо шепчем ответы во время доклада.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "murmeln"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr murmelt unzufrieden in der letzten Reihe.",
       "translation": {
         "ru": "Вы недовольно бормочете в последнем ряду.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "murmelt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der alte Mann murmelte damals ein paar unverständliche Worte.",
       "translation": {
         "ru": "Старик тогда пробормотал несколько невнятных слов.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "murmelte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat die Entschuldigung nur leise in seinen Bart gemurmelt.",
       "translation": {
         "ru": "Он лишь тихо пробормотал извинение себе в бороду.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gemurmelt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Murmele nicht so leise, sondern sprich deutlich!",
       "translation": {
         "ru": "Не бормочи так тихо, а говори четко!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Murmele"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

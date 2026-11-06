@@ -48,7 +48,8 @@
       "er_sie_es": "interpretiert",
       "wir": "interpretieren",
       "ihr": "interpretiert",
-      "sie_Sie": "interpretieren"
+      "sie_Sie": "interpretieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "interpretierte",
@@ -57,24 +58,18 @@
       "wir": "interpretierten",
       "ihr": "interpretiertet",
       "sie_Sie": "interpretierten"
-    },
-    "perfekt": {
-      "ich": "habe interpretiert",
-      "du": "hast interpretiert",
-      "er_sie_es": "hat interpretiert",
-      "wir": "haben interpretiert",
-      "ihr": "habt interpretiert",
-      "sie_Sie": "haben interpretiert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "als",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich interpretiere das Gedicht im Deutschunterricht.",
       "translation": {
         "ru": "Я анализирую и толкую стихотворение на уроке немецкого.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "interpretiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Interpretierst du sein langes Schweigen als Zustimmung?",
       "translation": {
         "ru": "Ты истолковываешь его долгое молчание как согласие?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Interpretierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kritiker interpretiert die Botschaft des Künstlers.",
       "translation": {
         "ru": "Критик истолковывает послание художника.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "interpretiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir interpretieren die Ergebnisse der Umfrage gemeinsam.",
       "translation": {
         "ru": "Мы вместе интерпретируем результаты опроса.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "interpretieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr interpretiert seine Aussagen völlig falsch.",
       "translation": {
         "ru": "Вы совершенно неправильно истолковываете его высказывания.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "interpretiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Wissenschaftler interpretierten die Messdaten damals sehr vorsichtig.",
       "translation": {
         "ru": "Ученые тогда очень осторожно истолковали данные измерений.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "interpretierten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Szene im Theaterstück meisterhaft interpretiert.",
       "translation": {
         "ru": "Они мастерски сыграли и истолковали сцену в пьесе.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "interpretiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Interpretiere die Zahlen im richtigen Kontext!",
       "translation": {
         "ru": "Интерпретируй цифры в правильном контексте!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Interpretiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

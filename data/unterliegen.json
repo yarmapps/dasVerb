@@ -48,7 +48,8 @@
       "er_sie_es": "unterliegt",
       "wir": "unterliegen",
       "ihr": "unterliegt",
-      "sie_Sie": "unterliegen"
+      "sie_Sie": "unterliegen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "unterlag",
@@ -57,24 +58,18 @@
       "wir": "unterlagen",
       "ihr": "unterlagt",
       "sie_Sie": "unterlagen"
-    },
-    "perfekt": {
-      "ich": "habe unterlegen",
-      "du": "hast unterlegen",
-      "er_sie_es": "hat unterlegen",
-      "wir": "haben unterlegen",
-      "ihr": "habt unterlegen",
-      "sie_Sie": "haben unterlegen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich unterliege hier keinen besonderen Beschränkungen.",
       "translation": {
         "ru": "Я не подчиняюсь здесь особым ограничениям.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "unterliege"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du unterliegst bei dieser Sache einem Irrtum.",
       "translation": {
         "ru": "Ты в этом деле глубоко заблуждаешься.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "unterliegst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dieser Vertrag unterliegt dem deutschen Recht.",
       "translation": {
         "ru": "Этот договор подчиняется немецкому праву.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "unterliegt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir unterliegen im Finale leider einem starken Gegner.",
       "translation": {
         "ru": "Мы в финале, к сожалению, уступаем сильному сопернику.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "unterliegen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr unterliegt denselben gesetzlichen Bestimmungen.",
       "translation": {
         "ru": "Вы подчиняетесь тем же законодательным нормам.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "unterliegt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Dokument unterlag strenger Geheimhaltung.",
       "translation": {
         "ru": "Документ подлежал строгой секретности.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "unterlag"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Mannschaft hat im gestrigen Endspiel knapp unterlegen.",
       "translation": {
         "ru": "Команда вчера во финале потерпела минимальное поражение.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "unterlegen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Unterliege nicht solchen falschen Vorstellungen!",
       "translation": {
         "ru": "Не поддавайся таким ложным представлениям!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Unterliege"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

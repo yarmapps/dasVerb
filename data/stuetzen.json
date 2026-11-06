@@ -48,7 +48,8 @@
       "er_sie_es": "stützt",
       "wir": "stützen",
       "ihr": "stützt",
-      "sie_Sie": "stützen"
+      "sie_Sie": "stützen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stützte",
@@ -57,24 +58,18 @@
       "wir": "stützten",
       "ihr": "stütztet",
       "sie_Sie": "stützten"
-    },
-    "perfekt": {
-      "ich": "habe gestützt",
-      "du": "hast gestützt",
-      "er_sie_es": "hat gestützt",
-      "wir": "haben gestützt",
-      "ihr": "habt gestützt",
-      "sie_Sie": "haben gestützt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stütze die schwere Last mit beiden Händen.",
       "translation": {
         "ru": "Я поддерживаю тяжелый груз обеими руками.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die schwere Last"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du stützt den verletzten Freund auf dem Heimweg.",
       "translation": {
         "ru": "Ты поддерживаешь травмированного друга по дороге домой.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "den verletzten Freund"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Ein kräftiger Pfeiler stützt die alte Decke der Kirche.",
       "translation": {
         "ru": "Мощная колонна подпирает старый свод церкви.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "die alte Decke der Kirche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stützen schwache Schüler durch gezielten Nachhilfeunterricht.",
       "translation": {
         "ru": "Мы поддерживаем слабых учеников целенаправленными дополнительными занятиями.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "schwache Schüler"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stützt eure Thesen mit überzeugenden wissenschaftlichen Belegen.",
       "translation": {
         "ru": "Вы подкрепляете свои тезисы убедительными научными доказательствами.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Thesen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie stützten damals die wackelige Mauer mit Holzbalken ab.",
       "translation": {
         "ru": "Они тогда подперли шаткую стену деревянными балками.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die wackelige Mauer"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Staat hat die kriselnde Wirtschaft mit Milliardenhilfen gestützt.",
       "translation": {
         "ru": "Государство поддержало кризисную экономику миллиардной помощью.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "die kriselnde Wirtschaft"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stütze die junge Pflanze mit einem Holzstab!",
       "translation": {
         "ru": "Подвяжи молодое растение к деревянному колышку!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "die junge Pflanze"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

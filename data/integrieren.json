@@ -48,7 +48,8 @@
       "er_sie_es": "integriert",
       "wir": "integrieren",
       "ihr": "integriert",
-      "sie_Sie": "integrieren"
+      "sie_Sie": "integrieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "integrierte",
@@ -57,24 +58,18 @@
       "wir": "integrierten",
       "ihr": "integriertet",
       "sie_Sie": "integrierten"
-    },
-    "perfekt": {
-      "ich": "habe integriert",
-      "du": "hast integriert",
-      "er_sie_es": "hat integriert",
-      "wir": "haben integriert",
-      "ihr": "habt integriert",
-      "sie_Sie": "haben integriert"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich integriere neue praktische Übungen in meinen Unterricht.",
       "translation": {
         "ru": "Я внедряю новые практические упражнения в свои уроки.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "neue praktische Übungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du integrierst die neuen Mitarbeiter sehr herzlich ins Team.",
       "translation": {
         "ru": "Ты очень тепло интегрируешь новых сотрудников в команду.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "die neuen Mitarbeiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Grundschule integriert Kinder aus aller Welt problemlos.",
       "translation": {
         "ru": "Начальная школа без проблем интегрирует детей со всего мира.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "Kinder aus aller Welt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir integrieren gesunde Gewohnheiten in unseren Tagesablauf.",
       "translation": {
         "ru": "Мы внедряем здоровые привычки в наш распорядок дня.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "gesunde Gewohnheiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr integriert moderne Technologie geschickt in den Alltag.",
       "translation": {
         "ru": "Вы умело внедряете современные технологии в повседневную жизнь.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "moderne Technologie"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie integrierten damals alle Neubürger in die Gemeinschaft.",
       "translation": {
         "ru": "Они тогда интегрировали всех новых граждан в общину.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "alle Neubürger"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Unternehmen hat das neue Softwaresystem rasch integriert.",
       "translation": {
         "ru": "Компания быстро внедрила новую программную систему.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das neue Softwaresystem"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Integriere mehr frisches Obst in deinen Speiseplan!",
       "translation": {
         "ru": "Включи больше свежих фруктов в свой рацион!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "mehr frisches Obst"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "entschuldigt sich",
       "wir": "entschuldigen uns",
       "ihr": "entschuldigt euch",
-      "sie_Sie": "entschuldigen sich"
+      "sie_Sie": "entschuldigen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "entschuldigte mich",
@@ -57,14 +58,6 @@
       "wir": "entschuldigten uns",
       "ihr": "entschuldigtet euch",
       "sie_Sie": "entschuldigten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich entschuldigt",
-      "du": "hast dich entschuldigt",
-      "er_sie_es": "hat sich entschuldigt",
-      "wir": "haben uns entschuldigt",
-      "ihr": "habt euch entschuldigt",
-      "sie_Sie": "haben sich entschuldigt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich entschuldige mich für meine späte Antwort.",
       "translation": {
         "ru": "Я прошу прощения за мой поздний ответ.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "entschuldige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du entschuldigst dich bei deinem besten Freund.",
       "translation": {
         "ru": "Ты извиняешься перед своим лучшим другом.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "entschuldigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Kellner entschuldigt sich höflich für den Fehler.",
       "translation": {
         "ru": "Официант вежливо извиняется за ошибку.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "entschuldigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir entschuldigen uns für die Unannehmlichkeiten.",
       "translation": {
         "ru": "Мы приносим извинения за неудобства.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "entschuldigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Entschuldigt ihr euch nicht bei den Nachbarn?",
       "translation": {
         "ru": "Разве вы не извинитесь перед соседями?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Entschuldigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Sprecher entschuldigte sich für das Missverständnis.",
       "translation": {
         "ru": "Спикер извинился за недоразумение.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "entschuldigte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben sich aufrichtig für ihr Verhalten entschuldigt.",
       "translation": {
         "ru": "Они искренне извинились за свое поведение.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "entschuldigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Entschuldige dich bitte sofort bei deiner Schwester!",
       "translation": {
         "ru": "Извинись, пожалуйста, прямо сейчас перед сестрой!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Entschuldige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

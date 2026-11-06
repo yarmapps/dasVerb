@@ -1021,7 +1021,12 @@ export const quizGeneratorService = {
 
       let correctPraeteritum = (card.principal_parts?.praeteritum_3sg || '').trim();
       if (isReflexive && !correctPraeteritum.includes('sich')) {
-        correctPraeteritum = `${correctPraeteritum} sich`;
+        if (isSeparable && prefix && correctPraeteritum.endsWith(` ${prefix}`)) {
+          const stemPart = correctPraeteritum.slice(0, -(prefix.length + 1)).trim();
+          correctPraeteritum = `${stemPart} sich ${prefix}`;
+        } else {
+          correctPraeteritum = `${correctPraeteritum} sich`;
+        }
       }
 
       let correctPartizipII = (card.principal_parts?.partizip_2 || '').trim();
@@ -1217,9 +1222,14 @@ export const quizGeneratorService = {
 
       // Vowel pattern derivation
       const extractVowel = (word: string): string | null => {
-        const clean = word
+        let clean = word
           .toLowerCase()
-          .replace(/^(ge|be|ver|er|zer|ent|emp|miss|an|auf|aus|ein|mit|ab|zu)/, '');
+          .replace(/^(sich|mich|dich)\s+/, '')
+          .trim();
+        if (prefix && clean.startsWith(prefix.toLowerCase()) && clean.length > prefix.length + 2) {
+          clean = clean.slice(prefix.length);
+        }
+        clean = clean.replace(/^(ge|be|ver|er|zer|ent|emp|miss|an|auf|aus|ein|mit|ab|zu)/, '');
         const match = clean.match(/(ei|ie|au|eu|äu|[aeiouäöü])/);
         return match ? match[1] : null;
       };
@@ -1235,7 +1245,7 @@ export const quizGeneratorService = {
         ruleExplanationKey = 'verbFormsGrammarHint.seinRule';
       } else if (verbClass === 'strong') {
         ruleExplanationKey = 'verbFormsGrammarHint.strongVerbRule';
-      } else if (verbClass === 'mixed') {
+      } else if (verbClass === 'mixed' || verbClass === 'modal' || verbClass === 'auxiliary') {
         ruleExplanationKey = 'verbFormsGrammarHint.mixedVerbRule';
       }
 

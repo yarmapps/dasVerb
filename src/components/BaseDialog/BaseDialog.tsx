@@ -65,7 +65,7 @@ export function BaseDialog({
   containerStyle,
   titleStyle,
   messageStyle,
-}: BaseDialogProps): React.JSX.Element {
+}: BaseDialogProps): React.JSX.Element | null {
   const { colors, isDark } = useAppTheme();
   const styles = useMemo(() => createStyles(colors, isDark), [colors, isDark]);
 

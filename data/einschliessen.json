@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schließt ein",
-    "preterite_third_singular": "schloss ein",
-    "past_participle": "eingeschlossen"
+    "infinitive": "einschließen",
+    "present_3sg": "schließt ein",
+    "praeteritum_3sg": "schloss ein",
+    "partizip_2": "eingeschlossen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "schließt ein",
       "wir": "schließen ein",
       "ihr": "schließt ein",
-      "sie_Sie": "schließen ein"
+      "sie_Sie": "schließen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schloss ein",
       "du": "schlossest ein",
       "er_sie_es": "schloss ein",
       "wir": "schlossen ein",
       "ihr": "schlosst ein",
       "sie_Sie": "schlossen ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingeschlossen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schließe meine Wertsachen sicher im Tresor ein.",
       "translation": {
         "ru": "Я надежно запираю свои ценности в сейфе.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "schließe",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schließt du den Preis für das Frühstück im Angebot ein?",
       "translation": {
         "ru": "Ты включаешь цену завтрака в предложение?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Schließt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Gesamtpaket schließt alle Serviceleistungen ein.",
       "translation": {
         "ru": "Новый полный пакет включает в себя все сервисные услуги.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "schließt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schließen den Hund während des Besuchs im Zimmer ein.",
       "translation": {
         "ru": "Мы запираем собаку в комнате во время визита гостей.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "schließen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schließt ihr die Nebenkosten in die Miete ein?",
       "translation": {
         "ru": "Вы включаете коммунальные услуги в арендную плату?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Schließt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei schloss die verdächtige Gruppe komplett ein.",
       "translation": {
         "ru": "Полиция полностью окружила подозрительную группу.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "schloss",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben versehentlich den Hausschlüssel in der Wohnung eingeschlossen.",
       "translation": {
         "ru": "Они случайно заперли ключ от дома внутри квартиры.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingeschlossen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schließe das Dokument vor dem Verlassen des Büros sicher ein!",
       "translation": {
         "ru": "Надежно запри документ перед уходом из офиса!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Schließe",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "um",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stellt um",
-    "preterite_third_singular": "stellte um",
-    "past_participle": "umgestellt"
+    "infinitive": "umstellen",
+    "present_3sg": "stellt um",
+    "praeteritum_3sg": "stellte um",
+    "partizip_2": "umgestellt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "stellt um",
       "wir": "stellen um",
       "ihr": "stellt um",
-      "sie_Sie": "stellen um"
+      "sie_Sie": "stellen um",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stellte um",
       "du": "stelltest um",
       "er_sie_es": "stellte um",
       "wir": "stellten um",
       "ihr": "stelltet um",
       "sie_Sie": "stellten um"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "umgestellt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stelle meine Ernährung im Frühling konsequent auf pflanzliche Kost um.",
       "translation": {
         "ru": "Весной я последовательно перестраиваю свое питание на растительную пищу.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "stelle",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stellst du die Möbel im Wohnzimmer am Wochenende komplett um?",
       "translation": {
         "ru": "Ты полностью переставляешь мебель в гостиной на выходных?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Stellst",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen stellt seine Produktion auf umweltfreundliche Solarenergie um.",
       "translation": {
         "ru": "Компания переводит свое производство на экологичную солнечную энергию.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "stellt",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen die Uhren in der Nacht auf die Sommerzeit um.",
       "translation": {
         "ru": "Ночью мы переводим часы на летнее время.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "stellen",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stellt ihr eure Arbeitszeiten auf flexible Modelle um?",
       "translation": {
         "ru": "Переводите ли вы рабочее время на гибкие модели?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Stellt",
         "um"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei umstellte das verdächtige Gebäude in wenigen Minuten.",
       "translation": {
         "ru": "Полиция окружила подозрительное здание за несколько минут.",
@@ -258,10 +262,11 @@
       },
       "bracket_parts": [
         "umstellte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Schule hat den gesamten Unterricht auf digitale Medien umgestellt.",
       "translation": {
         "ru": "Школа перевела все обучение на цифровые носители.",
@@ -290,10 +295,11 @@
       "bracket_parts": [
         "hat",
         "umgestellt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stelle bitte die Heizung vor dem Verlassen der Wohnung um!",
       "translation": {
         "ru": "Переключи, пожалуйста, отопление перед выходом из квартиры!",
@@ -322,8 +328,7 @@
       "bracket_parts": [
         "Stelle",
         "um"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "greift an",
       "wir": "greifen an",
       "ihr": "greift an",
-      "sie_Sie": "greifen an"
+      "sie_Sie": "greifen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "griff an",
@@ -57,24 +58,18 @@
       "wir": "griffen an",
       "ihr": "grifft an",
       "sie_Sie": "griffen an"
-    },
-    "perfekt": {
-      "ich": "habe angegriffen",
-      "du": "hast angegriffen",
-      "er_sie_es": "hat angegriffen",
-      "wir": "haben angegriffen",
-      "ihr": "habt angegriffen",
-      "sie_Sie": "haben angegriffen"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich greife das neue Problem sofort mutig an.",
       "translation": {
         "ru": "Я сразу смело берусь за новую проблему.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "greife",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Greifst du die Konkurrenten mit fairen Mitteln an?",
       "translation": {
         "ru": "Ты атакуешь конкурентов честными методами?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Greifst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Löwe greift die Beute blitzschnell an.",
       "translation": {
         "ru": "Лев молниеносно атакует добычу.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "greift",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir greifen im Finale mit voller Kraft an.",
       "translation": {
         "ru": "Мы атакуем в финале в полную силу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "greifen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr greift die gegnerische Abwehr immer wieder an.",
       "translation": {
         "ru": "Вы снова и снова атакуете оборону соперника.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "greift",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Armee griff damals die Festung im Morgengrauen an.",
       "translation": {
         "ru": "Армия тогда атаковала крепость на рассвете.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "griff",
         "an"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Hacker haben den Server des Unternehmens massiv angegriffen.",
       "translation": {
         "ru": "Хакеры массированно атаковали сервер компании.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "angegriffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Greift das Thema heute noch gemeinsam an!",
       "translation": {
         "ru": "Возьмитесь за эту тему сообща еще сегодня!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Greift",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

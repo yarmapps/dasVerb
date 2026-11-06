@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "holt ein",
-    "preterite_third_singular": "holte ein",
-    "past_participle": "eingeholt"
+    "infinitive": "einholen",
+    "present_3sg": "holt ein",
+    "praeteritum_3sg": "holte ein",
+    "partizip_2": "eingeholt"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "holt ein",
       "wir": "holen ein",
       "ihr": "holt ein",
-      "sie_Sie": "holen ein"
+      "sie_Sie": "holen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "holte ein",
       "du": "holtest ein",
       "er_sie_es": "holte ein",
       "wir": "holten ein",
       "ihr": "holtet ein",
       "sie_Sie": "holten ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingeholt"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich hole vor dem Kauf eines Hauses den Rat eines Experten ein.",
       "translation": {
         "ru": "Перед покупкой дома я запрашиваю совет эксперта.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "hole",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Holst du den enteilten Läufer auf den letzten Metern noch ein?",
       "translation": {
         "ru": "Догонишь ли ты убежавшего вперед бегуна на последних метрах?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Holst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Firma holt die behördliche Genehmigung für das Bauvorhaben ein.",
       "translation": {
         "ru": "Фирма запрашивает официальное разрешение на строительный проект.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "holt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir holen verschiedene Angebote von Handwerkern für die Sanierung ein.",
       "translation": {
         "ru": "Мы запрашиваем различные предложения от мастеров для ремонта.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "holen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Holt ihr vor Beginn des Projekts die Zustimmung des Chefs ein?",
       "translation": {
         "ru": "Запрашиваете ли вы согласие шефа перед началом проекта?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Holt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Radprofi holte die Ausreißergruppe am steilen Berg ein.",
       "translation": {
         "ru": "Профессиональный велогонщик догнал группу отрыва на крутой горе.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "holte",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Management hat vor der Entscheidung rechtlichen Beistand eingeholt.",
       "translation": {
         "ru": "Руководство запросило юридическую помощь перед принятием решения.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "eingeholt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Hole bitte vor Vertragsschluss die offizielle Erlaubnis ein!",
       "translation": {
         "ru": "Запроси, пожалуйста, официальное разрешение перед заключением договора!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Hole",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

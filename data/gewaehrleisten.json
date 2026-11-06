@@ -48,7 +48,8 @@
       "er_sie_es": "gewährleistet",
       "wir": "gewährleisten",
       "ihr": "gewährleistet",
-      "sie_Sie": "gewährleisten"
+      "sie_Sie": "gewährleisten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "gewährleistete",
@@ -57,24 +58,18 @@
       "wir": "gewährleisteten",
       "ihr": "gewährleistetet",
       "sie_Sie": "gewährleisteten"
-    },
-    "perfekt": {
-      "ich": "habe gewährleistet",
-      "du": "hast gewährleistet",
-      "er_sie_es": "hat gewährleistet",
-      "wir": "haben gewährleistet",
-      "ihr": "habt gewährleistet",
-      "sie_Sie": "haben gewährleistet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gewährleiste höchste Qualität bei jedem Arbeitsschritt.",
       "translation": {
         "ru": "Я гарантирую высочайшее качество на каждом этапе работы.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "gewährleiste"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gewährleistest du die pünktliche Lieferung der Waren?",
       "translation": {
         "ru": "Ты гарантируешь своевременную доставку товаров?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Gewährleistest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das neue Sicherheitssystem gewährleistet optimalen Schutz.",
       "translation": {
         "ru": "Новая система безопасности обеспечивает оптимальную защиту.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "gewährleistet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gewährleisten schnellen Support für alle unsere Nutzer.",
       "translation": {
         "ru": "Мы гарантируем быструю поддержку всем нашим пользователям.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "gewährleisten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gewährleistet die Einhaltung aller Sicherheitsvorschriften.",
       "translation": {
         "ru": "Вы обеспечиваете соблюдение всех правил безопасности.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "gewährleistet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Vertrag gewährleistete damals den Frieden zwischen den Ländern.",
       "translation": {
         "ru": "Договор тогда гарантировал мир между странами.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "gewährleistete"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Firma hat eine zweijährige Garantie auf das Gerät gewährleistet.",
       "translation": {
         "ru": "Фирма предоставила двухлетнюю гарантию на прибор.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gewährleistet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gewährleiste bitte den reibungslosen Ablauf der Veranstaltung!",
       "translation": {
         "ru": "Обеспечь, пожалуйста, бесперебойный ход мероприятия!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Gewährleiste"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "vorbei",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "geht vorbei",
-    "preterite_third_singular": "ging vorbei",
-    "past_participle": "vorbeigegangen"
+    "infinitive": "vorbeigehen",
+    "present_3sg": "geht vorbei",
+    "praeteritum_3sg": "ging vorbei",
+    "partizip_2": "vorbeigegangen"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "geht vorbei",
       "wir": "gehen vorbei",
       "ihr": "geht vorbei",
-      "sie_Sie": "gehen vorbei"
+      "sie_Sie": "gehen vorbei",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "ging vorbei",
       "du": "gingst vorbei",
       "er_sie_es": "ging vorbei",
       "wir": "gingen vorbei",
       "ihr": "gingt vorbei",
       "sie_Sie": "gingen vorbei"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "vorbeigegangen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "an",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe auf dem Heimweg schnell noch bei meiner Oma vorbei.",
       "translation": {
         "ru": "По пути домой я быстро заглядываю к бабушке.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "vorbei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du heute Nachmittag an der Post vorbei und gibst den Brief auf?",
       "translation": {
         "ru": "Ты пройдешь сегодня днем мимо почты и отправишь письмо?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "vorbei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Auch diese schwere Zeit geht irgendwann wieder vorbei.",
       "translation": {
         "ru": "И это трудное время когда-нибудь снова пройдет.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "vorbei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen jeden Morgen an dem schönen Park vorbei zur Arbeit.",
       "translation": {
         "ru": "Каждое утро мы идем на работу мимо красивого парка.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "vorbei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Geht ihr nach dem Unterricht noch kurz im Supermarkt vorbei?",
       "translation": {
         "ru": "Заглянете ли вы после занятий ненадолго в супермаркет?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Geht",
         "vorbei"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Kopfschmerz ging nach der Einnahme der Tablette rasch vorbei.",
       "translation": {
         "ru": "Головная боль быстро прошла после приема таблетки.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "vorbei"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Sommer ist in diesem Jahr wie im Flug vorbeigegangen.",
       "translation": {
         "ru": "Лето в этом году пролетело как один миг.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "vorbeigegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh heute Abend unbedingt noch bei mir vorbei!",
       "translation": {
         "ru": "Обязательно загляни ко мне сегодня вечером!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "vorbei"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "brät",
-    "preterite_third_singular": "briet",
-    "past_participle": "gebraten"
+    "infinitive": "braten",
+    "present_3sg": "brät",
+    "praeteritum_3sg": "briet",
+    "partizip_2": "gebraten"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "brät",
       "wir": "braten",
       "ihr": "bratet",
-      "sie_Sie": "braten"
+      "sie_Sie": "braten",
+      "root_vowel_change": "a -> ä"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "briet",
       "du": "brietest",
       "er_sie_es": "briet",
       "wir": "brieten",
       "ihr": "brietet",
       "sie_Sie": "brieten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gebraten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich brate mir zum Abendessen ein saftiges Steak mit Zwiebeln.",
       "translation": {
         "ru": "На ужин я жарю себе сочный стейк с луком.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "brate"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Brätst du die frischen Champignons in etwas Olivenöl an?",
       "translation": {
         "ru": "Ты обжариваешь свежие шампиньоны на оливковом масле?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Brätst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Koch brät das Fleisch auf beiden Seiten goldbraun an.",
       "translation": {
         "ru": "Повар обжаривает мясо с обеих сторон до золотистой корочки.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "brät"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir braten heute knusprige Bratkartoffeln für die ganze Familie.",
       "translation": {
         "ru": "Мы жарим сегодня хрустящую жареную картошку для всей семьи.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "braten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bratet ihr das Gemüse in der heißen Pfanne oder im Ofen?",
       "translation": {
         "ru": "Вы жарите овощи на горячей сковороде или в духовке?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Bratet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Meine Großmutter briet sonntags immer einen köstlichen Schweinebraten.",
       "translation": {
         "ru": "Моя бабушка по воскресеньям всегда запекала вкуснейшее жаркое из свинины.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "briet"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat die Würstchen auf dem Holzkohlegrill perfekt gebraten.",
       "translation": {
         "ru": "Он идеально поджарил сосиски на углях.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gebraten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Brate das Fleisch nicht bei zu hoher Temperatur an!",
       "translation": {
         "ru": "Не жарь мясо при слишком высокой температуре!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Brate"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

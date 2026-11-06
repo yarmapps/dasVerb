@@ -48,7 +48,8 @@
       "er_sie_es": "befragt",
       "wir": "befragen",
       "ihr": "befragt",
-      "sie_Sie": "befragen"
+      "sie_Sie": "befragen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "befragte",
@@ -57,14 +58,6 @@
       "wir": "befragten",
       "ihr": "befragtet",
       "sie_Sie": "befragten"
-    },
-    "perfekt": {
-      "ich": "habe befragt",
-      "du": "hast befragt",
-      "er_sie_es": "hat befragt",
-      "wir": "haben befragt",
-      "ihr": "habt befragt",
-      "sie_Sie": "haben befragt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich befrage die Passanten in der Fußgängerzone zu ihrer Meinung.",
       "translation": {
         "ru": "Я опрашиваю прохожих в пешеходной зоне об их мнении.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "die Passanten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du befragst deinen Arzt vor der Einnahme des Medikaments.",
       "translation": {
         "ru": "Ты консультируешься с врачом перед приемом лекарства.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "deinen Arzt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei befragt den wichtigen Zeugen zum Unfall.",
       "translation": {
         "ru": "Полиция опрашивает важного свидетеля о происшествии.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den wichtigen Zeugen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir befragen die Kunden regelmäßig nach ihrer Zufriedenheit.",
       "translation": {
         "ru": "Мы регулярно опрашиваем клиентов об их удовлетворенности.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Kunden"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr befragt Experten aus verschiedenen Fachbereichen.",
       "translation": {
         "ru": "Вы опрашиваете экспертов из различных отраслей.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "Experten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie befragten damals Hunderte von Bürgern in einer Umfrage.",
       "translation": {
         "ru": "Они тогда опросили сотни граждан в рамках опроса.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "Hunderte von Bürgern"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Journalist hat mehrere Politiker zu dem Skandal befragt.",
       "translation": {
         "ru": "Журналист опросил нескольких политиков по поводу скандала.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "mehrere Politiker"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Befrage einen Fachmann, bevor du eine teure Entscheidung triffst!",
       "translation": {
         "ru": "Проконсультируйся со специалистом, прежде чем принимать дорогое решение!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "einen Fachmann"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

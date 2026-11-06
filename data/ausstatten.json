@@ -48,7 +48,8 @@
       "er_sie_es": "stattet aus",
       "wir": "statten aus",
       "ihr": "stattet aus",
-      "sie_Sie": "statten aus"
+      "sie_Sie": "statten aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stattete aus",
@@ -57,24 +58,18 @@
       "wir": "statteten aus",
       "ihr": "stattetet aus",
       "sie_Sie": "statteten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgestattet",
-      "du": "hast ausgestattet",
-      "er_sie_es": "hat ausgestattet",
-      "wir": "haben ausgestattet",
-      "ihr": "habt ausgestattet",
-      "sie_Sie": "haben ausgestattet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "mit",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich statte mein neues Büro mit ergonomischen Möbeln aus.",
       "translation": {
         "ru": "Я обставляю свой новый офис эргономичной мебелью.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "statte",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du stattest die moderne Küche mit neuen Geräten aus.",
       "translation": {
         "ru": "Ты оснащаешь современную кухню новыми приборами.",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "stattest",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadt stattet alle Schulen mit schnellem Internet aus.",
       "translation": {
         "ru": "Город оснащает все школы быстрым интернетом.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "stattet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir statten das gesamte Team mit warmer Kleidung aus.",
       "translation": {
         "ru": "Мы снабжаем всю команду теплой одеждой.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "statten",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stattet die Werkstatt mit professionellem Werkzeug aus.",
       "translation": {
         "ru": "Вы оборудуете мастерскую профессиональным инструментом.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "stattet",
         "aus"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Firma stattete damals jeden Mitarbeiter mit einem Laptop aus.",
       "translation": {
         "ru": "Фирма тогда снабдила каждого сотрудника ноутбуком.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "stattete",
         "aus"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben das Hotelzimmer sehr luxuriös ausgestattet.",
       "translation": {
         "ru": "Они оборудовали номер в отеле очень роскошно.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "ausgestattet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Statte das Labor mit den besten Geräten aus!",
       "translation": {
         "ru": "Оснасти лабораторию лучшими приборами!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Statte",
         "aus"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

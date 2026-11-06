@@ -48,7 +48,8 @@
       "er_sie_es": "errichtet",
       "wir": "errichten",
       "ihr": "errichtet",
-      "sie_Sie": "errichten"
+      "sie_Sie": "errichten",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "errichtete",
@@ -57,24 +58,18 @@
       "wir": "errichteten",
       "ihr": "errichtetet",
       "sie_Sie": "errichteten"
-    },
-    "perfekt": {
-      "ich": "habe errichtet",
-      "du": "hast errichtet",
-      "er_sie_es": "hat errichtet",
-      "wir": "haben errichtet",
-      "ihr": "habt errichtet",
-      "sie_Sie": "haben errichtet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich errichte einen stabilen Zaun um den Garten.",
       "translation": {
         "ru": "Я возвожу прочный забор вокруг сада.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "errichte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Errichtest du ein kleines Gartenhaus hinter dem Haus?",
       "translation": {
         "ru": "Ты строишь маленький домик за домом?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Errichtest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Gemeinde errichtet eine moderne Sporthalle für Jugendliche.",
       "translation": {
         "ru": "Община строит современный спортзал для молодежи.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "errichtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir errichten eine Stiftung zur Unterstützung von Künstlern.",
       "translation": {
         "ru": "Мы учреждаем фонд для поддержки художников.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "errichten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr errichtet neue Barrieren gegen das Hochwasser.",
       "translation": {
         "ru": "Вы возводите новые барьеры против паводка.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "errichtet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Römer errichteten damals prächtige Bauwerke in der Stadt.",
       "translation": {
         "ru": "Римляне тогда возвели великолепные постройки в городе.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "errichteten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben ein wunderschönes Denkmal im Zentrum errichtet.",
       "translation": {
         "ru": "Они воздвигли красивый памятник в центре.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "errichtet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Errichte das Zelt vor Einbruch der Dunkelheit!",
       "translation": {
         "ru": "Поставь палатку до наступления темноты!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Errichte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

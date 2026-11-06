@@ -48,7 +48,8 @@
       "er_sie_es": "rechtfertigt",
       "wir": "rechtfertigen",
       "ihr": "rechtfertigt",
-      "sie_Sie": "rechtfertigen"
+      "sie_Sie": "rechtfertigen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "rechtfertigte",
@@ -57,14 +58,6 @@
       "wir": "rechtfertigten",
       "ihr": "rechtfertigtet",
       "sie_Sie": "rechtfertigten"
-    },
-    "perfekt": {
-      "ich": "habe gerechtfertigt",
-      "du": "hast gerechtfertigt",
-      "er_sie_es": "hat gerechtfertigt",
-      "wir": "haben gerechtfertigt",
-      "ihr": "habt gerechtfertigt",
-      "sie_Sie": "haben gerechtfertigt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rechtfertige meine getroffene Entscheidung mit klaren Fakten.",
       "translation": {
         "ru": "Я обосновываю принятое решение ясными фактами.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "meine getroffene Entscheidung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du rechtfertigst dein spätes Erscheinen mit dem Stau auf der Autobahn.",
       "translation": {
         "ru": "Ты оправдываешь свое позднее появление пробкой на автобане.",
@@ -139,10 +135,11 @@
       ],
       "akkusativ_parts": [
         "dein spätes Erscheinen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Erfolg rechtfertigt den hohen Aufwand des Teams.",
       "translation": {
         "ru": "Успех оправдывает большие затраты усилий команды.",
@@ -173,10 +170,11 @@
       ],
       "akkusativ_parts": [
         "den hohen Aufwand"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rechtfertigen die Ausgaben durch die erzielten Ergebnisse.",
       "translation": {
         "ru": "Мы оправдываем расходы достигнутыми результатами.",
@@ -207,10 +205,11 @@
       ],
       "akkusativ_parts": [
         "die Ausgaben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr rechtfertigt eure Handlungen vor der gesamten Gruppe.",
       "translation": {
         "ru": "Вы обосновываете свои действия перед всей группой.",
@@ -241,10 +240,11 @@
       ],
       "akkusativ_parts": [
         "eure Handlungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie rechtfertigten damals die drastischen Maßnahmen mit Notlagen.",
       "translation": {
         "ru": "Они тогда оправдывали решительные меры чрезвычайным положением.",
@@ -275,10 +275,11 @@
       ],
       "akkusativ_parts": [
         "die drastischen Maßnahmen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Minister hat das umstrittene Gesetz im Parlament gerechtfertigt.",
       "translation": {
         "ru": "Министр обосновал спорный закон в парламенте.",
@@ -310,10 +311,11 @@
       ],
       "akkusativ_parts": [
         "das umstrittene Gesetz"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rechtfertige dein Verhalten sachlich und ohne Ausreden!",
       "translation": {
         "ru": "Обоснуй свое поведение по существу и без отговорок!",
@@ -344,8 +346,7 @@
       ],
       "akkusativ_parts": [
         "dein Verhalten"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

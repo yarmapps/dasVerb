@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zu",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "führt zu",
-    "preterite_third_singular": "führte zu",
-    "past_participle": "zugeführt"
+    "infinitive": "zuführen",
+    "present_3sg": "führt zu",
+    "praeteritum_3sg": "führte zu",
+    "partizip_2": "zugeführt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "führt zu",
       "wir": "führen zu",
       "ihr": "führt zu",
-      "sie_Sie": "führen zu"
+      "sie_Sie": "führen zu",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "führte zu",
       "du": "führtest zu",
       "er_sie_es": "führte zu",
       "wir": "führten zu",
       "ihr": "führtet zu",
       "sie_Sie": "führten zu"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zugeführt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich führe dem Motor regelmäßig frisches Schmieröl zu.",
       "translation": {
         "ru": "Я регулярно подаю свежее смазочное масло в двигатель.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "führe",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Führst du dem Körper nach dem Sport ausreichend Flüssigkeit zu?",
       "translation": {
         "ru": "Снабжаешь ли ты организм достаточным количеством жидкости после спорта?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Führst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Rohrleitung führt der Fabrik täglich tausende Liter Wasser zu.",
       "translation": {
         "ru": "Трубопровод ежедневно подводит к фабрике тысячи литров воды.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "führt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir führen recycelbare Materialien dem Wertstoffkreislauf zu.",
       "translation": {
         "ru": "Мы направляем перерабатываемые материалы во вторичный цикл.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "führen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Führt ihr die Einnahmen direkt dem Hilfsfonds zu?",
       "translation": {
         "ru": "Направляете ли вы доходы напрямую в благотворительный фонд?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Führt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Polizei führte den Festgenommenen dem Haftrichter zu.",
       "translation": {
         "ru": "Полиция доставила задержанного к судье по арестам.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "führte",
         "zu"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Kraftwerk hat dem Netz zusätzliche Energie zugeführt.",
       "translation": {
         "ru": "Электростанция подала в сеть дополнительную энергию.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zugeführt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Führe dem System niemals falsche Betriebsstoffe zu!",
       "translation": {
         "ru": "Никогда не заливай в систему неподходящие рабочие жидкости!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Führe",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

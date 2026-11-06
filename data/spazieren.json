@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "spaziert",
-    "preterite_third_singular": "spazierte",
-    "past_participle": "spaziert"
+    "infinitive": "spazieren",
+    "present_3sg": "spaziert",
+    "praeteritum_3sg": "spazierte",
+    "partizip_2": "spaziert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "spaziert",
       "wir": "spazieren",
       "ihr": "spaziert",
-      "sie_Sie": "spazieren"
+      "sie_Sie": "spazieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "spazierte",
       "du": "spaziertest",
       "er_sie_es": "spazierte",
       "wir": "spazierten",
       "ihr": "spaziertet",
       "sie_Sie": "spazierten"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "spaziert"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "durch",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich spaziere am liebsten sonntags durch den Stadtpark.",
       "translation": {
         "ru": "Я охотнее всего гуляю по воскресеньям по городскому парку.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "spaziere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Spazierst du gerne am Ufer des Flusses entlang?",
       "translation": {
         "ru": "Ты любишь гулять вдоль берега реки?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Spazierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das ältere Ehepaar spaziert jeden Nachmittag Hand in Hand.",
       "translation": {
         "ru": "Пожилая пара гуляет каждый день после обеда рука об руку.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "spaziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir spazieren gemütlich durch die historische Altstadt.",
       "translation": {
         "ru": "Мы не спеша гуляем по историческому старому городу.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "spazieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Spaziert ihr nach dem Essen eine Runde um den See?",
       "translation": {
         "ru": "Вы прогуливаетесь после еды круг вокруг озера?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Spaziert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Familie spazierte stundenlang durch den schattigen Wald.",
       "translation": {
         "ru": "Семья часами гуляла по тенистому лесу.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "spazierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie sind gestern Abend noch lange durch die Straßen spaziert.",
       "translation": {
         "ru": "Они вчера вечером еще долго гуляли по улицам.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "sind",
         "spaziert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Spaziere an der frischen Luft und tanke neue Energie!",
       "translation": {
         "ru": "Гуляй на свежем воздухе и заряжайся новой энергией!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Spaziere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "stellt ab",
-    "preterite_third_singular": "stellte ab",
-    "past_participle": "abgestellt"
+    "infinitive": "abstellen",
+    "present_3sg": "stellt ab",
+    "praeteritum_3sg": "stellte ab",
+    "partizip_2": "abgestellt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "stellt ab",
       "wir": "stellen ab",
       "ihr": "stellt ab",
-      "sie_Sie": "stellen ab"
+      "sie_Sie": "stellen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stellte ab",
       "du": "stelltest ab",
       "er_sie_es": "stellte ab",
       "wir": "stellten ab",
       "ihr": "stelltet ab",
       "sie_Sie": "stellten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgestellt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stelle mein Fahrrad sicher im Innenhof ab.",
       "translation": {
         "ru": "Я паркую свой велосипед надежно во внутреннем дворе.",
@@ -94,10 +98,11 @@
       "bracket_parts": [
         "stelle",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stellst du das Wasser während der Reparatur ab?",
       "translation": {
         "ru": "Ты перекрываешь воду во время ремонта?",
@@ -126,10 +131,11 @@
       "bracket_parts": [
         "Stellst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Fahrer stellt den lauten Motor an der Ampel ab.",
       "translation": {
         "ru": "Водитель глушит громкий двигатель на светофоре.",
@@ -158,10 +164,11 @@
       "bracket_parts": [
         "stellt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen die schweren Kisten im Flur ab.",
       "translation": {
         "ru": "Мы ставим тяжелые ящики в коридоре.",
@@ -190,10 +197,11 @@
       "bracket_parts": [
         "stellen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Stellt ihr eure Koffer bitte neben die Tür ab?",
       "translation": {
         "ru": "Поставьте, пожалуйста, ваши чемоданы рядом с дверью.",
@@ -222,10 +230,11 @@
       "bracket_parts": [
         "Stellt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Handwerker stellte den Strom vor der Arbeit ab.",
       "translation": {
         "ru": "Мастер отключил электричество перед работой.",
@@ -254,10 +263,11 @@
       "bracket_parts": [
         "stellte",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben das Auto auf dem Parkplatz abgestellt.",
       "translation": {
         "ru": "Они припарковали машину на стоянке.",
@@ -286,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgestellt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stell den Herd sofort ab, bevor das Essen anbrennt!",
       "translation": {
         "ru": "Выключи плиту немедленно, пока еда не пригорела!",
@@ -318,8 +329,7 @@
       "bracket_parts": [
         "Stell",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

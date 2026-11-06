@@ -48,7 +48,8 @@
       "er_sie_es": "legt ab",
       "wir": "legen ab",
       "ihr": "legt ab",
-      "sie_Sie": "legen ab"
+      "sie_Sie": "legen ab",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "legte ab",
@@ -57,24 +58,18 @@
       "wir": "legten ab",
       "ihr": "legtet ab",
       "sie_Sie": "legten ab"
-    },
-    "perfekt": {
-      "ich": "habe abgelegt",
-      "du": "hast abgelegt",
-      "er_sie_es": "hat abgelegt",
-      "wir": "haben abgelegt",
-      "ihr": "habt abgelegt",
-      "sie_Sie": "haben abgelegt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lege meine schwere Jacke an der Garderobe ab.",
       "translation": {
         "ru": "Я снимаю тяжелую куртку в гардеробе.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "lege",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Legst du morgen deine praktische Fahrprüfung ab?",
       "translation": {
         "ru": "Ты завтра сдаешь практический экзамен по вождению?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Legst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Student legt seine Prüfung am Goethe-Institut ab.",
       "translation": {
         "ru": "Студент сдает экзамен в Гёте-институте.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "legt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir legen die alten Akten im Archiv ab.",
       "translation": {
         "ru": "Мы складываем старые дела в архив.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "legen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr legt eure nassen Mäntel im Flur ab.",
       "translation": {
         "ru": "Вы снимаете мокрые пальто в прихожей.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "legt",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Zeuge legte damals ein umfassendes Geständnis ab.",
       "translation": {
         "ru": "Свидетель тогда дал исчерпывающее признание.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "legte",
         "ab"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben das B2-Zertifikat mit Bestnote abgelegt.",
       "translation": {
         "ru": "Они сдали экзамен на сертификат B2 с высшей оценкой.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "abgelegt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Leg bitte deinen nassen Regenschirm im Flur ab!",
       "translation": {
         "ru": "Положи, пожалуйста, мокрый зонт в прихожей!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Leg",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

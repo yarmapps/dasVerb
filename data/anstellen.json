@@ -48,7 +48,8 @@
       "er_sie_es": "stellt an",
       "wir": "stellen an",
       "ihr": "stellt an",
-      "sie_Sie": "stellen an"
+      "sie_Sie": "stellen an",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stellte an",
@@ -57,14 +58,6 @@
       "wir": "stellten an",
       "ihr": "stelltet an",
       "sie_Sie": "stellten an"
-    },
-    "perfekt": {
-      "ich": "habe angestellt",
-      "du": "hast angestellt",
-      "er_sie_es": "hat angestellt",
-      "wir": "haben angestellt",
-      "ihr": "habt angestellt",
-      "sie_Sie": "haben angestellt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stelle die Heizung im kalten Zimmer an.",
       "translation": {
         "ru": "Я включаю отопление в холодной комнате.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "die Heizung"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du stellst wieder einmal nur Unsinn an.",
       "translation": {
         "ru": "Ты снова творишь какие-то глупости.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "nur Unsinn"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Unternehmen stellt neue qualifizierte Mitarbeiter an.",
       "translation": {
         "ru": "Компания нанимает новых квалифицированных сотрудников.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "neue qualifizierte Mitarbeiter"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen gründliche Nachforschungen zu dem Vorfall an.",
       "translation": {
         "ru": "Мы проводим тщательное расследование инцидента.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "gründliche Nachforschungen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stellt das Radio für die Nachrichten an.",
       "translation": {
         "ru": "Вы включаете радио, чтобы послушать новости.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "das Radio"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Firma stellte damals viele junge Facharbeiter an.",
       "translation": {
         "ru": "Фирма тогда наняла много молодых квалифицированных рабочих.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "viele junge Facharbeiter"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Was hast du da bloß für einen Unfug angestellt?",
       "translation": {
         "ru": "Что же за глупость ты там натворил?",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "einen Unfug"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stell bitte das Licht im Flur an!",
       "translation": {
         "ru": "Включи свет в коридоре, пожалуйста!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "das Licht"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "gibt aus",
       "wir": "geben aus",
       "ihr": "gebt aus",
-      "sie_Sie": "geben aus"
+      "sie_Sie": "geben aus",
+      "root_vowel_change": "e -> i"
     },
     "praeteritum": {
       "ich": "gab aus",
@@ -57,14 +58,6 @@
       "wir": "gaben aus",
       "ihr": "gabt aus",
       "sie_Sie": "gaben aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgegeben",
-      "du": "hast ausgegeben",
-      "er_sie_es": "hat ausgegeben",
-      "wir": "haben ausgegeben",
-      "ihr": "habt ausgegeben",
-      "sie_Sie": "haben ausgegeben"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gebe monatlich nicht zu viel Geld für Kleidung aus.",
       "translation": {
         "ru": "Каждый месяц я трачу не слишком много денег на одежду.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "zu viel Geld"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du gibst dein ganzes Taschengeld für Computerspiele aus.",
       "translation": {
         "ru": "Ты тратишь все свои карманные деньги на компьютерные игры.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "dein ganzes Taschengeld"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Staat gibt hohe Summen für die Bildung aus.",
       "translation": {
         "ru": "Государство тратит крупные суммы на образование.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "hohe Summen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir geben heute Abend eine Runde Getränke für Freunde aus.",
       "translation": {
         "ru": "Сегодня вечером мы угощаем друзей напитками.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "eine Runde Getränke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr gebt euer erspartes Geld sehr überlegt aus.",
       "translation": {
         "ru": "Вы тратите свои накопленные деньги очень обдуманно.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "euer erspartes Geld"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie gaben damals viel Vermögen für die Renovierung aus.",
       "translation": {
         "ru": "Они тогда потратили много средств на ремонт.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "viel Vermögen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Familie hat im Urlaub einiges an Geld ausgegeben.",
       "translation": {
         "ru": "Моя семья в отпуске потратила приличную сумму денег.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "einiges an Geld"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib dein schwer verdientes Geld nicht sinnlos aus!",
       "translation": {
         "ru": "Не трать свои с трудом заработанные деньги бессмысленно!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "dein schwer verdientes Geld"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

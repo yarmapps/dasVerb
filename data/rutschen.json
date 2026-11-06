@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "rutscht",
-    "preterite_third_singular": "rutschte",
-    "past_participle": "gerutscht"
+    "infinitive": "rutschen",
+    "present_3sg": "rutscht",
+    "praeteritum_3sg": "rutschte",
+    "partizip_2": "gerutscht"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "rutscht",
       "wir": "rutschen",
       "ihr": "rutscht",
-      "sie_Sie": "rutschen"
+      "sie_Sie": "rutschen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "rutschte",
       "du": "rutschtest",
       "er_sie_es": "rutschte",
       "wir": "rutschten",
       "ihr": "rutschtet",
       "sie_Sie": "rutschten"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "gerutscht"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich rutsche im Winter auf dem vereisten Gehweg leicht aus.",
       "translation": {
         "ru": "Зимой я легко поскальзываюсь на обледенелом тротуаре.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "rutsche"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Rutschst du mit den Kindern auf dem Spielplatz die bunte Rutsche hinab?",
       "translation": {
         "ru": "Ты скатываешься с детьми на детской площадке с яркой горки?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Rutschst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Auto rutscht auf der nassen Fahrbahn gefährlich zur Seite.",
       "translation": {
         "ru": "Машина опасно скользит вбок на мокрой дороге.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "rutscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir rutschen gut und gesund ins neue Jahr hinein.",
       "translation": {
         "ru": "Мы благополучно и счастливо встречаем новый год (въезжаем в новый год).",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "rutschen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Rutscht ihr mit dem Schlitten den steilen Hügel hinunter?",
       "translation": {
         "ru": "Вы съезжаете на санках с крутого холма?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Rutscht"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Fußgänger rutschte auf einer Bananenschale unglücklich aus.",
       "translation": {
         "ru": "Пешеход неудачно поскользнулся на банановой кожуре.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "rutschte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Glas ist mir aus der Hand auf den Boden gerutscht.",
       "translation": {
         "ru": "Стакан выскользнул у меня из руки на пол.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "gerutscht"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Rutsche vorsichtig und halte dich am Geländer fest!",
       "translation": {
         "ru": "Съезжай осторожно и держись за перила!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Rutsche"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

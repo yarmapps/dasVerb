@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "versagt",
-    "preterite_third_singular": "versagte",
-    "past_participle": "versagt"
+    "infinitive": "versagen",
+    "present_3sg": "versagt",
+    "praeteritum_3sg": "versagte",
+    "partizip_2": "versagt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "versagt",
       "wir": "versagen",
       "ihr": "versagt",
-      "sie_Sie": "versagen"
+      "sie_Sie": "versagen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "versagte",
       "du": "versagtest",
       "er_sie_es": "versagte",
       "wir": "versagten",
       "ihr": "versagtet",
       "sie_Sie": "versagten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "versagt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "bei",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich versage in Stresssituationen glücklicherweise nur selten.",
       "translation": {
         "ru": "В стрессовых ситуациях я, к счастью, терплю неудачу редко.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "versage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Warum versagst du dir jeden kleinen Genuss?",
       "translation": {
         "ru": "Почему ты отказываешь себе в каждом маленьком удовольствии?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "versagst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die alte Heizung versagt bei extremen Minusgraden regelmäßig.",
       "translation": {
         "ru": "Старое отопление регулярно отказывает при сильном морозе.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "versagt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir versagen bei dieser wichtigen Aufgabe ganz sicher nicht.",
       "translation": {
         "ru": "Мы точно не спасуем перед этой важной задачей.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "versagen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Versagt ihr unter großem Leistungsdruck?",
       "translation": {
         "ru": "Вы теряетесь под сильным давлением результатов?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Versagt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Bremsen des Autos versagten plötzlich auf der Bergstraße.",
       "translation": {
         "ru": "Тормоза машины внезапно отказали на горной дороге.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "versagten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Seine Stimme hat vor lauter Aufregung völlig versagt.",
       "translation": {
         "ru": "Его голос полностью пропал от сильного волнения.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "versagt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Gib nicht auf, auch wenn die Technik einmal versagt!",
       "translation": {
         "ru": "Не сдавайся, даже если техника однажды подведет!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "versagt"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "weicht ab",
-    "preterite_third_singular": "wich ab",
-    "past_participle": "abgewichen"
+    "infinitive": "abweichen",
+    "present_3sg": "weicht ab",
+    "praeteritum_3sg": "wich ab",
+    "partizip_2": "abgewichen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "weicht ab",
       "wir": "weichen ab",
       "ihr": "weicht ab",
-      "sie_Sie": "weichen ab"
+      "sie_Sie": "weichen ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "wich ab",
       "du": "wichst ab",
       "er_sie_es": "wich ab",
       "wir": "wichen ab",
       "ihr": "wicht ab",
       "sie_Sie": "wichen ab"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "abgewichen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich weiche niemals von meinen ethischen Grundsätzen ab.",
       "translation": {
         "ru": "Я никогда не отклоняюсь от своих этических принципов.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "weiche",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Warum weichst du so stark vom eigentlichen Plan ab?",
       "translation": {
         "ru": "Почему ты так сильно отклоняешься от первоначального плана?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "weichst",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das tatsächliche Ergebnis weicht deutlich von der Prognose ab.",
       "translation": {
         "ru": "Фактический результат заметно отличается от прогноза.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "weicht",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir weichen in dieser Frage kaum voneinander ab.",
       "translation": {
         "ru": "Мы в этом вопросе почти не расходимся друг с другом.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "weichen",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Weicht ihr heute von der vereinbarten Route ab?",
       "translation": {
         "ru": "Вы отклоняетесь сегодня от согласованного маршрута?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Weicht",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Schiff wich wegen des Sturms vom Kurs ab.",
       "translation": {
         "ru": "Корабль отклонился от курса из-за шторма.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "wich",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Messwerte sind stark von den Normwerten abgewichen.",
       "translation": {
         "ru": "Показания измерений сильно отклонились от нормы.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "abgewichen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Weiche bei der Prüfung nicht von den Vorschriften ab!",
       "translation": {
         "ru": "Не отклоняйся от инструкций во время экзамена!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Weiche",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

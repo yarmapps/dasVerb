@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "an",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "steht an",
-    "preterite_third_singular": "stand an",
-    "past_participle": "angestanden"
+    "infinitive": "anstehen",
+    "present_3sg": "steht an",
+    "praeteritum_3sg": "stand an",
+    "partizip_2": "angestanden"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "steht an",
       "wir": "stehen an",
       "ihr": "steht an",
-      "sie_Sie": "stehen an"
+      "sie_Sie": "stehen an",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "stand an",
       "du": "standest an",
       "er_sie_es": "stand an",
       "wir": "standen an",
       "ihr": "standet an",
       "sie_Sie": "standen an"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "angestanden"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "nach",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "vor",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stehe geduldig an der Kinokasse an.",
       "translation": {
         "ru": "Я терпеливо стою в очереди у кассы кинотеатра.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "stehe",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stehst du auch für das neue Smartphone an?",
       "translation": {
         "ru": "Ты тоже стоишь в очереди за новым смартфоном?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Stehst",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Eine wichtige Entscheidung steht in den nächsten Tagen an.",
       "translation": {
         "ru": "В ближайшие дни предстоит важное решение.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "steht",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stehen vor dem Museum in einer langen Schlange an.",
       "translation": {
         "ru": "Мы стоим перед музеем в длинной очереди.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "stehen",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Steht ihr schon lange nach den Konzertkarten an?",
       "translation": {
         "ru": "Вы уже долго стоите в очереди за билетами на концерт?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Steht",
         "an"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Viele Menschen standen stundenlang für Brot an.",
       "translation": {
         "ru": "Многие люди часами стояли в очереди за хлебом.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "standen",
         "an"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben über eine Stunde am Flughafen angestanden.",
       "translation": {
         "ru": "Мы простояли в очереди в аэропорту больше часа.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "angestanden"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stell dich bitte hinten in der Reihe an!",
       "translation": {
         "ru": "Встань в очередь в конце ряда, пожалуйста!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Stell",
         "an"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

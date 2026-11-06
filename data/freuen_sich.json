@@ -48,7 +48,8 @@
       "er_sie_es": "freut sich",
       "wir": "freuen uns",
       "ihr": "freut euch",
-      "sie_Sie": "freuen sich"
+      "sie_Sie": "freuen sich",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "freute mich",
@@ -57,14 +58,6 @@
       "wir": "freuten uns",
       "ihr": "freutet euch",
       "sie_Sie": "freuten sich"
-    },
-    "perfekt": {
-      "ich": "habe mich gefreut",
-      "du": "hast dich gefreut",
-      "er_sie_es": "hat sich gefreut",
-      "wir": "haben uns gefreut",
-      "ihr": "habt euch gefreut",
-      "sie_Sie": "haben sich gefreut"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich freue mich jeden Morgen über die Sonne.",
       "translation": {
         "ru": "Я каждое утро радуюсь солнцу.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "freue"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du freust dich bestimmt sehr auf den Urlaub.",
       "translation": {
         "ru": "Ты наверняка очень радуешься отпуску.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "freust"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind freut sich über das schöne Geschenk.",
       "translation": {
         "ru": "Маленький ребенок радуется красивому подарку.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "freut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir freuen uns immer über deinen Besuch.",
       "translation": {
         "ru": "Мы всегда рады твоему визиту.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "freuen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Freut ihr euch auf die große Feier?",
       "translation": {
         "ru": "Вы радуетесь большому празднику?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Freut"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Großeltern freuten sich damals über jede Postkarte.",
       "translation": {
         "ru": "Бабушка и дедушка тогда радовались каждой открытке.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "freuten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben uns riesig über deine Nachricht gefreut.",
       "translation": {
         "ru": "Мы безумно обрадовались твоему сообщению.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "gefreut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Freu dich doch einfach über den schönen Tag!",
       "translation": {
         "ru": "Порадуйся же просто хорошему дню!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Freu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

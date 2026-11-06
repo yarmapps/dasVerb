@@ -48,7 +48,8 @@
       "er_sie_es": "guckt",
       "wir": "gucken",
       "ihr": "guckt",
-      "sie_Sie": "gucken"
+      "sie_Sie": "gucken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "guckte",
@@ -57,24 +58,18 @@
       "wir": "guckten",
       "ihr": "gucktet",
       "sie_Sie": "guckten"
-    },
-    "perfekt": {
-      "ich": "habe geguckt",
-      "du": "hast geguckt",
-      "er_sie_es": "hat geguckt",
-      "wir": "haben geguckt",
-      "ihr": "habt geguckt",
-      "sie_Sie": "haben geguckt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gucke heute Abend einen spannenden Film im Kino.",
       "translation": {
         "ru": "Я смотрю сегодня вечером захватывающий фильм в кинотеатре.",
@@ -105,10 +100,11 @@
       ],
       "akkusativ_parts": [
         "einen spannenden Film"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du guckst neugierig durch das geöffnete Fenster.",
       "translation": {
         "ru": "Ты с любопытством смотришь в открытое окно.",
@@ -136,10 +132,11 @@
       },
       "bracket_parts": [
         "guckst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das kleine Kind guckt gebannt auf die bunten Zeichentrickfiguren.",
       "translation": {
         "ru": "Маленький ребенок завороженно смотрит на красочных персонажей мультфильма.",
@@ -167,10 +164,11 @@
       },
       "bracket_parts": [
         "guckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gucken sonntags oft gemeinsam die spannende Sportschau.",
       "translation": {
         "ru": "По воскресеньям мы часто вместе смотрим захватывающее спортивное обозрение.",
@@ -201,10 +199,11 @@
       ],
       "akkusativ_parts": [
         "die spannende Sportschau"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr guckt überrascht auf die digitale Anzeigetafel.",
       "translation": {
         "ru": "Вы удивленно смотрите на цифровое табло.",
@@ -232,10 +231,11 @@
       },
       "bracket_parts": [
         "guckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie guckten damals nur sprachlos auf das Geschehen.",
       "translation": {
         "ru": "Они тогда лишь безмолвно смотрели на происходящее.",
@@ -263,10 +263,11 @@
       },
       "bracket_parts": [
         "guckten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Meine Freunde haben gestern die komplette Serie geguckt.",
       "translation": {
         "ru": "Мои друзья вчера посмотрели весь сериал целиком.",
@@ -298,10 +299,11 @@
       ],
       "akkusativ_parts": [
         "die komplette Serie"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Guck mal schnell zu den Sternen hinauf!",
       "translation": {
         "ru": "Погляди скорее наверх на звезды!",
@@ -329,8 +331,7 @@
       },
       "bracket_parts": [
         "Guck"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

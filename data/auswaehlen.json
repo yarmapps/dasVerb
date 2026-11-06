@@ -48,7 +48,8 @@
       "er_sie_es": "wählt aus",
       "wir": "wählen aus",
       "ihr": "wählt aus",
-      "sie_Sie": "wählen aus"
+      "sie_Sie": "wählen aus",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "wählte aus",
@@ -57,24 +58,18 @@
       "wir": "wählten aus",
       "ihr": "wähltet aus",
       "sie_Sie": "wählten aus"
-    },
-    "perfekt": {
-      "ich": "habe ausgewählt",
-      "du": "hast ausgewählt",
-      "er_sie_es": "hat ausgewählt",
-      "wir": "haben ausgewählt",
-      "ihr": "habt ausgewählt",
-      "sie_Sie": "haben ausgewählt"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich wähle ein schönes Geschenk für meine Schwester aus.",
       "translation": {
         "ru": "Я выбираю красивый подарок для своей сестры.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "ein schönes Geschenk"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du wählst die besten Fotos für das Album aus.",
       "translation": {
         "ru": "Ты отбираешь лучшие фотографии для альбома.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "die besten Fotos"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Jury wählt den besten Kandidaten für den Preis aus.",
       "translation": {
         "ru": "Жюри выбирает лучшего кандидата на получение премии.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "den besten Kandidaten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir wählen ein gemütliches Restaurant für heute Abend aus.",
       "translation": {
         "ru": "Мы выбираем уютный ресторан на сегодняшний вечер.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "ein gemütliches Restaurant"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr wählt die passenden Farben für das Schlafzimmer aus.",
       "translation": {
         "ru": "Вы подбираете подходящие цвета для спальни.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "die passenden Farben"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie wählten damals die besten Bewerber für die Stellen aus.",
       "translation": {
         "ru": "Они тогда отобрали лучших претендентов на вакансии.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "die besten Bewerber"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Vater hat einen praktischen Neuwagen sorgfältig ausgewählt.",
       "translation": {
         "ru": "Мой отец тщательно выбрал практичный новый автомобиль.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "einen praktischen Neuwagen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Wähle bitte ein leckeres Gericht von der Karte aus!",
       "translation": {
         "ru": "Выбери пожалуйста вкусное блюдо из меню!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "ein leckeres Gericht"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

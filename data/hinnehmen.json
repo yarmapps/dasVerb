@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "hin",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "nimmt hin",
-    "preterite_third_singular": "nahm hin",
-    "past_participle": "hingenommen"
+    "infinitive": "hinnehmen",
+    "present_3sg": "nimmt hin",
+    "praeteritum_3sg": "nahm hin",
+    "partizip_2": "hingenommen"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "nimmt hin",
       "wir": "nehmen hin",
       "ihr": "nehmt hin",
-      "sie_Sie": "nehmen hin"
+      "sie_Sie": "nehmen hin",
+      "root_vowel_change": "e -> i"
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "nahm hin",
       "du": "nahmst hin",
       "er_sie_es": "nahm hin",
       "wir": "nahmen hin",
       "ihr": "nahmt hin",
       "sie_Sie": "nahmen hin"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "hingenommen"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich nehme die ungerechte Entscheidung des Schiedsrichters nicht widerspruchslos hin.",
       "translation": {
         "ru": "Я не принимаю несправедливое решение судьи без возражений.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "nehme",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Nimmst du solche beleidigenden Bemerkungen einfach stillschweigend hin?",
       "translation": {
         "ru": "Ты просто молча сносишь такие оскорбительные замечания?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Nimmst",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Angestellte nimmt die Kündigung schweren Herzens hin.",
       "translation": {
         "ru": "Сотрудник с тяжелым сердцем принимает увольнение.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "nimmt",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir nehmen die schlechten Arbeitsbedingungen nicht länger hin.",
       "translation": {
         "ru": "Мы больше не намерены терпеть плохие условия труда.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "nehmen",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Nehmt ihr die drastische Preiserhöhung ohne Protest hin?",
       "translation": {
         "ru": "Вы принимаете резкое повышение цен без протеста?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Nehmt",
         "hin"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Er nahm die schmerzhafte Niederlage mit bemerkenswerter Fassung hin.",
       "translation": {
         "ru": "Он принял болезненное поражение с поразительным самообладанием.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "nahm",
         "hin"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Bevölkerung hat die Einschränkungen geduldig hingenommen.",
       "translation": {
         "ru": "Население терпеливо перенесло введенные ограничения.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "hingenommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Nimm Ungerechtigkeiten niemals tatenlos hin!",
       "translation": {
         "ru": "Никогда не мирись с несправедливостью сложа руки!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Nimm",
         "hin"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

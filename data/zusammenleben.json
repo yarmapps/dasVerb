@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zusammen",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lebt zusammen",
-    "preterite_third_singular": "lebte zusammen",
-    "past_participle": "zusammengelebt"
+    "infinitive": "zusammenleben",
+    "present_3sg": "lebt zusammen",
+    "praeteritum_3sg": "lebte zusammen",
+    "partizip_2": "zusammengelebt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "lebt zusammen",
       "wir": "leben zusammen",
       "ihr": "lebt zusammen",
-      "sie_Sie": "leben zusammen"
+      "sie_Sie": "leben zusammen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "lebte zusammen",
       "du": "lebtest zusammen",
       "er_sie_es": "lebte zusammen",
       "wir": "lebten zusammen",
       "ihr": "lebtet zusammen",
       "sie_Sie": "lebten zusammen"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zusammengelebt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lebe seit drei Jahren harmonisch mit meiner Freundin zusammen.",
       "translation": {
         "ru": "Я уже три года гармонично живу вместе со своей девушкой.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "lebe",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lebst du gerne mit mehreren Mitbewohnern in der WG zusammen?",
       "translation": {
         "ru": "Тебе нравится жить вместе с несколькими соседями по квартире?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Lebst",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das junge Paar lebt glücklich in einer gemütlichen Wohnung zusammen.",
       "translation": {
         "ru": "Молодая пара счастливо живет вместе в уютной квартире.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "lebt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir leben friedlich mit Menschen verschiedener Kulturen zusammen.",
       "translation": {
         "ru": "Мы мирно живем вместе с людьми разных культур.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "leben",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lebt ihr schon lange in diesem Mehrfamilienhaus zusammen?",
       "translation": {
         "ru": "Вы уже долго живете вместе в этом многоквартирном доме?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Lebt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie lebten über vierzig Jahre glücklich zusammen.",
       "translation": {
         "ru": "Они счастливо прожили вместе более сорока лет.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "lebten",
         "zusammen"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die beiden Studenten haben während des Studiums zusammengelebt.",
       "translation": {
         "ru": "Оба студента жили вместе во время учебы.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zusammengelebt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lebt respektvoll und verständnisvoll miteinander zusammen!",
       "translation": {
         "ru": "Живите друг с другом уважительно и с пониманием!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Lebt",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

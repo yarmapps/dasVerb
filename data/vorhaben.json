@@ -29,7 +29,7 @@
   "frequency_rank": 569,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
+    "verb_class": "mixed",
     "prefix_type": "separable",
     "prefix": "vor",
     "is_reflexive": false,
@@ -48,7 +48,8 @@
       "er_sie_es": "hat vor",
       "wir": "haben vor",
       "ihr": "habt vor",
-      "sie_Sie": "haben vor"
+      "sie_Sie": "haben vor",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "hatte vor",
@@ -57,24 +58,18 @@
       "wir": "hatten vor",
       "ihr": "hattet vor",
       "sie_Sie": "hatten vor"
-    },
-    "perfekt": {
-      "ich": "habe vorgehabt",
-      "du": "hast vorgehabt",
-      "er_sie_es": "hat vorgehabt",
-      "wir": "haben vorgehabt",
-      "ihr": "habt vorgehabt",
-      "sie_Sie": "haben vorgehabt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich habe heute Abend nichts Besonderes vor.",
       "translation": {
         "ru": "У меня на сегодняшний вечер ничего особенного не запланировано.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "habe",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Was hast du am kommenden Wochenende vor?",
       "translation": {
         "ru": "Что ты планируешь делать в следующие выходные?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "hast",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Er hat eine weite Reise nach Japan vor.",
       "translation": {
         "ru": "Он планирует дальнюю поездку в Японию.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "hat",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir haben große Pläne für unser neues Haus vor.",
       "translation": {
         "ru": "Мы строим большие планы насчет нашего нового дома.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "haben",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Habt ihr morgen Nachmittag schon etwas vor?",
       "translation": {
         "ru": "У вас завтра после обеда уже есть планы?",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "Habt",
         "vor"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie hatte eigentlich einen gemütlichen Abend vorgehabt.",
       "translation": {
         "ru": "Она вообще-то планировала уютный вечер.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "hatte",
         "vor"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Wir haben einen Umzug in eine andere Stadt vorgehabt.",
       "translation": {
         "ru": "Мы планировали переезд в другой город.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "vorgehabt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Hab für morgen nicht zu viel Arbeit vor!",
       "translation": {
         "ru": "Не планируй на завтра слишком много работы!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Hab",
         "vor"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

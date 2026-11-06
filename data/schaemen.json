@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": true
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": true,
+    "reflexive_case": "Akkusativ"
   },
   "principal_parts": {
-    "present_third_singular": "schämt sich",
-    "preterite_third_singular": "schämte sich",
-    "past_participle": "geschämt"
+    "infinitive": "schämen",
+    "present_3sg": "schämt sich",
+    "praeteritum_3sg": "schämte sich",
+    "partizip_2": "geschämt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "schämt sich",
       "wir": "schämen uns",
       "ihr": "schämt euch",
-      "sie_Sie": "schämen sich"
+      "sie_Sie": "schämen sich",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schämte mich",
       "du": "schämtest dich",
       "er_sie_es": "schämte sich",
       "wir": "schämten uns",
       "ihr": "schämtet euch",
       "sie_Sie": "schämten sich"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "geschämt"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "für",
-        "case": "Akkusativ"
-      },
-      {
-        "preposition": "wegen",
-        "case": "Genitiv"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schäme mich für mein unüberlegtes Verhalten auf der Feier.",
       "translation": {
         "ru": "Я стыжусь своего необдуманного поведения на празднике.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "schäme"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schämst du dich nicht für deine unverschämten Worte?",
       "translation": {
         "ru": "Разве тебе не стыдно за твои наглые слова?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Schämst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Junge schämt sich vor seinen Mitschülern wegen der schlechten Note.",
       "translation": {
         "ru": "Мальчик стыдится перед одноклассниками из-за плохой оценки.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "schämt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schämen uns für die Fehler unserer Vergangenheit.",
       "translation": {
         "ru": "Мы стыдимся ошибок нашего прошлого.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "schämen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schämt ihr euch wegen eures unfairen Verhaltens im Wettkampf?",
       "translation": {
         "ru": "Стыдитесь ли вы своего нечестного поведения на соревнованиях?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Schämt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie schämte sich damals zutiefst für ihre eigene Schwäche.",
       "translation": {
         "ru": "Она тогда глубоко стыдилась собственной слабости.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "schämte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich nach dem peinlichen Vorfall sehr geschämt.",
       "translation": {
         "ru": "Он очень стыдился после неловкого инцидента.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geschämt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schäme dich nicht für deine ehrlichen Tränen!",
       "translation": {
         "ru": "Не стыдись своих искренних слез!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Schäme"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

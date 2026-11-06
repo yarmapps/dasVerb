@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lenkt",
-    "preterite_third_singular": "lenkte",
-    "past_participle": "gelenkt"
+    "infinitive": "lenken",
+    "present_3sg": "lenkt",
+    "praeteritum_3sg": "lenkte",
+    "partizip_2": "gelenkt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "lenkt",
       "wir": "lenken",
       "ihr": "lenkt",
-      "sie_Sie": "lenken"
+      "sie_Sie": "lenken",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "lenkte",
       "du": "lenktest",
       "er_sie_es": "lenkte",
       "wir": "lenkten",
       "ihr": "lenktet",
       "sie_Sie": "lenkten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gelenkt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich lenke das Auto sicher durch die engen Kurven.",
       "translation": {
         "ru": "Я уверенно веду машину по узким поворотам.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "lenke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lenkst du die Aufmerksamkeit der Zuhörer auf das Wesentliche?",
       "translation": {
         "ru": "Ты направляешь внимание слушателей на самое главное?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Lenkst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Steuermann lenkt das Schiff in den sicheren Hafen.",
       "translation": {
         "ru": "Рулевой направляет корабль в безопасную гавань.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "lenkt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir lenken das Gespräch geschickt auf ein neues Thema.",
       "translation": {
         "ru": "Мы искусно переводим разговор на новую тему.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "lenken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lenkt ihr das Projekt in die richtige Richtung?",
       "translation": {
         "ru": "Вы ведете проект в правильном направлении?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Lenkt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Musik lenkte ihn von seinen traurigen Sorgen ab.",
       "translation": {
         "ru": "Музыка отвлекала его от грустных забот.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "lenkte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Fahrer hat den Bus sicher um das Hindernis gelenkt.",
       "translation": {
         "ru": "Водитель благополучно провел автобус вокруг препятствия.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gelenkt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Lenke deinen Blick nach vorne und bleib konzentriert!",
       "translation": {
         "ru": "Направь свой взгляд вперед и оставайся сосредоточенным!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Lenke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

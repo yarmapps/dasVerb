@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "verhaftet",
-    "preterite_third_singular": "verhaftete",
-    "past_participle": "verhaftet"
+    "infinitive": "verhaften",
+    "present_3sg": "verhaftet",
+    "praeteritum_3sg": "verhaftete",
+    "partizip_2": "verhaftet"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "verhaftet",
       "wir": "verhaften",
       "ihr": "verhaftet",
-      "sie_Sie": "verhaften"
+      "sie_Sie": "verhaften",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "verhaftete",
       "du": "verhaftetest",
       "er_sie_es": "verhaftete",
       "wir": "verhafteten",
       "ihr": "verhaftetet",
       "sie_Sie": "verhafteten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "verhaftet"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "wegen",
-        "case": "Genitiv"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Im Film verhafte ich als Polizist den gefährlichen Gangster.",
       "translation": {
         "ru": "В фильме я как полицейский арестовываю опасного гангстера.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "verhafte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Verhaftest du den Verdächtigen direkt am Flughafen?",
       "translation": {
         "ru": "Ты арестовываешь подозреваемого прямо в аэропорту?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Verhaftest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei verhaftet den mutmaßlichen Täter noch am Tatort.",
       "translation": {
         "ru": "Полиция арестовывает предполагаемого преступника прямо на месте преступления.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "verhaftet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir verhaften niemanden ohne richterlichen Haftbefehl.",
       "translation": {
         "ru": "Мы никого не арестовываем без судебного ордера на арест.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "verhaften"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Verhaftet ihr den gesuchten Betrüger heute noch?",
       "translation": {
         "ru": "Вы задерживаете разыскиваемого мошенника еще сегодня?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Verhaftet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Beamten verhafteten den Flüchtigen nach einer Verfolgungsjagd.",
       "translation": {
         "ru": "Сотрудники полиции задержали беглеца после погони.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "verhafteten"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ermittler haben den Drogenhändler gestern Abend verhaftet.",
       "translation": {
         "ru": "Следователи арестовали наркоторговца вчера вечером.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "verhaftet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Verhafte den Flüchtigen gemäß den gesetzlichen Vorschriften!",
       "translation": {
         "ru": "Арестуй беглеца в соответствии с нормами закона!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Verhafte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

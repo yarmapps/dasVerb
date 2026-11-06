@@ -48,7 +48,8 @@
       "er_sie_es": "klagt",
       "wir": "klagen",
       "ihr": "klagt",
-      "sie_Sie": "klagen"
+      "sie_Sie": "klagen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "klagte",
@@ -57,14 +58,6 @@
       "wir": "klagten",
       "ihr": "klagtet",
       "sie_Sie": "klagten"
-    },
-    "perfekt": {
-      "ich": "habe geklagt",
-      "du": "hast geklagt",
-      "er_sie_es": "hat geklagt",
-      "wir": "haben geklagt",
-      "ihr": "habt geklagt",
-      "sie_Sie": "haben geklagt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich klage selten über meine vielen Aufgaben.",
       "translation": {
         "ru": "Я редко жалуюсь на свои многочисленные задачи.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "klage"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Klagst du oft über Schmerzen im Rücken?",
       "translation": {
         "ru": "Ты часто жалуешься на боли в спине?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Klagst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Nachbar klagt vor Gericht gegen den Bauzaun.",
       "translation": {
         "ru": "Сосед судится против строительного забора.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "klagt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir klagen nicht über das wechselhafte Wetter.",
       "translation": {
         "ru": "Мы не жалуемся на переменчивую погоде.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "klagen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr klagt ständig über die schlechte Verbindung.",
       "translation": {
         "ru": "Вы постоянно жалуетесь на плохую связь.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "klagt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Patienten klagten damals über anhaltende Müdigkeit.",
       "translation": {
         "ru": "Пациенты тогда жаловались на постоянную усталость.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "klagten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Mieter hat erfolgreich auf Mietminderung geklagt.",
       "translation": {
         "ru": "Арендатор успешно отсудил снижение арендной платы.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "geklagt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Klage nicht über Probleme, sondern suche Lösungen!",
       "translation": {
         "ru": "Не жалуйся на проблемы, а ищи решения!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Klage"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

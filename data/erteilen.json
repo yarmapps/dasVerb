@@ -48,7 +48,8 @@
       "er_sie_es": "erteilt",
       "wir": "erteilen",
       "ihr": "erteilt",
-      "sie_Sie": "erteilen"
+      "sie_Sie": "erteilen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "erteilte",
@@ -57,24 +58,18 @@
       "wir": "erteilten",
       "ihr": "erteiltet",
       "sie_Sie": "erteilten"
-    },
-    "perfekt": {
-      "ich": "habe erteilt",
-      "du": "hast erteilt",
-      "er_sie_es": "hat erteilt",
-      "wir": "haben erteilt",
-      "ihr": "habt erteilt",
-      "sie_Sie": "haben erteilt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich erteile dem Schüler privaten Klavierunterricht.",
       "translation": {
         "ru": "Я даю ученику частные уроки фортепиано.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "erteile"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Erteilst du ihm die Erlaubnis für die Reise?",
       "translation": {
         "ru": "Ты дашь ему разрешение на поездку?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Erteilst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Behörde erteilt eine offizielle Genehmigung.",
       "translation": {
         "ru": "Ведомство выдает официальное разрешение.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "erteilt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir erteilen der Firma einen großen Auftrag.",
       "translation": {
         "ru": "Мы даем фирме крупный заказ.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "erteilen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr erteilt gute Ratschläge für das Projekt.",
       "translation": {
         "ru": "Вы даете хорошие советы для проекта.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "erteilt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Chef erteilte damals klare Anweisungen.",
       "translation": {
         "ru": "Начальник тогда дал четкие указания.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "erteilte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Stadt hat dem Bauherrn die Baugenehmigung erteilt.",
       "translation": {
         "ru": "Город выдал застройщику разрешение на строительство.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "erteilt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Erteile dem Praktikanten eine nützliche Auskunft!",
       "translation": {
         "ru": "Дай стажеру полезную справку!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Erteile"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

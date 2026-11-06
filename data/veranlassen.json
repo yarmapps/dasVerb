@@ -29,14 +29,17 @@
   "frequency_rank": 881,
   "auxiliary": "haben",
   "morphology": {
-    "verb_class": "irregular",
-    "is_separable": false,
-    "is_reflexive": false
+    "verb_class": "weak",
+    "prefix_type": "inseparable",
+    "prefix": "ver",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "veranlasst",
-    "preterite_third_singular": "veranlasste",
-    "past_participle": "veranlasst"
+    "infinitive": "veranlassen",
+    "present_3sg": "veranlasst",
+    "praeteritum_3sg": "veranlasste",
+    "partizip_2": "veranlasst"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "veranlasst",
       "wir": "veranlassen",
       "ihr": "veranlasst",
-      "sie_Sie": "veranlassen"
+      "sie_Sie": "veranlassen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "veranlasste",
       "du": "veranlasstest",
       "er_sie_es": "veranlasste",
       "wir": "veranlassten",
       "ihr": "veranlasstet",
       "sie_Sie": "veranlassten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "veranlasst"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "zu",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich veranlasse die sofortige Überweisung des Rechnungsbetrags.",
       "translation": {
         "ru": "Я отдаю распоряжение о немедленном переводе суммы счета.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "veranlasse"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Was veranlasst dich zu diesem überraschenden Schritt?",
       "translation": {
         "ru": "Что побуждает тебя к этому неожиданному шагу?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "veranlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Leitung veranlasst eine gründliche Überprüfung aller Sicherheitsmaßnahmen.",
       "translation": {
         "ru": "Руководство инициирует тщательную проверку всех мер безопасности.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "veranlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir veranlassen alle nötigen Schritte zur Problemlösung.",
       "translation": {
         "ru": "Мы организуем все необходимые шаги для решения проблемы.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "veranlassen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Veranlasst ihr die Reparatur des defekten Aufzugs?",
       "translation": {
         "ru": "Вы распоряжаетесь о ремонте неисправного лифта?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Veranlasst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Arzt veranlasste sofort eine Computertomographie.",
       "translation": {
         "ru": "Врач немедленно назначил компьютерную томографию.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "veranlasste"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die Rückzahlung des Geldes bereits veranlasst.",
       "translation": {
         "ru": "Они уже распорядились о возврате денег.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "haben",
         "veranlasst"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Veranlasse bitte unverzüglich die Stornierung der Buchung!",
       "translation": {
         "ru": "Оформи, пожалуйста, немедленную отмену бронирования!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Veranlasse"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

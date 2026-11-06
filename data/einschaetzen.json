@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schätzt ein",
-    "preterite_third_singular": "schätzte ein",
-    "past_participle": "eingeschätzt"
+    "infinitive": "einschätzen",
+    "present_3sg": "schätzt ein",
+    "praeteritum_3sg": "schätzte ein",
+    "partizip_2": "eingeschätzt"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "schätzt ein",
       "wir": "schätzen ein",
       "ihr": "schätzt ein",
-      "sie_Sie": "schätzen ein"
+      "sie_Sie": "schätzen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schätzte ein",
       "du": "schätztest ein",
       "er_sie_es": "schätzte ein",
       "wir": "schätzten ein",
       "ihr": "schätztet ein",
       "sie_Sie": "schätzten ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingeschätzt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "als",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schätze die Lage als äußerst schwierig ein.",
       "translation": {
         "ru": "Я оцениваю ситуацию как крайне сложную.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "schätze",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schätzt du das Risiko bei diesem Investment richtig ein?",
       "translation": {
         "ru": "Ты правильно оцениваешь риск в этой инвестиции?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Schätzt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Experte schätzt die Kosten für den Neubau ein.",
       "translation": {
         "ru": "Эксперт оценивает расходы на строительство нового здания.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "schätzt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schätzen seine Fähigkeiten sehr hoch ein.",
       "translation": {
         "ru": "Мы очень высоко оцениваем его способности.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "schätzen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Schätzt ihr die Dauer der Fahrt realistisch ein?",
       "translation": {
         "ru": "Вы реалистично оцениваете продолжительность поездки?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Schätzt",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie schätzte den Charakter ihres neuen Kollegen sofort richtig ein.",
       "translation": {
         "ru": "Она сразу правильно оценила характер своего нового коллеги.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "schätzte",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Analysten haben die Marktentwicklung falsch eingeschätzt.",
       "translation": {
         "ru": "Аналитики неверно оценили развитие рынка.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingeschätzt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schätze deine eigenen Kräfte immer realistisch ein!",
       "translation": {
         "ru": "Всегда реалистично оценивай свои собственные силы!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Schätze",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

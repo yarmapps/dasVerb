@@ -48,7 +48,8 @@
       "er_sie_es": "geht zu",
       "wir": "gehen zu",
       "ihr": "geht zu",
-      "sie_Sie": "gehen zu"
+      "sie_Sie": "gehen zu",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "ging zu",
@@ -57,14 +58,6 @@
       "wir": "gingen zu",
       "ihr": "gingt zu",
       "sie_Sie": "gingen zu"
-    },
-    "perfekt": {
-      "ich": "bin zugegangen",
-      "du": "bist zugegangen",
-      "er_sie_es": "ist zugegangen",
-      "wir": "sind zugegangen",
-      "ihr": "seid zugegangen",
-      "sie_Sie": "sind zugegangen"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich gehe offen auf neue Menschen zu.",
       "translation": {
         "ru": "Я открыто иду навстречу новым людям.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "gehe",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Gehst du freundlich auf deine Nachbarn zu?",
       "translation": {
         "ru": "Ты приветливо подходишь к своим соседям?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Gehst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die schwere Tür geht bei Wind von selbst zu.",
       "translation": {
         "ru": "Тяжелая дверь при ветре закрывается сама собой.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "geht",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir gehen im Streit aufeinander zu.",
       "translation": {
         "ru": "Мы в споре идем навстречу друг другу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "gehen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr geht mutig auf die Bühne zu.",
       "translation": {
         "ru": "Вы смело идете к сцене.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "geht",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Hund ging damals neugierig auf das Kind zu.",
       "translation": {
         "ru": "Собака тогда с любопытством подошла к ребенку.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "ging",
         "zu"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Auf dem Marktplatz ist es gestern sehr laut zugegangen.",
       "translation": {
         "ru": "На рыночной площади вчера было очень шумно.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "ist",
         "zugegangen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Geh bitte ohne Vorurteile auf den Kollegen zu!",
       "translation": {
         "ru": "Подойди, пожалуйста, к коллеге без предрассудков!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Geh",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

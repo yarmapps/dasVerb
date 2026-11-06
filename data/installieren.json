@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "installiert",
-    "preterite_third_singular": "installierte",
-    "past_participle": "installiert"
+    "infinitive": "installieren",
+    "present_3sg": "installiert",
+    "praeteritum_3sg": "installierte",
+    "partizip_2": "installiert"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "installiert",
       "wir": "installieren",
       "ihr": "installiert",
-      "sie_Sie": "installieren"
+      "sie_Sie": "installieren",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "installierte",
       "du": "installiertest",
       "er_sie_es": "installierte",
       "wir": "installierten",
       "ihr": "installiertet",
       "sie_Sie": "installierten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "installiert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "auf",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich installiere das neue Betriebssystem auf meinem Laptop.",
       "translation": {
         "ru": "Я устанавливаю новую операционную систему на свой ноутбук.",
@@ -98,10 +97,11 @@
       },
       "bracket_parts": [
         "installiere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Installierst du die nützliche Vokabel-App auf deinem Smartphone?",
       "translation": {
         "ru": "Ты устанавливаешь полезное словарное приложение на смартфон?",
@@ -129,10 +129,11 @@
       },
       "bracket_parts": [
         "Installierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Handwerker installiert eine moderne Solaranlage auf dem Hausdach.",
       "translation": {
         "ru": "Мастер устанавливает современную солнечную батарею на крыше дома.",
@@ -160,10 +161,11 @@
       },
       "bracket_parts": [
         "installiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir installieren alle notwendigen Sicherheitsupdates automatisch.",
       "translation": {
         "ru": "Мы устанавливаем все необходимые обновления безопасности автоматически.",
@@ -191,10 +193,11 @@
       },
       "bracket_parts": [
         "installieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Installiert ihr die neue Software heute noch auf allen Bürorechnern?",
       "translation": {
         "ru": "Установите ли вы сегодня новое ПО на все офисные компьютеры?",
@@ -222,10 +225,11 @@
       },
       "bracket_parts": [
         "Installiert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Techniker installierte die Klimaanlage innerhalb weniger Stunden.",
       "translation": {
         "ru": "Техник установил кондиционер за несколько часов.",
@@ -253,10 +257,11 @@
       },
       "bracket_parts": [
         "installierte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Mein Freund hat mir das Antivirenprogramm schnell installiert.",
       "translation": {
         "ru": "Мой друг быстро установил мне антивирусную программу.",
@@ -285,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "installiert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Installiere bitte nur Programme aus vertrauenswürdigen Quellen!",
       "translation": {
         "ru": "Устанавливай, пожалуйста, только программы из проверенных источников!",
@@ -316,8 +322,7 @@
       },
       "bracket_parts": [
         "Installiere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

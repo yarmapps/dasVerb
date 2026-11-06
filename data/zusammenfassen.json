@@ -48,7 +48,8 @@
       "er_sie_es": "fasst zusammen",
       "wir": "fassen zusammen",
       "ihr": "fasst zusammen",
-      "sie_Sie": "fassen zusammen"
+      "sie_Sie": "fassen zusammen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "fasste zusammen",
@@ -57,24 +58,18 @@
       "wir": "fassten zusammen",
       "ihr": "fasstet zusammen",
       "sie_Sie": "fassten zusammen"
-    },
-    "perfekt": {
-      "ich": "habe zusammengefasst",
-      "du": "hast zusammengefasst",
-      "er_sie_es": "hat zusammengefasst",
-      "wir": "haben zusammengefasst",
-      "ihr": "habt zusammengefasst",
-      "sie_Sie": "haben zusammengefasst"
     }
   },
   "rektion": {
-    "case": "akkusativ",
+    "requires_object": true,
+    "direct_case": "Akkusativ",
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": true
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fasse die wichtigsten Punkte des Meetings kurz zusammen.",
       "translation": {
         "ru": "Я кратко резюмирую важнейшие пункты встречи.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "die wichtigsten Punkte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du fasst den Inhalt des Kapitels treffend zusammen.",
       "translation": {
         "ru": "Ты метко обобщаешь содержание этой главы.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "den Inhalt des Kapitels"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Moderatorin fasst das Ergebnis der Debatte zusammen.",
       "translation": {
         "ru": "Ведущая подводит итог дебатов.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "das Ergebnis der Debatte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fassen die Daten in einer übersichtlichen Tabelle zusammen.",
       "translation": {
         "ru": "Мы объединяем данные в наглядной таблице.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die Daten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fasst eure Argumente für die Diskussion zusammen.",
       "translation": {
         "ru": "Вы обобщаете свои аргументы для дискуссии.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "eure Argumente"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie fassten damals alle Erkenntnisse in einem Buch zusammen.",
       "translation": {
         "ru": "Они тогда объединили все выводы в одной книге.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "alle Erkenntnisse"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Professor hat die Kernbotschaft der Vorlesung zusammengefasst.",
       "translation": {
         "ru": "Профессор подытожил ключевую мысль лекции.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die Kernbotschaft der Vorlesung"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fasse deine Gedanken in zwei klaren Sätzen zusammen!",
       "translation": {
         "ru": "Сформулируй свои мысли в двух понятных предложениях!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "deine Gedanken"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

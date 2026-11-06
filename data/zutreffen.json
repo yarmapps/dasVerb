@@ -58,14 +58,6 @@
       "wir": "trafen zu",
       "ihr": "traft zu",
       "sie_Sie": "trafen zu"
-    },
-    "perfekt": {
-      "ich": "habe zugetroffen",
-      "du": "hast zugetroffen",
-      "er_sie_es": "hat zugetroffen",
-      "wir": "haben zugetroffen",
-      "ihr": "habt zugetroffen",
-      "sie_Sie": "haben zugetroffen"
     }
   },
   "rektion": {
@@ -76,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich prüfe, ob die Angaben auf mich zutreffen.",
       "translation": {
         "ru": "Я проверяю, применимы ли эти сведения ко мне.",
@@ -103,10 +97,11 @@
       },
       "bracket_parts": [
         "zutreffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Trifft diese Beschreibung genau auf deinen Fall zu?",
       "translation": {
         "ru": "Это описание точно соответствует твоему случаю?",
@@ -135,10 +130,11 @@
       "bracket_parts": [
         "Trifft",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Gerücht trifft leider überhaupt nicht zu.",
       "translation": {
         "ru": "Слух, к сожалению, вообще не соответствует действительности.",
@@ -167,10 +163,11 @@
       "bracket_parts": [
         "trifft",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stellen fest, dass viele Vermutungen zutreffen.",
       "translation": {
         "ru": "Мы констатируем, что многие предположения верны.",
@@ -198,10 +195,11 @@
       },
       "bracket_parts": [
         "zutreffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr seht selbst, welche Kriterien auf euch zutreffen.",
       "translation": {
         "ru": "Вы сами видите, какие критерии к вам относятся.",
@@ -229,10 +227,11 @@
       },
       "bracket_parts": [
         "zutreffen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die düstere Prognose traf damals vollkommen zu.",
       "translation": {
         "ru": "Мрачный прогноз тогда полностью оправдался.",
@@ -261,10 +260,11 @@
       "bracket_parts": [
         "traf",
         "zu"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Seine Vorhersage hat in allen Punkten zugetroffen.",
       "translation": {
         "ru": "Его предсказание оправдалось по всем пунктам.",
@@ -293,10 +293,11 @@
       "bracket_parts": [
         "hat",
         "zugetroffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Triff bitte nur Aussagen, die wirklich zutreffen!",
       "translation": {
         "ru": "Делай, пожалуйста, только те утверждения, которые действительно верны!",
@@ -324,8 +325,7 @@
       },
       "bracket_parts": [
         "zutreffen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

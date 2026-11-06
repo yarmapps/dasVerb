@@ -48,7 +48,8 @@
       "er_sie_es": "bedeckt",
       "wir": "bedecken",
       "ihr": "bedeckt",
-      "sie_Sie": "bedecken"
+      "sie_Sie": "bedecken",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "bedeckte",
@@ -57,24 +58,18 @@
       "wir": "bedeckten",
       "ihr": "bedecktet",
       "sie_Sie": "bedeckten"
-    },
-    "perfekt": {
-      "ich": "habe bedeckt",
-      "du": "hast bedeckt",
-      "er_sie_es": "hat bedeckt",
-      "wir": "haben bedeckt",
-      "ihr": "habt bedeckt",
-      "sie_Sie": "haben bedeckt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "mit",
     "preposition_case": "Dativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bedecke den Teig mit einem sauberen Tuch.",
       "translation": {
         "ru": "Я накрываю тесто чистым полотенцем.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "bedecke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bedeckst du den Tisch mit einer hübschen Decke?",
       "translation": {
         "ru": "Ты застелешь стол красивой скатертью?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Bedeckst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Dicker Schnee bedeckt die Dächer der kleinen Stadt.",
       "translation": {
         "ru": "Густой снег покрывает крыши маленького города.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "bedeckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bedecken die Pflanzen im Garten vor dem Frost.",
       "translation": {
         "ru": "Мы укрываем растения в саду от мороза.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "bedecken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr bedeckt eure Gesichter vor dem Sandsturm.",
       "translation": {
         "ru": "Вы закрываете лица от песчаной бури.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "bedeckt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Dunkle Wolken bedeckten damals plötzlich den Himmel.",
       "translation": {
         "ru": "Темные тучи тогда внезапно закрыли небо.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "bedeckten"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Der Staub hat alle alten Möbel auf dem Dachboden bedeckt.",
       "translation": {
         "ru": "Пыль покрыла всю старую мебель на чердаке.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bedeckt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bedecke das Essen im Kühlschrank mit Folie!",
       "translation": {
         "ru": "Накрой еду в холодильнике пленкой!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Bedecke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

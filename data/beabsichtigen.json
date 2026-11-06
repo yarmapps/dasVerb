@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "beabsichtigt",
-    "preterite_third_singular": "beabsichtigte",
-    "past_participle": "beabsichtigt"
+    "infinitive": "beabsichtigen",
+    "present_3sg": "beabsichtigt",
+    "praeteritum_3sg": "beabsichtigte",
+    "partizip_2": "beabsichtigt"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "beabsichtigt",
       "wir": "beabsichtigen",
       "ihr": "beabsichtigt",
-      "sie_Sie": "beabsichtigen"
+      "sie_Sie": "beabsichtigen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "beabsichtigte",
       "du": "beabsichtigtest",
       "er_sie_es": "beabsichtigte",
       "wir": "beabsichtigten",
       "ihr": "beabsichtigtet",
       "sie_Sie": "beabsichtigten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "beabsichtigt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich beabsichtige, im nächsten Jahr eine lange Bildungsreise zu machen.",
       "translation": {
         "ru": "Я намереваюсь в следующем году отправиться в долгую образовательную поездку.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "beabsichtige"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Beabsichtigst du wirklich, deinen sicheren Job zu kündigen?",
       "translation": {
         "ru": "Ты действительно намереваешься уволиться со стабильной работы?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Beabsichtigst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Stadtverwaltung beabsichtigt den Bau einer neuen Umgehungsstraße.",
       "translation": {
         "ru": "Городская администрация намеревается построить новую объездную дорогу.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "beabsichtigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir beabsichtigen eine enge Zusammenarbeit mit dieser Universität.",
       "translation": {
         "ru": "Мы намереваемся тесно сотрудничать с этим университетом.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "beabsichtigen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Beabsichtigt ihr, das geerbte Haus bald zu verkaufen?",
       "translation": {
         "ru": "Вы намереваетесь скоро продать унаследованный дом?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Beabsichtigt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Investor beabsichtigte damals eine Übernahme des Unternehmens.",
       "translation": {
         "ru": "Инвестор намеревался тогда поглотить предприятие.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "beabsichtigte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat eine böse Beleidigung beabsichtigt.",
       "translation": {
         "ru": "Никто не замышлял злого оскорбления.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "beabsichtigt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Plane deine Zukunft klar und beabsichtige das Gute!",
       "translation": {
         "ru": "Планируй свое будущее четко и стремись к добру!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "beabsichtige"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

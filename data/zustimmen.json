@@ -48,7 +48,8 @@
       "er_sie_es": "stimmt zu",
       "wir": "stimmen zu",
       "ihr": "stimmt zu",
-      "sie_Sie": "stimmen zu"
+      "sie_Sie": "stimmen zu",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "stimmte zu",
@@ -57,24 +58,18 @@
       "wir": "stimmten zu",
       "ihr": "stimmtet zu",
       "sie_Sie": "stimmten zu"
-    },
-    "perfekt": {
-      "ich": "habe zugestimmt",
-      "du": "hast zugestimmt",
-      "er_sie_es": "hat zugestimmt",
-      "wir": "haben zugestimmt",
-      "ihr": "habt zugestimmt",
-      "sie_Sie": "haben zugestimmt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "dativ",
+    "direct_case": "Dativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich stimme deinem klugen Vorschlag vollkommen zu.",
       "translation": {
         "ru": "Я полностью согласен с твоим умным предложением.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "stimme",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Stimmst du dieser wichtigen Entscheidung zu?",
       "translation": {
         "ru": "Ты согласен с этим важным решением?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Stimmst",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Chef stimmt dem Antrag auf Urlaub sofort zu.",
       "translation": {
         "ru": "Начальник сразу одобряет заявление на отпуск.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "stimmt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir stimmen den neuen Geschäftsbedingungen gerne zu.",
       "translation": {
         "ru": "Мы охотно принимаем новые условия сделки.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "stimmen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr stimmt den Ausführungen des Referenten zu.",
       "translation": {
         "ru": "Вы соглашаетесь с доводами докладчика.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "stimmt",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Das Parlament stimmte damals dem neuen Gesetz zu.",
       "translation": {
         "ru": "Парламент тогда одобрил новый закон.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "stimmte",
         "zu"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Alle Mitglieder haben dem Plan einstimmig zugestimmt.",
       "translation": {
         "ru": "Все участники единогласно одобрили план.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "zugestimmt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Stimm bitte dem Vertrag nach sorgfältiger Prüfung zu!",
       "translation": {
         "ru": "Одобри договор после тщательной проверки!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Stimm",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

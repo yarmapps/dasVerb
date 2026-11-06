@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "auf",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "springt auf",
-    "preterite_third_singular": "sprang auf",
-    "past_participle": "aufgesprungen"
+    "infinitive": "aufspringen",
+    "present_3sg": "springt auf",
+    "praeteritum_3sg": "sprang auf",
+    "partizip_2": "aufgesprungen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "springt auf",
       "wir": "springen auf",
       "ihr": "springt auf",
-      "sie_Sie": "springen auf"
+      "sie_Sie": "springen auf",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "sprang auf",
       "du": "sprangst auf",
       "er_sie_es": "sprang auf",
       "wir": "sprangen auf",
       "ihr": "sprangt auf",
       "sie_Sie": "sprangen auf"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "aufgesprungen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "von",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich springe bei jedem Klingeln sofort vom Stuhl auf.",
       "translation": {
         "ru": "Я при каждом звонке сразу вскакиваю со стула.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "springe",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Springst du vor Freude über den Sieg spontan auf?",
       "translation": {
         "ru": "Ты спонтанно вскакиваешь от радости за победу?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Springst",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die schwere Holztür springt durch den starken Windstoß auf.",
       "translation": {
         "ru": "Тяжелая деревянная дверь распахивается от сильного порыва ветра.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "springt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir springen jubelnd auf, als das entscheidende Tor fällt.",
       "translation": {
         "ru": "Мы ликуя вскакиваем, когда забивают решающий гол.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "springen",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Springt ihr beim Startsignal sofort auf die Beine?",
       "translation": {
         "ru": "Вы по сигналу старта сразу вскакиваете на ноги?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Springt",
         "auf"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schüler sprang auf und meldete sich eifrig.",
       "translation": {
         "ru": "Ученик вскочил и усердно поднял руку.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "sprang",
         "auf"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Alle Zuschauer sind vor Begeisterung von ihren Plätzen aufgesprungen.",
       "translation": {
         "ru": "Все зрители вскочили от восторга со своих мест.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "aufgesprungen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Spring nicht so hastig vom Sofa auf!",
       "translation": {
         "ru": "Не вскакивай так поспешно с дивана!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Spring",
         "auf"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

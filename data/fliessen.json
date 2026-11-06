@@ -48,7 +48,8 @@
       "er_sie_es": "fließt",
       "wir": "fließen",
       "ihr": "fließt",
-      "sie_Sie": "fließen"
+      "sie_Sie": "fließen",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "floss",
@@ -57,24 +58,18 @@
       "wir": "flossen",
       "ihr": "flosst",
       "sie_Sie": "flossen"
-    },
-    "perfekt": {
-      "ich": "bin geflossen",
-      "du": "bist geflossen",
-      "er_sie_es": "ist geflossen",
-      "wir": "sind geflossen",
-      "ihr": "seid geflossen",
-      "sie_Sie": "sind geflossen"
     }
   },
   "rektion": {
-    "case": "none",
+    "requires_object": false,
+    "direct_case": null,
     "preposition": null,
-    "preposition_case": null,
-    "requires_object": false
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich fließe mit den Gedanken weit weg in die Ferne.",
       "translation": {
         "ru": "Я уплываю мыслями далеко вдаль.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "fließe"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du fließt geschmeidig durch das klare Wasser.",
       "translation": {
         "ru": "Ты плавно скользишь по прозрачной воде.",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "fließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der breite Fluss fließt ruhig in die Nordsee.",
       "translation": {
         "ru": "Широкая река спокойно течет в Северное море.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "fließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir fließen als bunte Menschenmenge durch die Fußgängerzone.",
       "translation": {
         "ru": "Мы пестрой толпой движемся по пешеходной зоне.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "fließen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr fließt mit der Strömung des Flusses abwärts.",
       "translation": {
         "ru": "Вы плывете вниз по течению реки.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "fließt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie flossen damals als mächtige Schmelzwasser ins Tal.",
       "translation": {
         "ru": "Они неслись тогда мощными талыми водами в долину.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "flossen"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Das Wasser ist gestern durch ein Leck im Keller geflossen.",
       "translation": {
         "ru": "Вчера через течь в подвал потекла вода.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "ist",
         "geflossen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Fließe ruhig weiter wie ein Gebirgsbach im Frühling!",
       "translation": {
         "ru": "Теки спокойно дальше, как горный ручей весной!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Fließe"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

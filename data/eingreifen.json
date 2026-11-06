@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ein",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "greift ein",
-    "preterite_third_singular": "griff ein",
-    "past_participle": "eingegriffen"
+    "infinitive": "eingreifen",
+    "present_3sg": "greift ein",
+    "praeteritum_3sg": "griff ein",
+    "partizip_2": "eingegriffen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "greift ein",
       "wir": "greifen ein",
       "ihr": "greift ein",
-      "sie_Sie": "greifen ein"
+      "sie_Sie": "greifen ein",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "griff ein",
       "du": "griffst ein",
       "er_sie_es": "griff ein",
       "wir": "griffen ein",
       "ihr": "grifft ein",
       "sie_Sie": "griffen ein"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "eingegriffen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich greife sofort in den Streit der Kinder ein.",
       "translation": {
         "ru": "Я сразу вмешиваюсь в спор детей.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "greife",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Greifst du rechtzeitig ein, wenn Gefahr droht?",
       "translation": {
         "ru": "Ты вмешиваешься вовремя, когда угрожает опасность?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Greifst",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Polizei greift bei gewalttätigen Unruhen schnell ein.",
       "translation": {
         "ru": "Полиция быстро вмешивается при насильственных беспорядках.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "greift",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir greifen regulierend in den instabilen Markt ein.",
       "translation": {
         "ru": "Мы регулирующе вмешиваемся в нестабильный рынок.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "greifen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Greift ihr in diese riskante Situation persönlich ein?",
       "translation": {
         "ru": "Вы лично вмешиваетесь в эту рискованную ситуацию?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Greift",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Schiedsrichter griff noch vor dem Foulpfiff ein.",
       "translation": {
         "ru": "Судья вмешался еще до свистка о нарушении.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "griff",
         "ein"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Rettungskräfte haben im Notfall sofort eingegriffen.",
       "translation": {
         "ru": "Спасательные службы немедленно вмешались в экстренной ситуации.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingegriffen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Greif bitte ein, bevor die Lage eskaliert!",
       "translation": {
         "ru": "Вмешайся, пожалуйста, пока ситуация не обострилась!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Greif",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "absolviert",
       "wir": "absolvieren",
       "ihr": "absolviert",
-      "sie_Sie": "absolvieren"
+      "sie_Sie": "absolvieren",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "absolvierte",
@@ -57,24 +58,18 @@
       "wir": "absolvierten",
       "ihr": "absolviertet",
       "sie_Sie": "absolvierten"
-    },
-    "perfekt": {
-      "ich": "habe absolviert",
-      "du": "hast absolviert",
-      "er_sie_es": "hat absolviert",
-      "wir": "haben absolviert",
-      "ihr": "habt absolviert",
-      "sie_Sie": "haben absolviert"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": null,
     "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich absolviere derzeit ein dreimonatiges Praktikum im Krankenhaus.",
       "translation": {
         "ru": "Я в настоящее время прохожу трехмесячную практику в больнице.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "absolviere"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Absolvierst du dieses Jahr dein Studium an der Universität?",
       "translation": {
         "ru": "Ты заканчиваешь в этом году учебу в университете?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Absolvierst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Sportler absolviert täglich ein intensives Training.",
       "translation": {
         "ru": "Спортсмен ежедневно проводит интенсивную тренировку.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "absolviert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir absolvieren alle erforderlichen Kurse für das Zertifikat.",
       "translation": {
         "ru": "Мы проходим все необходимые курсы для получения сертификата.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "absolvieren"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr absolviert den Sprachkurs mit großem Erfolg.",
       "translation": {
         "ru": "Вы проходите языковой курс с большим успехом.",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "absolviert"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Sie absolvierte damals ihre Ausbildung in einer bekannten Kanzlei.",
       "translation": {
         "ru": "Она тогда прошла обучение в известной конторе.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "absolvierte"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat das Masterstudium mit Auszeichnung absolviert.",
       "translation": {
         "ru": "Он окончил магистратуру с отличием.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "absolviert"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Absolviere deine Aufgaben stets mit voller Konzentration!",
       "translation": {
         "ru": "Выполняй свои задачи всегда с полной концентрацией!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Absolviere"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

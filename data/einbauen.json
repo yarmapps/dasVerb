@@ -48,7 +48,8 @@
       "er_sie_es": "baut ein",
       "wir": "bauen ein",
       "ihr": "baut ein",
-      "sie_Sie": "bauen ein"
+      "sie_Sie": "bauen ein",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "baute ein",
@@ -57,24 +58,18 @@
       "wir": "bauten ein",
       "ihr": "bautet ein",
       "sie_Sie": "bauten ein"
-    },
-    "perfekt": {
-      "ich": "habe eingebaut",
-      "du": "hast eingebaut",
-      "er_sie_es": "hat eingebaut",
-      "wir": "haben eingebaut",
-      "ihr": "habt eingebaut",
-      "sie_Sie": "haben eingebaut"
     }
   },
   "rektion": {
     "requires_object": true,
-    "direct_case": "akkusativ",
+    "direct_case": "Akkusativ",
     "preposition": "in",
     "preposition_case": "Akkusativ"
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich baue eine neue Festplatte in den Computer ein.",
       "translation": {
         "ru": "Я устанавливаю новый жесткий диск в компьютер.",
@@ -103,10 +98,11 @@
       "bracket_parts": [
         "baue",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Baust du die Waschmaschine in der Küche ein?",
       "translation": {
         "ru": "Ты встроишь стиральную машину на кухне?",
@@ -135,10 +131,11 @@
       "bracket_parts": [
         "Baust",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Handwerker baut ein modernes Schloss in die Tür ein.",
       "translation": {
         "ru": "Мастер врезает современный замок в дверь.",
@@ -167,10 +164,11 @@
       "bracket_parts": [
         "baut",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bauen die Kundenwünsche in das neue Programm ein.",
       "translation": {
         "ru": "Мы интегрируем пожелания клиентов в новую программу.",
@@ -199,10 +197,11 @@
       "bracket_parts": [
         "bauen",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr baut energiesparende Lampen im Haus ein.",
       "translation": {
         "ru": "Вы устанавливаете энергосберегающие лампы в доме.",
@@ -231,10 +230,11 @@
       "bracket_parts": [
         "baut",
         "ein"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Mechaniker baute damals einen neuen Motor ein.",
       "translation": {
         "ru": "Механик тогда установил новый двигатель.",
@@ -263,10 +263,11 @@
       "bracket_parts": [
         "baute",
         "ein"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Sie haben die moderne Küche fachgerecht eingebaut.",
       "translation": {
         "ru": "Они профессионально встроили современную кухню.",
@@ -295,10 +296,11 @@
       "bracket_parts": [
         "haben",
         "eingebaut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bau die neuen Teile sorgfältig ein!",
       "translation": {
         "ru": "Устанавливай новые детали тщательно!",
@@ -327,8 +329,7 @@
       "bracket_parts": [
         "Bau",
         "ein"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

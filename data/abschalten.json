@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "ab",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "schaltet ab",
-    "preterite_third_singular": "schaltete ab",
-    "past_participle": "abgeschaltet"
+    "infinitive": "abschalten",
+    "present_3sg": "schaltet ab",
+    "praeteritum_3sg": "schaltete ab",
+    "partizip_2": "abgeschaltet"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "schaltet ab",
       "wir": "schalten ab",
       "ihr": "schaltet ab",
-      "sie_Sie": "schalten ab"
+      "sie_Sie": "schalten ab",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "schaltete ab",
       "du": "schaltetest ab",
       "er_sie_es": "schaltete ab",
       "wir": "schalteten ab",
       "ihr": "schaltetet ab",
       "sie_Sie": "schalteten ab"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "abgeschaltet"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich schalte mein Smartphone am Wochenende gerne komplett ab.",
       "translation": {
         "ru": "На выходных я с удовольствием полностью выключаю смартфон.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "schalte",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Schaltest du den Fernseher vor dem Schlafengehen immer aus und ab?",
       "translation": {
         "ru": "Ты всегда выключаешь телевизор перед сном?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Schaltest",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Nach einem harten Arbeitstag schaltet sie bei einem Spaziergang ab.",
       "translation": {
         "ru": "После тяжелого рабочего дня она отключается от забот на прогулке.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "schaltet",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir schalten alle elektrischen Geräte vor der Urlaubsreise ab.",
       "translation": {
         "ru": "Мы выключаем все электроприборы перед поездкой в отпуск.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "schalten",
         "ab"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Könnt ihr im Urlaub wirklich gut abschalten und entspannen?",
       "translation": {
         "ru": "Можете ли вы в отпуске действительно хорошо отключиться от работы и расслабиться?",
@@ -220,10 +229,11 @@
       },
       "bracket_parts": [
         "abschalten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Techniker schaltete die defekte Anlage zur Sicherheit sofort ab.",
       "translation": {
         "ru": "Техник в целях безопасности немедленно отключил неисправную установку.",
@@ -252,10 +262,11 @@
       "bracket_parts": [
         "schaltete",
         "ab"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Deutschland hat die letzten Atomkraftwerke endgültig abgeschaltet.",
       "translation": {
         "ru": "Германия окончательно отключила последние атомные электростанции.",
@@ -284,10 +295,11 @@
       "bracket_parts": [
         "hat",
         "abgeschaltet"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Schalte den Motor beim Halten an der Bahnschranke ab!",
       "translation": {
         "ru": "Выключай двигатель при остановке у железнодорожного переезда!",
@@ -316,8 +328,7 @@
       "bracket_parts": [
         "Schalte",
         "ab"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

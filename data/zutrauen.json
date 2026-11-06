@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zu",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "traut zu",
-    "preterite_third_singular": "traute zu",
-    "past_participle": "zugetraut"
+    "infinitive": "zutrauen",
+    "present_3sg": "traut zu",
+    "praeteritum_3sg": "traute zu",
+    "partizip_2": "zugetraut"
   },
   "conjugation": {
     "present": {
@@ -45,26 +48,28 @@
       "er_sie_es": "traut zu",
       "wir": "trauen zu",
       "ihr": "traut zu",
-      "sie_Sie": "trauen zu"
+      "sie_Sie": "trauen zu",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "traute zu",
       "du": "trautest zu",
       "er_sie_es": "traute zu",
       "wir": "trauten zu",
       "ihr": "trautet zu",
       "sie_Sie": "trauten zu"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "zugetraut"
     }
   },
   "rektion": {
-    "requires_object": true
+    "requires_object": true,
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich traue mir diese anspruchsvolle Führungsaufgabe voll und ganz zu.",
       "translation": {
         "ru": "Я вполне считаю себя способным справиться с этой ответственной руководящей задачей.",
@@ -93,10 +98,11 @@
       "bracket_parts": [
         "traue",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Traust du deinem Bruder einen solchen groben Fehler wirklich zu?",
       "translation": {
         "ru": "Ты действительно считаешь своего брата способным на такую грубую ошибку?",
@@ -125,10 +131,11 @@
       "bracket_parts": [
         "Traust",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Die Chefin traut der jungen Kollegin das schwierige Projekt zu.",
       "translation": {
         "ru": "Начальница доверяет молодой коллеге сложный проект, веря в ее силы.",
@@ -157,10 +164,11 @@
       "bracket_parts": [
         "traut",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir trauen unserer Nationalmannschaft den Titelgewinn bei der EM zu.",
       "translation": {
         "ru": "Мы верим, что нашей сборной по силам завоевать титул на ЧЕ.",
@@ -189,10 +197,11 @@
       "bracket_parts": [
         "trauen",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Traut ihr euch die schwere Prüfung ohne fremde Hilfe zu?",
       "translation": {
         "ru": "Считаете ли вы, что справитесь со сложным экзаменом без посторонней помощи?",
@@ -221,10 +230,11 @@
       "bracket_parts": [
         "Traut",
         "zu"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Niemand traute dem Außenseiter damals einen Sieg im Finale zu.",
       "translation": {
         "ru": "Никто тогда не верил, что аутсайдер способен победить в финале.",
@@ -253,10 +263,11 @@
       "bracket_parts": [
         "traute",
         "zu"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Er hat sich den mutigen Schritt in die Selbstständigkeit zugetraut.",
       "translation": {
         "ru": "Он поверил в свои силы и решился на смелый шаг в предпринимательство.",
@@ -285,10 +296,11 @@
       "bracket_parts": [
         "hat",
         "zugetraut"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Traue dir ruhig mehr zu und unterschätze dein Talent nicht!",
       "translation": {
         "ru": "Верь больше в свои силы и не недооценивай свой талант!",
@@ -317,8 +329,7 @@
       "bracket_parts": [
         "Traue",
         "zu"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

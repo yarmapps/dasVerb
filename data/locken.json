@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "weak",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "none",
+    "prefix": null,
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "lockt",
-    "preterite_third_singular": "lockte",
-    "past_participle": "gelockt"
+    "infinitive": "locken",
+    "present_3sg": "lockt",
+    "praeteritum_3sg": "lockte",
+    "partizip_2": "gelockt"
   },
   "conjugation": {
     "present": {
@@ -45,36 +48,28 @@
       "er_sie_es": "lockt",
       "wir": "locken",
       "ihr": "lockt",
-      "sie_Sie": "locken"
+      "sie_Sie": "locken",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "lockte",
       "du": "locktest",
       "er_sie_es": "lockte",
       "wir": "lockten",
       "ihr": "locktet",
       "sie_Sie": "lockten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "gelockt"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      },
-      {
-        "preposition": "in",
-        "case": "Akkusativ"
-      }
-    ]
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich locke die schüchterne Katze mit einem Leckerli an.",
       "translation": {
         "ru": "Я приманиваю робкую кошку лакомством.",
@@ -102,10 +97,11 @@
       },
       "bracket_parts": [
         "locke"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Lockst du Kunden mit besonders günstigen Sonderangeboten an?",
       "translation": {
         "ru": "Ты привлекаешь клиентов особенно выгодными спецпредложениями?",
@@ -133,10 +129,11 @@
       },
       "bracket_parts": [
         "Lockst"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das sonnige Frühlingswetter lockt viele Spaziergänger in den Park.",
       "translation": {
         "ru": "Солнечная весенняя погода привлекает множество гуляющих в парк.",
@@ -164,10 +161,11 @@
       },
       "bracket_parts": [
         "lockt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir locken neue Mitarbeiter mit flexiblen Arbeitszeiten.",
       "translation": {
         "ru": "Мы привлекаем новых сотрудников гибким графиком работы.",
@@ -195,10 +193,11 @@
       },
       "bracket_parts": [
         "locken"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Lockt ihr die Vögel mit Futter auf euer Balkongeländer?",
       "translation": {
         "ru": "Вы заманиваете птиц кормом на перила балкона?",
@@ -226,10 +225,11 @@
       },
       "bracket_parts": [
         "Lockt"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Händler lockte die Kunden mit enormen Rabatten ins Geschäft.",
       "translation": {
         "ru": "Торговец завлекал покупателей огромными скидками в магазин.",
@@ -257,10 +257,11 @@
       },
       "bracket_parts": [
         "lockte"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Ausstellung hat Tausende kunstbegeisterte Besucher gelockt.",
       "translation": {
         "ru": "Выставка привлекла тысячи любителей искусства.",
@@ -289,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "gelockt"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Locke das Tier vorsichtig und ohne laute Geräusche!",
       "translation": {
         "ru": "Приманивай животное осторожно и без громких звуков!",
@@ -320,8 +322,7 @@
       },
       "bracket_parts": [
         "Locke"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

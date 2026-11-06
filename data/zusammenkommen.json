@@ -30,13 +30,16 @@
   "auxiliary": "sein",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": true,
-    "is_reflexive": false
+    "prefix_type": "separable",
+    "prefix": "zusammen",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "kommt zusammen",
-    "preterite_third_singular": "kam zusammen",
-    "past_participle": "zusammengekommen"
+    "infinitive": "zusammenkommen",
+    "present_3sg": "kommt zusammen",
+    "praeteritum_3sg": "kam zusammen",
+    "partizip_2": "zusammengekommen"
   },
   "conjugation": {
     "present": {
@@ -45,32 +48,28 @@
       "er_sie_es": "kommt zusammen",
       "wir": "kommen zusammen",
       "ihr": "kommt zusammen",
-      "sie_Sie": "kommen zusammen"
+      "sie_Sie": "kommen zusammen",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "kam zusammen",
       "du": "kamst zusammen",
       "er_sie_es": "kam zusammen",
       "wir": "kamen zusammen",
       "ihr": "kamt zusammen",
       "sie_Sie": "kamen zusammen"
-    },
-    "perfect": {
-      "aux": "sein",
-      "past_participle": "zusammengekommen"
     }
   },
   "rektion": {
     "requires_object": false,
-    "prepositional_cases": [
-      {
-        "preposition": "mit",
-        "case": "Dativ"
-      }
-    ]
+    "direct_case": null,
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich komme heute Abend mit meinen alten Schulfreunden zusammen.",
       "translation": {
         "ru": "Я собираюсь сегодня вечером вместе со старыми школьными друзьями.",
@@ -99,10 +98,11 @@
       "bracket_parts": [
         "komme",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Kommst du mit deiner Familie an den Feiertagen zusammen?",
       "translation": {
         "ru": "Ты собираешься вместе с семьей на праздники?",
@@ -131,10 +131,11 @@
       "bracket_parts": [
         "Kommst",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Eine beachtliche Geldsumme kommt durch die Spenden zusammen.",
       "translation": {
         "ru": "Благодаря пожертвованиям набирается внушительная сумма денег.",
@@ -163,10 +164,11 @@
       "bracket_parts": [
         "kommt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir kommen regelmäßig zu gemeinsamen Arbeitsgesprächen zusammen.",
       "translation": {
         "ru": "Мы регулярно собираемся вместе для рабочих обсуждений.",
@@ -195,10 +197,11 @@
       "bracket_parts": [
         "kommen",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Kommt ihr nach der Konferenz noch im Restaurant zusammen?",
       "translation": {
         "ru": "Вы собираетесь после конференции еще в ресторане?",
@@ -227,10 +230,11 @@
       "bracket_parts": [
         "Kommt",
         "zusammen"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Mitglieder kamen gestern zu einer Sondersitzung zusammen.",
       "translation": {
         "ru": "Участники собрались вчера на экстренное заседание.",
@@ -259,10 +263,11 @@
       "bracket_parts": [
         "kamen",
         "zusammen"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Viele Menschen sind auf dem Platz für den Frieden zusammengekommen.",
       "translation": {
         "ru": "Многие люди собрались на площади ради мира.",
@@ -291,10 +296,11 @@
       "bracket_parts": [
         "sind",
         "zusammengekommen"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Kommt bitte pünktlich im Besprechungsraum zusammen!",
       "translation": {
         "ru": "Соберитесь, пожалуйста, вовремя в переговорной комнате!",
@@ -323,8 +329,7 @@
       "bracket_parts": [
         "Kommt",
         "zusammen"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

@@ -48,7 +48,8 @@
       "er_sie_es": "führt auf",
       "wir": "führen auf",
       "ihr": "führt auf",
-      "sie_Sie": "führen auf"
+      "sie_Sie": "führen auf",
+      "root_vowel_change": null
     },
     "praeteritum": {
       "ich": "führte auf",
@@ -57,14 +58,6 @@
       "wir": "führten auf",
       "ihr": "führtet auf",
       "sie_Sie": "führten auf"
-    },
-    "perfekt": {
-      "ich": "habe aufgeführt",
-      "du": "hast aufgeführt",
-      "er_sie_es": "hat aufgeführt",
-      "wir": "haben aufgeführt",
-      "ihr": "habt aufgeführt",
-      "sie_Sie": "haben aufgeführt"
     }
   },
   "rektion": {
@@ -75,6 +68,8 @@
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich führe alle Kostenpunkte in der Abrechnung detailliert auf.",
       "translation": {
         "ru": "Я подробно перечисляю все статьи расходов в смете.",
@@ -106,10 +101,11 @@
       ],
       "akkusativ_parts": [
         "alle Kostenpunkte"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Du führst ein lustiges Theaterstück mit den Kindern auf.",
       "translation": {
         "ru": "Ты ставишь с детьми забавную театральную пьесу.",
@@ -141,10 +137,11 @@
       ],
       "akkusativ_parts": [
         "ein lustiges Theaterstück"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Das Orchester führt eine bekannte Symphonie von Beethoven auf.",
       "translation": {
         "ru": "Оркестр исполняет знаменитую симфонию Бетховена.",
@@ -176,10 +173,11 @@
       ],
       "akkusativ_parts": [
         "eine bekannte Symphonie"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir führen die Argumente in einer logischen Reihenfolge auf.",
       "translation": {
         "ru": "Мы перечисляем аргументы в логической последовательности.",
@@ -211,10 +209,11 @@
       ],
       "akkusativ_parts": [
         "die Argumente"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Ihr führt das Ballett vor einem großen Publikum auf.",
       "translation": {
         "ru": "Вы исполняете балет перед большой аудиторией.",
@@ -246,10 +245,11 @@
       ],
       "akkusativ_parts": [
         "das Ballett"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Die Theatergruppe führte damals ein klassisches Drama auf.",
       "translation": {
         "ru": "Театральная группа поставила тогда классическую драму.",
@@ -281,10 +281,11 @@
       ],
       "akkusativ_parts": [
         "ein klassisches Drama"
-      ],
-      "tense": "past"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Die Schauspieler haben die Komödie mit großem Erfolg aufgeführt.",
       "translation": {
         "ru": "Актеры с большим успехом сыграли комедию.",
@@ -316,10 +317,11 @@
       ],
       "akkusativ_parts": [
         "die Komödie"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Führe alle wichtigen Punkte in deinem Bericht auf!",
       "translation": {
         "ru": "Перечисли все важные пункты в своем отчете!",
@@ -351,8 +353,7 @@
       ],
       "akkusativ_parts": [
         "alle wichtigen Punkte"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }

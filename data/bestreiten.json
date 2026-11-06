@@ -30,13 +30,16 @@
   "auxiliary": "haben",
   "morphology": {
     "verb_class": "strong",
-    "is_separable": false,
-    "is_reflexive": false
+    "prefix_type": "inseparable",
+    "prefix": "be",
+    "is_reflexive": false,
+    "reflexive_case": null
   },
   "principal_parts": {
-    "present_third_singular": "bestreitet",
-    "preterite_third_singular": "bestritt",
-    "past_participle": "bestritten"
+    "infinitive": "bestreiten",
+    "present_3sg": "bestreitet",
+    "praeteritum_3sg": "bestritt",
+    "partizip_2": "bestritten"
   },
   "conjugation": {
     "present": {
@@ -45,27 +48,28 @@
       "er_sie_es": "bestreitet",
       "wir": "bestreiten",
       "ihr": "bestreitet",
-      "sie_Sie": "bestreiten"
+      "sie_Sie": "bestreiten",
+      "root_vowel_change": null
     },
-    "preterite": {
+    "praeteritum": {
       "ich": "bestritt",
       "du": "bestrittest",
       "er_sie_es": "bestritt",
       "wir": "bestritten",
       "ihr": "bestrittet",
       "sie_Sie": "bestritten"
-    },
-    "perfect": {
-      "aux": "haben",
-      "past_participle": "bestritten"
     }
   },
   "rektion": {
     "requires_object": true,
-    "prepositional_cases": []
+    "direct_case": "Akkusativ",
+    "preposition": null,
+    "preposition_case": null
   },
   "sentences": [
     {
+      "id": "s1",
+      "tense": "Präsens",
       "german": "Ich bestreite meine Lebenshaltungskosten mit einem Nebenjob.",
       "translation": {
         "ru": "Я покрываю свои расходы на жизнь подработкой.",
@@ -93,10 +97,11 @@
       },
       "bracket_parts": [
         "bestreite"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s2",
+      "tense": "Präsens",
       "german": "Bestreitest du etwa die Richtigkeit dieser Zahlen?",
       "translation": {
         "ru": "Неужели ты оспариваешь правильность этих цифр?",
@@ -124,10 +129,11 @@
       },
       "bracket_parts": [
         "Bestreitest"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s3",
+      "tense": "Präsens",
       "german": "Der Beschuldigte bestreitet alle Vorwürfe der Polizei.",
       "translation": {
         "ru": "Обвиняемый отрицает все обвинения полиции.",
@@ -155,10 +161,11 @@
       },
       "bracket_parts": [
         "bestreitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s4",
+      "tense": "Präsens",
       "german": "Wir bestreiten heute das entscheidende Turnierspiel.",
       "translation": {
         "ru": "Мы проводим сегодня решающую игру турнира.",
@@ -186,10 +193,11 @@
       },
       "bracket_parts": [
         "bestreiten"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s5",
+      "tense": "Präsens",
       "german": "Bestreitet ihr die Existenz dieser Absprache?",
       "translation": {
         "ru": "Вы отрицаете существование этой договоренности?",
@@ -217,10 +225,11 @@
       },
       "bracket_parts": [
         "Bestreitet"
-      ],
-      "tense": "present"
+      ]
     },
     {
+      "id": "s6",
+      "tense": "Präteritum",
       "german": "Der Politiker bestritt jede Beteiligung an dem Skandal.",
       "translation": {
         "ru": "Политик отрицал любое участие в скандале.",
@@ -248,10 +257,11 @@
       },
       "bracket_parts": [
         "bestritt"
-      ],
-      "tense": "preterite"
+      ]
     },
     {
+      "id": "s7",
+      "tense": "Perfekt",
       "german": "Niemand hat die Echtheit des historischen Dokuments bestritten.",
       "translation": {
         "ru": "Никто не оспорил подлинность исторического документа.",
@@ -280,10 +290,11 @@
       "bracket_parts": [
         "hat",
         "bestritten"
-      ],
-      "tense": "perfect"
+      ]
     },
     {
+      "id": "s8",
+      "tense": "Imperativ",
       "german": "Bestreite nicht die Fakten, wenn die Beweise vorliegen!",
       "translation": {
         "ru": "Не отрицай факты, когда доказательства налицо!",
@@ -311,8 +322,7 @@
       },
       "bracket_parts": [
         "Bestreite"
-      ],
-      "tense": "imperative"
+      ]
     }
   ]
 }
