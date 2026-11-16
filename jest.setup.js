@@ -471,3 +471,20 @@ jest.mock('posthog-react-native', () => {
   };
 });
 
+jest.mock('react-native-appsflyer', () => ({
+  init: jest.fn().mockResolvedValue(undefined),
+  start: jest.fn().mockResolvedValue(undefined),
+  enableDebug: jest.fn().mockResolvedValue(undefined),
+  registerSessionReadyListener: jest.fn().mockResolvedValue(undefined),
+  getAppsFlyerUID: jest.fn().mockResolvedValue('mock_appsflyer_uid'),
+  logEvent: jest.fn().mockResolvedValue(undefined),
+  default: {
+    init: jest.fn().mockResolvedValue(undefined),
+    start: jest.fn().mockResolvedValue(undefined),
+    enableDebug: jest.fn().mockResolvedValue(undefined),
+    registerSessionReadyListener: jest.fn().mockResolvedValue(undefined),
+    getAppsFlyerUID: jest.fn().mockResolvedValue('mock_appsflyer_uid'),
+    logEvent: jest.fn().mockResolvedValue(undefined),
+  },
+}));
+

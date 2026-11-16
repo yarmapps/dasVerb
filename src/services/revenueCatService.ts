@@ -19,6 +19,7 @@ import {
   isDebugBlackFridayEnabled,
   isWelcomePromoActive,
 } from './promoService';
+import { initAppsFlyer } from './appsFlyerService';
 
 /* ── API keys ──────────────────────────────────────────────── */
 const API_KEYS = {
@@ -95,6 +96,14 @@ export async function initRevenueCat(): Promise<void> {
     }
 
     Purchases.configure({ apiKey });
+
+    // Enable Apple Search Ads attribution token collection via AdServices
+    if (Platform.OS === 'ios') {
+      Purchases.enableAdServicesAttributionTokenCollection();
+    }
+
+    // Initialize AppsFlyer and link attribution UID with RevenueCat
+    initAppsFlyer().catch(() => {});
 
     // Listen for subscription status changes (renewals, cancellations, etc.)
     Purchases.addCustomerInfoUpdateListener(updatePremiumFromCustomerInfo);

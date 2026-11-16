@@ -1,9 +1,9 @@
 {
   "name": "das-verb",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "main": "expo/AppEntry.js",
   "scripts": {
-    "clean-build:android": "expo prebuild --clean && yarn android",
+    "clean-build:android": "find node_modules -type d -path '*/android/build' -prune -exec rm -rf {} + 2>/dev/null; expo prebuild --clean && yarn android",
     "clean-build:ios": "expo prebuild --clean && yarn ios",
     "start": "expo start",
     "android": "expo run:android",
@@ -91,6 +91,7 @@
     "react": "19.1.0",
     "react-intl": "10.1.24",
     "react-native": "0.81.5",
+    "react-native-appsflyer": "7.0.4",
     "react-native-google-mobile-ads": "16.0.3",
     "react-native-mmkv": "4.3.2",
     "react-native-nitro-modules": "0.37.1",

@@ -3,7 +3,7 @@
     "name": "das Verb",
     "slug": "das-verb",
     "scheme": "dasverb",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "orientation": "portrait",
     "icon": "./assets/icons/base-icon.png",
     "userInterfaceStyle": "automatic",
@@ -24,7 +24,7 @@
         "ITSAppUsesNonExemptEncryption": false,
         "GADNativeAdValidatorEnabled": false
       },
-      "buildNumber": "15"
+      "buildNumber": "16"
     },
     "android": {
       "adaptiveIcon": {
@@ -38,7 +38,7 @@
       ],
       "package": "com.yarm.apps.dasverb",
       "googleServicesFile": "./google-services.json",
-      "versionCode": 15
+      "versionCode": 16
     },
     "web": {
       "bundler": "metro"
@@ -54,13 +54,13 @@
             "useLegacyPackaging": false,
             "enableMinifyInReleaseBuilds": true,
             "enableShrinkResourcesInReleaseBuilds": true,
-            "extraProguardRules": "-dontwarn com.amazon.**\n-dontwarn com.unity3d.**\n-dontwarn com.google.ads.mediation.unity.**\n-keep class com.unity3d.ads.** { *; }\n-keep interface com.unity3d.ads.** { *; }\n-keep class com.google.ads.mediation.unity.** { *; }\n-dontwarn com.facebook.ads.**\n-keep class com.facebook.ads.** { *; }\n-keep class com.google.ads.mediation.facebook.** { *; }"
+            "extraProguardRules": "-dontwarn com.amazon.**\n-dontwarn com.unity3d.**\n-dontwarn com.google.ads.mediation.unity.**\n-keep class com.unity3d.ads.** { *; }\n-keep interface com.unity3d.ads.** { *; }\n-keep class com.google.ads.mediation.unity.** { *; }"
           }
         }
       ],
       "./plugins/withNonModularHeaders",
       "./plugins/withUnityMediation",
-      "./plugins/withMetaMediation",
+      "react-native-appsflyer",
       [
         "@react-native-firebase/app",
         {
