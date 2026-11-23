@@ -58,17 +58,20 @@ describe('QuizSettingsModal', () => {
   it('should trigger onToggleSpeakOnCorrectAnswer on switch toggle', () => {
     const handleClose = jest.fn();
     const handleToggleSpeak = jest.fn();
+    const handleToggleTranslation = jest.fn();
     const handleToggleVoice = jest.fn();
     const handleChangeInputMode = jest.fn();
     const handleRequirePremium = jest.fn();
 
-    const { getByTestId } = render(
+    const { getByTestId, getByText } = render(
       <TestWrapper>
         <QuizSettingsModal
           visible={true}
           onClose={handleClose}
           speakOnCorrectAnswer={true}
           onToggleSpeakOnCorrectAnswer={handleToggleSpeak}
+          speakTranslationOnQuestion={false}
+          onToggleSpeakTranslationOnQuestion={handleToggleTranslation}
           ttsVoiceGender="female"
           onChangeVoiceGender={handleToggleVoice}
           quizInputMode="choice"
@@ -79,9 +82,15 @@ describe('QuizSettingsModal', () => {
       </TestWrapper>,
     );
 
+    expect(getByText('Озвучивать перевод')).toBeTruthy();
+
     const switchComponent = getByTestId('speak-switch');
     fireEvent(switchComponent, 'valueChange', false);
     expect(handleToggleSpeak).toHaveBeenCalledWith(false);
+
+    const translationSwitch = getByTestId('speak-translation-switch');
+    fireEvent(translationSwitch, 'valueChange', true);
+    expect(handleToggleTranslation).toHaveBeenCalledWith(true);
 
     const closeBtn = getByTestId('quiz-settings-close-btn');
     fireEvent.press(closeBtn);
@@ -193,6 +202,7 @@ describe('QuizSettingsOnboardingOverlay', () => {
 
     expect(getByTestId('quiz-settings-onboarding-overlay')).toBeTruthy();
     expect(getByText(/Используйте настройки квиза/)).toBeTruthy();
+    expect(getByText(/параметры озвучки/)).toBeTruthy();
     expect(getByText('keyboard')).toBeTruthy();
     expect(getByText('venus-mars')).toBeTruthy();
 

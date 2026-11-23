@@ -14,6 +14,7 @@ export interface AppSettings {
   notifications: boolean;
   themeMode: 'light' | 'dark' | 'system';
   speakOnCorrectAnswer: boolean;
+  speakTranslationOnQuestion?: boolean;
   ttsVoiceGender: 'female' | 'male';
   completedQuizCount: number;
   lastReviewPromptDate: string | null;
@@ -28,6 +29,7 @@ const DEFAULT_SETTINGS: AppSettings = {
   notifications: true,
   themeMode: 'system',
   speakOnCorrectAnswer: true,
+  speakTranslationOnQuestion: true,
   ttsVoiceGender: 'male',
   completedQuizCount: 0,
   lastReviewPromptDate: null,

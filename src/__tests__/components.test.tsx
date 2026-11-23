@@ -177,6 +177,7 @@ describe('UI Components Suite', () => {
           tense: 'Präsens',
           german: 'Ich spreche mit meinem Freund.',
           translation: {
+            de: 'Ich spreche mit meinem Freund.',
             ru: 'Я говорю со своим другом.',
             en: 'I am speaking with my friend.',
           },
@@ -204,6 +205,17 @@ describe('UI Components Suite', () => {
       expect(getByText('sprich!')).toBeTruthy();
       expect(getByText('Примеры')).toBeTruthy();
       expect(getByText('Я говорю со своим другом.')).toBeTruthy();
+    });
+
+    it('should render English sentence translations instead of German duplicates when locale is de', () => {
+      const { getByText, queryByText } = render(
+        <TestWrapper>
+          <VerbCardDetails verb={mockVerb} locale="de" />
+        </TestWrapper>,
+      );
+
+      expect(getByText('I am speaking with my friend.')).toBeTruthy();
+      expect(queryByText('Я говорю со своим другом.')).toBeNull();
     });
   });
 

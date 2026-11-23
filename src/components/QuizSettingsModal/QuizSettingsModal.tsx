@@ -19,6 +19,8 @@ export interface QuizSettingsModalProps {
   onClose: () => void;
   speakOnCorrectAnswer: boolean;
   onToggleSpeakOnCorrectAnswer: (value: boolean) => void;
+  speakTranslationOnQuestion?: boolean;
+  onToggleSpeakTranslationOnQuestion?: (value: boolean) => void;
   ttsVoiceGender: 'female' | 'male';
   onChangeVoiceGender: (gender: 'female' | 'male') => void;
   quizInputMode: QuizInputMode;
@@ -33,6 +35,8 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
     onClose,
     speakOnCorrectAnswer,
     onToggleSpeakOnCorrectAnswer,
+    speakTranslationOnQuestion = true,
+    onToggleSpeakTranslationOnQuestion,
     ttsVoiceGender,
     onChangeVoiceGender,
     quizInputMode,
@@ -45,6 +49,13 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
 
   const handleSpeakToggle = (value: boolean) => {
     onToggleSpeakOnCorrectAnswer(value);
+    if (value) {
+      soundService.playTapSound();
+    }
+  };
+
+  const handleSpeakTranslationToggle = (value: boolean) => {
+    onToggleSpeakTranslationOnQuestion?.(value);
     if (value) {
       soundService.playTapSound();
     }
@@ -104,6 +115,29 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
                     trackColor={{ false: colors.blockBorder, true: colors.primary }}
                     thumbColor="#ffffff"
                     testID="speak-switch"
+                  />
+                </View>
+              </View>
+
+              <View style={styles.separator} />
+
+              {/* Pronounce question translation toggle */}
+              <View style={styles.row}>
+                <View style={styles.rowLeft}>
+                  <View style={styles.iconContainer}>
+                    <FontAwesome5 name="language" size={15} color={colors.primary} />
+                  </View>
+                  <Text style={styles.rowLabel}>
+                    {intl.formatMessage({ id: 'settingsScreen.speakTranslationOnQuestion' })}
+                  </Text>
+                </View>
+                <View style={styles.rowRight}>
+                  <Switch
+                    value={Boolean(speakTranslationOnQuestion)}
+                    onValueChange={handleSpeakTranslationToggle}
+                    trackColor={{ false: colors.blockBorder, true: colors.primary }}
+                    thumbColor="#ffffff"
+                    testID="speak-translation-switch"
                   />
                 </View>
               </View>

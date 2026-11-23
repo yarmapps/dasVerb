@@ -3,6 +3,7 @@ import { View, Text } from 'react-native';
 import { useIntl } from 'react-intl';
 import { VerbCard } from '../../../docs/verb.types';
 import { useAppTheme } from '../../context/ThemeContext';
+import { resolveTranslationAudioLocale } from '../../services/speechService';
 import { createStyles } from './VerbCardDetails.styles';
 
 export interface VerbCardDetailsProps {
@@ -16,6 +17,7 @@ export function VerbCardDetails({ verb, locale }: VerbCardDetailsProps): React.J
   const styles = useMemo(() => createStyles(colors), [colors]);
 
   const languageCode = locale.split('-')[0];
+  const sentenceTranslationLocale = resolveTranslationAudioLocale(languageCode);
 
   const renderGrammarHighlightedSentence = (sentenceItem: VerbCard['sentences'][0]) => {
     const { german, bracket_parts = [], dativ_parts = [], akkusativ_parts = [] } = sentenceItem;
@@ -225,7 +227,9 @@ export function VerbCardDetails({ verb, locale }: VerbCardDetailsProps): React.J
               <View key={sentence.id || sentenceIndex} style={styles.sentenceCard}>
                 {renderGrammarHighlightedSentence(sentence)}
                 <Text style={styles.translationSentence}>
-                  {sentence.translation?.[languageCode] || sentence.translation?.en || ''}
+                  {sentence.translation?.[sentenceTranslationLocale] ||
+                    sentence.translation?.en ||
+                    ''}
                 </Text>
               </View>
             ))}

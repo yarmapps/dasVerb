@@ -14,6 +14,7 @@ import { verbDataService } from '../services/verbDataService';
 import { progressService } from '../services/progressService';
 import { resetDailyQuizLimits, grantExtraQuiz } from '../services/usageService';
 import { setPremiumEnabled } from '../services/premiumAccessService';
+import { getNativeLanguage, updateLanguageSettings } from '../services/settingsService';
 import { quizGeneratorService, QuizExercise } from '../services/quizGeneratorService';
 import { VerbCard } from '../../docs/verb.types';
 
@@ -106,6 +107,7 @@ const mockVerbs: VerbCard[] = [
         tense: 'Präsens',
         german: 'Ich rufe dich heute Abend an',
         translation: {
+          de: 'Ich rufe dich heute Abend an',
           ru: 'Я позвоню тебе сегодня вечером',
           en: 'I will call you this evening',
         },
@@ -614,6 +616,7 @@ describe('Screens Integration Suite', () => {
           },
         ],
         translation: {
+          de: 'Ich rufe dich heute Abend an',
           ru: 'Я позвоню тебе сегодня вечером',
           en: 'I will call you this evening',
         },
@@ -816,6 +819,26 @@ describe('Screens Integration Suite', () => {
         expect(getByText('Настройки теста')).toBeTruthy();
         expect(getByText('Произношение правильного ответа')).toBeTruthy();
       });
+    });
+
+    it('should display English translation instead of German sentence on quiz card when UI locale is de', async () => {
+      const previousLang = getNativeLanguage();
+      updateLanguageSettings(true, 'de');
+
+      try {
+        const { getByText, queryByText } = render(
+          <ScreenWrapper>
+            <VerbQuizScreen />
+          </ScreenWrapper>,
+        );
+
+        await waitFor(() => {
+          expect(getByText('I will call you this evening')).toBeTruthy();
+          expect(queryByText('Ich rufe dich heute Abend an')).toBeNull();
+        });
+      } finally {
+        updateLanguageSettings(Boolean(previousLang), previousLang || 'ru');
+      }
     });
   });
 
@@ -1032,14 +1055,15 @@ describe('Screens Integration Suite', () => {
         })),
       };
 
-      const { getByText } = render(
+      const { getByText, queryByText, queryByTestId } = render(
         <ScreenWrapper>
           <QuizResultsScreen />
         </ScreenWrapper>,
       );
 
       await waitFor(() => {
-        expect(getByText('Результаты теста')).toBeTruthy();
+        expect(queryByText('Результаты теста')).toBeNull();
+        expect(queryByTestId('header-title')).toBeNull();
         expect(getByText('16 из 20')).toBeTruthy();
         expect(setCheckpointProgressSpy).toHaveBeenCalledWith('checkpoint-1', 80);
       });

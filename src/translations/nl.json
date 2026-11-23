@@ -168,6 +168,7 @@
     "soundEffects": "Geluidseffecten",
     "haptics": "Haptische feedback",
     "speakOnCorrectAnswer": "Spreek Juist Antwoord Uit",
+    "speakTranslationOnQuestion": "Spreek Vertaling Uit",
     "voiceGender": "Stem",
     "voiceFemale": "Vrouwelijk",
     "voiceMale": "Mannelijk",
@@ -211,7 +212,7 @@
     "quizInputMode": "Antwoordmodus"
   },
   "quizSettingsOnboarding": {
-    "description": "Gebruik de quizinstellingen om met het {keyboardIcon} toetsenbord te antwoorden of de {voiceIcon} stem te wijzigen.",
+    "description": "Gebruik de quizinstellingen om met het {keyboardIcon} toetsenbord te antwoorden of de {voiceIcon} audio-instellingen te wijzigen.",
     "gotIt": "Begrepen"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "DAG 1-ACTIE",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "KORTING"
+    "saleBadge": "KORTING",
+    "daysShort": "d"
   }
 }

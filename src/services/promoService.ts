@@ -122,16 +122,19 @@ export function resetPromoState(): void {
 }
 
 /**
- * Format remaining milliseconds into HH:MM:SS.
+ * Format remaining milliseconds into `[D<daysLabel> ]HH:MM:SS`.
  */
-export function formatCountdownHHMMSS(remainingMs: number): string {
+export function formatCountdownHHMMSS(remainingMs: number, daysLabel?: string): string {
   const totalSeconds = Math.max(0, Math.floor(remainingMs / 1000));
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  return [
+  const days = daysLabel ? Math.floor(totalSeconds / 86400) : 0;
+  const remainingAfterDays = days > 0 ? totalSeconds % 86400 : totalSeconds;
+  const hours = Math.floor(remainingAfterDays / 3600);
+  const minutes = Math.floor((remainingAfterDays % 3600) / 60);
+  const seconds = remainingAfterDays % 60;
+  const timeStr = [
     String(hours).padStart(2, '0'),
     String(minutes).padStart(2, '0'),
     String(seconds).padStart(2, '0'),
   ].join(':');
+  return days > 0 && daysLabel ? `${days}${daysLabel} ${timeStr}` : timeStr;
 }

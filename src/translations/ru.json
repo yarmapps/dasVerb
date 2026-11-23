@@ -168,6 +168,7 @@
     "soundEffects": "Звуковые эффекты",
     "haptics": "Тактильный отклик",
     "speakOnCorrectAnswer": "Произношение правильного ответа",
+    "speakTranslationOnQuestion": "Озвучивать перевод",
     "voiceGender": "Голос",
     "voiceFemale": "Женский",
     "voiceMale": "Мужской",
@@ -211,7 +212,7 @@
     "quizInputMode": "Режим ответов"
   },
   "quizSettingsOnboarding": {
-    "description": "Используйте настройки квиза, чтобы отвечать с {keyboardIcon}\u00a0клавиатуры или изменить {voiceIcon}\u00a0голос озвучки.",
+    "description": "Используйте настройки квиза, чтобы отвечать с {keyboardIcon} клавиатуры или изменить {voiceIcon} параметры озвучки.",
     "gotIt": "Понятно"
   },
   "verbsPracticeListScreen": {
@@ -600,7 +601,8 @@
   "promoBanner": {
     "welcomeTag": "АКЦИЯ «1-Й ДЕНЬ»",
     "blackFridayTag": "ЧЁРНАЯ ПЯТНИЦА",
-    "saleBadge": "СКИДКА"
+    "saleBadge": "СКИДКА",
+    "daysShort": "д"
   },
   "debugAccessModal": {
     "title": "Режим разработчика",

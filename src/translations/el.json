@@ -168,6 +168,7 @@
     "soundEffects": "Ηχητικά Εφέ",
     "haptics": "Απτική ανάδραση",
     "speakOnCorrectAnswer": "Προφορά Σωστής Απάντησης",
+    "speakTranslationOnQuestion": "Προφορά Μετάφρασης",
     "voiceGender": "Φωνή",
     "voiceFemale": "Γυναικεία",
     "voiceMale": "Ανδρική",
@@ -211,7 +212,7 @@
     "quizInputMode": "Λειτουργία απαντήσεων"
   },
   "quizSettingsOnboarding": {
-    "description": "Χρησιμοποιήστε τις ρυθμίσεις κουίζ για να απαντήσετε με το {keyboardIcon} πληκτρολόγιο ή να αλλάξετε τη {voiceIcon} φωνή.",
+    "description": "Χρησιμοποιήστε τις ρυθμίσεις κουίζ για να απαντήσετε με το {keyboardIcon} πληκτρολόγιο ή να αλλάξετε τις {voiceIcon} ρυθμίσεις ήχου.",
     "gotIt": "Κατάλαβα"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "ΠΡΟΣΦΟΡΑ 1ης ΜΕΡΑΣ",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "ΠΡΟΣΦΟΡΑ"
+    "saleBadge": "ΠΡΟΣΦΟΡΑ",
+    "daysShort": "η"
   }
 }

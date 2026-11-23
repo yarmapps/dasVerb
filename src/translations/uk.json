@@ -168,6 +168,7 @@
     "soundEffects": "Звукові ефекти",
     "haptics": "Тактильний відгук",
     "speakOnCorrectAnswer": "Вимова правильної відповіді",
+    "speakTranslationOnQuestion": "Озвучувати переклад",
     "voiceGender": "Голос",
     "voiceFemale": "Жіночий",
     "voiceMale": "Чоловічий",
@@ -211,7 +212,7 @@
     "quizInputMode": "Режим відповідей"
   },
   "quizSettingsOnboarding": {
-    "description": "Використовуйте налаштування квізу, щоб відповідати з {keyboardIcon} клавіатури або змінити {voiceIcon} голос озвучення.",
+    "description": "Використовуйте налаштування квізу, щоб відповідати з {keyboardIcon} клавіатури або змінити {voiceIcon} параметри озвучення.",
     "gotIt": "Зрозуміло"
   },
   "verbsPracticeListScreen": {
@@ -642,6 +643,7 @@
   "promoBanner": {
     "welcomeTag": "АКЦІЯ «1-Й ДЕНЬ»",
     "blackFridayTag": "ЧОРНА П’ЯТНИЦЯ",
-    "saleBadge": "ЗНИЖКА"
+    "saleBadge": "ЗНИЖКА",
+    "daysShort": "д"
   }
 }

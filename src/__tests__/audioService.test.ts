@@ -53,6 +53,25 @@ describe('audioService and speechService CDN integration', () => {
     expect(speechService.getIsSpeaking()).toBeDefined();
   });
 
+  it('retrieves and preloads locale subfolder translation audio from CDN', async () => {
+    const downloadSpy = jest.spyOn(File, 'downloadFileAsync');
+
+    const source = await audioService.getAudioSource('en/anrufen_s1_female.m4a');
+    expect(source).not.toBeNull();
+    expect(source?.uri).toContain('en/anrufen_s1_female.m4a');
+    expect(downloadSpy).toHaveBeenCalledWith(
+      'https://das-verb.yapps.studio/audio/en/anrufen_s1_female.m4a',
+      expect.any(Object),
+      { idempotent: true },
+    );
+
+    await expect(
+      audioService.preloadAudioFiles(['en/anrufen_s1_female.m4a', 'ru/anrufen_s1_male.m4a']),
+    ).resolves.not.toThrow();
+
+    downloadSpy.mockRestore();
+  });
+
   it('rejects synthetic conjugation and verb_forms audio tracks immediately without downloading', async () => {
     const downloadSpy = jest.spyOn(File, 'downloadFileAsync');
 

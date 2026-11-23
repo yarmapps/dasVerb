@@ -1,10 +1,12 @@
 import * as Speech from 'expo-speech';
-import { speechService } from '../services/speechService';
+import { speechService, resolveTranslationAudioLocale } from '../services/speechService';
 import { audioService } from '../services/audioService';
+import { resetAppConfigForTesting } from '../services/appConfigService';
 import { updateSettings } from '../services/settingsService';
 
 describe('speechService', () => {
   beforeEach(() => {
+    resetAppConfigForTesting();
     jest.clearAllMocks();
   });
 
@@ -56,5 +58,61 @@ describe('speechService', () => {
 
     await speechService.speakSentence('unknown_verb', 's1', 'Ein Beispielsatz.');
     expect(Speech.speak).toHaveBeenCalledWith('Ein Beispielsatz.', expect.any(Object));
+  });
+
+  it('should map German UI locale to English for translation audio and keep other locales', () => {
+    expect(resolveTranslationAudioLocale('de')).toBe('en');
+    expect(resolveTranslationAudioLocale('de-DE')).toBe('en');
+    expect(resolveTranslationAudioLocale('ru-RU')).toBe('ru');
+    expect(resolveTranslationAudioLocale('en')).toBe('en');
+  });
+
+  it('should request subfolder CDN audio in speakTranslation and fall back to localized Speech.speak', async () => {
+    updateSettings({ ttsVoiceGender: 'female' });
+    const getAudioSpy = jest.spyOn(audioService, 'getAudioSource').mockResolvedValueOnce(null);
+
+    await speechService.speakTranslation('anrufen', 's1', 'de', 'I am calling my mother.');
+    expect(getAudioSpy).toHaveBeenCalledWith('en/anrufen_s1_female.m4a');
+    expect(Speech.speak).toHaveBeenCalledWith(
+      'I am calling my mother.',
+      expect.objectContaining({
+        language: 'en-US',
+      }),
+    );
+
+    updateSettings({ ttsVoiceGender: 'male' });
+    getAudioSpy.mockResolvedValueOnce(null);
+    await speechService.speakTranslation('anrufen', 's1', 'ru-RU', 'Я звоню маме.');
+    expect(getAudioSpy).toHaveBeenCalledWith('ru/anrufen_s1_male.m4a');
+    expect(Speech.speak).toHaveBeenCalledWith(
+      'Я звоню маме.',
+      expect.objectContaining({
+        language: 'ru-RU',
+      }),
+    );
+
+    getAudioSpy.mockRestore();
+  });
+
+  it('should skip CDN audio lookup and invoke Speech.speak immediately for locales in tts_fallback_translation_locales', async () => {
+    updateSettings({ ttsVoiceGender: 'male' });
+    const getAudioSpy = jest.spyOn(audioService, 'getAudioSource');
+
+    await speechService.speakTranslation(
+      'anrufen',
+      's1',
+      'fr-FR',
+      "J'appelle ma mère ce soir parce que c'est son anniversaire.",
+    );
+
+    expect(getAudioSpy).not.toHaveBeenCalled();
+    expect(Speech.speak).toHaveBeenCalledWith(
+      "J'appelle ma mère ce soir parce que c'est son anniversaire.",
+      expect.objectContaining({
+        language: 'fr-FR',
+      }),
+    );
+
+    getAudioSpy.mockRestore();
   });
 });

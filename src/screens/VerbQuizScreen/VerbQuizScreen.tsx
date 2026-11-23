@@ -42,7 +42,8 @@ import { verbDataService } from '../../services/verbDataService';
 import { progressService } from '../../services/progressService';
 import { soundService } from '../../services/soundService';
 import { hapticService } from '../../services/hapticService';
-import { speechService } from '../../services/speechService';
+import { speechService, resolveTranslationAudioLocale } from '../../services/speechService';
+import { shouldUseTtsFallbackForTranslationLocale } from '../../services/appConfigService';
 import { audioService } from '../../services/audioService';
 import { getSettings, updateSettings, QuizInputMode } from '../../services/settingsService';
 import { usePremiumStatus } from '../../hooks/usePremiumStatus';
@@ -103,6 +104,39 @@ export function resolveQuizType(
   return 'verb';
 }
 
+function isSentenceAudioExercise(exercise: QuizExercise): boolean {
+  return (
+    exercise.type !== 'conjugation_fill' &&
+    exercise.type !== 'verb_forms_fill' &&
+    Boolean(exercise.verbCard?.id) &&
+    Boolean(exercise.sentence?.id) &&
+    !exercise.sentence.id.startsWith('conj_') &&
+    !exercise.sentence.id.startsWith('verb_forms_')
+  );
+}
+
+function buildAudioPreloadList(
+  items: QuizExercise[],
+  gender: 'female' | 'male',
+  includeTranslation: boolean,
+  translationLocale: string,
+): string[] {
+  const shouldPreloadTranslations =
+    includeTranslation && !shouldUseTtsFallbackForTranslationLocale(translationLocale);
+  const files: string[] = [];
+  for (const exercise of items) {
+    if (!isSentenceAudioExercise(exercise)) {
+      continue;
+    }
+    const baseTrack = `${exercise.verbCard.id}_${exercise.sentence.id}_${gender}.m4a`;
+    files.push(baseTrack);
+    if (shouldPreloadTranslations) {
+      files.push(`${translationLocale}/${baseTrack}`);
+    }
+  }
+  return files;
+}
+
 export function VerbQuizScreen(): React.JSX.Element {
   const intl = useIntl();
   const navigation = useNavigation<VerbQuizNavProp>();
@@ -120,6 +154,9 @@ export function VerbQuizScreen(): React.JSX.Element {
   }, [insets.bottom]);
 
   const languageCode = locale.split('-')[0];
+  const translationAudioLocale = resolveTranslationAudioLocale(languageCode);
+  const translationAudioLocaleRef = useRef(translationAudioLocale);
+  translationAudioLocaleRef.current = translationAudioLocale;
   const {
     infinitive = 'anrufen',
     level = 'A1',
@@ -211,19 +248,17 @@ export function VerbQuizScreen(): React.JSX.Element {
       function applyExercises(generated: QuizExercise[]) {
         if (generated.length > 0 && isMounted) {
           setExercises(generated);
-          const settings = getSettings();
-          const gender = settings.ttsVoiceGender || 'female';
-          const filesToPreload = generated
-            .filter(
-              ex =>
-                ex.type !== 'conjugation_fill' &&
-                ex.type !== 'verb_forms_fill' &&
-                ex.verbCard?.id &&
-                ex.sentence?.id &&
-                !ex.sentence.id.startsWith('conj_') &&
-                !ex.sentence.id.startsWith('verb_forms_'),
-            )
-            .map(ex => `${ex.verbCard.id}_${ex.sentence.id}_${gender}.m4a`);
+          const {
+            ttsVoiceGender: savedGender,
+            speakTranslationOnQuestion: shouldPreloadTranslation,
+          } = getSettings();
+          const gender = savedGender || 'female';
+          const filesToPreload = buildAudioPreloadList(
+            generated,
+            gender,
+            Boolean(shouldPreloadTranslation),
+            translationAudioLocaleRef.current,
+          );
           if (filesToPreload.length > 0) {
             audioService.preloadAudioFiles(filesToPreload).catch(() => {});
           }
@@ -360,6 +395,9 @@ export function VerbQuizScreen(): React.JSX.Element {
   const [status, setStatus] = useState<'idle' | 'correct' | 'incorrect'>('idle');
   const [isSettingsModalVisible, setIsSettingsModalVisible] = useState(false);
   const [isOnboardingVisible, setIsOnboardingVisible] = useState(false);
+  const [isOnboardingPending, setIsOnboardingPending] = useState(
+    () => !getSettings().hasSeenQuizSettingsOnboarding,
+  );
   const [settingsSpotlightRect, setSettingsSpotlightRect] = useState<SpotlightRect>({
     x: 0,
     y: 0,
@@ -420,6 +458,7 @@ export function VerbQuizScreen(): React.JSX.Element {
     hasDismissedOnboardingRef.current = true;
     soundService.playTapSound();
     setIsOnboardingVisible(false);
+    setIsOnboardingPending(false);
     updateSettings({ hasSeenQuizSettingsOnboarding: true });
   }, []);
 
@@ -427,12 +466,16 @@ export function VerbQuizScreen(): React.JSX.Element {
     hasDismissedOnboardingRef.current = true;
     soundService.playTapSound();
     setIsOnboardingVisible(false);
+    setIsOnboardingPending(false);
     updateSettings({ hasSeenQuizSettingsOnboarding: true });
     setIsSettingsModalVisible(true);
   }, []);
 
   const [speakOnCorrectAnswer, setSpeakOnCorrectAnswer] = useState(
     () => getSettings().speakOnCorrectAnswer,
+  );
+  const [speakTranslationOnQuestion, setSpeakTranslationOnQuestion] = useState(() =>
+    Boolean(getSettings().speakTranslationOnQuestion),
   );
   const [ttsVoiceGender, setTtsVoiceGender] = useState<'female' | 'male'>(
     () => getSettings().ttsVoiceGender || 'female',
@@ -480,6 +523,44 @@ export function VerbQuizScreen(): React.JSX.Element {
     [resolvedQuizType],
   );
 
+  const resultsRef = useRef<VerbQuizQuestionResult[]>([]);
+  const canAdvanceRef = useRef(true);
+  const ttsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const translationTtsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const lastSpokenTranslationKeyRef = useRef<string | null>(null);
+
+  const handleToggleSpeakTranslationOnQuestion = useCallback(
+    (value: boolean) => {
+      setSpeakTranslationOnQuestion(value);
+      updateSettings({ speakTranslationOnQuestion: value });
+      trackEvent('quiz_settings_toggled_in_quiz', {
+        setting_name: 'speakTranslationOnQuestion',
+        enabled: value,
+        quiz_type: resolvedQuizType,
+      });
+
+      if (value && !shouldUseTtsFallbackForTranslationLocale(translationAudioLocale)) {
+        const translationFiles = exercises
+          .filter(isSentenceAudioExercise)
+          .map(
+            ex =>
+              `${translationAudioLocale}/${ex.verbCard.id}_${ex.sentence.id}_${ttsVoiceGender}.m4a`,
+          );
+        if (translationFiles.length > 0) {
+          audioService.preloadAudioFiles(translationFiles).catch(() => {});
+        }
+      } else if (!value) {
+        if (translationTtsTimeoutRef.current) {
+          clearTimeout(translationTtsTimeoutRef.current);
+          translationTtsTimeoutRef.current = null;
+        }
+        lastSpokenTranslationKeyRef.current = null;
+        void speechService.stop();
+      }
+    },
+    [resolvedQuizType, exercises, translationAudioLocale, ttsVoiceGender],
+  );
+
   const handleChangeVoiceGender = useCallback(
     (newGender: 'female' | 'male') => {
       setTtsVoiceGender(newGender);
@@ -487,22 +568,17 @@ export function VerbQuizScreen(): React.JSX.Element {
       trackEvent('settings_voice_gender_changed', { gender: newGender });
 
       // Preload audio files for the remaining exercises with newly selected voice gender
-      const filesToPreload = exercises
-        .filter(
-          ex =>
-            ex.type !== 'conjugation_fill' &&
-            ex.type !== 'verb_forms_fill' &&
-            ex.verbCard?.id &&
-            ex.sentence?.id &&
-            !ex.sentence.id.startsWith('conj_') &&
-            !ex.sentence.id.startsWith('verb_forms_'),
-        )
-        .map(ex => `${ex.verbCard.id}_${ex.sentence.id}_${newGender}.m4a`);
+      const filesToPreload = buildAudioPreloadList(
+        exercises,
+        newGender,
+        speakTranslationOnQuestion,
+        translationAudioLocale,
+      );
       if (filesToPreload.length > 0) {
         audioService.preloadAudioFiles(filesToPreload).catch(() => {});
       }
     },
-    [exercises],
+    [exercises, speakTranslationOnQuestion, translationAudioLocale],
   );
 
   const currentExercise = exercises[currentExerciseIndex] || exercises[0];
@@ -546,23 +622,94 @@ export function VerbQuizScreen(): React.JSX.Element {
     questionStartTimeRef.current = Date.now();
   }, [currentExerciseIndex]);
 
-  const resultsRef = useRef<VerbQuizQuestionResult[]>([]);
-  const canAdvanceRef = useRef(true);
-  const ttsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-
   useEffect(() => {
     return () => {
       if (ttsTimeoutRef.current) {
         clearTimeout(ttsTimeoutRef.current);
         ttsTimeoutRef.current = null;
       }
+      if (translationTtsTimeoutRef.current) {
+        clearTimeout(translationTtsTimeoutRef.current);
+        translationTtsTimeoutRef.current = null;
+      }
     };
   }, []);
+
+  useEffect(() => {
+    if (
+      !speakTranslationOnQuestion ||
+      status !== 'idle' ||
+      isOnboardingPending ||
+      isOnboardingVisible ||
+      isSettingsModalVisible ||
+      !currentExercise ||
+      !isSentenceAudioExercise(currentExercise)
+    ) {
+      return;
+    }
+
+    const { verbCard, sentence, translation } = currentExercise;
+    const translationText = (translation?.[translationAudioLocale] || translation?.en || '').trim();
+    if (!translationText) {
+      return;
+    }
+
+    const questionKey = `${currentExerciseIndex}:${verbCard.id}:${sentence.id}:${translationAudioLocale}`;
+    if (lastSpokenTranslationKeyRef.current === questionKey) {
+      return;
+    }
+    lastSpokenTranslationKeyRef.current = questionKey;
+
+    if (translationTtsTimeoutRef.current) {
+      clearTimeout(translationTtsTimeoutRef.current);
+    }
+
+    const delay = process.env.NODE_ENV === 'test' ? 0 : 250;
+    translationTtsTimeoutRef.current = setTimeout(() => {
+      translationTtsTimeoutRef.current = null;
+      speechService.speakTranslation(
+        verbCard.id,
+        sentence.id,
+        translationAudioLocale,
+        translationText,
+      );
+      trackEvent('quiz_tts_played', {
+        quiz_type: resolvedQuizType,
+        infinitive: verbCard.infinitive || infinitive,
+        trigger_type: 'translation_auto',
+      });
+    }, delay);
+
+    return () => {
+      if (translationTtsTimeoutRef.current) {
+        clearTimeout(translationTtsTimeoutRef.current);
+        translationTtsTimeoutRef.current = null;
+        if (lastSpokenTranslationKeyRef.current === questionKey) {
+          lastSpokenTranslationKeyRef.current = null;
+        }
+      }
+    };
+  }, [
+    speakTranslationOnQuestion,
+    status,
+    isOnboardingPending,
+    isOnboardingVisible,
+    isSettingsModalVisible,
+    currentExercise,
+    currentExerciseIndex,
+    translationAudioLocale,
+    resolvedQuizType,
+    infinitive,
+  ]);
 
   const goToNextQuestion = useCallback(async () => {
     if (ttsTimeoutRef.current) {
       clearTimeout(ttsTimeoutRef.current);
       ttsTimeoutRef.current = null;
+    }
+    if (translationTtsTimeoutRef.current) {
+      clearTimeout(translationTtsTimeoutRef.current);
+      translationTtsTimeoutRef.current = null;
     }
     speechService.stop();
     canAdvanceRef.current = true;
@@ -740,6 +887,12 @@ export function VerbQuizScreen(): React.JSX.Element {
   const processSubmission = useCallback(
     (nextAnswers: string[]) => {
       if (status !== 'idle' || !currentExercise) return;
+
+      if (translationTtsTimeoutRef.current) {
+        clearTimeout(translationTtsTimeoutRef.current);
+        translationTtsTimeoutRef.current = null;
+      }
+      void speechService.stop();
 
       // Проверяем все ответы с толерантной нормализацией
       const allCorrect = currentExercise.gaps.every((gap, index) =>
@@ -1562,6 +1715,9 @@ export function VerbQuizScreen(): React.JSX.Element {
                       if (isOnboardingVisible) {
                         setIsOnboardingVisible(false);
                       }
+                      if (isOnboardingPending) {
+                        setIsOnboardingPending(false);
+                      }
                       if (!getSettings().hasSeenQuizSettingsOnboarding) {
                         updateSettings({ hasSeenQuizSettingsOnboarding: true });
                       }
@@ -1582,7 +1738,9 @@ export function VerbQuizScreen(): React.JSX.Element {
               <View style={styles.sentenceTranslationContainer}>
                 <Ionicons name="language-outline" size={16} color={colors.textMuted} />
                 <Text style={styles.sentenceTranslationText}>
-                  {currentExercise?.translation?.[languageCode] ||
+                  {currentExercise?.translation?.[
+                    isSentenceAudioExercise(currentExercise) ? translationAudioLocale : languageCode
+                  ] ||
                     currentExercise?.translation?.en ||
                     ''}
                 </Text>
@@ -1605,6 +1763,8 @@ export function VerbQuizScreen(): React.JSX.Element {
         onClose={() => setIsSettingsModalVisible(false)}
         speakOnCorrectAnswer={speakOnCorrectAnswer}
         onToggleSpeakOnCorrectAnswer={handleToggleSpeakOnCorrectAnswer}
+        speakTranslationOnQuestion={speakTranslationOnQuestion}
+        onToggleSpeakTranslationOnQuestion={handleToggleSpeakTranslationOnQuestion}
         ttsVoiceGender={ttsVoiceGender}
         onChangeVoiceGender={handleChangeVoiceGender}
         quizInputMode={quizInputMode}

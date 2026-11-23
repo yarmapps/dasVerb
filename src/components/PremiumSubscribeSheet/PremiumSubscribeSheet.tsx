@@ -663,7 +663,8 @@ export function PremiumSubscribeSheet({
                           ? intl.formatMessage({ id: 'promoBanner.blackFridayTag' })
                           : intl.formatMessage({ id: 'promoBanner.welcomeTag' });
                       if (activePromo.expiresAt && promoRemainingMs > 0) {
-                        return `${promoTag} • ${formatCountdownHHMMSS(promoRemainingMs)}`;
+                        const daysShortLabel = intl.formatMessage({ id: 'promoBanner.daysShort' });
+                        return `${promoTag} • ${formatCountdownHHMMSS(promoRemainingMs, daysShortLabel)}`;
                       }
                       return promoTag;
                     }

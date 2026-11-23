@@ -168,6 +168,7 @@
     "soundEffects": "Efeitos sonoros",
     "haptics": "Feedback tátil",
     "speakOnCorrectAnswer": "Pronunciar resposta correta",
+    "speakTranslationOnQuestion": "Pronunciar tradução",
     "voiceGender": "Voz",
     "voiceFemale": "Feminina",
     "voiceMale": "Masculina",
@@ -211,7 +212,7 @@
     "quizInputMode": "Modo de resposta"
   },
   "quizSettingsOnboarding": {
-    "description": "Use as configurações do quiz para responder com o {keyboardIcon} teclado ou alterar a {voiceIcon} voz.",
+    "description": "Use as configurações do quiz para responder com o {keyboardIcon} teclado ou alterar as {voiceIcon} configurações de áudio.",
     "gotIt": "Entendi"
   },
   "verbsPracticeListScreen": {
@@ -642,6 +643,7 @@
   "promoBanner": {
     "welcomeTag": "OFERTA DIA 1",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "OFERTA"
+    "saleBadge": "OFERTA",
+    "daysShort": "d"
   }
 }

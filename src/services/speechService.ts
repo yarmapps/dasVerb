@@ -1,6 +1,7 @@
 import type { Voice } from 'expo-speech';
 import { Platform } from 'react-native';
 import { createAudioPlayer, AudioPlayer } from 'expo-audio';
+import { shouldUseTtsFallbackForTranslationLocale } from './appConfigService';
 import { getSettings } from './settingsService';
 import { createStorage } from './storageService';
 import { audioService } from './audioService';
@@ -15,6 +16,43 @@ const IOS_FEMALE_VOICE_ID = 'com.apple.voice.compact.de-DE.Anna';
 
 const ANDROID_FEMALE_HINTS = ['-x-dec-', '-x-dee-', '-x-deg-'];
 const ANDROID_MALE_HINTS = ['-x-deb-', '-x-ded-', '-x-def-'];
+
+const LOCALE_TO_BCP47: Record<string, string> = {
+  en: 'en-US',
+  de: 'de-DE',
+  ru: 'ru-RU',
+  uk: 'uk-UA',
+  es: 'es-ES',
+  fr: 'fr-FR',
+  tr: 'tr-TR',
+  it: 'it-IT',
+  pt: 'pt-PT',
+  nl: 'nl-NL',
+  pl: 'pl-PL',
+  cs: 'cs-CZ',
+  sk: 'sk-SK',
+  sl: 'sl-SI',
+  hr: 'hr-HR',
+  hu: 'hu-HU',
+  ro: 'ro-RO',
+  el: 'el-GR',
+  vi: 'vi-VN',
+  id: 'id-ID',
+  ar: 'ar-SA',
+  fa: 'fa-IR',
+};
+
+/**
+ * Resolves the translation audio subfolder / locale for a UI language code.
+ * German interface users see English translations, so `'de'` maps to `'en'`.
+ */
+export function resolveTranslationAudioLocale(locale: string): string {
+  const baseLocale = locale.split('-')[0].toLowerCase().trim();
+  if (!baseLocale || baseLocale === 'de') {
+    return 'en';
+  }
+  return baseLocale;
+}
 
 function getSpeechModule(): typeof import('expo-speech') | null {
   try {
@@ -32,6 +70,7 @@ class SpeechService {
   private cachedVoices: Voice[] | null = null;
   private currentPlayer: AudioPlayer | null = null;
   private playbackWatchdogTimeout: ReturnType<typeof setTimeout> | null = null;
+  private playbackToken = 0;
 
   private async getGermanVoiceIdentifier(
     gender: 'male' | 'female',
@@ -122,7 +161,11 @@ class SpeechService {
     }
   }
 
-  async speak(text: string, onComplete?: () => void): Promise<void> {
+  async speak(text: string, onComplete?: () => void, language = 'de-DE'): Promise<void> {
+    this.playbackToken += 1;
+    const token = this.playbackToken;
+    this.cleanupPlayer();
+
     try {
       const speech = getSpeechModule();
       if (!speech) {
@@ -135,14 +178,44 @@ class SpeechService {
         await speech.stop();
       }
 
+      if (token !== this.playbackToken) {
+        return;
+      }
+
       this.isSpeaking = true;
-      const settings = getSettings();
-      const gender = settings.ttsVoiceGender || 'male';
+
+      if (!language.startsWith('de')) {
+        speech.speak(text, {
+          language,
+          rate: 0.95,
+          onDone: () => {
+            if (token === this.playbackToken) {
+              this.isSpeaking = false;
+              onComplete?.();
+            }
+          },
+          onStopped: () => {
+            if (token === this.playbackToken) {
+              this.isSpeaking = false;
+            }
+          },
+          onError: () => {
+            if (token === this.playbackToken) {
+              this.isSpeaking = false;
+              onComplete?.();
+            }
+          },
+        });
+        return;
+      }
+
+      const { ttsVoiceGender } = getSettings();
+      const gender = ttsVoiceGender || 'male';
 
       const { identifier: voiceId, isExactGenderMatch } =
         await this.getGermanVoiceIdentifier(gender);
 
-      if (!this.isSpeaking) {
+      if (token !== this.playbackToken || !this.isSpeaking) {
         return;
       }
 
@@ -162,22 +235,30 @@ class SpeechService {
         pitch,
         rate,
         onDone: () => {
-          this.isSpeaking = false;
-          onComplete?.();
+          if (token === this.playbackToken) {
+            this.isSpeaking = false;
+            onComplete?.();
+          }
         },
         onStopped: () => {
-          this.isSpeaking = false;
+          if (token === this.playbackToken) {
+            this.isSpeaking = false;
+          }
         },
         onError: () => {
-          this.isSpeaking = false;
-          onComplete?.();
+          if (token === this.playbackToken) {
+            this.isSpeaking = false;
+            onComplete?.();
+          }
         },
       });
     } catch (error) {
       // eslint-disable-next-line no-console
       console.warn('Failed to speak text:', error);
-      this.isSpeaking = false;
-      onComplete?.();
+      if (token === this.playbackToken) {
+        this.isSpeaking = false;
+        onComplete?.();
+      }
     }
   }
 
@@ -197,27 +278,39 @@ class SpeechService {
     }
   }
 
-  /**
-   * Speaks a sentence by prioritizing high-quality CDN audio (with local cache),
-   * and automatically falling back to device TTS if offline or unavailable.
-   */
-  async speakSentence(
-    verbId: string,
-    sentenceId: string,
-    text: string,
+  private async playCdnFileWithFallback(
+    fileName: string,
+    fallbackText: string,
+    fallbackLanguage: string,
     onComplete?: () => void,
   ): Promise<void> {
-    const settings = getSettings();
-    const gender = settings.ttsVoiceGender || 'female';
-    const fileName = `${verbId}_${sentenceId}_${gender}.m4a`;
+    this.playbackToken += 1;
+    const token = this.playbackToken;
 
     this.cleanupPlayer();
+    const speech = getSpeechModule();
+    if (speech) {
+      try {
+        await speech.stop();
+      } catch {
+        // ignore
+      }
+    }
+
+    if (token !== this.playbackToken) {
+      return;
+    }
+
     this.isSpeaking = true;
 
     try {
       const source = await audioService.getAudioSource(fileName);
-      if (!source || !this.isSpeaking) {
-        await this.speak(text, onComplete);
+      if (token !== this.playbackToken || !this.isSpeaking) {
+        return;
+      }
+
+      if (!source) {
+        await this.speak(fallbackText, onComplete, fallbackLanguage);
         return;
       }
 
@@ -228,11 +321,12 @@ class SpeechService {
       // Watchdog only fires if player fails to load or start playing within timeout.
       const watchdogDelay = process.env.NODE_ENV === 'test' ? 50 : 3000;
       this.playbackWatchdogTimeout = setTimeout(() => {
-        if (!hasHandledAttempt && this.isSpeaking) {
-          hasHandledAttempt = true;
-          this.cleanupPlayer();
-          this.speak(text, onComplete);
+        if (token !== this.playbackToken || hasHandledAttempt || !this.isSpeaking) {
+          return;
         }
+        hasHandledAttempt = true;
+        this.cleanupPlayer();
+        void this.speak(fallbackText, onComplete, fallbackLanguage);
       }, watchdogDelay);
       if (
         this.playbackWatchdogTimeout &&
@@ -243,7 +337,7 @@ class SpeechService {
 
       if (typeof this.currentPlayer.addListener === 'function') {
         this.currentPlayer.addListener('playbackStatusUpdate', status => {
-          if (hasHandledAttempt) {
+          if (token !== this.playbackToken || hasHandledAttempt) {
             return;
           }
 
@@ -264,7 +358,7 @@ class SpeechService {
           ) {
             hasHandledAttempt = true;
             this.cleanupPlayer();
-            this.speak(text, onComplete);
+            void this.speak(fallbackText, onComplete, fallbackLanguage);
           }
         });
       }
@@ -273,12 +367,64 @@ class SpeechService {
     } catch (error) {
       // eslint-disable-next-line no-console
       console.warn(`[SpeechService] Failed to play CDN audio ${fileName}, falling back:`, error);
+      if (token !== this.playbackToken) {
+        return;
+      }
       this.cleanupPlayer();
-      await this.speak(text, onComplete);
+      await this.speak(fallbackText, onComplete, fallbackLanguage);
     }
   }
 
+  /**
+   * Speaks a German sentence by prioritizing high-quality CDN audio (with local cache),
+   * and automatically falling back to device TTS if offline or unavailable.
+   */
+  async speakSentence(
+    verbId: string,
+    sentenceId: string,
+    text: string,
+    onComplete?: () => void,
+  ): Promise<void> {
+    const { ttsVoiceGender } = getSettings();
+    const gender = ttsVoiceGender || 'female';
+    const fileName = `${verbId}_${sentenceId}_${gender}.m4a`;
+    await this.playCdnFileWithFallback(fileName, text, 'de-DE', onComplete);
+  }
+
+  /**
+   * Speaks a sentence translation in the user's selected locale (using `'en'` when UI locale is `'de'`),
+   * prioritizing cached/CDN subfolder audio and falling back to device TTS.
+   */
+  async speakTranslation(
+    verbId: string,
+    sentenceId: string,
+    locale: string,
+    text: string,
+    onComplete?: () => void,
+  ): Promise<void> {
+    const trimmedText = text.trim();
+    if (!trimmedText) {
+      onComplete?.();
+      return;
+    }
+
+    const resolvedLocale = resolveTranslationAudioLocale(locale);
+    const fallbackLanguage = LOCALE_TO_BCP47[resolvedLocale] || 'en-US';
+
+    if (shouldUseTtsFallbackForTranslationLocale(resolvedLocale)) {
+      await this.speak(trimmedText, onComplete, fallbackLanguage);
+      return;
+    }
+
+    const { ttsVoiceGender } = getSettings();
+    const gender = ttsVoiceGender || 'female';
+    const fileName = `${resolvedLocale}/${verbId}_${sentenceId}_${gender}.m4a`;
+
+    await this.playCdnFileWithFallback(fileName, trimmedText, fallbackLanguage, onComplete);
+  }
+
   async stop(): Promise<void> {
+    this.playbackToken += 1;
     try {
       this.isSpeaking = false;
       this.cleanupPlayer();

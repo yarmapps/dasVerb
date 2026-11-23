@@ -168,6 +168,7 @@
     "soundEffects": "Efecte sonore",
     "haptics": "Feedback haptic",
     "speakOnCorrectAnswer": "Pronunță răspunsul corect",
+    "speakTranslationOnQuestion": "Pronunță traducerea",
     "voiceGender": "Voce",
     "voiceFemale": "Femeie",
     "voiceMale": "Bărbat",
@@ -211,7 +212,7 @@
     "quizInputMode": "Mod de răspuns"
   },
   "quizSettingsOnboarding": {
-    "description": "Folosește setările testului pentru a răspunde cu {keyboardIcon} tastatura sau pentru a schimba {voiceIcon} vocea.",
+    "description": "Folosește setările testului pentru a răspunde cu {keyboardIcon} tastatura sau pentru a schimba {voiceIcon} setările audio.",
     "gotIt": "Am înțeles"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "OFERTA ZILEI 1",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "REDUCERE"
+    "saleBadge": "REDUCERE",
+    "daysShort": "z"
   }
 }

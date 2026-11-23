@@ -15,6 +15,7 @@ export interface FeaturesConfig {
   enable_dictionary_native_ad?: boolean;
   enable_leaderboard?: boolean;
   enable_leaderboard_history_tab?: boolean;
+  tts_fallback_translation_locales?: string[];
   [key: string]: unknown;
 }
 
@@ -167,6 +168,24 @@ class AppConfigService {
       : defaultConfig.features.max_ad_grants_per_day;
   }
 
+  getTtsFallbackTranslationLocales(): string[] {
+    const { tts_fallback_translation_locales: configuredLocales } = this.currentConfig.features;
+    const rawLocales = Array.isArray(configuredLocales)
+      ? configuredLocales
+      : defaultConfig.features.tts_fallback_translation_locales || [];
+
+    return rawLocales
+      .filter((code): code is string => typeof code === 'string')
+      .map(code => code.trim().toLowerCase())
+      .filter(Boolean);
+  }
+
+  shouldUseTtsFallbackForTranslationLocale(locale: string): boolean {
+    const baseLocale = locale.split('-')[0].toLowerCase().trim();
+    const resolvedLocale = !baseLocale || baseLocale === 'de' ? 'en' : baseLocale;
+    return this.getTtsFallbackTranslationLocales().includes(resolvedLocale);
+  }
+
   isPracticeNativeAdEnabled(): boolean {
     const features = this.getFeaturesConfig();
     if (features.enable_practice_native_ad !== undefined) {
@@ -231,6 +250,14 @@ export function getFreeDailyQuizzesLimit(): number {
 
 export function getMaxAdGrantsPerDayLimit(): number {
   return appConfigService.getMaxAdGrantsPerDayLimit();
+}
+
+export function getTtsFallbackTranslationLocales(): string[] {
+  return appConfigService.getTtsFallbackTranslationLocales();
+}
+
+export function shouldUseTtsFallbackForTranslationLocale(locale: string): boolean {
+  return appConfigService.shouldUseTtsFallbackForTranslationLocale(locale);
 }
 
 export function resetAppConfigForTesting(): void {

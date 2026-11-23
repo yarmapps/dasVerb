@@ -122,12 +122,14 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
   const [secondsScaleAnim] = useState(() => new Animated.Value(1));
   const [isRendered, setIsRendered] = useState(false);
 
+  const daysShortLabel = intl.formatMessage({ id: 'promoBanner.daysShort' });
   const countdownStr =
     promo?.expiresAt !== null && promo?.expiresAt !== undefined
-      ? formatCountdownHHMMSS(remainingMs)
+      ? formatCountdownHHMMSS(remainingMs, daysShortLabel)
       : '';
-  const prefix = countdownStr ? countdownStr.slice(0, 6) : '';
-  const secondsStr = countdownStr ? countdownStr.slice(6) : '';
+  const lastColonIndex = countdownStr.lastIndexOf(':');
+  const prefix = lastColonIndex >= 0 ? countdownStr.slice(0, lastColonIndex + 1) : countdownStr;
+  const secondsStr = lastColonIndex >= 0 ? countdownStr.slice(lastColonIndex + 1) : '';
 
   const prevSecondsRef = useRef<string | null>(null);
 

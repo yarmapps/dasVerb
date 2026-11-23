@@ -154,6 +154,10 @@ export interface SettingsSpeakOnCorrectToggledParams {
   enabled: boolean;
 }
 
+export interface SettingsSpeakTranslationToggledParams {
+  enabled: boolean;
+}
+
 export interface SettingsVoiceGenderChangedParams {
   gender: 'female' | 'male';
 }
@@ -295,7 +299,7 @@ export interface QuizTtsPlayedParams {
   quiz_type?: string;
   infinitive?: string;
   level?: string;
-  trigger_type: 'auto' | 'manual';
+  trigger_type: 'auto' | 'manual' | 'translation_auto';
 }
 
 export interface QuizSettingsToggledInQuizParams {
@@ -491,6 +495,7 @@ export interface AnalyticsEventMap {
   settings_haptics_toggled: SettingsHapticsToggledParams;
   settings_notifications_toggled: SettingsNotificationsToggledParams;
   settings_speak_on_correct_toggled: SettingsSpeakOnCorrectToggledParams;
+  settings_speak_translation_toggled: SettingsSpeakTranslationToggledParams;
   settings_voice_gender_changed: SettingsVoiceGenderChangedParams;
   settings_theme_changed: SettingsThemeChangedParams;
   settings_language_selected: SettingsLanguageSelectedParams;

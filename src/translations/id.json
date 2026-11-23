@@ -168,6 +168,7 @@
     "soundEffects": "Efek Suara",
     "haptics": "Umpan balik haptik",
     "speakOnCorrectAnswer": "Ucapkan Jawaban Benar",
+    "speakTranslationOnQuestion": "Ucapkan Terjemahan",
     "voiceGender": "Suara",
     "voiceFemale": "Wanita",
     "voiceMale": "Pria",
@@ -211,7 +212,7 @@
     "quizInputMode": "Mode Jawaban"
   },
   "quizSettingsOnboarding": {
-    "description": "Gunakan pengaturan kuis untuk menjawab dengan {keyboardIcon} papan ketik atau mengubah {voiceIcon} suara.",
+    "description": "Gunakan pengaturan kuis untuk menjawab dengan {keyboardIcon} papan ketik atau mengubah {voiceIcon} pengaturan audio.",
     "gotIt": "Mengerti"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "PENAWARAN HARI 1",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "DISKON"
+    "saleBadge": "DISKON",
+    "daysShort": "hr"
   }
 }

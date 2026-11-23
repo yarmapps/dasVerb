@@ -28,6 +28,7 @@ import { recordStreakActivity } from '../../services/streakService';
 import { getNextPracticeTarget, PracticeNextTarget } from '../../services/practiceSequenceService';
 import { useNavigateToQuiz } from '../../hooks/useNavigateToQuiz';
 import { trackEvent } from '../../services/analyticsService';
+import { resolveTranslationAudioLocale } from '../../services/speechService';
 import { isLeaderboardEnabled, submitQuizScore } from '../../services/leaderboardService';
 import { syncProgressAfterQuiz } from '../../services/cloudSyncService';
 import { createStyles } from './QuizResultsScreen.styles';
@@ -580,8 +581,11 @@ export function QuizResultsScreen(): React.JSX.Element {
     index: number;
   }): React.JSX.Element => {
     const isLast = index === displayedResults.length - 1;
+    const reviewTranslationLocale = isVerbForms
+      ? languageCode
+      : resolveTranslationAudioLocale(languageCode);
     const translationText = !isConjugation
-      ? item?.translation?.[languageCode] || item?.translation?.en || ''
+      ? item?.translation?.[reviewTranslationLocale] || item?.translation?.en || ''
       : '';
 
     if (isPreposition) {
@@ -826,16 +830,6 @@ export function QuizResultsScreen(): React.JSX.Element {
     );
   };
 
-  const headerTitle = useMemo(() => {
-    if (isCheckpoint || isPrefixCheckpoint) {
-      if (categoryId) {
-        return intl.formatMessage({ id: 'verbsPracticeListScreen.finalTestTitle' });
-      }
-      return intl.formatMessage({ id: 'quizResultsScreen.checkpointResultsTitle' });
-    }
-    return undefined;
-  }, [isCheckpoint, isPrefixCheckpoint, categoryId, intl]);
-
   const handleBack = useCallback(() => {
     if (isSmartQuiz) {
       handleGoToPractice();
@@ -874,7 +868,6 @@ export function QuizResultsScreen(): React.JSX.Element {
       <StatusBar style={isDark ? 'light' : 'dark'} />
 
       <ScreenHeader
-        title={headerTitle}
         showBackButton
         onBackPress={handleBack}
         animateStreak={isNewStreakDay}

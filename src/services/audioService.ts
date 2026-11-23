@@ -4,17 +4,45 @@ import { File, Directory, Paths } from 'expo-file-system';
 const REMOTE_AUDIO_BASE_URL = 'https://das-verb.yapps.studio/audio/';
 const audioCacheDir = new Directory(Paths.cache, 'audio');
 
-const ensureCacheDirectory = () => {
+const ensureDirectory = (directory: Directory) => {
   try {
-    if (!audioCacheDir.exists) {
-      audioCacheDir.create({ intermediates: true, idempotent: true });
+    if (!directory.exists) {
+      directory.create({ intermediates: true, idempotent: true });
     }
   } catch (error) {
-    if (!audioCacheDir.exists) {
+    if (!directory.exists) {
       // eslint-disable-next-line no-console
       console.warn('[AudioService] Failed to ensure audio cache directory:', error);
     }
   }
+};
+
+const resolveCacheFile = (filePath: string): File => {
+  ensureDirectory(audioCacheDir);
+  const pathSegments = filePath.split('/').filter(Boolean);
+  if (pathSegments.length <= 1) {
+    return new File(audioCacheDir, filePath);
+  }
+  const subDirectoryPath = pathSegments.slice(0, -1).join('/');
+  const leafFileName = pathSegments[pathSegments.length - 1];
+  const subDirectory = new Directory(audioCacheDir, subDirectoryPath);
+  ensureDirectory(subDirectory);
+  return new File(subDirectory, leafFileName);
+};
+
+const calculateDirectorySize = (directory: Directory): number => {
+  if (!directory.exists) {
+    return 0;
+  }
+  let totalSize = 0;
+  for (const item of directory.list()) {
+    if (item instanceof File) {
+      totalSize += item.size;
+    } else if (item instanceof Directory) {
+      totalSize += calculateDirectorySize(item);
+    }
+  }
+  return totalSize;
 };
 
 // Track files that are known to not exist on CDN (e.g. returned 404)
@@ -29,7 +57,7 @@ export const audioService = {
    * Retrieves an audio source (checks local cache first, then downloads from CDN).
    * Returns null immediately if file is known to be missing or failed to download.
    *
-   * @param fileName - e.g. "anrufen_s1_female.m4a"
+   * @param fileName - e.g. "anrufen_s1_female.m4a" or "en/anrufen_s1_female.m4a"
    */
   async getAudioSource(fileName: string): Promise<{ uri: string } | null> {
     try {
@@ -37,8 +65,7 @@ export const audioService = {
         return null;
       }
 
-      ensureCacheDirectory();
-      const file = new File(audioCacheDir, fileName);
+      const file = resolveCacheFile(fileName);
 
       // 1. Check if cached locally
       if (file.exists) {
@@ -65,12 +92,12 @@ export const audioService = {
    */
   async preloadAudioFiles(fileNames: string[]): Promise<void> {
     try {
-      ensureCacheDirectory();
+      ensureDirectory(audioCacheDir);
       const validFiles = fileNames.filter(fileName => !isSyntheticAudioTrack(fileName));
       await Promise.all(
         validFiles.map(async fileName => {
           try {
-            const file = new File(audioCacheDir, fileName);
+            const file = resolveCacheFile(fileName);
             if (!file.exists) {
               await this.downloadAndCacheAudio(fileName);
             }
@@ -91,10 +118,9 @@ export const audioService = {
     if (isSyntheticAudioTrack(fileName)) {
       return null;
     }
+    const file = resolveCacheFile(fileName);
     try {
-      ensureCacheDirectory();
       const remoteUrl = `${REMOTE_AUDIO_BASE_URL}${fileName}`;
-      const file = new File(audioCacheDir, fileName);
 
       await File.downloadFileAsync(remoteUrl, file, {
         idempotent: true,
@@ -108,7 +134,6 @@ export const audioService = {
       missingAudioFiles.add(fileName);
       // eslint-disable-next-line no-console
       console.warn(`[AudioService] Failed to download audio ${fileName}:`, error);
-      const file = new File(audioCacheDir, fileName);
       if (file.exists) {
         try {
           file.delete();
@@ -128,7 +153,7 @@ export const audioService = {
       if (audioCacheDir.exists) {
         audioCacheDir.delete();
       }
-      ensureCacheDirectory();
+      ensureDirectory(audioCacheDir);
     } catch (error) {
       // eslint-disable-next-line no-console
       console.error('[AudioService] Error clearing audio cache:', error);
@@ -140,15 +165,7 @@ export const audioService = {
    */
   async getCacheSize(): Promise<number> {
     try {
-      if (!audioCacheDir.exists) return 0;
-      const contents = audioCacheDir.list();
-      let totalSize = 0;
-      for (const item of contents) {
-        if (item instanceof File) {
-          totalSize += item.size;
-        }
-      }
-      return totalSize;
+      return calculateDirectorySize(audioCacheDir);
     } catch (error) {
       // eslint-disable-next-line no-console
       console.warn('[AudioService] Error calculating audio cache size:', error);

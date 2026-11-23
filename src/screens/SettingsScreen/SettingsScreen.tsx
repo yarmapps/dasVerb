@@ -62,6 +62,9 @@ export function SettingsScreen(): React.JSX.Element {
   const [speakOnCorrectAnswer, setSpeakOnCorrectAnswer] = useState(
     () => getSettings().speakOnCorrectAnswer,
   );
+  const [speakTranslationOnQuestion, setSpeakTranslationOnQuestion] = useState(() =>
+    Boolean(getSettings().speakTranslationOnQuestion),
+  );
   const [ttsVoiceGender, setTtsVoiceGender] = useState<'female' | 'male'>(
     () => getSettings().ttsVoiceGender || 'female',
   );
@@ -175,6 +178,15 @@ export function SettingsScreen(): React.JSX.Element {
     }
   };
 
+  const handleSpeakTranslationToggle = (value: boolean) => {
+    trackEvent('settings_speak_translation_toggled', { enabled: value });
+    setSpeakTranslationOnQuestion(value);
+    updateSettings({ speakTranslationOnQuestion: value });
+    if (value) {
+      soundService.playTapSound();
+    }
+  };
+
   const toggleVoiceGender = () => {
     const nextGender: 'female' | 'male' = ttsVoiceGender === 'female' ? 'male' : 'female';
     trackEvent('settings_voice_gender_changed', { gender: nextGender });
@@ -280,6 +292,7 @@ export function SettingsScreen(): React.JSX.Element {
             setHapticsEnabled(true);
             setNotificationsEnabled(true);
             setSpeakOnCorrectAnswer(true);
+            setSpeakTranslationOnQuestion(false);
             setTtsVoiceGender('female');
             setThemeMode('system');
             setQuizInputMode('choice');
@@ -470,6 +483,19 @@ export function SettingsScreen(): React.JSX.Element {
                 onValueChange={handleSpeakToggle}
                 trackColor={{ false: colors.blockBorder, true: colors.primary }}
                 thumbColor="#ffffff"
+              />,
+              undefined,
+              false,
+            )}
+            {renderRow(
+              'language',
+              intl.formatMessage({ id: 'settingsScreen.speakTranslationOnQuestion' }),
+              <Switch
+                value={speakTranslationOnQuestion}
+                onValueChange={handleSpeakTranslationToggle}
+                trackColor={{ false: colors.blockBorder, true: colors.primary }}
+                thumbColor="#ffffff"
+                testID="settings-speak-translation-switch"
               />,
               undefined,
               false,

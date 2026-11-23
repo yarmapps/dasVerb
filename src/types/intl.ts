@@ -321,6 +321,7 @@ export interface Translation {
     soundEffects: string;
     haptics?: string;
     speakOnCorrectAnswer: string;
+    speakTranslationOnQuestion?: string;
     voiceGender: string;
     voiceFemale: string;
     voiceMale: string;
@@ -424,6 +425,7 @@ export interface Translation {
     welcomeTag: string;
     blackFridayTag: string;
     saleBadge: string;
+    daysShort: string;
   };
   quizSettingsModal: {
     title: string;

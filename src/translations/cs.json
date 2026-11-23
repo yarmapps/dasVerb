@@ -168,6 +168,7 @@
     "soundEffects": "Zvukové efekty",
     "haptics": "Haptická odezva",
     "speakOnCorrectAnswer": "Vyslovit správnou odpověď",
+    "speakTranslationOnQuestion": "Vyslovit překlad",
     "voiceGender": "Hlas",
     "voiceFemale": "Ženský",
     "voiceMale": "Mužský",
@@ -211,7 +212,7 @@
     "quizInputMode": "Režim odpovědí"
   },
   "quizSettingsOnboarding": {
-    "description": "Pomocí nastavení kvízu můžete odpovídat pomocí {keyboardIcon} klávesnice nebo změnit {voiceIcon} hlas.",
+    "description": "Pomocí nastavení kvízu můžete odpovídat pomocí {keyboardIcon} klávesnice nebo změnit {voiceIcon} nastavení zvuku.",
     "gotIt": "Rozumím"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "AKCE 1. DNE",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "SLEVA"
+    "saleBadge": "SLEVA",
+    "daysShort": "d"
   }
 }

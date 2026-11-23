@@ -168,6 +168,7 @@
     "soundEffects": "المؤثرات الصوتية",
     "haptics": "الاستجابة اللمسية",
     "speakOnCorrectAnswer": "نطق الإجابة الصحيحة",
+    "speakTranslationOnQuestion": "نطق الترجمة",
     "voiceGender": "الصوت",
     "voiceFemale": "أنثوي",
     "voiceMale": "ذكوري",
@@ -211,7 +212,7 @@
     "quizInputMode": "وضع الإجابة"
   },
   "quizSettingsOnboarding": {
-    "description": "استخدم إعدادات الاختبار للإجابة باستخدام {keyboardIcon} لوحة المفاتيح أو تغيير {voiceIcon} الصوت.",
+    "description": "استخدم إعدادات الاختبار للإجابة باستخدام {keyboardIcon} لوحة المفاتيح أو تغيير {voiceIcon} إعدادات الصوت.",
     "gotIt": "فهمت"
   },
   "verbsPracticeListScreen": {
@@ -642,6 +643,7 @@
   "promoBanner": {
     "welcomeTag": "عرض اليوم الأول",
     "blackFridayTag": "الجمعة السوداء",
-    "saleBadge": "خصم"
+    "saleBadge": "خصم",
+    "daysShort": "ي"
   }
 }

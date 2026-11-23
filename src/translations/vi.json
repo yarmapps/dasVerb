@@ -168,6 +168,7 @@
     "soundEffects": "Hiệu ứng âm thanh",
     "haptics": "Phản hồi xúc giác",
     "speakOnCorrectAnswer": "Phát âm câu trả lời đúng",
+    "speakTranslationOnQuestion": "Phát âm bản dịch",
     "voiceGender": "Giọng nói",
     "voiceFemale": "Nữ",
     "voiceMale": "Nam",
@@ -211,7 +212,7 @@
     "quizInputMode": "Chế độ trả lời"
   },
   "quizSettingsOnboarding": {
-    "description": "Sử dụng cài đặt bài kiểm tra để trả lời bằng {keyboardIcon} bàn phím hoặc đổi {voiceIcon} giọng đọc.",
+    "description": "Sử dụng cài đặt bài kiểm tra để trả lời bằng {keyboardIcon} bàn phím hoặc đổi {voiceIcon} cài đặt âm thanh.",
     "gotIt": "Đã hiểu"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "ƯU ĐÃI NGÀY 1",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "SALE"
+    "saleBadge": "SALE",
+    "daysShort": "ng"
   }
 }

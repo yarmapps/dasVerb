@@ -168,6 +168,7 @@
     "soundEffects": "Zvučni efekti",
     "haptics": "Haptički odziv",
     "speakOnCorrectAnswer": "Izgovori točan odgovor",
+    "speakTranslationOnQuestion": "Izgovori prijevod",
     "voiceGender": "Glas",
     "voiceFemale": "Ženski",
     "voiceMale": "Muški",
@@ -211,7 +212,7 @@
     "quizInputMode": "Način odgovaranja"
   },
   "quizSettingsOnboarding": {
-    "description": "Koristite postavke kviza za odgovaranje pomoću {keyboardIcon} tipkovnice ili promjenu {voiceIcon} glasa.",
+    "description": "Koristite postavke kviza za odgovaranje pomoću {keyboardIcon} tipkovnice ili promjenu {voiceIcon} postavki zvuka.",
     "gotIt": "Razumijem"
   },
   "verbsPracticeListScreen": {
@@ -600,6 +601,7 @@
   "promoBanner": {
     "welcomeTag": "PONUDA 1. DANA",
     "blackFridayTag": "BLACK FRIDAY",
-    "saleBadge": "AKCIJA"
+    "saleBadge": "AKCIJA",
+    "daysShort": "d"
   }
 }

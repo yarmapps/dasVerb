@@ -8,6 +8,8 @@ import {
   isFirstOpenPaywallDisabled,
   isPracticeNativeAdEnabled,
   isDictionaryNativeAdEnabled,
+  getTtsFallbackTranslationLocales,
+  shouldUseTtsFallbackForTranslationLocale,
   resetAppConfigForTesting,
 } from '../services/appConfigService';
 import defaultConfig from '../../assets/app-config.json';
@@ -117,5 +119,36 @@ describe('appConfigService', () => {
     expect(fallbackConfig.features.free_daily_quizzes).toBe(
       defaultConfig.features.free_daily_quizzes,
     );
+  });
+
+  it('should read default tts_fallback_translation_locales and allow remote empty-list override', async () => {
+    expect(getTtsFallbackTranslationLocales()).toEqual(
+      defaultConfig.features.tts_fallback_translation_locales,
+    );
+    expect(shouldUseTtsFallbackForTranslationLocale('en')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('de')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('de-DE')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('ru-RU')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('uk')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('es')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('fr')).toBe(true);
+    expect(shouldUseTtsFallbackForTranslationLocale('fr-FR')).toBe(true);
+    expect(shouldUseTtsFallbackForTranslationLocale('tr')).toBe(true);
+    expect(shouldUseTtsFallbackForTranslationLocale('pl')).toBe(true);
+
+    global.fetch = jest.fn().mockResolvedValue({
+      ok: true,
+      json: jest.fn().mockResolvedValue({
+        features: {
+          tts_fallback_translation_locales: [],
+        },
+      }),
+    });
+
+    await appConfigService.init(500);
+
+    expect(getTtsFallbackTranslationLocales()).toEqual([]);
+    expect(shouldUseTtsFallbackForTranslationLocale('fr')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('tr')).toBe(false);
   });
 });

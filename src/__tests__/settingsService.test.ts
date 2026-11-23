@@ -1,6 +1,7 @@
 import {
   getSettings,
   updateSettings,
+  resetAllSettings,
   getNativeLanguage,
   getIsLanguageSelected,
   updateLanguageSettings,
@@ -14,15 +15,17 @@ describe('settingsService with MMKV', () => {
     expect(settings.notifications).toBe(true);
     expect(settings.themeMode).toBe('system');
     expect(settings.speakOnCorrectAnswer).toBe(true);
+    expect(settings.speakTranslationOnQuestion).toBe(true);
     expect(settings.ttsVoiceGender).toBe('male');
     expect(settings.quizInputMode).toBe('choice');
   });
 
-  it('should update settings properly', () => {
+  it('should update and reset settings properly', () => {
     updateSettings({
       soundEffects: false,
       themeMode: 'dark',
       speakOnCorrectAnswer: false,
+      speakTranslationOnQuestion: false,
       ttsVoiceGender: 'male',
       quizInputMode: 'type_in',
     });
@@ -30,8 +33,12 @@ describe('settingsService with MMKV', () => {
     expect(settings.soundEffects).toBe(false);
     expect(settings.themeMode).toBe('dark');
     expect(settings.speakOnCorrectAnswer).toBe(false);
+    expect(settings.speakTranslationOnQuestion).toBe(false);
     expect(settings.ttsVoiceGender).toBe('male');
     expect(settings.quizInputMode).toBe('type_in');
+
+    resetAllSettings();
+    expect(getSettings().speakTranslationOnQuestion).toBe(true);
   });
 
   it('should manage language settings properly', () => {
