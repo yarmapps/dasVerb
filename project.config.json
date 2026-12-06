@@ -1,0 +1,22 @@
+{
+  "name": "das Verb",
+  "slug": "das-verb",
+  "dirName": "dasVerb",
+  "scheme": "dasverb",
+  "ios": {
+    "bundleId": "com.yarm.apps.dasverb",
+    "ascAppId": "6807915857",
+    "sku": "das-verb",
+    "primaryLanguage": "English",
+    "subscriptionGroupName": "dasVerb Premium"
+  },
+  "android": {
+    "packageName": "com.yarm.apps.dasverb"
+  },
+  "cdn": {
+    "bucket": "das-verb-assets"
+  },
+  "subscriptions": {
+    "template": "default"
+  }
+}
