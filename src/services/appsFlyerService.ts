@@ -3,6 +3,7 @@ import appsFlyer from 'react-native-appsflyer';
 import Purchases from 'react-native-purchases';
 
 const APPLE_APP_ID = '6807915857';
+const IS_APPSFLYER_ENABLED = !__DEV__ || process.env.EXPO_PUBLIC_ENABLE_DEV_ANALYTICS === 'true';
 
 let isAppsFlyerInitialized = false;
 
@@ -11,7 +12,7 @@ let isAppsFlyerInitialized = false;
  * so that Google Ads (and other external campaign) attributions flow into RevenueCat.
  */
 export async function initAppsFlyer(): Promise<void> {
-  if (isAppsFlyerInitialized) {
+  if (isAppsFlyerInitialized || !IS_APPSFLYER_ENABLED) {
     return;
   }
 

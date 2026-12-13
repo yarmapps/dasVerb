@@ -38,6 +38,12 @@ const API_KEYS = {
   android: process.env.EXPO_PUBLIC_REVENUE_CAT_ANDROID_KEY || 'test_XaREDugSrXVhJcPAWsIWRfDkgLd',
 };
 
+/* ── Dev guard (prevents fake installs/customers during dev & E2E) ─ */
+function isRevenueCatEnabled(): boolean {
+  return !__DEV__ || process.env.EXPO_PUBLIC_ENABLE_DEV_PURCHASES === 'true';
+}
+let isRevenueCatConfigured = false;
+
 /* ── Entitlement identifier (matches RevenueCat dashboard) ─ */
 export const PREMIUM_ENTITLEMENT = 'premium';
 
@@ -77,6 +83,15 @@ function formatPrice(amount: number, currencyCode: string): string {
  * Call once at app startup (before any purchase-related UI).
  */
 export async function initRevenueCat(): Promise<void> {
+  if (!isRevenueCatEnabled()) {
+    if (__DEV__) {
+      console.log(
+        '[RevenueCat] Disabled in __DEV__ (run with EXPO_PUBLIC_ENABLE_DEV_PURCHASES=true to test purchases)',
+      );
+    }
+    return;
+  }
+
   if (!isFeatureEnabled('ENABLE_PREMIUM')) {
     if (__DEV__) {
       console.log('[RevenueCat] ENABLE_PREMIUM is false, skipping initialization');
@@ -107,6 +122,7 @@ export async function initRevenueCat(): Promise<void> {
     }
 
     Purchases.configure({ apiKey });
+    isRevenueCatConfigured = true;
 
     // Enable Apple Search Ads attribution token collection via AdServices
     if (Platform.OS === 'ios') {
@@ -132,6 +148,10 @@ export async function initRevenueCat(): Promise<void> {
  * Check current entitlement status and update the local flag.
  */
 export async function checkPremiumStatus(): Promise<boolean> {
+  if (!isRevenueCatConfigured) {
+    return isPremiumEnabled();
+  }
+
   if (!isFeatureEnabled('ENABLE_PREMIUM')) {
     return isPremiumEnabled();
   }
@@ -160,6 +180,10 @@ export async function checkPremiumStatus(): Promise<boolean> {
  * Get the current RevenueCat App User ID.
  */
 export async function getRevenueCatAppUserID(): Promise<string | null> {
+  if (!isRevenueCatConfigured) {
+    return null;
+  }
+
   try {
     return await Purchases.getAppUserID();
   } catch (error) {
@@ -175,6 +199,10 @@ export async function getRevenueCatAppUserID(): Promise<string | null> {
  * Returns `null` when offerings are unavailable.
  */
 export async function getOfferings(): Promise<PurchasesOfferings | null> {
+  if (!isRevenueCatConfigured) {
+    return null;
+  }
+
   try {
     const offerings = await Purchases.getOfferings();
     if (__DEV__) {
@@ -713,6 +741,10 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
  * Throws on unexpected errors.
  */
 export async function purchasePackage(pkg: PurchasesPackage): Promise<boolean> {
+  if (!isRevenueCatConfigured) {
+    return false;
+  }
+
   try {
     if (__DEV__) {
       console.log('[RevenueCat] Purchasing package:', pkg.identifier, pkg.packageType);
@@ -761,6 +793,10 @@ export async function purchasePackage(pkg: PurchasesPackage): Promise<boolean> {
  * Returns `true` if premium entitlement was restored.
  */
 export async function restorePurchases(): Promise<boolean> {
+  if (!isRevenueCatConfigured) {
+    return false;
+  }
+
   try {
     const customerInfo = await Purchases.restorePurchases();
     updatePremiumFromCustomerInfo(customerInfo);
@@ -783,25 +819,29 @@ export async function restorePurchases(): Promise<boolean> {
  * Open native subscription management UI (Google Play / App Store).
  */
 export async function openManageSubscriptions(): Promise<void> {
-  try {
-    await Purchases.showManageSubscriptions();
-  } catch (error) {
-    if (__DEV__) {
-      console.warn(
-        '[RevenueCat] Native showManageSubscriptions failed, falling back to URL:',
-        error,
-      );
-    }
+  if (isRevenueCatConfigured) {
     try {
-      if (Platform.OS === 'ios') {
-        await Linking.openURL('https://apps.apple.com/account/subscriptions');
-      } else {
-        await Linking.openURL('https://play.google.com/store/account/subscriptions');
-      }
-    } catch (fallbackError) {
+      await Purchases.showManageSubscriptions();
+      return;
+    } catch (error) {
       if (__DEV__) {
-        console.warn('[RevenueCat] Failed to open fallback subscription URL:', fallbackError);
+        console.warn(
+          '[RevenueCat] Native showManageSubscriptions failed, falling back to URL:',
+          error,
+        );
       }
+    }
+  }
+
+  try {
+    if (Platform.OS === 'ios') {
+      await Linking.openURL('https://apps.apple.com/account/subscriptions');
+    } else {
+      await Linking.openURL('https://play.google.com/store/account/subscriptions');
+    }
+  } catch (fallbackError) {
+    if (__DEV__) {
+      console.warn('[RevenueCat] Failed to open fallback subscription URL:', fallbackError);
     }
   }
 }

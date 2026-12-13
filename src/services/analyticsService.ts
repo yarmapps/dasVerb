@@ -16,6 +16,10 @@ import {
   AnalyticsUserProperties,
 } from '../types/analytics.types';
 
+function isFirebaseAnalyticsEnabled(): boolean {
+  return !__DEV__ || process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE === 'true';
+}
+
 let cachedAnalyticsInstance: Analytics | null = null;
 let isAnalyticsInitialized = false;
 
@@ -45,12 +49,25 @@ export async function initializeAnalytics(): Promise<void> {
 
   try {
     const analytics = getSafeAnalytics();
-    if (analytics) {
-      await fbSetAnalyticsCollectionEnabled(analytics, true);
+    if (!analytics) {
+      return;
+    }
+
+    if (!isFirebaseAnalyticsEnabled()) {
+      await fbSetAnalyticsCollectionEnabled(analytics, false).catch(() => {});
       isAnalyticsInitialized = true;
       if (__DEV__) {
-        console.log('[Analytics] Initialized successfully');
+        console.log(
+          '[Analytics] Disabled in __DEV__ (run with EXPO_PUBLIC_ENABLE_DEV_FIREBASE=true to test)',
+        );
       }
+      return;
+    }
+
+    await fbSetAnalyticsCollectionEnabled(analytics, true);
+    isAnalyticsInitialized = true;
+    if (__DEV__) {
+      console.log('[Analytics] Initialized successfully');
     }
   } catch (error) {
     if (__DEV__) {
@@ -66,6 +83,9 @@ export async function trackEvent<T extends AnalyticsEventName>(
   eventName: T,
   params?: AnalyticsEventMap[T],
 ): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Track Event: ${eventName}`, params ?? '');
@@ -89,6 +109,9 @@ export async function trackCustomEvent(
   eventName: string,
   params?: Record<string, string | number | boolean>,
 ): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Track Custom Event: ${eventName}`, params ?? '');
@@ -116,6 +139,9 @@ export async function trackScreenView(
   screenName: AnalyticsScreenName,
   screenClass?: string,
 ): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Screen View: ${screenName}`);
@@ -138,6 +164,9 @@ export async function trackScreenView(
  * Sets the current user ID (or clears it with null on logout/reset).
  */
 export async function setUserId(userId: string | null): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Set User ID: ${userId}`);
@@ -157,6 +186,9 @@ export async function setUserId(userId: string | null): Promise<void> {
  * Sets an individual user property.
  */
 export async function setUserProperty(propertyName: string, value: string | null): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Set User Property: ${propertyName} = ${value}`);
@@ -176,6 +208,9 @@ export async function setUserProperty(propertyName: string, value: string | null
  * Sets multiple user properties simultaneously.
  */
 export async function setUserProperties(properties: AnalyticsUserProperties): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log('[Analytics] Set User Properties:', properties);
@@ -201,6 +236,9 @@ export async function setUserProperties(properties: AnalyticsUserProperties): Pr
  * Toggles analytics data collection (e.g. for user privacy settings / GDPR).
  */
 export async function setAnalyticsCollectionEnabled(enabled: boolean): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled() && enabled) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log(`[Analytics] Set Analytics Collection Enabled: ${enabled}`);
@@ -220,6 +258,9 @@ export async function setAnalyticsCollectionEnabled(enabled: boolean): Promise<v
  * Resets all analytics data for this instance on the device.
  */
 export async function resetAnalyticsData(): Promise<void> {
+  if (!isFirebaseAnalyticsEnabled()) {
+    return;
+  }
   try {
     if (__DEV__) {
       console.log('[Analytics] Reset Analytics Data');

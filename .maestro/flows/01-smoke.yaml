@@ -1,0 +1,11 @@
+appId: com.yarm.apps.dasverb
+---
+# Flow 01: Basic Smoke Test — verifies fresh launch into LanguageSelector without JS errors
+- launchApp:
+    clearState: true
+- runFlow: ../subflows/connect-dev-client.yaml
+- extendedWaitUntil:
+    visible: ".*English.*"
+    timeout: 20000
+- assertNotVisible: "Unhandled JS Exception"
+- assertNotVisible: "RedBox"

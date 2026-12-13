@@ -1,0 +1,59 @@
+appId: com.yarm.apps.dasverb
+---
+# Handles Expo Dev Client launcher/dev-menu and UMP GDPR consent across iOS and Android.
+# Safe no-op on standalone release builds or when already connected.
+- extendedWaitUntil:
+    visible: ".*8081.*|Continue|Close|Consent|.*English.*|Update Available"
+    timeout: 25000
+- runFlow:
+    when:
+      visible: ".*8081.*"
+    commands:
+      - tapOn: ".*8081.*"
+      - extendedWaitUntil:
+          visible: "Continue|Close|Consent|.*English.*|Update Available"
+          timeout: 25000
+- runFlow:
+    when:
+      visible: "Continue"
+    commands:
+      - tapOn: "Continue"
+      - waitForAnimationToEnd:
+          timeout: 2000
+- runFlow:
+    when:
+      visible: "Close"
+    commands:
+      - tapOn: "Close"
+      - waitForAnimationToEnd:
+          timeout: 3000
+- extendedWaitUntil:
+    visible: "Consent|.*English.*|Update Available"
+    timeout: 25000
+- runFlow:
+    when:
+      visible: "Consent"
+    commands:
+      - tapOn: "Consent"
+      - waitForAnimationToEnd:
+          timeout: 2000
+      - evalScript: "${output.consentTapped = 'true'}"
+- runFlow:
+    when:
+      true: "${output.consentTapped != 'true'}"
+      visible: ".*English.*|Consent|Personalised advertising.*"
+    commands:
+      - tapOn:
+          text: "Consent"
+          optional: true
+      - waitForAnimationToEnd:
+          timeout: 2000
+- runFlow:
+    when:
+      visible: "Connected to:"
+    commands:
+      - tapOn:
+          text: "Close"
+          optional: true
+      - waitForAnimationToEnd:
+          timeout: 2000

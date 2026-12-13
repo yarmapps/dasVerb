@@ -20,8 +20,29 @@ import {
 } from '../analyticsService';
 
 describe('analyticsService', () => {
+  const originalDevFirebase = process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE;
+
+  beforeAll(() => {
+    process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE = 'true';
+  });
+
+  afterAll(() => {
+    process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE = originalDevFirebase;
+  });
+
   beforeEach(() => {
     jest.clearAllMocks();
+  });
+
+  it('should skip tracking in __DEV__ when EXPO_PUBLIC_ENABLE_DEV_FIREBASE is not true', async () => {
+    delete process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE;
+    await trackEvent('dictionary_search', {
+      search_term: 'gehen',
+      query_length: 5,
+      results_count: 3,
+    });
+    expect(logEvent).not.toHaveBeenCalled();
+    process.env.EXPO_PUBLIC_ENABLE_DEV_FIREBASE = 'true';
   });
 
   it('should initialize analytics successfully', async () => {

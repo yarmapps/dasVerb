@@ -10,6 +10,7 @@ import {
   addPremiumListener,
 } from '../services/premiumAccessService';
 import {
+  initRevenueCat,
   checkPremiumStatus,
   getMappedPackages,
   purchasePackage,
@@ -80,6 +81,20 @@ describe('Premium Subscription Suite', () => {
   });
 
   describe('revenueCatService', () => {
+    const originalDevPurchases = process.env.EXPO_PUBLIC_ENABLE_DEV_PURCHASES;
+
+    beforeAll(async () => {
+      delete process.env.EXPO_PUBLIC_ENABLE_DEV_PURCHASES;
+      await initRevenueCat();
+      expect(Purchases.configure).not.toHaveBeenCalled();
+
+      process.env.EXPO_PUBLIC_ENABLE_DEV_PURCHASES = 'true';
+      await initRevenueCat();
+    });
+
+    afterAll(() => {
+      process.env.EXPO_PUBLIC_ENABLE_DEV_PURCHASES = originalDevPurchases;
+    });
     it('should use "premium" as entitlement identifier', () => {
       expect(PREMIUM_ENTITLEMENT).toBe('premium');
     });
