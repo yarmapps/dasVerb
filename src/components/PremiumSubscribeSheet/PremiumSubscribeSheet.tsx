@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState, useMemo } from 'react';
 import {
-  Modal,
   View,
   Text,
   TouchableOpacity,
@@ -16,6 +15,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useIntl } from 'react-intl';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAppTheme } from '../../context/ThemeContext';
+import { ModalPortal } from '../../context/ModalPortalContext';
 import { ThemeColors } from '../../styles/themeColors';
 import { CloseIconButton } from '../CloseIconButton/CloseIconButton';
 import { DiamondIcon } from '../DiamondIcon/DiamondIcon';
@@ -24,6 +24,7 @@ import {
   getMappedPackages,
   MappedPackages,
   purchasePackage,
+  resolvePromoTag,
   restorePurchases,
   FreeTrialInfo,
 } from '../../services/revenueCatService';
@@ -271,8 +272,16 @@ export function PremiumSubscribeSheet({
       sheetOpenTimeRef.current = Date.now();
       loadPackages();
 
+      const currentPromo = packages?.activePromo ?? getActivePromoFallback();
+      const currentPromoIsActive = Boolean(
+        currentPromo && (currentPromo.expiresAt === null || currentPromo.expiresAt > Date.now()),
+      );
+
       trackEvent('paywall_sheet_shown', {
         source,
+        promo_type: currentPromoIsActive ? currentPromo?.type : undefined,
+        offering_id: currentPromoIsActive ? currentPromo?.offeringId : undefined,
+        is_promo_active: currentPromoIsActive,
       });
       trackEvent('premium_sheet_shown', {});
 
@@ -437,10 +446,15 @@ export function PremiumSubscribeSheet({
     }
 
     setIsPurchasing(true);
+    const activePromoType =
+      selectedPlan === 'yearly' && isPromoActive ? activePromo?.type : undefined;
+    const activeOfferingId =
+      selectedPlan === 'yearly' && isPromoActive ? activePromo?.offeringId : undefined;
     trackEvent('paywall_purchase_started', {
       plan_id: selectedPlan,
       source,
-      promo_type: selectedPlan === 'yearly' && isPromoActive ? activePromo?.type : undefined,
+      promo_type: activePromoType,
+      offering_id: activeOfferingId,
     });
 
     try {
@@ -449,7 +463,8 @@ export function PremiumSubscribeSheet({
         trackEvent('paywall_purchase_success', {
           plan_id: selectedPlan,
           source,
-          promo_type: selectedPlan === 'yearly' && isPromoActive ? activePromo?.type : undefined,
+          promo_type: activePromoType,
+          offering_id: activeOfferingId,
         });
         trackEvent('premium_purchase_success', {});
         onPurchaseSuccess?.();
@@ -582,7 +597,7 @@ export function PremiumSubscribeSheet({
   };
 
   return (
-    <Modal visible={visible} animationType="none" transparent onRequestClose={animateClose}>
+    <ModalPortal visible={visible} onRequestClose={animateClose}>
       <View style={styles.overlay}>
         {/* Backdrop */}
         <Animated.View style={[styles.backdrop, { opacity: overlayOpacity }]}>
@@ -658,10 +673,7 @@ export function PremiumSubscribeSheet({
 
                   const topBadgeText = (() => {
                     if (plan.id === 'yearly' && isPromoActive && activePromo) {
-                      const promoTag =
-                        activePromo.type === 'black_friday'
-                          ? intl.formatMessage({ id: 'promoBanner.blackFridayTag' })
-                          : intl.formatMessage({ id: 'promoBanner.welcomeTag' });
+                      const promoTag = resolvePromoTag(activePromo, intl);
                       if (activePromo.expiresAt && promoRemainingMs > 0) {
                         const daysShortLabel = intl.formatMessage({ id: 'promoBanner.daysShort' });
                         return `${promoTag} • ${formatCountdownHHMMSS(promoRemainingMs, daysShortLabel)}`;
@@ -901,6 +913,6 @@ export function PremiumSubscribeSheet({
           </LinearGradient>
         </Animated.View>
       </View>
-    </Modal>
+    </ModalPortal>
   );
 }

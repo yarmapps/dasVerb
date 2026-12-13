@@ -1,13 +1,13 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Linking } from 'react-native';
 import { useIntl } from 'react-intl';
 import { Ionicons } from '@expo/vector-icons';
 import { useAppTheme } from '../../context/ThemeContext';
-import { useAppUpdate, UpdateType } from '../../hooks/useAppUpdate';
+import { useAppUpdate, UpdateType, setAppUpdateModalOpen } from '../../hooks/useAppUpdate';
 import { BaseDialog } from '../BaseDialog/BaseDialog';
 import { createStyles } from './AppUpdateModal.styles';
 
-export function AppUpdateModal(): React.JSX.Element | null {
+export function AppUpdateModal(): React.JSX.Element {
   const intl = useIntl();
   const { colors } = useAppTheme();
   const styles = useMemo(() => createStyles(colors), [colors]);
@@ -16,15 +16,24 @@ export function AppUpdateModal(): React.JSX.Element | null {
 
   const shouldHideModal =
     isLoading || updateType === 'none' || (updateType === 'soft' && dismissedType === 'soft');
+  const isVisible = !shouldHideModal;
 
-  if (shouldHideModal) {
-    return null;
-  }
+  useEffect(() => {
+    setAppUpdateModalOpen(isVisible);
+    return () => {
+      setAppUpdateModalOpen(false);
+    };
+  }, [isVisible]);
 
   const handleUpdate = () => {
-    if (updateUrl) {
-      Linking.openURL(updateUrl).catch(() => {});
+    if (!updateUrl) {
+      return;
     }
+    Linking.openURL(updateUrl).catch(() => {
+      if (updateUrl.startsWith('itms-apps://')) {
+        Linking.openURL(updateUrl.replace(/^itms-apps:\/\//, 'https://')).catch(() => {});
+      }
+    });
   };
 
   const handleClose = () => {
@@ -40,7 +49,7 @@ export function AppUpdateModal(): React.JSX.Element | null {
 
   return (
     <BaseDialog
-      visible={true}
+      visible={isVisible}
       onClose={updateType === 'soft' ? handleClose : undefined}
       icon={<Ionicons name="cloud-download" size={32} color={colors.primary} />}
       title={intl.formatMessage({ id: 'appUpdate.title' })}

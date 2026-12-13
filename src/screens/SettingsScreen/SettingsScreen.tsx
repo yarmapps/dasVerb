@@ -5,6 +5,7 @@ import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { useIntl } from 'react-intl';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import appConfig from '../../../app.json';
 import { ScreenHeader } from '../../components/ScreenHeader/ScreenHeader';
 import { ScreenBackground } from '../../components/ScreenBackground/ScreenBackground';
@@ -51,7 +52,8 @@ export function SettingsScreen(): React.JSX.Element {
   const navigation = useNavigation<SettingsScreenNavigationProp>();
   const { colors, themeMode, setThemeMode, isDark } = useAppTheme();
   const { locale } = useLocale();
-  const styles = useMemo(() => createStyles(colors), [colors]);
+  const { bottom: bottomInset } = useSafeAreaInsets();
+  const styles = useMemo(() => createStyles(colors, bottomInset), [colors, bottomInset]);
   const isPremiumFeatureEnabled = useFeatureFlag('ENABLE_PREMIUM');
 
   const [soundEnabled, setSoundEnabled] = useState(() => getSettings().soundEffects);

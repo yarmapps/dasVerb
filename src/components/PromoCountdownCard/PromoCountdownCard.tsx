@@ -10,6 +10,7 @@ import {
   PromoType,
   getActivePromoFallback,
   getMappedPackages,
+  resolvePromoTag,
 } from '../../services/revenueCatService';
 import { formatCountdownHHMMSS, subscribeToPromoChanges } from '../../services/promoService';
 import { soundService } from '../../services/soundService';
@@ -106,6 +107,7 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
     soundService.playTapSound();
     trackEvent('promo_countdown_card_clicked', {
       promo_type: promo.type,
+      offering_id: promo.offeringId,
       discount_percent: promo.discountPercent,
     });
     onPress(promo.type);
@@ -200,9 +202,11 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
     return null;
   }
 
-  const promoTag = intl.formatMessage({
-    id: promo.type === 'black_friday' ? 'promoBanner.blackFridayTag' : 'promoBanner.welcomeTag',
-  });
+  const promoTag = resolvePromoTag(promo, intl);
+  const discountBadgeLabel = intl.formatMessage(
+    { id: 'premiumSheets.plans.discountBadge' },
+    { percent: promo.discountPercent },
+  );
 
   return (
     <Animated.View style={[styles.animatedContainer, animatedStyle]}>
@@ -218,7 +222,7 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
           end={{ x: 1, y: 1 }}
           style={styles.gradient}
         >
-          {/* Left: Clean Text Tag + Theme-Adaptive CTA Discount Badge */}
+          {/* Left: Clean Text Tag */}
           <View style={styles.leftContent}>
             <Text
               style={styles.promoTagText}
@@ -228,9 +232,6 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
             >
               {promoTag}
             </Text>
-            <View style={styles.discountBadge}>
-              <Text style={styles.discountBadgeText}>{`-${promo.discountPercent}%`}</Text>
-            </View>
           </View>
 
           {/* Right: Theme-Adaptive CTA Timer + Chevron */}
@@ -246,6 +247,11 @@ export const PromoCountdownCard = memo(function PromoCountdownCard({
             <FontAwesome5 name="chevron-right" size={13} style={styles.chevron} />
           </View>
         </LinearGradient>
+
+        {/* Top-border floating discount pill (matching Paywall planBadge) */}
+        <View style={styles.discountBadge}>
+          <Text style={styles.discountBadgeText}>{discountBadgeLabel}</Text>
+        </View>
       </TouchableOpacity>
     </Animated.View>
   );

@@ -1,15 +1,9 @@
 import React, { useMemo } from 'react';
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  TouchableWithoutFeedback,
-  Switch,
-  Modal,
-} from 'react-native';
+import { View, Text, TouchableOpacity, TouchableWithoutFeedback, Switch } from 'react-native';
 import { FontAwesome5, Ionicons } from '@expo/vector-icons';
 import { useIntl } from 'react-intl';
 import { useAppTheme } from '../../context/ThemeContext';
+import { ModalPortal } from '../../context/ModalPortalContext';
 import { soundService } from '../../services/soundService';
 import { QuizInputMode } from '../../services/settingsService';
 import { createStyles } from './QuizSettingsModal.styles';
@@ -74,7 +68,7 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
   };
 
   return (
-    <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
+    <ModalPortal visible={visible} onRequestClose={onClose}>
       <TouchableWithoutFeedback onPress={onClose}>
         <View style={styles.overlay}>
           <TouchableWithoutFeedback onPress={e => e?.stopPropagation?.()}>
@@ -259,6 +253,6 @@ export function QuizSettingsModal(props: QuizSettingsModalProps): React.JSX.Elem
           </TouchableWithoutFeedback>
         </View>
       </TouchableWithoutFeedback>
-    </Modal>
+    </ModalPortal>
   );
 }

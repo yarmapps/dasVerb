@@ -1,4 +1,12 @@
-import { formatCountdownHHMMSS } from '../services/promoService';
+import {
+  formatCountdownHHMMSS,
+  getDebugCustomPromoExpiresAt,
+  isDebugBlackFridayEnabled,
+  isDebugCustomPromoEnabled,
+  resetPromoState,
+  setDebugBlackFriday,
+  setDebugCustomPromo,
+} from '../services/promoService';
 
 describe('formatCountdownHHMMSS', () => {
   it('returns HH:MM:SS without day prefix when remaining time is under 24 hours', () => {
@@ -18,5 +26,28 @@ describe('formatCountdownHHMMSS', () => {
   it('keeps total hours when no daysLabel is provided', () => {
     const twentyFiveHoursMs = 25 * 3600 * 1000;
     expect(formatCountdownHHMMSS(twentyFiveHoursMs)).toBe('25:00:00');
+  });
+});
+
+describe('promo debug state controls', () => {
+  beforeEach(() => {
+    resetPromoState();
+  });
+
+  it('toggles localized custom remote promo simulation and clears it on resetPromoState', () => {
+    expect(isDebugCustomPromoEnabled()).toBe(false);
+    expect(getDebugCustomPromoExpiresAt()).toBeNull();
+
+    setDebugCustomPromo(true, 24);
+    expect(isDebugCustomPromoEnabled()).toBe(true);
+    expect(getDebugCustomPromoExpiresAt()).toBeGreaterThan(Date.now());
+
+    setDebugBlackFriday(true, 12);
+    expect(isDebugBlackFridayEnabled()).toBe(true);
+
+    resetPromoState();
+    expect(isDebugCustomPromoEnabled()).toBe(false);
+    expect(getDebugCustomPromoExpiresAt()).toBeNull();
+    expect(isDebugBlackFridayEnabled()).toBe(false);
   });
 });

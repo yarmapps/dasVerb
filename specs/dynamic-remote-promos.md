@@ -63,7 +63,7 @@ Attached directly to any promotional RevenueCat Offering (**Product Catalog $\ri
 | `endDate`         | `string`                 | No       | `null`      | UTC schedule end (and live countdown target): `YYYY-MM-DD[THH:mm:ssZ]` or `MM-DD[THH:mm:ssZ]`. Date-only defaults to `T23:59:59.999Z`.         |
 | `priority`        | `number`                 | No       | `3`         | Positive finite integer/float (`> 0`). Higher value wins when multiple promos (including `welcome` = `2`) are active simultaneously.            |
 | `promoId`         | `string`                 | No       | Offering ID | Optional canonical analytics `promo_type` override (defaults to offering identifier, or `'black_friday'` for legacy Black Friday IDs).          |
-| `tag`             | `Record<string, string>` | Yes\*\*  | `null`      | Locale-keyed display label for banner & paywall badge (recommended 10–25 chars). (\*\*Falls back to client keys for legacy IDs.)                |
+| `tag`             | `Record<string, string>` | Yes\*\*  | `null`      | Locale-keyed display label for banner & paywall badge (recommended ≤ 16 chars). (\*\*Falls back to client keys for legacy IDs.)                 |
 | `saleBadge`       | `Record<string, string>` | No       | `null`      | Optional locale-keyed short word for starburst sticker (defaults to client's `promoBanner.saleBadge`, e.g. `SALE` / `АКЦИЯ`).                   |
 
 ### 2.3 TypeScript Data Contracts
@@ -249,17 +249,17 @@ Recurring schedule spanning December 26 of year $Y$ through January 7 of year $Y
     "uk": "НОВОРІЧНА АКЦІЯ",
     "es": "OFERTA AÑO NUEVO",
     "fr": "PROMO NOUVEL AN",
-    "it": "OFFERTA CAPODANNO",
+    "it": "PROMO CAPODANNO",
     "pt": "OFERTA ANO NOVO",
-    "pl": "PROMOCJA NOWOROCZNA",
+    "pl": "NOWY ROK PROMO",
     "nl": "NIEUWJAARSACTIE",
     "cs": "NOVOROČNÍ AKCE",
     "sk": "NOVOROČNÁ AKCIA",
     "hu": "ÚJÉVI AKCIÓ",
     "ro": "OFERTĂ ANUL NOU",
-    "hr": "NOVOGODIŠNJA AKCIJA",
+    "hr": "NOVOGOD. AKCIJA",
     "sl": "NOVOLETNA AKCIJA",
-    "el": "ΠΡΟΣΦΟΡΑ ΝΕΟΥ ΕΤΟΥΣ",
+    "el": "ΝΕΟ ΕΤΟΣ • SALE",
     "tr": "YILBAŞI FIRSATI",
     "ar": "عرض العام الجديد",
     "fa": "تخفیف سال نو",
@@ -283,19 +283,19 @@ Recurring schedule spanning December 26 of year $Y$ through January 7 of year $Y
     "en": "SPRING SALE",
     "ru": "ВЕСЕННЯЯ АКЦИЯ",
     "uk": "ВЕСНЯНА АКЦІЯ",
-    "es": "OFERTA DE PRIMAVERA",
-    "fr": "PROMO DE PRINTEMPS",
-    "it": "OFFERTA PRIMAVERA",
-    "pt": "OFERTA DE PRIMAVERA",
-    "pl": "WIOSENNA PROMOCJA",
+    "es": "OFERTA PRIMAVERA",
+    "fr": "PROMO PRINTEMPS",
+    "it": "PROMO PRIMAVERA",
+    "pt": "OFERTA PRIMAVERA",
+    "pl": "WIOSENNA OFERTA",
     "nl": "LENTEACTIE",
     "cs": "JARNÍ AKCE",
     "sk": "JARNÁ AKCIA",
     "hu": "TAVASZI AKCIÓ",
-    "ro": "OFERTĂ DE PRIMĂVARĂ",
+    "ro": "PROMO PRIMĂVARĂ",
     "hr": "PROLJETNA AKCIJA",
     "sl": "POMLADNA AKCIJA",
-    "el": "ΑΝΟΙΞΙΑΤΙΚΗ ΠΡΟΣΦΟΡΑ",
+    "el": "ΠΡΟΣΦΟΡΑ ΑΝΟΙΞΗΣ",
     "tr": "BAHAR FIRSATI",
     "ar": "عرض الربيع",
     "fa": "تخفیف بهاره",
@@ -331,11 +331,11 @@ Recurring schedule spanning December 26 of year $Y$ through January 7 of year $Y
     "ro": "OFERTĂ DE VARĂ",
     "hr": "LJETNA AKCIJA",
     "sl": "POLETNA AKCIJA",
-    "el": "ΚΑΛΟΚΑΙΡΙΝΗ ΠΡΟΣΦΟΡΑ",
+    "el": "ΚΑΛΟΚΑΙΡΙ SALE",
     "tr": "YAZ FIRSATI",
     "ar": "عرض الصيف",
     "fa": "تخفیف تابستانه",
-    "id": "PROMO MUSIM PANAS",
+    "id": "SALE MUSIM PANAS",
     "vi": "ƯU ĐÃI MÙA HÈ"
   }
 }
@@ -351,28 +351,28 @@ Recurring schedule spanning December 26 of year $Y$ through January 7 of year $Y
   "endDate": "10-05T23:59:59Z",
   "priority": 3,
   "tag": {
-    "de": "3. OKTOBER • AKTION",
-    "en": "GERMAN UNITY SALE",
-    "ru": "3 ОКТЯБРЯ • АКЦИЯ",
-    "uk": "3 ЖОВТНЯ • АКЦІЯ",
-    "es": "OFERTA 3 DE OCTUBRE",
-    "fr": "PROMO 3 OCTOBRE",
-    "it": "OFFERTA 3 OTTOBRE",
-    "pt": "OFERTA 3 DE OUTUBRO",
-    "pl": "PROMOCJA 3.10",
-    "nl": "3 OKTOBER ACTIE",
-    "cs": "AKCE 3. ŘÍJNA",
-    "sk": "AKCIA 3. OKTÓBRA",
-    "hu": "OKTÓBER 3. AKCIÓ",
-    "ro": "OFERTĂ 3 OCTOMBRIE",
-    "hr": "AKCIJA 3. LISTOPADA",
-    "sl": "AKCIJA 3. OKTOBRA",
-    "el": "ΠΡΟΣΦΟΡΑ 3 ΟΚΤΩΒΡΙΟΥ",
-    "tr": "3 EKİM FIRSATI",
-    "ar": "عرض يوم الوحدة",
-    "fa": "تخفیف روز اتحاد",
-    "id": "PROMO 3 OKTOBER",
-    "vi": "ƯU ĐÃI 3/10"
+    "de": "UNITY DAY SALE",
+    "en": "UNITY DAY SALE",
+    "ru": "UNITY DAY SALE",
+    "uk": "UNITY DAY SALE",
+    "es": "UNITY DAY SALE",
+    "fr": "UNITY DAY SALE",
+    "it": "UNITY DAY SALE",
+    "pt": "UNITY DAY SALE",
+    "pl": "UNITY DAY SALE",
+    "nl": "UNITY DAY SALE",
+    "cs": "UNITY DAY SALE",
+    "sk": "UNITY DAY SALE",
+    "hu": "UNITY DAY SALE",
+    "ro": "UNITY DAY SALE",
+    "hr": "UNITY DAY SALE",
+    "sl": "UNITY DAY SALE",
+    "el": "UNITY DAY SALE",
+    "tr": "UNITY DAY SALE",
+    "ar": "UNITY DAY SALE",
+    "fa": "UNITY DAY SALE",
+    "id": "UNITY DAY SALE",
+    "vi": "UNITY DAY SALE"
   }
 }
 ```
@@ -491,7 +491,7 @@ Client fallback in `resolvePromoTag(promo, intl)`:
 
 - **Files:** `src/components/PromoCountdownCard/PromoCountdownCard.tsx`, `src/components/PromoCountdownCard/PromoCountdownCard.styles.ts` (mounted in `src/screens/PracticeScreen/PracticeScreen.tsx`).
 - **Single-Line Layout Constraint:** `promoTagText` renders with `numberOfLines={1}`, `adjustsFontSizeToFit`, `minimumFontScale={0.8}`, `textTransform: 'uppercase'`, `letterSpacing: 0.5`.
-- **Copy Budget Rule for Dashboard Operators:** Keep `metadata.tag` values concise (**10–25 characters**) so the tag, discount pill (`-78%`), live `HH:MM:SS` countdown (or `Xd HH:MM:SS` via `promoBanner.daysShort`), and chevron fit cleanly on small screens (`360px` width) without excessive font shrinking.
+- **Copy Budget Rule for Dashboard Operators:** Keep `metadata.tag` values concise (**≤ 16 characters**) so the tag, discount pill (`-78%`), live `HH:MM:SS` countdown (or `Xd HH:MM:SS` via `promoBanner.daysShort`), and chevron fit cleanly on small screens (`360px` width) without excessive font shrinking.
 - **Theme Tokens (`src/styles/themeColors.ts`):**
   - Dark Mode: `colors.promoCardGradient` (`['#1E1145', '#2D1B69', '#1A0B2E']`), `colors.promoCardBorder` (`rgba(250, 204, 21, 0.45)`), Pill/Timer `colors.promoAccent` (`#FACC15`), Pill Text `colors.promoAccentText` (`#241641`).
   - Light Mode: `colors.promoCardGradient` (`['#FFFFFF', '#F4F8FF', '#EAF2FF']`), `colors.promoCardBorder` (`rgba(37, 99, 235, 0.35)`), Pill/Timer `colors.promoAccent` (`#2563EB`), Pill Text `colors.promoAccentText` (`#FFFFFF`).

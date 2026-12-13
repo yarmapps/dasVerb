@@ -8,6 +8,7 @@ import {
   ActivePromoInfo,
   getActivePromoFallback,
   getMappedPackages,
+  resolvePromoSaleBadge,
 } from '../../services/revenueCatService';
 import { subscribeToPromoChanges } from '../../services/promoService';
 
@@ -33,23 +34,29 @@ export const PromoStarburstBadge = memo(function PromoStarburstBadge({
 
   useEffect(() => {
     let cancelled = false;
-    getMappedPackages().then(mapped => {
-      if (!cancelled && mapped?.activePromo) {
-        setPromo(mapped.activePromo);
-        setNowMs(Date.now());
-      }
-    });
+    const refreshPromo = () => {
+      getMappedPackages()
+        .then(mapped => {
+          if (!cancelled) {
+            setPromo(mapped?.activePromo ?? getActivePromoFallback());
+            setNowMs(Date.now());
+          }
+        })
+        .catch(() => {
+          if (!cancelled) {
+            setPromo(getActivePromoFallback());
+            setNowMs(Date.now());
+          }
+        });
+    };
+
+    refreshPromo();
 
     const unsubscribe = subscribeToPromoChanges(() => {
       if (!cancelled) {
         setPromo(getActivePromoFallback());
         setNowMs(Date.now());
-        getMappedPackages().then(mapped => {
-          if (!cancelled && mapped?.activePromo) {
-            setPromo(mapped.activePromo);
-            setNowMs(Date.now());
-          }
-        });
+        refreshPromo();
       }
     });
 
@@ -76,7 +83,7 @@ export const PromoStarburstBadge = memo(function PromoStarburstBadge({
     return null;
   }
 
-  const saleLabel = intl.formatMessage({ id: 'promoBanner.saleBadge' });
+  const saleLabel = resolvePromoSaleBadge(promo, intl);
 
   return (
     <View style={[styles.container, style]} pointerEvents="none" testID="promo-starburst-badge">

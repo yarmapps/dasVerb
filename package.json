@@ -1,6 +1,6 @@
 {
   "name": "das-verb",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "main": "expo/AppEntry.js",
   "scripts": {
     "clean-build:android": "find node_modules -type d -path '*/android/build' -prune -exec rm -rf {} + 2>/dev/null; expo prebuild --clean && yarn android",
@@ -20,7 +20,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "eas-build-post-install": "yarn build:db",
-    "build:local:ios": "eas build --platform ios --profile production --local --output=./build.ipa",
+    "build:local:ios": "EXPO_ASC_API_KEY_PATH=./credentials/ios/AuthKey_3P98PH5M24.p8 EXPO_ASC_KEY_ID=3P98PH5M24 EXPO_ASC_ISSUER_ID=4222448c-08ac-4305-b6b8-471b102c1dbf EXPO_APPLE_TEAM_ID=3WRVWLVMHS EXPO_APPLE_TEAM_TYPE=INDIVIDUAL eas build --platform ios --profile production --local --output=./build.ipa",
     "build:local:android": "eas build --platform android --profile production --local --output=./build.aab",
     "bump-version": "node scripts/bump-version.js",
     "generate:screenshots": "node scripts/generate-appstore-screenshots.mjs",
@@ -39,7 +39,7 @@
     "publish:metadata:android": "fastlane android sync_metadata",
     "publish:screenshots:android": "fastlane android sync_screenshots",
     "publish:subscription:yearly": "fastlane ios sync_yearly_subscription_localizations",
-    "publish:app-connect": "eas submit --platform ios --path ./build.ipa",
+    "publish:app-connect": "EXPO_ASC_API_KEY_PATH=./credentials/ios/AuthKey_3P98PH5M24.p8 EXPO_ASC_KEY_ID=3P98PH5M24 EXPO_ASC_ISSUER_ID=4222448c-08ac-4305-b6b8-471b102c1dbf EXPO_APPLE_TEAM_ID=3WRVWLVMHS EXPO_APPLE_TEAM_TYPE=INDIVIDUAL eas submit --platform ios --path ./build.ipa",
     "============= DOWNLOAD SCRIPTS =============": "================================",
     "download:metadata:ios": "fastlane ios download_metadata",
     "download:screenshots:ios": "fastlane ios download_screenshots",

@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { Modal, View, Text, TouchableOpacity, ScrollView, StatusBar } from 'react-native';
+import { View, Text, TouchableOpacity, ScrollView, StatusBar } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons, FontAwesome5 } from '@expo/vector-icons';
 import { useIntl } from 'react-intl';
@@ -8,6 +8,7 @@ import { ScreenBackground } from '../ScreenBackground/ScreenBackground';
 import { ConfettiOverlay } from '../ConfettiOverlay/ConfettiOverlay';
 import { GenericLevelCircle } from '../GenericLevelCircle/GenericLevelCircle';
 import { useAppTheme } from '../../context/ThemeContext';
+import { ModalPortal } from '../../context/ModalPortalContext';
 import { soundService } from '../../services/soundService';
 import { Spacing } from '../../styles/spacing';
 import { createStyles } from './MonthlySummaryModal.styles';
@@ -77,7 +78,7 @@ export function MonthlySummaryModal({
     : 'monthlyRecap.finishedHeadline';
 
   return (
-    <Modal visible={visible} animationType="fade" transparent={false} onRequestClose={handleClose}>
+    <ModalPortal visible={visible} onRequestClose={handleClose}>
       <ScreenBackground>
         <StatusBar barStyle={isDark ? 'light-content' : 'dark-content'} />
         <SafeAreaView style={styles.safeArea} edges={['left', 'right']}>
@@ -201,6 +202,6 @@ export function MonthlySummaryModal({
           </View>
         </SafeAreaView>
       </ScreenBackground>
-    </Modal>
+    </ModalPortal>
   );
 }

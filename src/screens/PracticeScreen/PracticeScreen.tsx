@@ -36,6 +36,7 @@ import { createStyles } from './PracticeScreen.styles';
 import { useFeatureFlag } from '../../services/featuresService';
 import { trackEvent } from '../../services/analyticsService';
 import { activateWelcomePromo, getWelcomePromoExpiresAt } from '../../services/promoService';
+import { isAppUpdateModalOpen, subscribeToAppUpdateModalOpen } from '../../hooks/useAppUpdate';
 
 type NavigationProp = NativeStackNavigationProp<PracticeStackParamList & RootStackParamList>;
 
@@ -58,6 +59,9 @@ export function PracticeScreen(): React.JSX.Element {
   } = useMonthlySummary(isLeaderboardActive);
 
   const [showNameModal, setShowNameModal] = useState(false);
+  const [isUpdateModalOpen, setIsUpdateModalOpen] = useState(() => isAppUpdateModalOpen());
+
+  useEffect(() => subscribeToAppUpdateModalOpen(setIsUpdateModalOpen), []);
 
   useEffect(() => {
     if (!isPremium && getWelcomePromoExpiresAt() === null) {
@@ -66,7 +70,7 @@ export function PracticeScreen(): React.JSX.Element {
   }, [isPremium]);
 
   useEffect(() => {
-    if (showPremiumSheet || isMonthlyRecapVisible) return;
+    if (showPremiumSheet || isMonthlyRecapVisible || isUpdateModalOpen) return;
 
     const timer = setTimeout(() => {
       const currentSettings = getSettings();
@@ -85,7 +89,7 @@ export function PracticeScreen(): React.JSX.Element {
     }, 600);
 
     return () => clearTimeout(timer);
-  }, [showPremiumSheet, isMonthlyRecapVisible]);
+  }, [showPremiumSheet, isMonthlyRecapVisible, isUpdateModalOpen]);
 
   const handleSaveNameModal = async (savedName: string) => {
     soundService.playTapSound();
@@ -198,12 +202,12 @@ export function PracticeScreen(): React.JSX.Element {
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
         >
-          {/* 0. Promotional Countdown Card (Welcome / Black Friday) */}
+          {/* 0. Promotional Countdown Card (Welcome / Black Friday / Dynamic Remote) */}
           <PromoCountdownCard
             isPremium={isPremium || !isPremiumFeature}
             onPress={promoType => {
               setPremiumSheetSource(
-                promoType === 'black_friday' ? 'promo_black_friday' : 'promo_welcome',
+                promoType.startsWith('promo_') ? promoType : `promo_${promoType}`,
               );
               setShowPremiumSheet(true);
             }}

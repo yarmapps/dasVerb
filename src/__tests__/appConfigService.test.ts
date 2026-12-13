@@ -131,9 +131,11 @@ describe('appConfigService', () => {
     expect(shouldUseTtsFallbackForTranslationLocale('ru-RU')).toBe(false);
     expect(shouldUseTtsFallbackForTranslationLocale('uk')).toBe(false);
     expect(shouldUseTtsFallbackForTranslationLocale('es')).toBe(false);
-    expect(shouldUseTtsFallbackForTranslationLocale('fr')).toBe(true);
-    expect(shouldUseTtsFallbackForTranslationLocale('fr-FR')).toBe(true);
-    expect(shouldUseTtsFallbackForTranslationLocale('tr')).toBe(true);
+    expect(shouldUseTtsFallbackForTranslationLocale('fr')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('fr-FR')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('tr')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('it')).toBe(true);
+    expect(shouldUseTtsFallbackForTranslationLocale('it-IT')).toBe(true);
     expect(shouldUseTtsFallbackForTranslationLocale('pl')).toBe(true);
 
     global.fetch = jest.fn().mockResolvedValue({
@@ -148,7 +150,7 @@ describe('appConfigService', () => {
     await appConfigService.init(500);
 
     expect(getTtsFallbackTranslationLocales()).toEqual([]);
-    expect(shouldUseTtsFallbackForTranslationLocale('fr')).toBe(false);
-    expect(shouldUseTtsFallbackForTranslationLocale('tr')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('it')).toBe(false);
+    expect(shouldUseTtsFallbackForTranslationLocale('pl')).toBe(false);
   });
 });

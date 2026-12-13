@@ -1,4 +1,5 @@
 import { Platform, Linking } from 'react-native';
+import type { IntlShape } from 'react-intl';
 import Purchases, {
   LOG_LEVEL,
   PurchasesPackage,
@@ -15,10 +16,20 @@ import { ensureInitialPremiumBackup, restoreCloudProgress } from './cloudSyncSer
 import {
   activateWelcomePromo,
   getDebugBlackFridayExpiresAt,
+  getDebugCustomPromoExpiresAt,
   getWelcomePromoExpiresAt,
   isDebugBlackFridayEnabled,
+  isDebugCustomPromoEnabled,
   isWelcomePromoActive,
 } from './promoService';
+import {
+  evaluatePromoSchedule,
+  extractLocalizedStrings,
+  getCanonicalPromoType,
+  isRemotePromoOffering,
+  parsePromoPriority,
+  resolveLocalizedPromoText,
+} from '../utils/promoMetadataParser';
 import { initAppsFlyer } from './appsFlyerService';
 
 /* ── API keys ──────────────────────────────────────────────── */
@@ -199,10 +210,11 @@ export async function getOfferings(): Promise<PurchasesOfferings | null> {
   }
 }
 
-export type PromoType = 'welcome' | 'black_friday';
+export type PromoType = string;
 
 export interface ActivePromoInfo {
   type: PromoType;
+  offeringId?: string;
   priority: number;
   pkg?: PurchasesPackage;
   priceString: string;
@@ -210,6 +222,69 @@ export interface ActivePromoInfo {
   originalPriceString: string;
   discountPercent: number;
   expiresAt: number | null;
+  localizedTags?: Record<string, string>;
+  localizedSaleBadges?: Record<string, string>;
+}
+
+const DEBUG_CUSTOM_PROMO_TAGS: Record<string, string> = {
+  de: 'NEUJAHRS-AKTION',
+  en: 'NEW YEAR SALE',
+  ru: 'НОВОГОДНЯЯ АКЦИЯ',
+  uk: 'НОВОРІЧНА АКЦІЯ',
+  es: 'OFERTA AÑO NUEVO',
+  fr: 'PROMO NOUVEL AN',
+  it: 'PROMO CAPODANNO',
+  pt: 'OFERTA ANO NOVO',
+  pl: 'NOWY ROK PROMO',
+  nl: 'NIEUWJAARSACTIE',
+  cs: 'NOVOROČNÍ AKCE',
+  sk: 'NOVOROČNÁ AKCIA',
+  hu: 'ÚJÉVI AKCIÓ',
+  ro: 'OFERTĂ ANUL NOU',
+  hr: 'NOVOGOD. AKCIJA',
+  sl: 'NOVOLETNA AKCIJA',
+  el: 'ΝΕΟ ΕΤΟΣ • SALE',
+  tr: 'YILBAŞI FIRSATI',
+  ar: 'عرض العام الجديد',
+  fa: 'تخفیف سال نو',
+  id: 'PROMO TAHUN BARU',
+  vi: 'ƯU ĐÃI NĂM MỚI',
+};
+
+/**
+ * Resolve the display tag for an active promo using RevenueCat localized metadata,
+ * falling back to built-in translation keys for legacy promo types.
+ */
+export function resolvePromoTag(promo: ActivePromoInfo, intl: IntlShape): string {
+  const remoteTag = resolveLocalizedPromoText(promo.localizedTags, intl.locale);
+  if (remoteTag) {
+    return remoteTag;
+  }
+
+  if (promo.type === 'welcome') {
+    return intl.formatMessage({ id: 'promoBanner.welcomeTag' });
+  }
+  if (promo.type === 'black_friday') {
+    return intl.formatMessage({ id: 'promoBanner.blackFridayTag' });
+  }
+  return intl.formatMessage({ id: 'promoBanner.saleBadge' });
+}
+
+/**
+ * Resolve the short starburst badge label (e.g. "SALE" / "АКЦИЯ"), preferring
+ * optional `metadata.saleBadge` localization over the built-in translation key.
+ */
+export function resolvePromoSaleBadge(
+  promo: ActivePromoInfo | null | undefined,
+  intl: IntlShape,
+): string {
+  if (promo) {
+    const remoteBadge = resolveLocalizedPromoText(promo.localizedSaleBadges, intl.locale);
+    if (remoteBadge) {
+      return remoteBadge;
+    }
+  }
+  return intl.formatMessage({ id: 'promoBanner.saleBadge' });
 }
 
 export interface FreeTrialInfo {
@@ -235,71 +310,44 @@ export type MappedPackages = {
 };
 
 /**
- * Evaluate Hybrid Option 1 + Option 2 for the `black_friday` RevenueCat offering metadata:
- * - If `metadata.enabled === false` -> inactive.
- * - If `startDate` or `endDate` is provided -> active only when `Date.now()` is within [startDate, endDate].
- * - Otherwise -> active only when `metadata.enabled === true` (or debug simulation is enabled).
+ * Evaluate remote RevenueCat promo offering schedule & priority.
  */
-function evaluateBlackFridayOffering(offering?: PurchasesOffering): {
+function evaluateRemotePromoOffering(offering: PurchasesOffering): {
   active: boolean;
   expiresAt: number | null;
   priority: number;
 } {
-  const rawPriority = Number(offering?.metadata?.priority);
-  const priority = Number.isFinite(rawPriority) && rawPriority > 0 ? rawPriority : 3;
-
-  if (isDebugBlackFridayEnabled()) {
-    return {
-      active: true,
-      expiresAt: getDebugBlackFridayExpiresAt(),
-      priority,
-    };
-  }
-
-  const metadata = offering?.metadata;
-  if (!metadata) {
-    return { active: false, expiresAt: null, priority };
-  }
-
-  if (metadata.enabled === false) {
-    return { active: false, expiresAt: null, priority };
-  }
-
-  const startMs =
-    typeof metadata.startDate === 'string' ? Date.parse(metadata.startDate) : Number.NaN;
-  const endMs = typeof metadata.endDate === 'string' ? Date.parse(metadata.endDate) : Number.NaN;
-  const hasStart = !Number.isNaN(startMs);
-  const hasEnd = !Number.isNaN(endMs);
-
-  if (hasStart || hasEnd) {
-    const now = Date.now();
-    if (hasStart && now < startMs) {
-      return { active: false, expiresAt: null, priority };
-    }
-    if (hasEnd && now > endMs) {
-      return { active: false, expiresAt: null, priority };
-    }
-    return {
-      active: true,
-      expiresAt: hasEnd ? endMs : null,
-      priority,
-    };
-  }
-
-  if (metadata.enabled === true) {
-    return { active: true, expiresAt: null, priority };
-  }
-
-  return { active: false, expiresAt: null, priority };
+  const priority = parsePromoPriority(offering.metadata?.priority, 3);
+  const schedule = evaluatePromoSchedule(offering.metadata);
+  return {
+    active: schedule.active,
+    expiresAt: schedule.expiresAt,
+    priority,
+  };
 }
 
 /**
  * Resolve active promo fallback info when local promo state is active (or before RevenueCat finishes loading).
  */
 export function getActivePromoFallback(): ActivePromoInfo | null {
+  if (isDebugCustomPromoEnabled()) {
+    return {
+      type: 'promo_new_year',
+      offeringId: 'promo_new_year',
+      priority: 4,
+      priceString: '€12.99',
+      monthlyPriceString: '€1.08',
+      originalPriceString: '€24.99',
+      discountPercent: 78,
+      expiresAt: getDebugCustomPromoExpiresAt(),
+      localizedTags: DEBUG_CUSTOM_PROMO_TAGS,
+    };
+  }
+
   if (isDebugBlackFridayEnabled()) {
     return {
       type: 'black_friday',
+      offeringId: 'premium_black_friday',
       priority: 3,
       priceString: '€12.99',
       monthlyPriceString: '€1.08',
@@ -312,6 +360,7 @@ export function getActivePromoFallback(): ActivePromoInfo | null {
   if (isWelcomePromoActive()) {
     return {
       type: 'welcome',
+      offeringId: 'premium_welcome',
       priority: 2,
       priceString: '€16.99',
       monthlyPriceString: '€1.42',
@@ -423,11 +472,20 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
       fallbackPriceStr: string,
       fallbackMonthlyStr: string,
       fallbackDiscount: number,
+      fallbackOfferingId?: string,
+      fallbackLocalizedTags?: Record<string, string>,
     ): ActivePromoInfo => {
       const promoPkg =
         offering?.annual ??
-        offering?.availablePackages.find(p => p.packageType === PACKAGE_TYPE.ANNUAL) ??
+        offering?.availablePackages.find(
+          packageItem => packageItem.packageType === PACKAGE_TYPE.ANNUAL,
+        ) ??
         offering?.availablePackages[0];
+
+      const offeringId = offering?.identifier ?? fallbackOfferingId;
+      const localizedTags =
+        extractLocalizedStrings(offering?.metadata?.tag) ?? fallbackLocalizedTags;
+      const localizedSaleBadges = extractLocalizedStrings(offering?.metadata?.saleBadge);
 
       if (promoPkg?.product) {
         const { price, currencyCode, priceString, pricePerMonthString } = promoPkg.product;
@@ -441,6 +499,7 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
 
         return {
           type,
+          offeringId,
           priority,
           pkg: promoPkg,
           priceString: priceString || fallbackPriceStr,
@@ -448,11 +507,14 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
           originalPriceString: originalAnnualPriceString,
           discountPercent: calculatedDiscount > 0 ? calculatedDiscount : fallbackDiscount,
           expiresAt,
+          localizedTags,
+          localizedSaleBadges,
         };
       }
 
       return {
         type,
+        offeringId,
         priority,
         pkg: yearlyPackage,
         priceString: fallbackPriceStr,
@@ -460,6 +522,8 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
         originalPriceString: originalAnnualPriceString,
         discountPercent: fallbackDiscount,
         expiresAt,
+        localizedTags,
+        localizedSaleBadges,
       };
     };
 
@@ -474,9 +538,7 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
     }
 
     if (isWelcomePromoActive()) {
-      const rawWelcomePriority = Number(welcomeOffering?.metadata?.priority);
-      const welcomePriority =
-        Number.isFinite(rawWelcomePriority) && rawWelcomePriority > 0 ? rawWelcomePriority : 2;
+      const welcomePriority = parsePromoPriority(welcomeOffering?.metadata?.priority, 2);
       candidates.push(
         buildPromoCandidate(
           'welcome',
@@ -486,28 +548,79 @@ export async function getMappedPackages(): Promise<MappedPackages | null> {
           '€16.99',
           '€1.42',
           72,
+          welcomeOffering?.identifier ?? 'premium_welcome',
         ),
       );
     }
 
     const bfOffering = offerings.all?.premium_black_friday ?? offerings.all?.black_friday;
-    const bfEval = evaluateBlackFridayOffering(bfOffering);
-    if (bfEval.active) {
+    if (isDebugBlackFridayEnabled()) {
       candidates.push(
         buildPromoCandidate(
           'black_friday',
           bfOffering,
-          bfEval.priority,
-          bfEval.expiresAt,
+          parsePromoPriority(bfOffering?.metadata?.priority, 3),
+          getDebugBlackFridayExpiresAt(),
           '€12.99',
           '€1.08',
           78,
+          bfOffering?.identifier ?? 'premium_black_friday',
         ),
       );
     }
 
+    if (isDebugCustomPromoEnabled()) {
+      const customOffering = offerings.all?.promo_new_year;
+      candidates.push(
+        buildPromoCandidate(
+          'promo_new_year',
+          customOffering,
+          4,
+          getDebugCustomPromoExpiresAt(),
+          '€12.99',
+          '€1.08',
+          78,
+          customOffering?.identifier ?? 'promo_new_year',
+          DEBUG_CUSTOM_PROMO_TAGS,
+        ),
+      );
+    }
+
+    for (const offering of Object.values(offerings.all || {})) {
+      if (!isRemotePromoOffering(offering.identifier, offering.metadata)) {
+        continue;
+      }
+      if (
+        isDebugBlackFridayEnabled() &&
+        (offering.identifier === 'premium_black_friday' || offering.identifier === 'black_friday')
+      ) {
+        continue;
+      }
+      if (isDebugCustomPromoEnabled() && offering.identifier === 'promo_new_year') {
+        continue;
+      }
+
+      const evalResult = evaluateRemotePromoOffering(offering);
+      if (evalResult.active) {
+        const promoType = getCanonicalPromoType(offering.identifier, offering.metadata);
+        candidates.push(
+          buildPromoCandidate(
+            promoType,
+            offering,
+            evalResult.priority,
+            evalResult.expiresAt,
+            '€12.99',
+            '€1.08',
+            78,
+          ),
+        );
+      }
+    }
+
     candidates.sort(
-      (firstCandidate, secondCandidate) => secondCandidate.priority - firstCandidate.priority,
+      (firstCandidate, secondCandidate) =>
+        secondCandidate.priority - firstCandidate.priority ||
+        secondCandidate.discountPercent - firstCandidate.discountPercent,
     );
     const activePromo = candidates.length > 0 ? candidates[0] : null;
 

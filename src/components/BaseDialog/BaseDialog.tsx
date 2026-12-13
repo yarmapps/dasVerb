@@ -1,18 +1,17 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import {
-  Modal,
   View,
   Text,
   TouchableOpacity,
   KeyboardAvoidingView,
   Platform,
   Keyboard,
-  TouchableWithoutFeedback,
   ViewStyle,
   TextStyle,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useAppTheme } from '../../context/ThemeContext';
+import { ModalPortal } from '../../context/ModalPortalContext';
 import { soundService } from '../../services/soundService';
 import { createStyles } from './BaseDialog.styles';
 
@@ -68,11 +67,27 @@ export function BaseDialog({
 }: BaseDialogProps): React.JSX.Element | null {
   const { colors, isDark } = useAppTheme();
   const styles = useMemo(() => createStyles(colors, isDark), [colors, isDark]);
+  const wasVisibleRef = useRef(false);
+
+  useEffect(() => {
+    if (!visible && wasVisibleRef.current) {
+      Keyboard.dismiss();
+    }
+    wasVisibleRef.current = visible;
+  }, [visible]);
 
   const handleClose = () => {
     Keyboard.dismiss();
     soundService.playTapSound();
     onClose?.();
+  };
+
+  const handleBackdropPress = () => {
+    Keyboard.dismiss();
+    if (onClose) {
+      soundService.playTapSound();
+      onClose();
+    }
   };
 
   const handlePrimaryPress = () => {
@@ -87,26 +102,14 @@ export function BaseDialog({
     secondaryButton?.onPress();
   };
 
-  if (!visible) {
-    return null;
-  }
-
   return (
-    <Modal
-      visible={visible}
-      animationType="fade"
-      transparent
-      onRequestClose={handleClose}
-      onDismiss={() => {
-        Keyboard.dismiss();
-      }}
-    >
-      <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
+    <ModalPortal visible={visible} onRequestClose={onClose ? handleClose : undefined}>
+      {visible && (
         <View style={styles.overlay}>
           <TouchableOpacity
             style={styles.backdrop}
             activeOpacity={1}
-            onPress={onClose ? handleClose : undefined}
+            onPress={handleBackdropPress}
             testID={backdropTestID}
           />
 
@@ -232,7 +235,7 @@ export function BaseDialog({
             </View>
           </KeyboardAvoidingView>
         </View>
-      </TouchableWithoutFeedback>
-    </Modal>
+      )}
+    </ModalPortal>
   );
 }

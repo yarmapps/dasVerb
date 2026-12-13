@@ -3,7 +3,7 @@ import { ThemeColors } from '../../styles/themeColors';
 import { Typography } from '../../styles/typography';
 import { Spacing } from '../../styles/spacing';
 
-export const createStyles = (colors: ThemeColors) =>
+export const createStyles = (colors: ThemeColors, bottomInset = 0) =>
   StyleSheet.create({
     container: {
       flex: 1,
@@ -15,7 +15,7 @@ export const createStyles = (colors: ThemeColors) =>
       paddingTop: Spacing.md,
     },
     scrollContent: {
-      paddingBottom: Spacing.xxl,
+      paddingBottom: Spacing.xxl + bottomInset,
     },
     sectionTitle: {
       fontSize: Typography.fontSize.xs,

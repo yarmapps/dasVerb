@@ -6,6 +6,8 @@ const storage = createStorage('app-promo-storage');
 const WELCOME_PROMO_EXPIRES_AT_KEY = 'welcome_promo_expires_at';
 const DEBUG_SIMULATE_BLACK_FRIDAY_KEY = 'debug_simulate_black_friday';
 const DEBUG_BLACK_FRIDAY_EXPIRES_AT_KEY = 'debug_black_friday_expires_at';
+const DEBUG_SIMULATE_CUSTOM_PROMO_KEY = 'debug_simulate_custom_promo';
+const DEBUG_CUSTOM_PROMO_EXPIRES_AT_KEY = 'debug_custom_promo_expires_at';
 
 type PromoListener = () => void;
 const listeners: Set<PromoListener> = new Set();
@@ -112,12 +114,36 @@ export function getDebugBlackFridayExpiresAt(): number | null {
 }
 
 /**
+ * Toggle local localized custom remote promo simulation (e.g. New Year campaign, priority 4).
+ */
+export function setDebugCustomPromo(enabled: boolean, durationHours = 48): void {
+  storage.set(DEBUG_SIMULATE_CUSTOM_PROMO_KEY, enabled ? 'true' : 'false');
+  if (enabled) {
+    const expiresAt = Date.now() + durationHours * 60 * 60 * 1000;
+    storage.set(DEBUG_CUSTOM_PROMO_EXPIRES_AT_KEY, String(expiresAt));
+  } else {
+    storage.delete(DEBUG_CUSTOM_PROMO_EXPIRES_AT_KEY);
+  }
+  notifyListeners();
+}
+
+export function isDebugCustomPromoEnabled(): boolean {
+  return storage.getString(DEBUG_SIMULATE_CUSTOM_PROMO_KEY) === 'true';
+}
+
+export function getDebugCustomPromoExpiresAt(): number | null {
+  return getNumber(DEBUG_CUSTOM_PROMO_EXPIRES_AT_KEY);
+}
+
+/**
  * Reset all promo state (used by Debug screen and fresh install simulation).
  */
 export function resetPromoState(): void {
   storage.delete(WELCOME_PROMO_EXPIRES_AT_KEY);
   storage.delete(DEBUG_SIMULATE_BLACK_FRIDAY_KEY);
   storage.delete(DEBUG_BLACK_FRIDAY_EXPIRES_AT_KEY);
+  storage.delete(DEBUG_SIMULATE_CUSTOM_PROMO_KEY);
+  storage.delete(DEBUG_CUSTOM_PROMO_EXPIRES_AT_KEY);
   notifyListeners();
 }
 

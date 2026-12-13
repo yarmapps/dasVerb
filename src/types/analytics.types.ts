@@ -182,6 +182,9 @@ export interface SettingsQuizInputModeChangedParams {
 export interface PaywallSheetShownParams {
   source?: string;
   has_trial?: boolean;
+  promo_type?: string;
+  offering_id?: string;
+  is_promo_active?: boolean;
 }
 
 export interface PaywallPlanSelectedParams {
@@ -194,16 +197,19 @@ export interface PaywallPurchaseStartedParams {
   plan_id: string;
   source?: string;
   promo_type?: string;
+  offering_id?: string;
 }
 
 export interface PaywallPurchaseSuccessParams {
   plan_id: string;
   source?: string;
   promo_type?: string;
+  offering_id?: string;
 }
 
 export interface PromoCountdownCardClickedParams {
-  promo_type: 'welcome' | 'black_friday';
+  promo_type: string;
+  offering_id?: string;
   discount_percent: number;
 }
 

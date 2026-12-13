@@ -17,6 +17,29 @@ type DebugUpdateListener = (state: AppUpdateState | null) => void;
 const debugListeners = new Set<DebugUpdateListener>();
 let currentDebugOverride: AppUpdateState | null = null;
 
+type ModalOpenListener = (isOpen: boolean) => void;
+const modalOpenListeners = new Set<ModalOpenListener>();
+let appUpdateModalOpen = false;
+
+export function setAppUpdateModalOpen(isOpen: boolean): void {
+  if (appUpdateModalOpen === isOpen) {
+    return;
+  }
+  appUpdateModalOpen = isOpen;
+  modalOpenListeners.forEach(listener => listener(isOpen));
+}
+
+export function isAppUpdateModalOpen(): boolean {
+  return appUpdateModalOpen;
+}
+
+export function subscribeToAppUpdateModalOpen(listener: ModalOpenListener): () => void {
+  modalOpenListeners.add(listener);
+  return () => {
+    modalOpenListeners.delete(listener);
+  };
+}
+
 export function triggerDebugAppUpdate(type: UpdateType | null): void {
   if (type === null || type === 'none') {
     currentDebugOverride = null;

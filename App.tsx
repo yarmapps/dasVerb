@@ -5,6 +5,7 @@ import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ThemeProvider, useAppTheme } from './src/context/ThemeContext';
 import { LocaleProvider } from './src/context/LocaleContext';
+import { ModalPortalProvider } from './src/context/ModalPortalContext';
 import { RootNavigator } from './src/navigation/RootNavigator';
 import { AppUpdateModal } from './src/components/AppUpdateModal/AppUpdateModal';
 import { ENABLE_ADS } from './src/ads/adConfig';
@@ -65,15 +66,17 @@ function AppContent(): React.JSX.Element {
   }, [colors, isDark]);
 
   return (
-    <NavigationContainer
-      ref={navigationRef}
-      onReady={onNavigationReady}
-      onStateChange={onNavigationStateChange}
-      theme={navigationTheme}
-    >
-      <RootNavigator />
+    <ModalPortalProvider>
+      <NavigationContainer
+        ref={navigationRef}
+        onReady={onNavigationReady}
+        onStateChange={onNavigationStateChange}
+        theme={navigationTheme}
+      >
+        <RootNavigator />
+      </NavigationContainer>
       <AppUpdateModal />
-    </NavigationContainer>
+    </ModalPortalProvider>
   );
 }
 

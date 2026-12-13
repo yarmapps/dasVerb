@@ -4,7 +4,6 @@ import {
   Text,
   TouchableOpacity,
   Pressable,
-  Modal,
   Dimensions,
   Animated,
   Easing,
@@ -15,6 +14,7 @@ import { Svg, Path, Defs, Mask, Rect } from 'react-native-svg';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { useIntl } from 'react-intl';
 import { useAppTheme } from '../../context/ThemeContext';
+import { ModalPortal } from '../../context/ModalPortalContext';
 import { Spacing } from '../../styles/spacing';
 import { createStyles } from './QuizSettingsOnboardingOverlay.styles';
 
@@ -83,13 +83,7 @@ export function QuizSettingsOnboardingOverlay(
   const tooltipTop = arrowTop + baseY + equalGap;
 
   return (
-    <Modal
-      transparent
-      visible={visible}
-      animationType="none"
-      statusBarTranslucent
-      onRequestClose={onDismiss}
-    >
+    <ModalPortal visible={visible} onRequestClose={onDismiss}>
       <Animated.View
         style={[styles.container, { opacity: fadeAnim }]}
         testID="quiz-settings-onboarding-overlay"
@@ -196,6 +190,6 @@ export function QuizSettingsOnboardingOverlay(
           </View>
         </View>
       </Animated.View>
-    </Modal>
+    </ModalPortal>
   );
 }

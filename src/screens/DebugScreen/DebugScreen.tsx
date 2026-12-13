@@ -34,9 +34,11 @@ import {
   activateWelcomePromo,
   activateWelcomePromoMs,
   isDebugBlackFridayEnabled,
+  isDebugCustomPromoEnabled,
   isWelcomePromoActive,
   resetPromoState,
   setDebugBlackFriday,
+  setDebugCustomPromo,
 } from '../../services/promoService';
 import {
   isFeatureEnabled,
@@ -495,6 +497,7 @@ export function DebugScreen(): React.JSX.Element {
             onPress={() => {
               setPremiumEnabled(false);
               setDebugBlackFriday(false);
+              setDebugCustomPromo(false);
               activateWelcomePromo(24, true);
               refreshState();
               Alert.alert(
@@ -518,6 +521,7 @@ export function DebugScreen(): React.JSX.Element {
             onPress={() => {
               setPremiumEnabled(false);
               setDebugBlackFriday(false);
+              setDebugCustomPromo(false);
               activateWelcomePromoMs(15 * 1000);
               refreshState();
               Alert.alert(
@@ -566,11 +570,42 @@ export function DebugScreen(): React.JSX.Element {
           </TouchableOpacity>
 
           <TouchableOpacity
+            style={[
+              styles.actionButton,
+              isDebugCustomPromoEnabled() ? styles.actionButtonWarning : undefined,
+            ]}
+            onPress={() => {
+              setPremiumEnabled(false);
+              const next = !isDebugCustomPromoEnabled();
+              setDebugCustomPromo(next, 48);
+              refreshState();
+              Alert.alert(
+                next ? 'Custom Remote Promo Activated' : 'Custom Remote Promo Disabled',
+                next
+                  ? 'Localized New Year remote promo (priority 4, -78% / €12.99) with 48h countdown is now active.'
+                  : 'Custom remote promo simulation turned off.',
+              );
+            }}
+            activeOpacity={0.7}
+            testID="debug-toggle-custom-remote-promo"
+          >
+            <FontAwesome5 name="tags" size={14} color={colors.white} style={styles.buttonIcon} />
+            <Text style={styles.actionButtonTextLight}>
+              {isDebugCustomPromoEnabled()
+                ? 'Disable Custom Remote Promo'
+                : 'Toggle Custom Remote Promo (Localized)'}
+            </Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
             style={[styles.actionButton, styles.actionButtonWarning]}
             onPress={() => {
               resetPromoState();
               refreshState();
-              Alert.alert('Promos Reset', 'All Welcome and Black Friday promo states cleared.');
+              Alert.alert(
+                'Promos Reset',
+                'All Welcome, Black Friday and Custom promo states cleared.',
+              );
             }}
             activeOpacity={0.7}
             testID="debug-reset-promo-timers"

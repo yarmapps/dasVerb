@@ -101,15 +101,15 @@ describe('speechService', () => {
     await speechService.speakTranslation(
       'anrufen',
       's1',
-      'fr-FR',
-      "J'appelle ma mère ce soir parce que c'est son anniversaire.",
+      'pl-PL',
+      'Dzwonię dziś wieczorem do mamy.',
     );
 
     expect(getAudioSpy).not.toHaveBeenCalled();
     expect(Speech.speak).toHaveBeenCalledWith(
-      "J'appelle ma mère ce soir parce que c'est son anniversaire.",
+      'Dzwonię dziś wieczorem do mamy.',
       expect.objectContaining({
-        language: 'fr-FR',
+        language: 'pl-PL',
       }),
     );
 
