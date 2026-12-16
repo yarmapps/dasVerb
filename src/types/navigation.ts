@@ -38,6 +38,7 @@ export interface QuizResultsParams {
   checkpointNumber?: number;
   fromIndex?: number;
   toIndex?: number;
+  infinitives?: string[];
   isSmartQuiz?: boolean;
   isCategoryQuiz?: boolean;
   categoryId?: string;

@@ -59,12 +59,13 @@ describe('progressService', () => {
     expect(progressFromUmlaut.status).toBe('trophy');
   });
 
-  it('should track sentence attempts, successes, and errors accurately', () => {
+  it('should track sentence attempts, successes, errors, and consecutiveCorrect accurately', () => {
     const sentenceKey = 'anrufen_s1';
     expect(progressService.getSentenceStats(sentenceKey)).toEqual({
       attempts: 0,
       correct: 0,
       incorrect: 0,
+      consecutiveCorrect: 0,
     });
 
     progressService.recordSentenceResult(sentenceKey, false);
@@ -73,13 +74,24 @@ describe('progressService', () => {
       attempts: 2,
       correct: 0,
       incorrect: 2,
+      consecutiveCorrect: 0,
     });
 
     progressService.recordSentenceResult(sentenceKey, true);
+    progressService.recordSentenceResult(sentenceKey, true);
     expect(progressService.getSentenceStats(sentenceKey)).toEqual({
-      attempts: 3,
-      correct: 1,
+      attempts: 4,
+      correct: 2,
       incorrect: 2,
+      consecutiveCorrect: 2,
+    });
+
+    progressService.recordSentenceResult(sentenceKey, false);
+    expect(progressService.getSentenceStats(sentenceKey)).toEqual({
+      attempts: 5,
+      correct: 2,
+      incorrect: 3,
+      consecutiveCorrect: 0,
     });
   });
 

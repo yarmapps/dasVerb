@@ -274,9 +274,6 @@ export function PrepositionsPracticeListScreen(): React.JSX.Element {
                     { id: 'prepositionsPracticeListScreen.finalTestTitle' },
                     { level: activeCefr },
                   )}
-                  subtitle={intl.formatMessage({
-                    id: 'prepositionsPracticeListScreen.finalTestSubtitle',
-                  })}
                   status={progress.status}
                   isFinal={true}
                   isLocked={itemLocked}

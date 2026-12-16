@@ -344,7 +344,6 @@ export function PrefixPracticeListScreen(): React.JSX.Element {
                 { id: 'prefixPracticeListScreen.checkpointTitle' },
                 { level: activeCefr },
               )}
-              subtitle={intl.formatMessage({ id: 'prefixPracticeListScreen.checkpointSubtitle' })}
               status={levelProgressMap[checkpoint.id]?.status || 'uncompleted'}
               isFinal={true}
               isLocked={isCheckpointLocked}

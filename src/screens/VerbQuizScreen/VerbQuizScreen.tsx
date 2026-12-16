@@ -350,7 +350,11 @@ export function VerbQuizScreen(): React.JSX.Element {
           );
           const flattenedCards = allCardsNested.flat();
           if (flattenedCards.length > 0 && isMounted) {
-            const generated = quizGeneratorService.generateCheckpointExercises(flattenedCards);
+            const isFinalCheckpoint = Boolean(checkpointId?.endsWith('-final'));
+            const generated = quizGeneratorService.generateCheckpointExercises(
+              flattenedCards,
+              isFinalCheckpoint ? 30 : 20,
+            );
             applyExercises(generated);
           }
         } else {
@@ -377,6 +381,7 @@ export function VerbQuizScreen(): React.JSX.Element {
   }, [
     infinitive,
     isCheckpoint,
+    checkpointId,
     isCategoryQuiz,
     isSmartQuiz,
     infinitivesKey,
@@ -818,6 +823,7 @@ export function VerbQuizScreen(): React.JSX.Element {
         checkpointNumber,
         fromIndex,
         toIndex,
+        infinitives,
         isSmartQuiz,
         isCategoryQuiz,
         categoryId,
@@ -847,6 +853,7 @@ export function VerbQuizScreen(): React.JSX.Element {
     checkpointNumber,
     fromIndex,
     toIndex,
+    infinitives,
     isSmartQuiz,
     isCategoryQuiz,
     categoryId,
@@ -1350,6 +1357,12 @@ export function VerbQuizScreen(): React.JSX.Element {
       if (categoryId) {
         return intl.formatMessage({ id: 'verbsPracticeListScreen.finalTestTitle' });
       }
+      if (checkpointId?.endsWith('-final')) {
+        return intl.formatMessage(
+          { id: 'verbsPracticeListScreen.finalTestTitleWithLevel' },
+          { level: level || 'A1' },
+        );
+      }
       return intl.formatMessage({ id: 'verbQuizScreen.checkpointQuizTitle' });
     }
     if (isCategoryQuiz && categoryTitle) {
@@ -1364,6 +1377,7 @@ export function VerbQuizScreen(): React.JSX.Element {
     prefixCefrLevel,
     isSmartQuiz,
     isCheckpoint,
+    checkpointId,
     isCategoryQuiz,
     categoryId,
     categoryTitle,

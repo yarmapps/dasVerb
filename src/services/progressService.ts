@@ -54,6 +54,7 @@ export interface SentenceProgressStats {
   attempts: number;
   correct: number;
   incorrect: number;
+  consecutiveCorrect?: number;
 }
 
 export interface VerbProgressSnapshot {
@@ -136,6 +137,7 @@ export const progressService = {
       attempts: stats.attempts + 1,
       correct: isCorrect ? stats.correct + 1 : stats.correct,
       incorrect: isCorrect ? stats.incorrect : stats.incorrect + 1,
+      consecutiveCorrect: isCorrect ? (stats.consecutiveCorrect ?? 0) + 1 : 0,
     };
     sentenceErrorsStorage.set(sentenceKey, JSON.stringify(updated));
   },
@@ -151,7 +153,7 @@ export const progressService = {
   getSentenceStats(sentenceKey: string): SentenceProgressStats {
     const rawValue = sentenceErrorsStorage.getString(sentenceKey);
     if (!rawValue) {
-      return { attempts: 0, correct: 0, incorrect: 0 };
+      return { attempts: 0, correct: 0, incorrect: 0, consecutiveCorrect: 0 };
     }
     try {
       const parsed = JSON.parse(rawValue);
@@ -160,19 +162,21 @@ export const progressService = {
           attempts: typeof parsed.attempts === 'number' ? parsed.attempts : 0,
           correct: typeof parsed.correct === 'number' ? parsed.correct : 0,
           incorrect: typeof parsed.incorrect === 'number' ? parsed.incorrect : 0,
+          consecutiveCorrect:
+            typeof parsed.consecutiveCorrect === 'number' ? parsed.consecutiveCorrect : 0,
         };
       }
       const count = parseInt(rawValue, 10);
       if (Number.isFinite(count) && count > 0) {
-        return { attempts: count, correct: 0, incorrect: count };
+        return { attempts: count, correct: 0, incorrect: count, consecutiveCorrect: 0 };
       }
     } catch {
       const count = parseInt(rawValue, 10);
       if (Number.isFinite(count) && count > 0) {
-        return { attempts: count, correct: 0, incorrect: count };
+        return { attempts: count, correct: 0, incorrect: count, consecutiveCorrect: 0 };
       }
     }
-    return { attempts: 0, correct: 0, incorrect: 0 };
+    return { attempts: 0, correct: 0, incorrect: 0, consecutiveCorrect: 0 };
   },
 
   getSentenceErrors(sentenceKey: string): number {

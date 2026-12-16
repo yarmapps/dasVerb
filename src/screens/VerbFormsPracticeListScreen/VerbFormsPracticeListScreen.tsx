@@ -271,9 +271,6 @@ export function VerbFormsPracticeListScreen(): React.JSX.Element {
                     { id: 'verbFormsPracticeListScreen.finalTestTitle' },
                     { level: activeCefr },
                   )}
-                  subtitle={intl.formatMessage({
-                    id: 'verbFormsPracticeListScreen.finalTestSubtitle',
-                  })}
                   status={progress.status}
                   isFinal={true}
                   isLocked={itemLocked}

@@ -1,4 +1,4 @@
-import { quizGeneratorService } from '../services/quizGeneratorService';
+import { quizGeneratorService, QuizExercise } from '../services/quizGeneratorService';
 import { progressService } from '../services/progressService';
 import { VerbCard } from '../../docs/verb.types';
 
@@ -295,7 +295,220 @@ describe('quizGeneratorService', () => {
     });
   });
 
-  it('should strictly prioritize sentences by tier: always incorrect > mixed by error rate > always correct > never practiced', () => {
+  it('should distribute checkpoint exercises evenly across 10 verbs (2 per verb), avoid duplicates, and prefer different tenses', () => {
+    const mockTenVerbs: VerbCard[] = Array.from({ length: 10 }, (_, idx) => ({
+      ...mockAnrufenCard,
+      id: `verb_${idx}`,
+      infinitive: `verb${idx}`,
+      sentences: [
+        {
+          id: `s_${idx}_praesens_1`,
+          tense: 'Präsens',
+          german: 'Ich rufe dich an.',
+          translation: { ru: 'Я звоню тебе.', en: 'I call you.' },
+          bracket_parts: ['rufe', 'an'],
+        },
+        {
+          id: `s_${idx}_praesens_2`,
+          tense: 'Präsens',
+          german: 'Ich rufe ihn an.',
+          translation: { ru: 'Я звоню ему.', en: 'I call him.' },
+          bracket_parts: ['rufe', 'an'],
+        },
+        {
+          id: `s_${idx}_perfekt_1`,
+          tense: 'Perfekt',
+          german: 'Ich habe dich angerufen.',
+          translation: { ru: 'Я позвонил тебе.', en: 'I called you.' },
+          bracket_parts: ['habe', 'angerufen'],
+        },
+        {
+          id: `s_${idx}_praeteritum_1`,
+          tense: 'Präteritum',
+          german: 'Ich rief dich an.',
+          translation: { ru: 'Я позвонил тебе.', en: 'I called you.' },
+          bracket_parts: ['rief', 'an'],
+        },
+      ],
+    }));
+
+    const generated = quizGeneratorService.generateCheckpointExercises(mockTenVerbs);
+    expect(generated.length).toBe(20);
+
+    // No duplicate sentences
+    const uniqueSentenceIds = new Set(generated.map(ex => ex.sentence.id));
+    expect(uniqueSentenceIds.size).toBe(20);
+
+    // Every one of the 10 verbs appears exactly twice, with 2 distinct tenses
+    const byVerb = new Map<string, QuizExercise[]>();
+    generated.forEach(ex => {
+      const list = byVerb.get(ex.verbCard.infinitive) || [];
+      list.push(ex);
+      byVerb.set(ex.verbCard.infinitive, list);
+    });
+
+    expect(byVerb.size).toBe(10);
+    byVerb.forEach(list => {
+      expect(list.length).toBe(2);
+      const tenses = new Set(list.map(ex => ex.tense));
+      expect(tenses.size).toBe(2);
+    });
+  });
+
+  it('should prioritize weak (<75%) > new (0 attempts) > mastered (>=75%) within each verb', () => {
+    const mockTenVerbs: VerbCard[] = Array.from({ length: 10 }, (_, idx) => ({
+      ...mockAnrufenCard,
+      id: `tier_verb_${idx}`,
+      infinitive: `tierverb${idx}`,
+      sentences: [
+        {
+          id: `s_weak_${idx}`,
+          tense: 'Präsens',
+          german: 'Ich rufe dich an.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['rufe', 'an'],
+        },
+        {
+          id: `s_new_${idx}`,
+          tense: 'Perfekt',
+          german: 'Ich habe dich angerufen.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['habe', 'angerufen'],
+        },
+        {
+          id: `s_mastered_with_old_error_${idx}`,
+          tense: 'Präteritum',
+          german: 'Ich rief dich an.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['rief', 'an'],
+        },
+      ],
+    }));
+
+    // Seed each verb:
+    // s_weak: 1/3 correct (33% < 75%) -> TIER_WEAK
+    // s_new: 0 attempts -> TIER_NEW
+    // s_mastered_with_old_error: 3/4 correct (75% >= 75%, despite 1 old error) -> TIER_MASTERED
+    for (let idx = 0; idx < 10; idx++) {
+      progressService.recordSentenceResult(`tier_verb_${idx}_s_weak_${idx}`, false);
+      progressService.recordSentenceResult(`tier_verb_${idx}_s_weak_${idx}`, false);
+      progressService.recordSentenceResult(`tier_verb_${idx}_s_weak_${idx}`, true);
+
+      progressService.recordSentenceResult(
+        `tier_verb_${idx}_s_mastered_with_old_error_${idx}`,
+        false,
+      );
+      progressService.recordSentenceResult(
+        `tier_verb_${idx}_s_mastered_with_old_error_${idx}`,
+        true,
+      );
+      progressService.recordSentenceResult(
+        `tier_verb_${idx}_s_mastered_with_old_error_${idx}`,
+        true,
+      );
+      progressService.recordSentenceResult(
+        `tier_verb_${idx}_s_mastered_with_old_error_${idx}`,
+        true,
+      );
+    }
+
+    const generated = quizGeneratorService.generateCheckpointExercises(mockTenVerbs);
+    expect(generated.length).toBe(20);
+
+    // Since each verb gets 2 slots, weak and new should always be picked over mastered (even though mastered had 1 old error)
+    const ids = new Set(generated.map(ex => ex.sentence.id));
+    for (let idx = 0; idx < 10; idx++) {
+      expect(ids.has(`s_weak_${idx}`)).toBe(true);
+      expect(ids.has(`s_new_${idx}`)).toBe(true);
+      expect(ids.has(`s_mastered_with_old_error_${idx}`)).toBe(false);
+    }
+  });
+
+  it('should graduate a sentence to mastered after 2 consecutive correct answers even if successRate < 75%', () => {
+    const mockTenVerbs: VerbCard[] = Array.from({ length: 10 }, (_, idx) => ({
+      ...mockAnrufenCard,
+      id: `streak_verb_${idx}`,
+      infinitive: `streakverb${idx}`,
+      sentences: [
+        {
+          id: `s_streak_weak_${idx}`,
+          tense: 'Präsens',
+          german: 'Ich rufe dich an.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['rufe', 'an'],
+        },
+        {
+          id: `s_streak_new_${idx}`,
+          tense: 'Perfekt',
+          german: 'Ich habe dich angerufen.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['habe', 'angerufen'],
+        },
+        {
+          id: `s_streak_graduated_${idx}`,
+          tense: 'Präteritum',
+          german: 'Ich rief dich an.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['rief', 'an'],
+        },
+      ],
+    }));
+
+    for (let idx = 0; idx < 10; idx++) {
+      // Weak: 1 error, 1 correct (streak = 1 < 2, rate = 50% < 75%) -> TIER_WEAK
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_weak_${idx}`, false);
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_weak_${idx}`, true);
+
+      // Graduated: 3 errors, then 2 consecutive correct (rate = 40% < 75%, but streak = 2 >= 2) -> TIER_MASTERED
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_graduated_${idx}`, false);
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_graduated_${idx}`, false);
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_graduated_${idx}`, false);
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_graduated_${idx}`, true);
+      progressService.recordSentenceResult(`streak_verb_${idx}_s_streak_graduated_${idx}`, true);
+    }
+
+    const generated = quizGeneratorService.generateCheckpointExercises(mockTenVerbs);
+    expect(generated.length).toBe(20);
+
+    const ids = new Set(generated.map(ex => ex.sentence.id));
+    for (let idx = 0; idx < 10; idx++) {
+      expect(ids.has(`s_streak_weak_${idx}`)).toBe(true);
+      expect(ids.has(`s_streak_new_${idx}`)).toBe(true);
+      expect(ids.has(`s_streak_graduated_${idx}`)).toBe(false);
+    }
+  });
+
+  it('should support 30 distinct verbs for final checkpoint tests when maxCount is 30', () => {
+    const mockFortyVerbs: VerbCard[] = Array.from({ length: 40 }, (_, idx) => ({
+      ...mockAnrufenCard,
+      id: `final_verb_${idx}`,
+      infinitive: `finalverb${idx}`,
+      sentences: [
+        {
+          id: `s_final_${idx}_1`,
+          tense: 'Präsens',
+          german: 'Ich rufe dich an.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['rufe', 'an'],
+        },
+        {
+          id: `s_final_${idx}_2`,
+          tense: 'Perfekt',
+          german: 'Ich habe dich angerufen.',
+          translation: { ru: 'Тест', en: 'Test' },
+          bracket_parts: ['habe', 'angerufen'],
+        },
+      ],
+    }));
+
+    const generated = quizGeneratorService.generateCheckpointExercises(mockFortyVerbs, 30);
+    expect(generated.length).toBe(30);
+
+    const uniqueVerbs = new Set(generated.map(ex => ex.verbCard.infinitive));
+    expect(uniqueVerbs.size).toBe(30);
+  });
+
+  it('should include all available sentences when a single verb has fewer than 20 sentences', () => {
     const mockCards: VerbCard[] = [
       {
         ...mockAnrufenCard,

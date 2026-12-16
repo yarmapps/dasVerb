@@ -271,9 +271,6 @@ export function ConjugationPracticeListScreen(): React.JSX.Element {
                     { id: 'conjugationPracticeListScreen.finalTestTitle' },
                     { level: activeCefr },
                   )}
-                  subtitle={intl.formatMessage({
-                    id: 'conjugationPracticeListScreen.finalTestSubtitle',
-                  })}
                   status={progress.status}
                   isFinal={true}
                   isLocked={itemLocked}

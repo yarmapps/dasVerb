@@ -663,104 +663,155 @@ export const quizGeneratorService = {
     return shuffleArray(exercises).slice(0, 6);
   },
 
-  generateCheckpointExercises(verbs: VerbCard[]): QuizExercise[] {
-    const TIER_ALWAYS_INCORRECT = 1;
-    const TIER_MIXED = 2;
-    const TIER_ALWAYS_CORRECT = 3;
-    const TIER_NEVER_PRACTICED = 4;
+  generateCheckpointExercises(verbs: VerbCard[], maxCount: number = 20): QuizExercise[] {
+    const MASTERED_SUCCESS_RATE = 0.75;
+    const TIER_WEAK = 1;
+    const TIER_NEW = 2;
+    const TIER_MASTERED = 3;
 
-    interface SentenceEntry {
+    interface PreparedCandidate {
+      sentenceKey: string;
       sentence: VerbSentence;
       verbCard: VerbCard;
-      stats: SentenceProgressStats;
       tier: number;
-      successRate: number;
+      segments: QuizExercise['segments'];
+      gaps: QuizExercise['gaps'];
     }
 
-    const allSentenceEntries: SentenceEntry[] = [];
+    interface VerbPool {
+      infinitiveKey: string;
+      tiers: Record<number, PreparedCandidate[]>;
+      usedTenses: Set<string>;
+      bestTier: number;
+    }
+
+    const poolsByVerb = new Map<string, VerbPool>();
+    const seenSentenceKeys = new Set<string>();
 
     verbs.forEach(verbCard => {
+      const infinitiveKey = verbCard.infinitive.toLowerCase();
+      const formsPool = extractVerbFormsPool(verbCard);
+
       verbCard.sentences.forEach(sentence => {
         const sentenceKey = `${verbCard.id || verbCard.infinitive}_${sentence.id}`;
-        const stats = progressService.getSentenceStats(sentenceKey);
-        let tier: number;
-        let successRate = 0;
+        if (seenSentenceKeys.has(sentenceKey)) {
+          return;
+        }
+        seenSentenceKeys.add(sentenceKey);
 
-        if (stats.attempts === 0) {
-          tier = TIER_NEVER_PRACTICED;
-        } else if (stats.correct === 0) {
-          tier = TIER_ALWAYS_INCORRECT;
-        } else if (stats.incorrect === 0) {
-          tier = TIER_ALWAYS_CORRECT;
-          successRate = 1;
-        } else {
-          tier = TIER_MIXED;
-          successRate = stats.correct / stats.attempts;
+        const { segments, gaps } = createSegmentsAndGapsFromSentence(
+          sentence,
+          formsPool,
+          verbCard.infinitive,
+          verbCard,
+        );
+        if (gaps.length === 0) {
+          return;
         }
 
-        allSentenceEntries.push({
+        const stats = progressService.getSentenceStats(sentenceKey);
+        let tier: number;
+        if (stats.attempts === 0) {
+          tier = TIER_NEW;
+        } else {
+          const successRate = stats.correct / stats.attempts;
+          const isMastered =
+            successRate >= MASTERED_SUCCESS_RATE || (stats.consecutiveCorrect ?? 0) >= 2;
+          tier = isMastered ? TIER_MASTERED : TIER_WEAK;
+        }
+
+        let pool = poolsByVerb.get(infinitiveKey);
+        if (!pool) {
+          pool = {
+            infinitiveKey,
+            tiers: {
+              [TIER_WEAK]: [],
+              [TIER_NEW]: [],
+              [TIER_MASTERED]: [],
+            },
+            usedTenses: new Set<string>(),
+            bestTier: tier,
+          };
+          poolsByVerb.set(infinitiveKey, pool);
+        }
+
+        pool.tiers[tier].push({
+          sentenceKey,
           sentence,
           verbCard,
-          stats,
           tier,
-          successRate,
+          segments,
+          gaps,
         });
+        if (tier < pool.bestTier) {
+          pool.bestTier = tier;
+        }
       });
     });
 
-    // 1. Always incorrect: sorted by incorrect count DESC
-    const tier1Entries = shuffleArray(
-      allSentenceEntries.filter(entry => entry.tier === TIER_ALWAYS_INCORRECT),
-    ).sort((firstEntry, secondEntry) => secondEntry.stats.incorrect - firstEntry.stats.incorrect);
-
-    // 2. Mixed: sorted by successRate ASC (lowest % correct first), then incorrect count DESC
-    const tier2Entries = shuffleArray(
-      allSentenceEntries.filter(entry => entry.tier === TIER_MIXED),
-    ).sort((firstEntry, secondEntry) => {
-      if (firstEntry.successRate !== secondEntry.successRate) {
-        return firstEntry.successRate - secondEntry.successRate;
-      }
-      return secondEntry.stats.incorrect - firstEntry.stats.incorrect;
+    // Shuffle candidates within each tier so selection is randomized on every run
+    poolsByVerb.forEach(pool => {
+      pool.tiers[TIER_WEAK] = shuffleArray(pool.tiers[TIER_WEAK]);
+      pool.tiers[TIER_NEW] = shuffleArray(pool.tiers[TIER_NEW]);
+      pool.tiers[TIER_MASTERED] = shuffleArray(pool.tiers[TIER_MASTERED]);
     });
 
-    // 3. Always correct: shuffled
-    const tier3Entries = shuffleArray(
-      allSentenceEntries.filter(entry => entry.tier === TIER_ALWAYS_CORRECT),
-    );
+    // Order verbs by best tier (weak > new > mastered), randomized within each group
+    const allPools = Array.from(poolsByVerb.values());
+    const orderedPools: VerbPool[] = [
+      ...shuffleArray(allPools.filter(p => p.bestTier === TIER_WEAK)),
+      ...shuffleArray(allPools.filter(p => p.bestTier === TIER_NEW)),
+      ...shuffleArray(allPools.filter(p => p.bestTier === TIER_MASTERED)),
+    ];
 
-    // 4. Never practiced: shuffled (lowest priority)
-    const tier4Entries = shuffleArray(
-      allSentenceEntries.filter(entry => entry.tier === TIER_NEVER_PRACTICED),
-    );
+    const pickNextCandidate = (pool: VerbPool): PreparedCandidate | null => {
+      const tierOrder = [TIER_WEAK, TIER_NEW, TIER_MASTERED];
+      for (const tier of tierOrder) {
+        const list = pool.tiers[tier];
+        if (list.length === 0) continue;
 
-    const prioritizedEntries = [...tier1Entries, ...tier2Entries, ...tier3Entries, ...tier4Entries];
+        // Prefer a tense not yet used for this verb in previous rounds
+        let pickIndex = list.findIndex(item => !pool.usedTenses.has(item.sentence.tense));
+        if (pickIndex === -1) {
+          pickIndex = 0;
+        }
+        const [picked] = list.splice(pickIndex, 1);
+        pool.usedTenses.add(picked.sentence.tense);
+        return picked;
+      }
+      return null;
+    };
 
-    const selectedEntries = prioritizedEntries.slice(0, 20);
+    // Round-robin selection across verbs (round 1: 1 per verb, round 2: 2nd per verb, etc.)
+    const selected: PreparedCandidate[] = [];
+    let madeProgress = true;
 
-    const exercises: QuizExercise[] = [];
-    selectedEntries.forEach(({ sentence, verbCard }, index) => {
-      const formsPool = extractVerbFormsPool(verbCard);
-      const { segments, gaps } = createSegmentsAndGapsFromSentence(
-        sentence,
-        formsPool,
-        verbCard.infinitive,
+    while (selected.length < maxCount && madeProgress) {
+      madeProgress = false;
+      for (const pool of orderedPools) {
+        if (selected.length >= maxCount) break;
+        const candidate = pickNextCandidate(pool);
+        if (candidate) {
+          selected.push(candidate);
+          madeProgress = true;
+        }
+      }
+    }
+
+    const exercises: QuizExercise[] = selected.map(
+      ({ sentence, verbCard, segments, gaps }, index) => ({
+        id: `checkpoint_sentence_${sentence.id || index}_${verbCard.infinitive}`,
+        label: `${verbCard.level} · ${verbCard.infinitive.toUpperCase()} · ${sentence.tense.toUpperCase()}`,
+        tense: sentence.tense,
         verbCard,
-      );
-      if (gaps.length > 0) {
-        exercises.push({
-          id: `checkpoint_sentence_${sentence.id || index}_${verbCard.infinitive}`,
-          label: `${verbCard.level} · ${verbCard.infinitive.toUpperCase()} · ${sentence.tense.toUpperCase()}`,
-          tense: sentence.tense,
-          verbCard,
-          sentence,
-          segments,
-          gaps,
-          translation: sentence.translation,
-        });
-      }
-    });
+        sentence,
+        segments,
+        gaps,
+        translation: sentence.translation,
+      }),
+    );
 
-    return shuffleArray(exercises).slice(0, 20);
+    return shuffleArray(exercises);
   },
 
   generateSmartQuizExercises(verbs: VerbCard[], maxCount: number = 50): QuizExercise[] {

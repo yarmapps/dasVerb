@@ -458,15 +458,13 @@ export function VerbsPracticeListScreen(): React.JSX.Element {
 
         if (isCategoryFinal) {
           title = intl.formatMessage({ id: 'verbsPracticeListScreen.finalTestTitle' });
-          subtitle = intl.formatMessage({
-            id: 'verbsPracticeListScreen.categoryFinalTestSubtitle',
-          });
+          subtitle = undefined;
         } else if (isFinal) {
           title = intl.formatMessage(
             { id: 'verbsPracticeListScreen.finalTestTitleWithLevel' },
             { level: activeCefr },
           );
-          subtitle = intl.formatMessage({ id: 'verbsPracticeListScreen.finalTestSubtitle' });
+          subtitle = undefined;
         }
 
         let testID = `checkpoint-card-${checkpointItem.checkpointNumber}`;

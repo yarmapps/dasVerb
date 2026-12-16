@@ -62,6 +62,7 @@ export function QuizResultsScreen(): React.JSX.Element {
     checkpointNumber,
     fromIndex,
     toIndex,
+    infinitives,
     isSmartQuiz = false,
     categoryId,
     prefixLevelId,
@@ -305,7 +306,9 @@ export function QuizResultsScreen(): React.JSX.Element {
           checkpointNumber,
           fromIndex,
           toIndex,
+          infinitives,
           level,
+          categoryId,
         },
         'replace',
       );
@@ -434,8 +437,10 @@ export function QuizResultsScreen(): React.JSX.Element {
     }
   };
 
+  const isFinalCheckpoint = Boolean(checkpointId?.endsWith('-final'));
+
   const hasNext = useMemo(() => {
-    if (isSmartQuiz) return false;
+    if (isSmartQuiz || isFinalCheckpoint) return false;
     if (
       prefixLevelId ||
       isPrefixCheckpoint ||
@@ -455,6 +460,7 @@ export function QuizResultsScreen(): React.JSX.Element {
     return true;
   }, [
     isSmartQuiz,
+    isFinalCheckpoint,
     prefixLevelId,
     isPrefixCheckpoint,
     conjugationLevelId,
