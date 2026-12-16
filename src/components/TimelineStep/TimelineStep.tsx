@@ -25,6 +25,7 @@ export interface TimelineStepProps {
   day: string;
   headline: string;
   subline?: string;
+  secondarySubline?: string;
   description?: string;
   children?: React.ReactNode;
 }
@@ -39,6 +40,7 @@ export function TimelineStep({
   day,
   headline,
   subline,
+  secondarySubline,
   description,
   children,
 }: TimelineStepProps): React.JSX.Element {
@@ -70,6 +72,7 @@ export function TimelineStep({
         <Text style={styles.day}>{day}</Text>
         <Text style={styles.headline}>{headline}</Text>
         {subline ? <Text style={styles.subline}>{subline}</Text> : null}
+        {secondarySubline ? <Text style={styles.secondarySubline}>{secondarySubline}</Text> : null}
         {description ? <Text style={styles.description}>{description}</Text> : null}
         {children ? <View style={styles.extra}>{children}</View> : null}
       </View>

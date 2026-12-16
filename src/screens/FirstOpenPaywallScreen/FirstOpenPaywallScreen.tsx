@@ -182,11 +182,15 @@ export function FirstOpenPaywallScreen(): React.JSX.Element | null {
 
   const heroPackage = packages?.threeMonth;
   const day3Subline = heroPackage
-    ? intl.formatMessage(
-        { id: 'firstOpenPaywall.price3MonthsWithCoffee' },
-        { price: heroPackage.priceString },
-      )
+    ? `${heroPackage.priceString}/${intl.formatMessage({ id: 'premiumSheets.period3Months' })}`
     : undefined;
+  const day3SecondarySubline =
+    heroPackage?.monthlyPriceString && heroPackage.monthlyPriceString !== heroPackage.priceString
+      ? intl.formatMessage(
+          { id: 'premiumSheets.plans.perMonth' },
+          { price: heroPackage.monthlyPriceString },
+        )
+      : undefined;
 
   const handleBenefitsLayout = (event: LayoutChangeEvent) => {
     const { width } = event.nativeEvent.layout;
@@ -416,6 +420,7 @@ export function FirstOpenPaywallScreen(): React.JSX.Element | null {
               day={intl.formatMessage({ id: 'firstOpenPaywall.timeline.day3.day' })}
               headline={intl.formatMessage({ id: 'firstOpenPaywall.timeline.day3.headline' })}
               subline={day3Subline}
+              secondarySubline={day3SecondarySubline}
               description={intl.formatMessage({
                 id: 'firstOpenPaywall.timeline.day3.description',
               })}

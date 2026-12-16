@@ -39,9 +39,11 @@ export const createStyles = (colors: ThemeColors, isDark: boolean) =>
     promoTagText: {
       color: isDark ? colors.white : colors.textPrimary,
       fontSize: 11,
+      lineHeight: 16,
       fontWeight: '800',
       letterSpacing: 0.5,
       textTransform: 'uppercase',
+      includeFontPadding: false,
       flexShrink: 1,
     },
     discountBadge: {
@@ -74,10 +76,12 @@ export const createStyles = (colors: ThemeColors, isDark: boolean) =>
     },
     timerText: {
       color: colors.promoAccent,
-      fontSize: Typography.fontSize.sm,
+      fontSize: Typography.fontSize.xs,
+      lineHeight: 16,
       fontWeight: '800',
       fontVariant: ['tabular-nums'],
-      letterSpacing: 0.5,
+      letterSpacing: 0,
+      includeFontPadding: false,
     },
     secondsBox: {
       alignItems: 'center',

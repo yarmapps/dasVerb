@@ -28,7 +28,7 @@ import {
   restorePurchases,
   FreeTrialInfo,
 } from '../../services/revenueCatService';
-import { formatCountdownHHMMSS } from '../../services/promoService';
+import { formatCountdownHHMMSS, subscribeToPromoChanges } from '../../services/promoService';
 import { trackEvent } from '../../services/analyticsService';
 import { soundService } from '../../services/soundService';
 import { cleanPriceString, formatZeroPrice } from '../../utils/formatZeroPrice';
@@ -56,7 +56,7 @@ interface Plan {
   badgeKey?: string;
   badgeStyle?: 'yellow' | 'solid';
   hasDiscountBadge?: boolean;
-  highlightMonthlyPrice?: boolean;
+  highlightBilledPrice?: boolean;
   fallbackTrialInfo?: FreeTrialInfo;
 }
 
@@ -71,7 +71,7 @@ const PLANS: Plan[] = [
     badgeKey: 'premiumSheets.plans.usersChoiceBadge',
     badgeStyle: 'yellow',
     hasDiscountBadge: true,
-    highlightMonthlyPrice: true,
+    highlightBilledPrice: true,
     fallbackTrialInfo: { count: 3, unit: 'day' },
   },
   {
@@ -143,10 +143,19 @@ export function PremiumSubscribeSheet({
   const sheetOpenTimeRef = useRef<number>(0);
   const wasVisibleRef = useRef(false);
 
-  const activePromo = useMemo(
-    () => packages?.activePromo ?? getActivePromoFallback(),
-    [packages?.activePromo],
-  );
+  const [promoVersion, setPromoVersion] = useState(0);
+
+  useEffect(() => {
+    return subscribeToPromoChanges(() => {
+      setPromoVersion(v => v + 1);
+    });
+  }, []);
+
+  const activePromo = useMemo(() => {
+    void promoVersion;
+    void visible;
+    return packages?.activePromo ?? getActivePromoFallback();
+  }, [packages?.activePromo, promoVersion, visible]);
 
   const [promoRemainingMs, setPromoRemainingMs] = useState<number>(() => {
     const fallback = getActivePromoFallback();
@@ -662,14 +671,19 @@ export function PremiumSubscribeSheet({
               <View style={styles.plansColumn}>
                 {PLANS.map(plan => {
                   const isSelected = selectedPlan === plan.id;
+                  const billedPrice = getPriceForPlan(plan);
                   const perMonthPrice = getPerMonthPrice(plan);
                   const trialInfo = getTrialInfo(plan);
-                  const isLongCurrency = perMonthPrice.replace(/[0-9\s.,]/g, '').length > 2;
+                  const isLongCurrency = billedPrice.replace(/[0-9\s.,]/g, '').length > 2;
 
-                  const formattedPerMonth = intl.formatMessage(
-                    { id: plan.perMonthKey },
-                    { price: isLoadingPackages ? '...' : perMonthPrice },
-                  );
+                  const formattedBilledPrice = isLoadingPackages ? '...' : billedPrice;
+                  const formattedPerMonth =
+                    plan.id !== 'monthly'
+                      ? intl.formatMessage(
+                          { id: plan.perMonthKey },
+                          { price: isLoadingPackages ? '...' : perMonthPrice },
+                        )
+                      : undefined;
 
                   const topBadgeText = (() => {
                     if (plan.id === 'yearly' && isPromoActive && activePromo) {
@@ -743,7 +757,7 @@ export function PremiumSubscribeSheet({
                         </View>
                       )}
 
-                      {/* First Row: Plan Name (Left) & Monthly Price (Right) */}
+                      {/* First Row: Plan Name (Left) & Total Billed Price (Right) */}
                       <View style={styles.planCardRow}>
                         <Text
                           style={[
@@ -756,49 +770,66 @@ export function PremiumSubscribeSheet({
                         </Text>
 
                         <Text
+                          numberOfLines={1}
+                          adjustsFontSizeToFit
+                          minimumFontScale={0.75}
                           style={[
                             styles.planPriceRight,
                             plan.id === 'yearly' && styles.planPriceLarge,
                             isSelected && styles.planPriceRightSelected,
-                            plan.highlightMonthlyPrice && styles.planPriceHighlighted,
+                            plan.highlightBilledPrice && styles.planPriceHighlighted,
                             isLongCurrency && styles.planPriceSmall,
                           ]}
                         >
-                          {formattedPerMonth}
+                          {formattedBilledPrice}
                         </Text>
                       </View>
 
-                      {/* Second Row: Subtitle (Left) & Discount Badge (Right) */}
+                      {/* Second Row: Subtitle + Discount Badge (Left) & Subordinate Monthly Equivalent (Right) */}
                       <View
                         style={[
                           styles.planCardRowBottom,
                           plan.id === 'yearly' && styles.planCardRowBottomLarge,
                         ]}
                       >
-                        <Text
-                          style={[
-                            styles.planSubtitle,
-                            plan.id === 'yearly' && styles.planSubtitleLarge,
-                            isSelected && styles.planSubtitleSelected,
-                          ]}
-                        >
-                          {intl.formatMessage({ id: plan.subtitleKey })}
-                        </Text>
+                        <View style={styles.planSubtitleGroup}>
+                          <Text
+                            numberOfLines={1}
+                            style={[
+                              styles.planSubtitle,
+                              plan.id === 'yearly' && styles.planSubtitleLarge,
+                              isSelected && styles.planSubtitleSelected,
+                            ]}
+                          >
+                            {intl.formatMessage({ id: plan.subtitleKey })}
+                          </Text>
 
-                        {discountPercent ? (
-                          <View style={styles.discountBadge}>
-                            <Text
-                              numberOfLines={1}
-                              adjustsFontSizeToFit
-                              minimumFontScale={0.8}
-                              style={styles.discountBadgeText}
-                            >
-                              {intl.formatMessage(
-                                { id: 'premiumSheets.plans.discountBadge' },
-                                { percent: discountPercent },
-                              )}
-                            </Text>
-                          </View>
+                          {discountPercent ? (
+                            <View style={styles.discountBadge}>
+                              <Text
+                                numberOfLines={1}
+                                adjustsFontSizeToFit
+                                minimumFontScale={0.8}
+                                style={styles.discountBadgeText}
+                              >
+                                {intl.formatMessage(
+                                  { id: 'premiumSheets.plans.discountBadge' },
+                                  { percent: discountPercent },
+                                )}
+                              </Text>
+                            </View>
+                          ) : null}
+                        </View>
+
+                        {formattedPerMonth ? (
+                          <Text
+                            style={[
+                              styles.planPerMonthSubordinate,
+                              isSelected && styles.planPerMonthSubordinateSelected,
+                            ]}
+                          >
+                            {formattedPerMonth}
+                          </Text>
                         ) : null}
                       </View>
                     </TouchableOpacity>

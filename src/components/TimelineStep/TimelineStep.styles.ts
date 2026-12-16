@@ -52,8 +52,14 @@ export const createStyles = (colors: ThemeColors) =>
     },
     subline: {
       color: colors.textPrimary,
+      fontSize: Typography.fontSize.md,
+      fontWeight: '800',
+      marginBottom: 2,
+    },
+    secondarySubline: {
+      color: colors.textSecondary,
       fontSize: Typography.fontSize.xs,
-      fontWeight: '700',
+      fontWeight: '500',
       marginBottom: Spacing.xs,
     },
     description: {

@@ -145,12 +145,20 @@ export const createStyles = (
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'center',
+      gap: 8,
     },
     planCardRowBottom: {
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'center',
+      gap: 8,
       marginTop: 3,
+    },
+    planSubtitleGroup: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      flexShrink: 1,
+      gap: 6,
     },
     planCardRowBottomLarge: {
       marginTop: 6,
@@ -212,12 +220,13 @@ export const createStyles = (
       color: 'rgba(255, 255, 255, 0.70)',
     },
 
-    /* Plan monthly price (first row right) */
+    /* Plan billed price (first row right — most prominent pricing element) */
     planPriceRight: {
       color: 'rgba(255, 255, 255, 0.85)',
       fontSize: Typography.fontSize.md,
       fontWeight: '800',
       textAlign: 'right',
+      flexShrink: 0,
     },
     planPriceLarge: {
       fontSize: Typography.fontSize.lg,
@@ -230,6 +239,17 @@ export const createStyles = (
     },
     planPriceSmall: {
       fontSize: Typography.fontSize.sm,
+    },
+
+    /* Subordinate calculated monthly equivalent (second row right) */
+    planPerMonthSubordinate: {
+      color: 'rgba(255, 255, 255, 0.50)',
+      fontSize: Typography.fontSize.xs,
+      fontWeight: '500',
+      textAlign: 'right',
+    },
+    planPerMonthSubordinateSelected: {
+      color: 'rgba(255, 255, 255, 0.70)',
     },
 
     /* Discount badge (second row right) */
@@ -331,7 +351,7 @@ export const createStyles = (
 
     /* ── Disclaimer ──────────────────────────────────────── */
     disclaimer: {
-      color: 'rgba(255, 255, 255, 0.35)',
+      color: 'rgba(255, 255, 255, 0.55)',
       fontSize: 11,
       lineHeight: 15,
       textAlign: 'center',
